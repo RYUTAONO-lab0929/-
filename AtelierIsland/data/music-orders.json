@@ -924,6 +924,18 @@
       "peakDbTP": -3.05,
       "loopStartSample": 7968,
       "loopEndSample": 5322816
+    },
+    {
+      "orderId": "music-hour.03.clear",
+      "cueId": "hour.03.clear",
+      "stage": "m1",
+      "prompt": "Original instrumental, no vocals, 76 BPM, humorous sleepy late-night jazz with bassoon, pizzicato strings and soft brushes. Island motif: rise one step from the tonic to the second, leap up to the fifth, fall to the third. Leave space for ambient sounds, loop-friendly ending.",
+      "title": "03時のユーモラスジャズ（晴れ）",
+      "status": "submitted",
+      "updatedAt": "2026-12-22T13:10:49.874Z",
+      "model": "v6.1",
+      "requestKey": "atelier-music-hour.03.clear-33ba4555-14a3-4f92-9013-5bdc57ee8856",
+      "providerJobId": "d938481a-0075-4a94-8fca-e1318b4d1b2c,6e5fe3e7-4839-4a29-aeb1-e3579db2abb2"
     }
   ]
 }

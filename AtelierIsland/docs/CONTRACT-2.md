@@ -120,3 +120,15 @@ openDecor(ctx, {onPreview, position}) -> Promise   // 屋外の飾り
 creationCanvas(creation, scale) -> HTMLCanvasElement
 ```
 既存UI（M2-book）: `createUI` に `openStudio openFishing openWorkshop openShop openDecor openProjects(area?) openArchive() openChapterCard(chapter,'intro'|'outro') openRequests openBorrow()` を足す（make の分は取り込んで公開するだけ。動的 import で相手の未完成を許す）。手帳に「物語」「図録（30点）」「住民」「持ちもの」「記録」。HUDに今の目的を1行。`openExhibitPlanner` は 1〜5点（並び順、間隔、点ごとの額と札）。
+
+## 量産分（M5）
+|ID|範囲|
+|---|---|
+|M5-catalog|`data/catalog/**`, `assets/catalog/**`, `tools/art/catalog/**`, `tests/catalog/**`|
+|M5-lines|`data/lines/**`, `tools/lines/**`, `src/core/lines.js`, `tests/lines/**`|
+|M5-music|`data/music-plan.json`, `tools/music/plan500.mjs`, `tests/music-plan/**`（送信も課金もしない。`data/music-orders.json` は触らない）|
+
+- 収蔵品（catalog）は鑑定問題のない閲覧・収集・展示用。鑑定できる30点（artworks.json）とは別に数え、混ぜて「3000点の鑑定」とは言わない。
+- `data/catalog/index.json`: `{schemaVersion:1, count, shards:[{path,from,count}]}`。shard は200件ずつ `{works:[{id,museum,accession,titles:{ja,original},artist:{ja,original,born,died},date:{text,from,to},medium,type,culture,dimensions:{h,w,unit:'cm'},tags,hue,palette,url,rights:{status:'CC0',url,checkedOn},image:{path,width,height,sha256,sourceUrl},note}]}`。必要なshardだけ読む。
+- 会話は、人が読んで書いた文と、事実を差し込んで組み立てた文を `kind:'written'|'composed'` で分けて数える。件数を水増しと誤解されないよう、報告も二つに分ける。
+- `src/core/lines.js`: `pickLine(shards, {resident, topic, context, recent, seed}) -> {id, lines}`。純粋関数。直近に使った文を避け、事実と矛盾する条件の文を選ばない。
