@@ -48,7 +48,7 @@ namespace Atelier.Play
         void Use(bool pad) { if (pad == Pad) return; Pad = pad; OnDevice(pad); }
         float stop; public void Rumble(float s = .4f, float sec = .16f) { if (Gamepad.current == null) return; Gamepad.current.SetMotorSpeeds(s * .6f, s); stop = Time.unscaledTime + sec; }
         public void Tick() { if (stop > 0 && Time.unscaledTime > stop) { stop = 0; Gamepad.current?.ResetHaptics(); } }
-        static readonly Dictionary<string, (string pad, string key)> Labels = new Dictionary<string, (string, string)> {{"interact", ("A", "E")}, {"back", ("B", "Esc")}, {"compare", ("X", "Space")}, {"notebook", ("Y", "Tab")}, {"tabPrev", ("LB", "Q")}, {"tabNext", ("RB", "R")}, {"zoom", ("LT RT", "- =")}, {"dpad", ("十字", "矢印")}, {"menu", ("メニュー", "M")}, {"stick", ("R", "WASD")}};
+        static readonly Dictionary<string, (string pad, string key)> Labels = new Dictionary<string, (string, string)> {{"interact", ("A", "E")}, {"back", ("B", "Esc")}, {"compare", ("X", "Space")}, {"notebook", ("Y", "Tab")}, {"tabPrev", ("LB", "Q")}, {"tabNext", ("RB", "R")}, {"tabs", ("LB RB", "Q R")}, {"zoom", ("LT RT", "- =")}, {"dpad", ("十字", "矢印")}, {"menu", ("メニュー", "M")}, {"stick", ("右スティック", "マウスホイール")}};
         public string Label(string n) => Labels.TryGetValue(n, out var l) ? Pad ? l.pad : l.key : n;
     }
 }

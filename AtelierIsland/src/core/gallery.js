@@ -101,7 +101,7 @@ function visit(s,ex,data,resident,day,events) {
   const lines=text?.byHue?.[art.hue]??text?.default
   const line=Array.isArray(lines)?lines[hash%lines.length]:lines
   // その絵のために書いた感想があれば、いちばんに使う
-  const comment=data.voices?.[resident]?.[art.id]?.comment??(line?line+' '+features(art)+'。':
+  const comment=data.voices?.[resident]?.[art.id]?.comment??(line?line+(art.highlights?.[0]?.title?'　目がとまったのは、「'+art.highlights[0].title+'」。':''):
     (resident==='ryumi'?'きらりん。':'')+features(art)+'。もう少し、ここで眺めていたいな。')
   ex.visits.push({resident,day,comment})
   ex.earnings+=ex.fee

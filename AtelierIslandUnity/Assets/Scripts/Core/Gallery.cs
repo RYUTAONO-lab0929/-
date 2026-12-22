@@ -114,7 +114,7 @@ namespace Atelier.Core
             var lines=text["byHue"][art["hue"].S].Or(text["default"]);
             string line=lines.Length>0 ? lines[(int)(hash%lines.Length)].S : lines.S;
             string comment=data["voices"][resident][art["id"].S]["comment"].S ?? (!string.IsNullOrEmpty(line)
-                ? line+" "+Features(art)+"。" : (resident=="ryumi"?"きらりん。":"")+Features(art)+"。もう少し、ここで眺めていたいな。");
+                ? line+(string.IsNullOrEmpty(art["highlights"][0]["title"].S) ? "" : "　目がとまったのは、「"+art["highlights"][0]["title"].S+"」。") : (resident=="ryumi"?"きらりん。":"")+Features(art)+"。もう少し、ここで眺めていたいな。");
             ex["visits"].Add(O("resident",resident,"day",day,"comment",comment));
             Inc(ex,"earnings",ex["fee"].N);
             var r=s["residents"][resident];

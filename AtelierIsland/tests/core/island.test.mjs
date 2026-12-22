@@ -154,7 +154,7 @@ test('複数室で入場料は住民ごとに一日一回。全員の感想を�
       const [{comment}]=g.go('visit.complete',v)
       seen.add(v.resident)
       assert.match(comment,/青が好き。|額の前で。/)
-      assert.ok(data.artworks.some(a=>[a.hue,a.tags[0],a.highlights[0].title].every(t=>comment.includes(t))))
+      assert.ok(data.artworks.some(a=>comment.includes('「'+a.highlights[0].title+'」')))
       g.go('visit.complete',v,'VISITED')
     }
     assert.deepEqual(visitsDue(g.s,g.clock),[])
