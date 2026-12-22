@@ -36,7 +36,7 @@ export function showVerdict(ctx, instanceId) {
       h('details.cat-more', {}, h('summary', {text: '図録をひらく'}), h('h2.work-title', {text: titleOf(work)}), h('p.work-by', {text: artistOf(work)}), catalogue(work, {onLook: r => viewer.lookAt(r)})),
       h('p.fine', {text: 'この物語の中の絵についての判定です。所蔵館の作品の真贋を示すものではありません。'}));
     const main = button(study ? '模写研究として飾る' : '一枚展で飾る', () => { sfx('ui.tap'); done(study ? 'study' : 'exhibit'); }, {kind: 'primary'});
-    const acts = h('div.verdict-acts', {}, main, h('div.row', {}, study ? button(`${money(price)} Pで返す`, () => doing({type: 'instance.return', instanceId}, 'coin', 'return')) : button('館に贈る', give), button('手元に置く', () => { sfx('ui.tap'); done('keep'); })));
+    const acts = h('div.verdict-acts', {}, main, h('div.row', {}, study ? button(`${money(price)} Pで返す`, () => { ctx.drafts.delete(offer?.id); doing({type: 'instance.return', instanceId}, 'coin', 'return'); }) : button('館に贈る', give), button('手元に置く', () => { sfx('ui.tap'); done('keep'); })));
     const el = h('div.screen.verdict', {}, h('div.velvet', {}, corners()), h('header.bar-top', {}, h('h1', {text: 'ペルネの鑑定机'}), h('span.work-inline', {text: `『${titleOf(work)}』`})),
       h('section.bench', {}, h('div.bench-view', {}, viewer.stage, viewer.bar), h('aside.side', {}, side, acts), guide([[['swap'], '絵 ⇄ ボタン'], [['compare'], '一枚で見る／見くらべる'], [['scroll'], '文を送る'], [['back'], '手元に置く']], true)));
     const layer = shell.open(el, {label: 'ペルネの鑑定', back: () => { sfx('ui.page'); done('keep'); }, initial: () => main,

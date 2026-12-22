@@ -17,7 +17,7 @@ export function resolveKeys(saved) {
   for (const a of ACTIONS) {
     if (a === 'back') continue;
     const v = Array.isArray(saved?.[a]) ? saved[a][0] : saved?.[a];
-    if (typeof v === 'string' && v && !NEVER.test(v) && !used.has(v)) { out[a] = v; used.add(v); }
+    if (typeof v === 'string' && v && !NEVER.test(v) && !used.has(v) && (!RESERVED.has(v) || FIXED_KEYS[a]?.includes(v))) { out[a] = v; used.add(v); }
   }
   for (const a of ACTIONS) if (!out[a]) {
     const d = DEFAULT_KEYS[a]; out[a] = used.has(d) ? null : d; used.add(d);
@@ -39,7 +39,10 @@ export function rebind(keys, action, code) {
   const own = FIXED_KEYS[action]?.includes(code);
   if (RESERVED.has(code) && !own) return {ok: false, reason: 'このキーは、いつでも使えるように空けてあります'};
   const next = {...keys}; const other = ACTIONS.find(a => a !== action && keys[a] === code);
-  if (other) next[other] = keys[action];
+  if (other) {   // 予備の固定キーは渡さない。渡すと両方が同じ操作になる
+    const free = [keys[action], DEFAULT_KEYS[action], DEFAULT_KEYS[other], ...Object.values(DEFAULT_KEYS)].find(k => k && k !== code && !RESERVED.has(k) && !ACTIONS.some(a => a !== action && a !== other && keys[a] === k));
+    next[other] = free ?? null;
+  }
   next[action] = code;
   return {ok: true, keys: next, swapped: other ?? null};
 }

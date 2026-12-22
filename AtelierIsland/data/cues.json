@@ -2311,7 +2311,8 @@
       },
       "loopStart": 0,
       "loopEnd": 26.666666666666668,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "本作用の独自作曲・合成音（仮音源）",
+      "sourceCueId": "impressionism"
     },
     {
       "id": "impressionism",

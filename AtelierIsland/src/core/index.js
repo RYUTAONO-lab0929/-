@@ -45,8 +45,30 @@ export function publicOffers(s,data) {
 }
 export function hintsFor(s,data,id) {
   const o=find(s.offers,id)
-  return o ? variant(s,data,o).hints.slice(0,s.hintsUsed[id]??0) : []
+  if(!o) return []
+  // 真作にも同じ作品の改変版のヒントを使う。文面や比べる場所の数から答えが分からないようにする。
+  let v=variant(s,data,o)
+  if(v.truth==='original') {
+    const pool=data.variants.filter(x=>x.artId===o.artId&&x.truth==='altered')
+    if(pool.length) v=pool[roll(s.seed+':hint:'+id)%pool.length]
+  }
+  return v.hints.slice(0,s.hintsUsed[id]??0)
 }
+function roll(text) {
+  let h=2166136261
+  for(const c of text) h=Math.imul(h^c.charCodeAt(0),16777619)
+  h=Math.imul(h^h>>>15,2246822507)
+  return (h^h>>>13)>>>0
+}
+// いまリュミが来るべき展示。初回は必ず、以降は一日一度まで・日付で決まる確率。開幕時も再開時もこれだけで判断する。
+export function visitDue(s,clock) {
+  const ex=s.exhibitions.find(e=>e.state==='open')
+  if(!ex) return null
+  if(!s.residents.ryumi.firstVisitDone) return {exhibitionId:ex.id,resident:'ryumi',first:true}
+  if(visitedSince(s,'ryumi',clock.dayKey)||roll(s.seed+':'+ex.id+':'+clock.dayKey)%100>=60) return null
+  return {exhibitionId:ex.id,resident:'ryumi',first:false}
+}
+const visitedSince=(s,resident,day)=>s.exhibitions.some(e=>e.visits.some(v=>v.resident===resident&&v.day>=day))
 const unit=n=>Number.isFinite(n)&&n>=0&&n<=1
 const trades=['offer.buy','instance.return','instance.sell','instance.donate']
 export function dispatch(state,a,{clock,data}) {
@@ -119,14 +141,20 @@ export function dispatch(state,a,{clock,data}) {
     case 'instance.sell':
     case 'instance.donate':
       if(s.appraisals[item.id]?.truth!=='original') return fail('NOT_AUTHENTIC')
+      // 最初の一枚展の前に、飾れる絵が一枚もなくなるのを防ぐ
+      if(!s.residents.ryumi.firstVisitDone&&!s.instances.some(i=>i!==item&&i.owner==='player')&&
+        !s.offers.some(x=>x.status==='forSale'&&s.wallet>=x.price))
+        return fail('LAST_PIECE','最初の一枚展をひらくまで、この一枚は手もとに残しておきましょう。')
       if(type==='instance.sell') amount=o.price
       item.owner=amount?'sepio':'museum'
       item.location='returned'
       break
-    default: return other(s,a,data,events,fail)
+    default: return other(s,a,data,events,fail,clock.dayKey)
   }
   if(trade) {
     item.transactionId=txId
+    // 手もとを離れた絵の、ひらいていない下書きは片づける
+    if(type!=='offer.buy') s.exhibitions=s.exhibitions.filter(e=>e.state!=='draft'||e.placements[0].instanceId!==item.id)
     s.wallet+=amount
     s.transactions={...s.transactions,[txId]:{type,instanceId:item.id,amount,day}}
   }
@@ -135,9 +163,8 @@ export function dispatch(state,a,{clock,data}) {
 
 import {accessible,plan,revise,visit,deliver} from './gallery.js'
 
-function other(s,a,data,events,fail) {
+function other(s,a,data,events,fail,today) {
   const {type,id,resident}=a
-  const day=s.clock.lastDayKey
   const ex=find(s.exhibitions,type==='visit.complete'?a.exhibitionId:id)
   const item=find(s.instances,type==='exhibit.create'?a.instanceId:ex?.placements[0].instanceId)
   const available=item?.owner==='player'&&item.location==='bag'&&!item.loan
@@ -170,8 +197,8 @@ function other(s,a,data,events,fail) {
       break
     case 'visit.complete':
       if(ex?.state!=='open'||typeof resident!=='string'||!resident) return fail()
-      if(ex.visits.some(v=>v.resident===resident&&v.day===day)) return fail('VISITED')
-      visit(s,ex,find(data.artworks,item.artId),resident,day,events,data.voices?.[resident]?.[item.artId])
+      if(visitedSince(s,resident,today)) return fail('VISITED','きょうはもう来てくれました。')
+      visit(s,ex,find(data.artworks,item.artId),resident,today,events,data.voices?.[resident]?.[item.artId])
       break
     case 'exhibit.close':
       if(ex?.state!=='open'||ex.settled) return fail('NOT_OPEN')
@@ -196,7 +223,7 @@ function other(s,a,data,events,fail) {
       s.furniture=s.furniture.filter(f=>f.id!==id)
       break
     case 'tick':
-      deliver(s,data,day,events)
+      deliver(s,data,today,events)
       break
     case 'mail.read': {
       const mail=find(s.mail,id)

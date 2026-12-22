@@ -42,8 +42,9 @@ makeClock(epochMs, timeZone) -> {epochMs, dayKey:'YYYY-MM-DD', hour, minute, mon
 createGame({seed, clock, data}) -> state          // data = {artworks, variants, voices?}  voices.json は住民の絵ごとの台詞
 dispatch(state, action, {clock, data}) -> {ok, state, events:[{type,...}], error?:{code, message}}   // 入力stateを変更しない。失敗時は同じstate
 publicOffers(state, data) -> [{offerId, artId, asset, referenceAsset, price, status:'forSale'|'sold', guess|null}]   // 真偽を絶対に含めない
-hintsFor(state, data, offerId) -> 開示済みヒント文字列[]
-validateSave / serialize / parseSave ; createSaveStore(storage) -> {save(state), load(), restoreBackup()}
+hintsFor(state, data, offerId) -> 開示済みヒント文字列[]   // 真作にも改変版のヒントを使い、文面から答えを漏らさない
+visitDue(state, clock) -> {exhibitionId, resident, first}|null   // 初回は必ず、以降は一日一度まで・日付で決まる確率
+validateSave / serialize / parseSave ; createSaveStore(storage) -> {save(state), load(), restoreBackup(), startOver(stamp)}   // すべて {ok, state?, error?}。別の窓が先へ進めていたら save は STALE
 ```
 state（必須の形）
 ```

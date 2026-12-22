@@ -29,7 +29,8 @@ export function readPad(g) {
 
 export function createInput({onAction, passKeys, onDevice = () => {}, onPad = () => {}}) {
   let keys = DEFAULT_KEYS, device = 'keys', active = null, axes = null, last = performance.now();
-  const held = new Set(), was = {}, rep = repeater();
+  const held = new Set(); let was = {}, rep = repeater();
+  const resetPad = () => { was = {}; rep = repeater(); };
   const use = d => { if (d !== device) { device = d; onDevice(d); } };
   const find = code => Object.keys(keys).find(k => keys[k].includes(code));
   const typing = e => /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName ?? '');
@@ -41,7 +42,7 @@ export function createInput({onAction, passKeys, onDevice = () => {}, onPad = ()
   });
   addEventListener('keyup', e => held.delete(e.code)); addEventListener('blur', () => held.clear());
   addEventListener('pointerdown', () => use('keys'));
-  addEventListener('gamepaddisconnected', e => { if (e.gamepad.index === active) { active = axes = null; onPad(false); } });
+  addEventListener('gamepaddisconnected', e => { if (e.gamepad.index === active) { active = axes = null; resetPad(); use('keys'); onPad(false); } });
   addEventListener('gamepadconnected', () => onPad(true));
   // ゲームの毎フレーム処理から呼ぶ
   function poll(now = performance.now()) {
@@ -49,7 +50,7 @@ export function createInput({onAction, passKeys, onDevice = () => {}, onPad = ()
     if (!document.hasFocus()) return;
     const pads = [...(navigator.getGamepads?.() ?? [])].filter(g => g?.connected && g.mapping === 'standard');
     const reads = pads.map(g => ({g, r: readPad(g)})), pick = reads.find(p => p.r.any && p.g.index !== active && !reads.find(q => q.g.index === active)?.r.any) ?? reads.find(p => p.g.index === active) ?? reads[0];
-    if (!pick) return; active = pick.g.index; const {r} = pick; axes = r.axes; if (r.any) use('pad');
+    if (!pick) return; if (active !== pick.g.index) { active = pick.g.index; resetPad(); } const {r} = pick; axes = r.axes; if (r.any) use('pad');
     for (const n of Object.values(PAD)) {
       if (DIRS.includes(n)) { if (rep(n, r.down[n] || r.stick[n], dt) && passKeys()) onAction(n, null); }
       else { if (r.down[n] && !was[n]) onAction(n, null); was[n] = r.down[n]; }

@@ -14,7 +14,10 @@ export function openPlanner(ctx, id, {onPreview = () => {}} = {}) {
     if (!FRAMES.some(f => f[0] === first.placements[0].frame)) first.placements[0].frame = 'gold';
     let ex = structuredClone(first), tab = 0, result = 'cancel', frame = 0, armed = false;
     const show = () => { frame ||= requestAnimationFrame(() => { frame = 0; onPreview(structuredClone(ex)); }); };
-    const set = p => { ex = {...ex, ...p}; armed = false; show(); status(); };
+    // 変えたら少し待って下書きへ。急に窓を閉じても残る
+    let timer = 0; const keep = () => { if (!timer) return; clearTimeout(timer); timer = 0; if (find()?.state === 'draft') save(); }, later = () => { clearTimeout(timer); timer = setTimeout(keep, 500); };
+    const onHide = () => keep(); addEventListener('pagehide', onHide); document.addEventListener('visibilitychange', onHide);
+    const set = p => { ex = {...ex, ...p}; armed = false; show(); status(); later(); };
     const place = p => set({placements: [{...ex.placements[0], ...p}]});
 
     const choice = (label, list, get, put, swatch) => { const row = h('div.opts', {role: 'group', 'aria-label': label}); const draw = () => [...row.children].forEach((b, i) => b.setAttribute('aria-pressed', String(get() === list[i][0])));
@@ -41,7 +44,7 @@ export function openPlanner(ctx, id, {onPreview = () => {}} = {}) {
     const body = h('div.side-body.scroll'), btns = TABS.map(([l], i) => h('button.tab', {role: 'tab', onclick: () => { sfx('ui.page'); go(i); }}, h('span', {text: l})));
     const warn = h('div.warns', {role: 'status'}), err = h('p.notice.bad', {role: 'alert', hidden: true}, icon('warn'), h('span'));
     const fail = t => { err.hidden = false; err.lastChild.textContent = t; };
-    const revert = button('はじめに戻す', () => { ex = structuredClone(first); sfx('paper'); show(); go(tab); shell.focus(revert); }, {ic: 'undo'});
+    const revert = button('はじめに戻す', () => { ex = structuredClone(first); sfx('paper'); show(); later(); go(tab); shell.focus(revert); }, {ic: 'undo'});
     const open = button('この展示をひらく', opening, {kind: 'primary'});
     function status() { const w = planWarnings(ex, work); err.hidden = true; fill(warn, w.length ? w.slice(0, 2).map(x => h('p.notice' + (x.level === 'block' ? '.bad' : ''), {}, icon('warn'), h('span', {text: x.text}))) : h('p.notice', {}, icon('check'), h('span', {text: '見やすく飾れています'})));
       open.setAttribute('aria-disabled', String(w.some(x => x.level === 'block'))); open.firstChild.textContent = armed ? 'もう一度押すと、開幕' : 'この展示をひらく'; }
@@ -52,17 +55,18 @@ export function openPlanner(ctx, id, {onPreview = () => {}} = {}) {
       const block = planWarnings(ex, work).find(x => x.level === 'block'); if (block) return fail(block.text);
       if (getState().exhibitions.some(e => e.state === 'open')) return fail('いま別の展示がひらいています。ペルネ館長に、会期を閉じてもらいましょう。');
       if (!armed) { armed = true; status(); return; }
+      clearTimeout(timer); timer = 0;
       let r = save(); if (r.ok) r = act({type: 'exhibit.preview', id}); if (!r.ok) return fail(errorText(r.error));
       r = act({type: 'exhibit.open', id}); if (!r.ok) { act({type: 'exhibit.back', id}); return fail(errorText(r.error)); }
       sfx('frame.latch'); result = 'open'; layer.close();
     }
-    function leave() { const dirty = JSON.stringify(patch()) !== JSON.stringify(Object.fromEntries(EDIT.map(k => [k, first[k]]))); if (dirty) { const r = save(); ctx.toast(r.ok ? '下書きをしまいました。壁の前で、続きができます' : errorText(r.error)); } sfx('ui.page'); layer.close(); }
+    function leave() { clearTimeout(timer); timer = 0; const dirty = JSON.stringify(patch()) !== JSON.stringify(Object.fromEntries(EDIT.map(k => [k, first[k]]))); if (dirty) { const r = save(); ctx.toast(r.ok ? '下書きをしまいました。壁の前で、続きができます' : errorText(r.error)); } sfx('ui.page'); layer.close(); }
     const el = h('div.planner', {}, h('aside.dock', {}, h('header.dock-head', {}, h('div', {}, h('h1', {text: '小さな一枚展'}), h('p', {text: titleOf(work)})), h('span.kind' + (ex.kind === 'study' ? '.kind-study' : ''), {text: kindLabel(ex)})),
       h('div.tabs', {role: 'tablist', 'aria-label': '飾りかた'}, badge('tabPrev'), btns, badge('tabNext')), body, h('footer.dock-foot', {}, warn, err, h('div.row', {}, revert, open))),
       guide([[['tabPrev', 'tabNext'], '道具'], [['dpad'], 'えらぶ・ずらす'], [['interact'], '決める'], [['back'], '下書きにして出る']]));
     const layer = shell.open(el, {label: '一枚展の企画', back: leave, initial: () => btns[tab],
       onAction: a => { if (a === 'tabPrev' || a === 'tabNext') { go((tab + (a === 'tabNext' ? 1 : TABS.length - 1)) % TABS.length); sfx('ui.page'); shell.focus(shell.focusables(body).find(e => e.getAttribute('aria-pressed') === 'true' || e.type === 'range') ?? shell.focusables(body)[0]); return true; } return a === 'compare' || a === 'notebook'; },
-      onClose: () => { cancelAnimationFrame(frame); resolve(result); }});
+      onClose: () => { keep(); removeEventListener('pagehide', onHide); document.removeEventListener('visibilitychange', onHide); cancelAnimationFrame(frame); resolve(result); }});
     cls(el, 'study', ex.kind === 'study'); go(0); shell.focus(btns[0]); show();
   });
 }

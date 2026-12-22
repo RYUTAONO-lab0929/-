@@ -23,17 +23,34 @@ async function start() {
 
   // --- 保存 ---
   const store = core.createSaveStore(localStorage);
-  let state = null, storageOk = true;
-  const persist = () => {
-    try { const r = store.save(state); if (r && r.ok === false) throw new Error(r.error?.message ?? '保存失敗'); storageOk = true; }
-    catch (e) { console.warn('保存できない', e); if (storageOk) ui.toast('保存できませんでした。空き容量を確かめてください'); storageOk = false; }
+  let state = null, storageOk = true, stale = false;
+  // 保存できたものだけを成功とする。位置と時計だけは、保存できなくても遊び続けられる
+  // 最後に始めた窓が持ち主。時計だけでも毎秒保存するので、持ち主を決めないと窓どうしが締め出しあう
+  const OWNER = 'atelier.owner', me = crypto.randomUUID();
+  const claim = () => { try { localStorage.setItem(OWNER, me); } catch { /* 保存できない時は persist が知らせる */ } };
+  const lost = () => { const o = localStorage.getItem(OWNER); return !!o && o !== me; };
+  const persist = next => {
+    if (lost()) { handOver(); return false; }
+    let r; try { r = store.save(next); } catch (e) { r = {ok: false, error: {code: 'WRITE_FAILED', message: e.message}}; }
+    if (r.ok) { storageOk = true; return true; }
+    if (r.error.code === 'STALE') handOver(); else if (storageOk) ui.toast('保存できませんでした。空き容量を確かめてください');
+    storageOk = false; return false;
   };
+  async function handOver() {
+    if (stale) return; stale = true;
+    await ui.dialogue({speaker: null, name: '島の記録', lines: ['別の窓で、島の続きが進んでいます。この窓は、いちばん新しい記録から開きなおします。'], choices: [{id: 'reload', label: '開きなおす'}]});
+    location.reload();
+  }
   const TX = new Set(['offer.buy', 'instance.return', 'instance.sell', 'instance.donate']);
   function act(action) {
-    if (!state) return {ok: false, events: [], error: {code: 'NO_GAME', message: 'まだ始まっていません'}};
+    if (!state || stale) return {ok: false, events: [], error: {code: 'NO_GAME', message: 'いまは操作できません'}};
     const a = TX.has(action.type) && !action.txId ? {...action, txId: crypto.randomUUID()} : action;
     const r = core.dispatch(state, a, {clock: getClock(), data});
-    if (r.ok) { const changed = r.state !== state; state = r.state; if (changed) persist(); react(a, r.events ?? []); }
+    if (r.ok) {
+      if (r.state !== state && !persist(r.state) && !['player.move', 'tick'].includes(a.type)) return {ok: false, events: [], error: {code: 'SAVE_FAILED', message: '保存できなかったので、まだ決まっていません。もう一度ためしてください。'}};
+      if (stale) return {ok: false, events: [], error: {code: 'STALE', message: '別の窓で続きが進んでいます'}};
+      state = r.state; react(a, r.events ?? []);
+    }
     return {ok: r.ok, events: r.events ?? [], error: r.error};
   }
 
@@ -51,7 +68,7 @@ async function start() {
   const ui = createUI({root: document.getElementById('ui'), getState: () => state, act, sfx, getClock,
     data: {...data, cues: cueFile.cues, island, publicOffers: () => state ? core.publicOffers(state, data) : [], hints: id => state ? core.hintsFor(state, data, id) : []}});
   const world = createWorld({renderer, scene, camera, island, seed: 1});
-  const spots = world.spots, painting = {area: 'outdoor', x: 53.4, z: 84.2, heading: -1.9};   // リュミがふだん海を描く場所
+  const spots = world.spots, painting = {area: 'outdoor', x: 53.2, z: 80.4, heading: -0.9};   // リュミがふだん海を描く場所
 
   // --- キャスト ---
   const actors = {};
@@ -142,6 +159,7 @@ async function start() {
     }
     const ready = bag().filter(i => state.appraisals[i.id]), ex = openExhibit();
     if (ex) {
+      if (core.visitDue(state, getClock())?.first) return say('perne', ['リュミが、こちらへ向かっているよ。展示室で、いっしょに待っていてあげておくれ。']);
       const c = await say('perne', [ex.visits.length ? 'リュミの感想、もう読んだかい。よい一枚展だねぇ。' : '開いたばかりの展示室は、すこし静かで、よい匂いがするねぇ。'],
         [{id: 'keep', label: 'このまま続ける'}, {id: 'close', label: '会期を閉じる'}]);
       if (c === 'close') { const r = act({type: 'exhibit.close', id: ex.id}); if (must(r)) await say('perne', ['おつかれさま。精算は手帳に書いておいたよ。絵も、きみのかばんへ戻したからねぇ。']); }
@@ -164,12 +182,12 @@ async function start() {
     if (!ex) { if (!must(act({type: 'exhibit.create', instanceId}))) return; ex = state.exhibitions.findLast(e => e.placements.some(p => p.instanceId === instanceId)); }
     planning = true; showExhibit(ex);
     let r; try { r = await ui.openExhibitPlanner(ex.id, {onPreview: e => showExhibit(e)}); } finally { planning = false; showExhibit(); }
-    if (r === 'open' && openExhibit()) { sfx('frame.latch'); await wait(700); sfx('bell'); await visitRyumi(); }
+    if (r === 'open' && openExhibit()) { sfx('frame.latch'); await wait(700); sfx('bell'); if (core.visitDue(state, getClock())) await visitRyumi(); else ui.caption('静かな開幕です。リュミは、またべつの日に来るかもしれません'); }
   }
   let planning = false;
 
   async function visitRyumi() {
-    const ex = openExhibit(), R = actors.ryumi; if (!ex || ex.visits.some(v => v.resident === 'ryumi')) return;
+    const ex = openExhibit(), R = actors.ryumi, due = core.visitDue(state, getClock()); if (!due || R.path) return;
     if (area !== 'gallery') return;
     const e = spots.galleryInside; place(R, {area: 'gallery', x: 5, z: 7.6, heading: Math.PI}); R.motion = 'idle'; R.c.setMotion('idle'); R.c.setMood('surprise');
     ui.caption('扉のむこうから、小さな足音がします');
@@ -178,7 +196,7 @@ async function start() {
     R.c.setMood('think'); await wait(1500); R.c.setMood('joy');
     const r = act({type: 'visit.complete', exhibitionId: ex.id, resident: 'ryumi'}); if (!must(r)) return;
     const comment = openExhibit().visits.findLast(v => v.resident === 'ryumi').comment;
-    await say('ryumi', ['わあ。扉をあけたら、絵がこっちを見ていたの。', ...[comment].flat(), 'この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。'], null, 'joy');
+    await say('ryumi', due.first ? ['わあ。扉をあけたら、絵がこっちを見ていたの。', comment, 'この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。'] : ['また来ちゃった。絵って、日によってちがう顔をするの。', comment], null, 'joy');
     // 帰り道は待たせない。見送りながら自由に動ける
     walk(R, [{x: 5, z: 7.6}]).then(() => { place(R, painting); R.motion = 'work'; R.c.setMotion('work'); R.c.setMood('happy'); });
   }
@@ -287,6 +305,8 @@ async function start() {
   // --- 開始 ---
   setArea('outdoor'); showExhibit(null);
   await renderer.compileAsync?.(scene, camera); boot.remove(); requestAnimationFrame(frame);
+  // 別の窓が始まったら、操作を待たずにすぐ手を引く
+  addEventListener('storage', e => { if (state && e.key === OWNER && lost()) handOver(); });
   addEventListener('pagehide', saveMove); document.addEventListener('visibilitychange', () => { if (document.hidden) saveMove(); });
   const loaded = store.load();
   let saved = loaded?.ok === false ? null : loaded?.state ?? null;
@@ -295,19 +315,24 @@ async function start() {
     if (c === 'restore') { const b = store.restoreBackup(); if (b?.ok) saved = b.state; else ui.toast('前の記録も見つかりませんでした'); }
   }
   const t = await ui.titleScreen({hasSave: !!saved});
-  if (t.mode === 'continue' && saved) state = saved;
+  claim();
+  // タイトルで待つあいだに別の窓が進んでいることがあるので、始める直前に読みなおす
+  if (t.mode === 'continue' && saved) { const now = store.load(); state = now.ok && now.state ? now.state : saved; }
   else {
-    // 読めない記録は消さずに別名で残し、新しい記録を書けるようにする
-    if (loaded?.ok === false && loaded.error?.code !== 'EMPTY') { const raw = localStorage.getItem('atelier.save'); localStorage.setItem('atelier.save.broken-' + Date.now(), raw); localStorage.removeItem('atelier.save'); }
+    // 前の記録は消さずに別名で残し、新しい記録を書けるようにする
+    const fresh = store.startOver(Date.now()); if (!fresh.ok) ui.toast(fresh.error.message);
     state = core.createGame({seed: dev && params.get('seed') ? +params.get('seed') : crypto.getRandomValues(new Uint32Array(1))[0], clock: getClock(), data}); act({type: 'profile.set', name: t.name, islandName: t.islandName}); }
   started = true; applySettings();
+  // 内覧の途中で終わっていた展示は、下書きへ戻して続きができるようにする
+  for (const e of state.exhibitions.filter(e => e.state === 'preview')) act({type: 'exhibit.back', id: e.id});
   if (t.mode === 'continue') { place(P, {...state.player}); const q = world.collide(P.area, P.x, P.z, 0.32); P.x = q.x; P.z = q.z; }
   setArea(P.area); world.setFurniture(state.furniture); showExhibit(); act({type: 'tick'}); refreshAmbience();
   if (t.mode !== 'continue') ui.caption('波の音。船着場で、だれかが額をひらいています');
   // 中断で来訪が済んでいない開催中の展示は、再開時に必ず続ける
-  setInterval(() => { if (free() && area === 'gallery') { const ex = openExhibit(); if (ex && !ex.visits.some(v => v.resident === 'ryumi') && !state.residents.ryumi.firstVisitDone) run(visitRyumi); } }, 1500);
+  if (core.visitDue(state, getClock())?.first) { place(P, spots.galleryInside); setArea('gallery'); run(visitRyumi); }
+  setInterval(() => { if (free() && !stale && area === 'gallery' && core.visitDue(state, getClock())) run(visitRyumi); }, 1500);
 
-  if (dev) window.__atelier = {get state() { return state; }, act, world, actors, ui, renderer, spots, input,
+  if (dev) window.__atelier = {get state() { return state; }, act, world, actors, ui, audio, renderer, spots, input,
     advance(h) { clockOffset += h * 3600e3; act({type: 'tick'}); refreshAmbience(); return getClock(); },
     warp(x, z, a = area) { P.x = x; P.z = z; if (a !== area) { P.area = a; setArea(a); } snapCamera = true; }, go: () => { const it = nearest(); if (it) run(() => interact(it)); return it?.id; },
     perf() { const s = [...samples].sort((a, b) => a - b); return {n: s.length, median: s[s.length >> 1], p95: s[Math.floor(s.length * .95)], calls: renderer.info.render.calls, tris: renderer.info.render.triangles}; }};
