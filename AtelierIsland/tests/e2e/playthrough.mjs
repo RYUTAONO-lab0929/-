@@ -25,6 +25,8 @@ try {
   await g.wait(3000); await g.shot('09-visit'); await g.wait(4500); await g.shot('10-ryumi'); await talkUntil(null, 14); await g.wait(600);
   s = await g.state(); assert.equal(s.exhibitions[0].state, 'open'); assert.equal(s.exhibitions[0].visits.length, 1); assert.equal(s.mail.length, 0);
   await g.page.evaluate(() => __atelier.advance(24)); await g.wait(500); s = await g.state(); assert.equal(s.mail.length, 1);
+  // 日が変わると、別の住民が見に来ることがある。見とどけてから外へ出る
+  await g.wait(1700); for (let i = 0; i < 60; i++) { const u = await g.ui(); if (u.modal) await g.press(B.A); else if (!await g.page.evaluate(() => __atelier.busy())) break; await g.wait(250); }
   await g.page.evaluate(() => { const p = __atelier.spots.mailbox; __atelier.warp(p.x, p.z + .3, 'outdoor'); }); await g.wait(500); await g.press(B.A); await g.wait(1500); await g.shot('11-postcard'); assert.ok((await g.ui()).text.includes('しまう'), '絵葉書が開かない'); await g.press(B.B); await g.wait(500); assert.equal((await g.state()).mail[0].read, true);
   const before = await g.state(); await g.open(`?dev=1&at=2026-12-23T09:00:00%2B09:00`); await g.shot('12-continue'); await choose('つづき'); await g.wait(1200); const after = await g.state();
   for (const k of ['wallet', 'instances', 'exhibitions', 'mail', 'appraisals', 'transactions', 'memories']) assert.deepEqual(after[k], before[k], k); assert.equal(after.mail.filter(m => m.kind === 'postcard').length, 1);
