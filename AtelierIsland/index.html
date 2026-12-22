@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>みんなの アトリエじま</title>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#f6ead7}
+#stage{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none}
+#fade{position:fixed;inset:0;background:#2a1c18;opacity:0;pointer-events:none;transition:opacity .28s}
+#fade.on{opacity:1}
+#boot{position:fixed;inset:0;display:grid;place-items:center;background:#f6ead7;color:#4a3024;font:20px/1.8 "Hiragino Maru Gothic ProN",sans-serif;text-align:center;white-space:pre-line;padding:2em}
+</style>
+</head>
+<body>
+<canvas id="stage" tabindex="0" aria-label="アトリエじまの景色"></canvas>
+<div id="ui"></div><div id="fade"></div>
+<div id="boot" role="status">島の窓をあけています</div>
+<noscript>この試遊版にはJavaScriptが必要です。</noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

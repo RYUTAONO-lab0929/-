@@ -1,0 +1,17 @@
+{
+  "name":"一枚展と翌日の絵葉書",
+  "seed":0,
+  "clock":{"epochMs":53940000,"dayKey":"1970-01-01","hour":23,"minute":59,"month":1},
+  "steps":[
+    {"action":{"type":"guess.record","offerId":"o1","verdict":"original","points":[],"reason":"波"},"expect":{"ok":true}},
+    {"action":{"type":"offer.buy","offerId":"o1","txId":"a"},"expect":{"ok":true,"wallet":1000}},
+    {"action":{"type":"appraise","instanceId":"i1"},"expect":{"ok":true,"truth":"original","correct":true}},
+    {"action":{"type":"exhibit.create","instanceId":"i1"},"expect":{"ok":true}},
+    {"action":{"type":"exhibit.preview","id":"e1"},"expect":{"ok":true}},
+    {"action":{"type":"exhibit.open","id":"e1"},"expect":{"ok":true}},
+    {"action":{"type":"visit.complete","exhibitionId":"e1","resident":"ryumi"},"expect":{"ok":true,"mailCount":0}},
+    {"action":{"type":"exhibit.close","id":"e1"},"expect":{"ok":true,"wallet":1000}},
+    {"action":{"type":"tick"},"clock":{"epochMs":54000000,"dayKey":"1970-01-02","hour":0,"minute":0,"month":1},"expect":{"ok":true,"mailCount":1}},
+    {"action":{"type":"tick"},"expect":{"ok":true,"mailCount":1}}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "模写の返却と再挑戦",
+  "seed": 0,
+  "clock": {"epochMs": 0, "dayKey":"1970-01-01","hour":9,"minute":0,"month":1},
+  "steps": [
+    {"action":{"type":"offer.buy","offerId":"o3","txId":"a"},"expect":{"ok":false,"error":"NO_GUESS","wallet":1500}},
+    {"action":{"type":"guess.record","offerId":"o3","verdict":"original","points":[],"reason":"輪郭"},"expect":{"ok":true}},
+    {"action":{"type":"offer.buy","offerId":"o3","txId":"a"},"expect":{"ok":true,"wallet":1000}},
+    {"action":{"type":"appraise","instanceId":"i3"},"expect":{"ok":true,"truth":"altered","correct":false}},
+    {"action":{"type":"instance.return","instanceId":"i3","txId":"b"},"expect":{"ok":true,"wallet":1500}},
+    {"action":{"type":"instance.return","instanceId":"i3","txId":"b"},"expect":{"ok":true,"wallet":1500}},
+    {"action":{"type":"guess.record","offerId":"o3","verdict":"altered","points":[{"x":0.45,"y":0.4}],"reason":"輪郭"},"expect":{"ok":true}},
+    {"action":{"type":"offer.buy","offerId":"o3","txId":"c"},"expect":{"ok":true,"wallet":1000}},
+    {"action":{"type":"appraise","instanceId":"i3"},"expect":{"ok":true,"truth":"altered","correct":true,"regionHit":true}}
+  ]
+}

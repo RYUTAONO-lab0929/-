@@ -115,6 +115,10 @@ createUI({root, data, getState, act, sfx, getClock}) -> {
 ```
 `act(action)` は統合側の dispatch（ctxとtxIdを補い、保存まで行う）で `{ok, events, error}` を返す。UIは `publicOffers` を `data.publicOffers()`、`data.hints(offerId)` で受け取る。真偽は `appraised` のあとだけ `getState().appraisals` から読む。操作名: `up down left right interact back notebook compare zoomIn zoomOut`。設定: `keys, textScale, captions, reducedMotion, volumes, uiHiddenInViewing`。
 
+### Xboxコントローラー（主な操作。Mac mini）
+標準配置。左スティック=移動/照準、A=interact、B=back、X=compare、Y=notebook、LT/RT=縮小・拡大、右スティック=絵の移動、LB/RB=tabPrev/tabNext、メニュー=menu（設定）。
+UIは `setInputDevice('pad'|'keys')` と、画面が開いている間の毎フレーム `handleAxis({lx,ly,rx,ry,lt,rt}, dt)` も持つ。handleInput には `tabPrev tabNext menu` を加え、方向の自動反復は統合側が行う。
+
 ## 検証
 - `node tools/check.mjs` が `tests/**/*.test.mjs` を node:test で全部走らせ、失敗を終了値に反映。
 - `tests/contracts/*.json` は `{name, seed, clock, steps:[{action, clock?, expect:{ok, error?, wallet?, ...}}]}`。Unity側でも同じJSONを再生する。
