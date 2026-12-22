@@ -1,0 +1,777 @@
+{
+  "schemaVersion": 1,
+  "variants": [
+    {
+      "id": "v-5b427336",
+      "artId": "bundi-flower-bouquet",
+      "asset": "assets/art/5b42733699f2.jpg",
+      "sha256": "5b42733699f252a647805a85ef6a3c34762c193df84c3ddc475ea074e3ec01c0",
+      "width": 1335,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.2996,
+          "y": 0.0833,
+          "w": 0.164,
+          "h": 0.1072
+        }
+      ],
+      "evidence": {
+        "visual": "花束のてっぺんの左がわに、青緑の空だけが見える。",
+        "source": "クリーブランド美術館の作品画像（2018.161）",
+        "sourceUrl": "https://clevelandart.org/art/2018.161",
+        "altClue": "いちばん上の赤い花が、花束の先になっています。",
+        "explanation": "この模写では、つぼみの枝がありません。館の作品では、てっぺんの赤い花から、もも色のつぼみをつけた枝が左へたれています。"
+      },
+      "hints": [
+        "1750年ごろのインドの宮廷の絵です。一本の茎に、いろいろな花が山の形に集まって咲きます。",
+        "花束のてっぺんのまわりを、大きくして見てみましょう。",
+        "いちばん上の赤い花から、左へのびるものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-8c82aa0f",
+      "artId": "bundi-flower-bouquet",
+      "asset": "assets/art/8c82aa0f3567.jpg",
+      "sha256": "8c82aa0f3567306527e2291a349cf1b7131a53e038ce3046d191846c5812b05b",
+      "width": 1335,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0697,
+          "y": 0.7511,
+          "w": 0.0577,
+          "h": 0.0472
+        }
+      ],
+      "evidence": {
+        "visual": "左下の細い草に、花がついていない。",
+        "source": "クリーブランド美術館の作品画像（2018.161）",
+        "sourceUrl": "https://clevelandart.org/art/2018.161",
+        "altClue": "右の草地では、赤い花が草の上に咲いています。",
+        "explanation": "この模写では、だいだい色の花が一つ足りません。館の作品では、左の細い草の先に、上向きの花が咲いています。"
+      },
+      "hints": [
+        "1750年ごろのインドの宮廷の絵です。一本の茎に、いろいろな花が山の形に集まって咲きます。",
+        "画面の左下の草地を、大きくして見てみましょう。",
+        "細い草の、いちばん上を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-965cfda2",
+      "artId": "bundi-flower-bouquet",
+      "asset": "assets/art/965cfda2c2cc.jpg",
+      "sha256": "965cfda2c2cc9b43c09ff868b75b91ee87f9a1ffbb5db0413fb3e4a9a0a1e829",
+      "width": 1335,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "花束のてっぺんから、つぼみの並ぶ枝が左へたれる。左下の草には、だいだい色の花が咲く。",
+        "source": "クリーブランド美術館の作品画像（2018.161）",
+        "sourceUrl": "https://clevelandart.org/art/2018.161",
+        "altClue": "左上の枝と、左下の花の二つがそろっています。",
+        "explanation": "てっぺんの枝も、左下の草の花も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1750年ごろのインドの宮廷の絵です。一本の茎に、いろいろな花が山の形に集まって咲きます。",
+        "花束のてっぺんと、左下の草地を、大きくして見てみましょう。",
+        "左へたれるつぼみの枝と、草の先の花を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-30c296c1",
+      "artId": "habiballah-concourse-birds",
+      "asset": "assets/art/30c296c1f4cb.jpg",
+      "sha256": "30c296c1f4cb0d2e4e849b6bcbf1b0194f8d1f48d88489c27ab8f061be3e0a40",
+      "width": 848,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.8408,
+          "y": 0.6072,
+          "w": 0.1238,
+          "h": 0.0506
+        }
+      ],
+      "evidence": {
+        "visual": "右の岩の上の白いハトが、金のわくのある右を向く。",
+        "source": "メトロポリタン美術館の作品画像（63.210.11）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/451725",
+        "altClue": "茶色いヤツガシラと、尾を向け合う形になっています。",
+        "explanation": "この模写では、白いハトが右を向いています。館の作品では、ハトは左を向き、話をするヤツガシラの方を見ています。"
+      },
+      "hints": [
+        "1600年ごろのイランの写本の絵です。旅に出る前の鳥たちが、一羽ずつちがう姿で集まります。",
+        "右の岩の上を、大きくして見てみましょう。",
+        "ヤツガシラのとなりにいる、白いハトの向きを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-d2b379a6",
+      "artId": "habiballah-concourse-birds",
+      "asset": "assets/art/d2b379a61b38.jpg",
+      "sha256": "d2b379a61b3832e2d6047c6c0f4309c6382d76d4321a68c655e146e6bdd569ba",
+      "width": 848,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.717,
+          "y": 0.6961,
+          "w": 0.171,
+          "h": 0.085
+        }
+      ],
+      "evidence": {
+        "visual": "緑のオウムの下に、青むらさきの地だけが見える。",
+        "source": "メトロポリタン美術館の作品画像（63.210.11）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/451725",
+        "altClue": "長いくちばしのサギの上に、何もいません。",
+        "explanation": "この模写では、黒いカラスがいません。館の作品では、オウムと白い水鳥の間に、大きな黒いカラスが立っています。"
+      },
+      "hints": [
+        "1600年ごろのイランの写本の絵です。旅に出る前の鳥たちが、一羽ずつちがう姿で集まります。",
+        "右下の、緑のオウムのまわりを、大きくして見てみましょう。",
+        "オウムの下、サギのくちばしの先にいる鳥を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-ebb99317",
+      "artId": "habiballah-concourse-birds",
+      "asset": "assets/art/ebb9931725b6.jpg",
+      "sha256": "ebb9931725b653ecbb1e9b818fe5600a0761a502535a82448725bcbd7371a29f",
+      "width": 848,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "緑のオウムの下に黒いカラスが立ち、右の岩の上の白いハトは左を向く。",
+        "source": "メトロポリタン美術館の作品画像（63.210.11）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/451725",
+        "altClue": "カラスの姿と、ハトの向きの二つがそろっています。",
+        "explanation": "カラスも、ハトの向きも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1600年ごろのイランの写本の絵です。旅に出る前の鳥たちが、一羽ずつちがう姿で集まります。",
+        "右下の鳥たちを、大きくして見てみましょう。",
+        "緑のオウムの下にいる鳥と、岩の上の白いハトの向きを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-75179bbf",
+      "artId": "hiroshige-ohashi-shower",
+      "asset": "assets/art/75179bbf767c.jpg",
+      "sha256": "75179bbf767c61264e7d83e3664f6a24a51508503cdce1987b2de8229f4c8332",
+      "width": 1183,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.6661,
+          "y": 0.4517,
+          "w": 0.1522,
+          "h": 0.1833
+        }
+      ],
+      "evidence": {
+        "visual": "橋の右よりに人がいなく、欄干がとぎれずにつづく。",
+        "source": "クリーブランド美術館の作品画像（1921.318）",
+        "sourceUrl": "https://clevelandart.org/art/1921.318",
+        "altClue": "橋の上の人の組は、左から三つで終わっています。",
+        "explanation": "この模写では、むしろをかぶって歩く人が一人足りません。館の作品では、二人連れの右ななめ上に、その人がいます。"
+      },
+      "hints": [
+        "1857年の木版画です。建てなおされたばかりの大きな橋と、急な雨が題材です。",
+        "橋の右半分を、大きくして見てみましょう。",
+        "二人連れの右がわを歩く人と、うしろの欄干を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-bf3719d4",
+      "artId": "hiroshige-ohashi-shower",
+      "asset": "assets/art/bf3719d47207.jpg",
+      "sha256": "bf3719d47207025099ebd3d4af05e269cf82f42e06aba43b56e1d8122792f381",
+      "width": 1183,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0549,
+          "y": 0.4417,
+          "w": 0.7363,
+          "h": 0.1644
+        }
+      ],
+      "evidence": {
+        "visual": "いかだが川の中ほどから右よりにあり、左の水面には雨だけがある。",
+        "source": "クリーブランド美術館の作品画像（1921.318）",
+        "sourceUrl": "https://clevelandart.org/art/1921.318",
+        "altClue": "いかだの右はしが、かさを分け合う二人よりも右まで来ています。",
+        "explanation": "この模写では、いかだが右へ動いています。館の作品では、いかだは川の左よりにあり、右はしは画面の中ほどで終わります。"
+      },
+      "hints": [
+        "1857年の木版画です。建てなおされたばかりの大きな橋と、急な雨が題材です。",
+        "川の水面を、大きくして見てみましょう。",
+        "いかだと船頭がうかぶ、左右の場所を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-e8202c96",
+      "artId": "hiroshige-ohashi-shower",
+      "asset": "assets/art/e8202c964c94.jpg",
+      "sha256": "e8202c964c9441ecbd937e23d886e0d30576079ebef23f1dde7860e4b1c7d03a",
+      "width": 1183,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "いかだは川の左よりにうかび、橋の右よりに、むしろをかぶって一人で歩く人がいる。",
+        "source": "クリーブランド美術館の作品画像（1921.318）",
+        "sourceUrl": "https://clevelandart.org/art/1921.318",
+        "altClue": "いかだの場所と、橋の上の人の数の二つがそろっています。",
+        "explanation": "いかだの場所も、橋をわたる人たちも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1857年の木版画です。建てなおされたばかりの大きな橋と、急な雨が題材です。",
+        "川の水面と橋の上を、大きくして見てみましょう。",
+        "いかだがうかぶ場所と、橋の右よりを歩く人を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-bf0a59a7",
+      "artId": "korin-yatsuhashi",
+      "asset": "assets/art/bf0a59a745d1.jpg",
+      "sha256": "bf0a59a745d1cd30e281a0b5cbae28cbf6311c9973d6a6fce2afd3c0c4d9c48a",
+      "width": 1800,
+      "height": 868,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.4706,
+          "y": 0.7177,
+          "w": 0.0506,
+          "h": 0.2558
+        }
+      ],
+      "evidence": {
+        "visual": "中央の折り目の下のはしに、金色の地だけが見える。",
+        "source": "メトロポリタン美術館の作品画像（53.7.1, .2）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/39664",
+        "altClue": "右がわの二つの面と同じように、下が広くあいています。",
+        "explanation": "この模写では、はなれて生える葉の株がありません。館の作品では、中央の折り目をまたいで、下のはしに葉だけの株があります。"
+      },
+      "hints": [
+        "1709年より後の屏風です。橋と花だけを、金色の地にくり返して並べています。",
+        "画面の中央の下のほうを、大きくして見てみましょう。",
+        "折り目のまわりで、下のはしから生える葉を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-ee5f9541",
+      "artId": "korin-yatsuhashi",
+      "asset": "assets/art/ee5f9541a971.jpg",
+      "sha256": "ee5f9541a971c21a786b54b1179b8581e7b5dcfdd61c539ac41f960d92be1492",
+      "width": 1800,
+      "height": 868,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.505,
+          "y": 0.2488,
+          "w": 0.0989,
+          "h": 0.1141
+        }
+      ],
+      "evidence": {
+        "visual": "橋が平らになる所の、右よりの下に杭がない。",
+        "source": "メトロポリタン美術館の作品画像（53.7.1, .2）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/39664",
+        "altClue": "橋のほかの曲がりかどには、格子の杭が見えています。",
+        "explanation": "この模写では、橋をささえる杭が一組足りません。館の作品では、橋の右よりの下に、四本の杭が格子に組まれています。"
+      },
+      "hints": [
+        "1709年より後の屏風です。橋と花だけを、金色の地にくり返して並べています。",
+        "橋の右半分を、大きくして見てみましょう。",
+        "平らな橋げたのすぐ下にある杭を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-f2be61cb",
+      "artId": "korin-yatsuhashi",
+      "asset": "assets/art/f2be61cb7c90.jpg",
+      "sha256": "f2be61cb7c9009dfa89ba732cb3591542f09f958fc884c716aebce9a5984800f",
+      "width": 1800,
+      "height": 868,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "中央の折り目の下に、葉だけの小さな株がある。橋の右よりの下に、格子に組んだ杭がある。",
+        "source": "メトロポリタン美術館の作品画像（53.7.1, .2）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/39664",
+        "altClue": "はなれた小さな株と、橋の下の杭の二つがそろっています。",
+        "explanation": "小さな株も、橋の下の杭も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1709年より後の屏風です。橋と花だけを、金色の地にくり返して並べています。",
+        "画面の中央の折り目のまわりを、大きくして見てみましょう。",
+        "下のはしに生える葉と、橋の下の杭を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-16466117",
+      "artId": "merian-convolvulus-moth",
+      "asset": "assets/art/16466117d331.jpg",
+      "sha256": "16466117d3317c3bc3828f03a6c2688832d7a9f3d065eeb8b31cf28faffa8487",
+      "width": 1800,
+      "height": 1397,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "右がわに黒いさなぎがあり、左上の淡い色のガは、羽の先を右上へ向ける。",
+        "source": "クリーブランド美術館の作品画像（2019.9）",
+        "sourceUrl": "https://clevelandart.org/art/2019.9",
+        "altClue": "黒いさなぎと、左上のガの向きの二つがそろっています。",
+        "explanation": "さなぎも、左上のガの向きも、館の画像とそろっています。"
+      },
+      "hints": [
+        "17世紀の終わりごろの、虫と花の観察の絵です。一ぴきずつ、向きや姿を描き分けています。",
+        "画面の左上と右がわを、大きくして見てみましょう。",
+        "左上のガの羽の向きと、右がわのさなぎを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-6b7a3171",
+      "artId": "merian-convolvulus-moth",
+      "asset": "assets/art/6b7a317172f5.jpg",
+      "sha256": "6b7a317172f57f28013401d0329ba86b3d74e550aa7df401fa77a3cb2774b06c",
+      "width": 1800,
+      "height": 1397,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7111,
+          "y": 0.6908,
+          "w": 0.1111,
+          "h": 0.0659
+        }
+      ],
+      "evidence": {
+        "visual": "右の緑のいもむしの下に、紙の地だけが見える。",
+        "source": "クリーブランド美術館の作品画像（2019.9）",
+        "sourceUrl": "https://clevelandart.org/art/2019.9",
+        "altClue": "黒っぽい影も見あたりません。",
+        "explanation": "この模写では、黒いさなぎがありません。館の作品では、右がわに、つやのある黒いさなぎが影をつけて描かれています。"
+      },
+      "hints": [
+        "17世紀の終わりごろの、虫と花の観察の絵です。一ぴきずつ、向きや姿を描き分けています。",
+        "画面の右がわを、大きくして見てみましょう。",
+        "緑のいもむしの下、ハートの形の葉の右にあるものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-85e1feff",
+      "artId": "merian-convolvulus-moth",
+      "asset": "assets/art/85e1feff7884.jpg",
+      "sha256": "85e1feff78849cd387de6ab3d3977bc79ebbcd021e6cc27deb85a6bda186f337",
+      "width": 1800,
+      "height": 1397,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0961,
+          "y": 0.131,
+          "w": 0.1,
+          "h": 0.1124
+        }
+      ],
+      "evidence": {
+        "visual": "左上の淡い色のガの羽の先が、左上を向いている。",
+        "source": "クリーブランド美術館の作品画像（2019.9）",
+        "sourceUrl": "https://clevelandart.org/art/2019.9",
+        "altClue": "小さな頭とあしが、体の左よりにあります。",
+        "explanation": "この模写では、左上のガが左右逆向きです。館の作品では、大きな羽の先が右上へのび、頭は右よりにあります。"
+      },
+      "hints": [
+        "17世紀の終わりごろの、虫と花の観察の絵です。一ぴきずつ、向きや姿を描き分けています。",
+        "画面の左上を、大きくして見てみましょう。",
+        "淡い色のガの、羽の先が向く方向を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-158fc95b",
+      "artId": "sharaku-ebizo",
+      "asset": "assets/art/158fc95bbaee.jpg",
+      "sha256": "158fc95bbaee1b48f7113fb3fd83d365146446c2082f0d93ae1371a4f9e29710",
+      "width": 1175,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.6145,
+          "y": 0.2983,
+          "w": 0.0962,
+          "h": 0.1106
+        }
+      ],
+      "evidence": {
+        "visual": "耳の前の黒い髪が、耳の中ほどの高さで終わる。",
+        "source": "クリーブランド美術館の作品画像（1930.205）",
+        "sourceUrl": "https://clevelandart.org/art/1930.205",
+        "altClue": "髪の先とほおの下の線との間に、広い白い所があります。",
+        "explanation": "この模写では、耳の前の髪が短くなっています。館の作品では、髪の先が耳たぶの近くまで長くのびます。"
+      },
+      "hints": [
+        "1794年の木版画です。舞台の役者の顔を、少ない線で大きく見せています。",
+        "耳の前を、大きくして見てみましょう。",
+        "黒い髪の先が、耳のどの高さまで届くかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-6d6b9770",
+      "artId": "sharaku-ebizo",
+      "asset": "assets/art/6d6b97703c6a.jpg",
+      "sha256": "6d6b97703c6aa81e2e5d2a68dacbb340ba47d5dafb5a1302bf797759cc031f98",
+      "width": 1175,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "もみあげは耳たぶの高さまで長くのび、瞳は左右とも画面の左へ寄っている。",
+        "source": "クリーブランド美術館の作品画像（1930.205）",
+        "sourceUrl": "https://clevelandart.org/art/1930.205",
+        "altClue": "もみあげの長さと、瞳の向きの二つがそろっています。",
+        "explanation": "髪の長さも、瞳の向きも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1794年の木版画です。舞台の役者の顔を、少ない線で大きく見せています。",
+        "顔のまわりを、大きくして見てみましょう。",
+        "耳の前の髪の長さと、左右の瞳の場所を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-a4ad4ca3",
+      "artId": "sharaku-ebizo",
+      "asset": "assets/art/a4ad4ca3a49c.jpg",
+      "sha256": "a4ad4ca3a49ca3e9306ed89b9307ae1b6f531094b7d8826b74c5d6604ca15880",
+      "width": 1175,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.3685,
+          "y": 0.3083,
+          "w": 0.0536,
+          "h": 0.0311
+        },
+        {
+          "id": "r2",
+          "x": 0.4911,
+          "y": 0.31,
+          "w": 0.0596,
+          "h": 0.0322
+        }
+      ],
+      "evidence": {
+        "visual": "左右の瞳が画面の右へ寄り、左がわの白目が広い。",
+        "source": "クリーブランド美術館の作品画像（1930.205）",
+        "sourceUrl": "https://clevelandart.org/art/1930.205",
+        "altClue": "顔は左を向いているのに、目だけが右へもどっています。",
+        "explanation": "この模写では、瞳が右へ寄っています。館の作品では、瞳は左右とも画面の左へ寄り、右がわの白目が広く残ります。"
+      },
+      "hints": [
+        "1794年の木版画です。舞台の役者の顔を、少ない線で大きく見せています。",
+        "左右の目を、大きくして見てみましょう。",
+        "瞳の両わきに残る、白目の広さを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-80007e30",
+      "artId": "song-bird-plum",
+      "asset": "assets/art/80007e30268b.jpg",
+      "sha256": "80007e30268bf8778184563186968f4c42ee3ddc0ed7b9509c2fbf9338a868ff",
+      "width": 1800,
+      "height": 1747,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.1667,
+          "y": 0.2782,
+          "w": 0.0489,
+          "h": 0.0498
+        }
+      ],
+      "evidence": {
+        "visual": "左上の枝先に、白いつぼみが一つしかない。",
+        "source": "クリーブランド美術館の作品画像（1985.371）",
+        "sourceUrl": "https://clevelandart.org/art/1985.371",
+        "altClue": "赤い芽の右がわに、絹の地だけが見えます。",
+        "explanation": "この模写では、つぼみが一つ足りません。館の作品では、赤い小さな芽をはさんで、左右に一つずつつぼみがあります。"
+      },
+      "hints": [
+        "12世紀の中国の絵です。鳥の羽や花のつぼみまで、細かく見て描かれています。",
+        "左上の枝先を、大きくして見てみましょう。",
+        "赤い小さな芽の両わきにある、白いつぼみの数を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-a8dd47b8",
+      "artId": "song-bird-plum",
+      "asset": "assets/art/a8dd47b8c749.jpg",
+      "sha256": "a8dd47b8c7491c13edb62239c683f2282a395f5e87a444b46e945f1789a4aa0e",
+      "width": 1800,
+      "height": 1747,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.1467,
+          "y": 0.6102,
+          "w": 0.0856,
+          "h": 0.0944
+        }
+      ],
+      "evidence": {
+        "visual": "尾が短く、先が下の白い花まで届かない。",
+        "source": "クリーブランド美術館の作品画像（1985.371）",
+        "sourceUrl": "https://clevelandart.org/art/1985.371",
+        "altClue": "尾の先と、左下のつぼみとの間が広くあいています。",
+        "explanation": "この模写では、尾が短くなっています。館の作品では、尾の先は、中ほどに咲く白い花と同じ高さまで届きます。"
+      },
+      "hints": [
+        "12世紀の中国の絵です。鳥の羽や花のつぼみまで、細かく見て描かれています。",
+        "小鳥の体の下のほうを、大きくして見てみましょう。",
+        "尾の先と、となりの白い花の高さを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-d9c5c6d2",
+      "artId": "song-bird-plum",
+      "asset": "assets/art/d9c5c6d2944c.jpg",
+      "sha256": "d9c5c6d2944c8b93f0a7c68c050070c2221fd1e7478ee62c1ca63a76b8e95f46",
+      "width": 1800,
+      "height": 1747,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "尾は細長く、体の下へ大きくのびる。左上の枝先に、つぼみが二つある。",
+        "source": "クリーブランド美術館の作品画像（1985.371）",
+        "sourceUrl": "https://clevelandart.org/art/1985.371",
+        "altClue": "尾の長さと、左上のつぼみの数の二つがそろっています。",
+        "explanation": "尾の長さも、つぼみの数も、館の画像とそろっています。"
+      },
+      "hints": [
+        "12世紀の中国の絵です。鳥の羽や花のつぼみまで、細かく見て描かれています。",
+        "小鳥と、左上の枝を、大きくして見てみましょう。",
+        "尾の先が届く高さと、枝先のつぼみの数を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-1f0324e6",
+      "artId": "unicorn-rests-garden",
+      "asset": "assets/art/1f0324e6f39d.jpg",
+      "sha256": "1f0324e6f39dd4591fccac5f547a582a87f9943f557c53e07182f87564f0c68b",
+      "width": 1234,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7844,
+          "y": 0.8333,
+          "w": 0.2099,
+          "h": 0.1667
+        }
+      ],
+      "evidence": {
+        "visual": "右下のすみが花だけでうまり、飾り文字も赤いひももない。",
+        "source": "メトロポリタン美術館の作品画像（37.80.6）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/467642",
+        "altClue": "左右の上のすみと、木の幹には飾り文字があります。",
+        "explanation": "この模写では、右下の飾り文字がありません。館の作品では、赤いひもで結ばれた二つの文字が、花の間に織りこまれています。"
+      },
+      "hints": [
+        "1500年ごろの大きな織物です。暗い花の庭に、一角獣と飾り文字が織りこまれています。",
+        "画面の右下のすみを、大きくして見てみましょう。",
+        "花の間に織りこまれた文字とひもを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-56177080",
+      "artId": "unicorn-rests-garden",
+      "asset": "assets/art/561770805974.jpg",
+      "sha256": "5617708059745b87a22917907340a93a921bd57d41591c5ec55c9777cdd1c329",
+      "width": 1234,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.2934,
+          "y": 0.1956,
+          "w": 0.1143,
+          "h": 0.1811
+        }
+      ],
+      "evidence": {
+        "visual": "角が短く、先が木の幹の飾り文字の中ほどで終わる。",
+        "source": "メトロポリタン美術館の作品画像（37.80.6）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/467642",
+        "altClue": "角の先の左上に、草花がとぎれずにつづいています。",
+        "explanation": "この模写では、角が短くなっています。館の作品では、角の先は、幹の飾り文字より高い所まで届きます。"
+      },
+      "hints": [
+        "1500年ごろの大きな織物です。暗い花の庭に、一角獣と飾り文字が織りこまれています。",
+        "一角獣の頭の上を、大きくして見てみましょう。",
+        "角の先と、木の幹にある飾り文字の高さを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-e1a70344",
+      "artId": "unicorn-rests-garden",
+      "asset": "assets/art/e1a70344ff6e.jpg",
+      "sha256": "e1a70344ff6e21c61a23f5094fc3fb7d4a498b79d870e871ff22c311ef6c25c0",
+      "width": 1234,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "角は木の葉の近くまで長くのび、右下のすみに飾り文字と赤いひもがある。",
+        "source": "メトロポリタン美術館の作品画像（37.80.6）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/467642",
+        "altClue": "角の長さと、右下の飾り文字の二つがそろっています。",
+        "explanation": "角の長さも、飾り文字も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1500年ごろの大きな織物です。暗い花の庭に、一角獣と飾り文字が織りこまれています。",
+        "一角獣の頭の上と、右下のすみを、大きくして見てみましょう。",
+        "角の先が届く高さと、花の間の飾り文字を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-727f3a31",
+      "artId": "utamaro-firefly-catching",
+      "asset": "assets/art/727f3a317ac0.jpg",
+      "sha256": "727f3a317ac0997ef02af71c017926d36feb9772b7c9b69ed48d7454fd4eb0f0",
+      "width": 1203,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.4855,
+          "y": 0.2106,
+          "w": 0.0848,
+          "h": 0.0717
+        }
+      ],
+      "evidence": {
+        "visual": "空を見上げる女性の頭の上に、地の色だけが広がる。",
+        "source": "クリーブランド美術館の作品画像（1975.98.c）",
+        "sourceUrl": "https://clevelandart.org/art/1975.98.c",
+        "altClue": "すわった女性の髪には、かんざしが何本もさしてあります。",
+        "explanation": "この模写では、立つ女性の長いかんざしが一本ありません。館の作品では、髪からななめ上へ、細く長くつき出ています。"
+      },
+      "hints": [
+        "1796年ごろの木版画です。夏の夜の蛍狩りに、うちわや小さな道具がいくつも出てきます。",
+        "空を見上げる女の人の頭を、大きくして見てみましょう。",
+        "髪からななめ上へ出ているものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-8cfa1dbd",
+      "artId": "utamaro-firefly-catching",
+      "asset": "assets/art/8cfa1dbd2043.jpg",
+      "sha256": "8cfa1dbd20436a9f90e9e6484532294aa7d6098d2d336a5b1d1757ad8d7002d3",
+      "width": 1203,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.8653,
+          "y": 0.7144,
+          "w": 0.1122,
+          "h": 0.0783
+        }
+      ],
+      "evidence": {
+        "visual": "男の子のにぎった手の下に、何もさがっていない。",
+        "source": "クリーブランド美術館の作品画像（1975.98.c）",
+        "sourceUrl": "https://clevelandart.org/art/1975.98.c",
+        "altClue": "手は、ものをつまむ形のままです。",
+        "explanation": "この模写では、虫かごがありません。館の作品では、男の子は四角い虫かごをさげています。つかまえたホタルを入れる道具です。"
+      },
+      "hints": [
+        "1796年ごろの木版画です。夏の夜の蛍狩りに、うちわや小さな道具がいくつも出てきます。",
+        "右がわの男の子を、大きくして見てみましょう。",
+        "男の子が手にさげたものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-96892731",
+      "artId": "utamaro-firefly-catching",
+      "asset": "assets/art/9689273194d6.jpg",
+      "sha256": "9689273194d671aab8c4a960a4f3c3ed69222b37ff0f4eb6d23ba6978499420c",
+      "width": 1203,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "男の子の手に四角い虫かごがあり、立つ女性の髪に長いかんざしが一本出ている。",
+        "source": "クリーブランド美術館の作品画像（1975.98.c）",
+        "sourceUrl": "https://clevelandart.org/art/1975.98.c",
+        "altClue": "虫かごと、長いかんざしの二つがそろっています。",
+        "explanation": "男の子の持ちものも、髪かざりも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1796年ごろの木版画です。夏の夜の蛍狩りに、うちわや小さな道具がいくつも出てきます。",
+        "立っている女の人と男の子を、大きくして見てみましょう。",
+        "髪にさした長いかんざしと、男の子が手にさげたものを、館の画像と比べてみましょう。"
+      ]
+    }
+  ]
+}

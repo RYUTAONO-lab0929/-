@@ -134,6 +134,11 @@ export function galleryAction(s,a,data,events,clock) {
       events.push({type:'exhibit.created',id:draft.id})
       break
     }
+    case 'exhibit.discard':
+      if(ex?.state!=='draft') return 'INVALID'
+      s.exhibitions=s.exhibitions.filter(e=>e!==ex)
+      for(const i of s.instances) if(i.loan?.exhibitionId===id) i.loan.exhibitionId=null
+      break
     case 'exhibit.update':
       if(ex?.state!=='draft'||!revise(s,ex,a.patch)) return 'INVALID'
       break

@@ -6,6 +6,7 @@ import {createCharacter} from './cast/index.js';
 import {createAudio} from './audio/index.js';
 import {createUI} from './ui/index.js';
 import {createInput} from './input.js';
+import {createPlay, PEOPLE, musicFor} from './play.js';
 
 const boot = document.getElementById('boot'), fade = document.getElementById('fade');
 const params = new URLSearchParams(location.search), dev = params.has('dev');
@@ -13,8 +14,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const json = async p => { const r = await fetch(p); if (!r.ok) throw new Error(`${p} を読めません (${r.status})`); return r.json(); };
 
 async function start() {
-  const [art, vari, cueFile, island, voices] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices'].map(n => json(`./data/${n}.json`)));
-  const data = {artworks: art.artworks, variants: vari.variants, voices};
+  const [art, vari, cueFile, island, voices, story, items, talk] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices', 'story', 'items', 'talk'].map(n => json(`./data/${n}.json`)));
+  const data = {artworks: art.artworks, variants: vari.variants, voices, story, items, talk, island};
 
   // --- 時計（devのときだけずらせる） ---
   const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -41,10 +42,9 @@ async function start() {
     await ui.dialogue({speaker: null, name: '島の記録', lines: ['別の窓で、島の続きが進んでいます。この窓は、いちばん新しい記録から開きなおします。'], choices: [{id: 'reload', label: '開きなおす'}]});
     location.reload();
   }
-  const TX = new Set(['offer.buy', 'instance.return', 'instance.sell', 'instance.donate']);
   function act(action) {
     if (!state || stale) return {ok: false, events: [], error: {code: 'NO_GAME', message: 'いまは操作できません'}};
-    const a = TX.has(action.type) && !action.txId ? {...action, txId: crypto.randomUUID()} : action;
+    const a = !['player.move', 'tick'].includes(action.type) && !action.txId ? {...action, txId: crypto.randomUUID()} : action;
     const r = core.dispatch(state, a, {clock: getClock(), data});
     if (r.ok) {
       if (r.state !== state && !persist(r.state) && !['player.move', 'tick'].includes(a.type)) return {ok: false, events: [], error: {code: 'SAVE_FAILED', message: '保存できなかったので、まだ決まっていません。もう一度ためしてください。'}};
@@ -66,19 +66,20 @@ async function start() {
   const audio = createAudio({cues: cueFile.cues});
   const sfx = n => audio.sfx(n);
   const ui = createUI({root: document.getElementById('ui'), getState: () => state, act, sfx, getClock,
-    data: {...data, cues: cueFile.cues, island, publicOffers: () => state ? core.publicOffers(state, data) : [], hints: id => state ? core.hintsFor(state, data, id) : []}});
+    data: {...data, cues: cueFile.cues, storyView: () => state ? core.storyView(state, data) : null, shopView: id => state ? core.shopView(state, data, id) : [], giftLikes: id => core.giftLikes(data, id), publicOffers: () => state ? core.publicOffers(state, data) : [], hints: id => state ? core.hintsFor(state, data, id) : []}});
   const world = createWorld({renderer, scene, camera, island, seed: 1});
   const spots = world.spots, painting = {area: 'outdoor', x: 53.2, z: 80.4, heading: -0.9};   // リュミがふだん海を描く場所
 
   // --- キャスト ---
   const actors = {};
-  for (const id of ['player', 'perne', 'sepio', 'ryumi']) {
+  for (const id of ['player', ...PEOPLE]) {
     const c = createCharacter(id, {}); scene.add(c.group);
     actors[id] = {id, c, area: 'outdoor', x: 0, z: 0, heading: 0, path: null, speed: 0};
   }
   const place = (a, s) => { a.area = s.area; a.x = s.x; a.z = s.z; a.heading = s.heading ?? a.heading; a.path = null; };
   const P = actors.player;
   place(P, spots.spawn); place(actors.sepio, spots.sepio); place(actors.perne, spots.perne); place(actors.ryumi, painting);
+  for (const id of ['mimosa', 'grano', 'nocta']) actors[id].area = 'away';
   actors.sepio.c.setMotion('work'); actors.perne.c.setMotion('idle'); actors.ryumi.c.setMotion('work');
   P.c.onFootstep(() => sfx('step.' + world.surfaceAt(P.area, P.x, P.z)));
 
@@ -93,10 +94,10 @@ async function start() {
   // --- 展示 ---
   const resolveAsset = instanceId => {
     const inst = state.instances.find(i => i.id === instanceId), v = data.variants.find(v => v.id === inst.variantId), a = data.artworks.find(a => a.id === inst.artId);
-    return {url: './' + v.asset.replace(/^\.?\//, ''), widthCm: a.dimensions.w, heightCm: a.dimensions.h};
+    return {url: './' + v.asset.replace(/^\.?\//, ''), widthCm: a.dimensions.w, heightCm: a.dimensions.h, title: a.titles.ja, artist: a.artist.ja};
   };
-  const openExhibit = () => state?.exhibitions.findLast(e => e.state === 'open') ?? null;
-  const showExhibit = (ex = openExhibit()) => world.setExhibit(ex, resolveAsset);
+  const openExhibit = (room = 'gallery') => state?.exhibitions.findLast(e => e.state === 'open' && (e.room ?? 'gallery') === room) ?? null;
+  const showExhibit = ex => { if (ex) return world.setExhibit(ex, resolveAsset); for (const room of ['gallery', 'museum']) world.setExhibit(openExhibit(room), resolveAsset, room); };
 
   // --- 場面転換と設定 ---
   let area = 'outdoor', busy = false, started = false;
@@ -108,25 +109,27 @@ async function start() {
   }
   let ambienceKey = '';
   function refreshAmbience() {
-    const c = getClock(), weather = weatherFor(c), ex = openExhibit();
+    const c = getClock(), weather = weatherFor(c), ex = openExhibit(area === 'museum' ? 'museum' : 'gallery');
     world.setTime({hour: c.hour, minute: c.minute}); world.setWeather(weather);
     if (state) ui.hud({wallet: state.wallet, clock: c, weather, area});
-    const ctx = {hour: c.hour, weather, area, viewing: !!viewing, exhibitCueId: area === 'gallery' && ex?.music || null, special: started ? null : 'title', live: null, holiday: null};
+    const ctx = {hour: c.hour, weather, viewing: !!viewing, exhibitCueId: ['gallery', 'museum'].includes(area) && ex?.music || null, special: null, live: liveCue, holiday: null, ...musicFor(area), ...(started ? {} : {special: 'title'})};
     const key = JSON.stringify(ctx); if (key !== ambienceKey) { ambienceKey = key; audio.setContext(ctx); }
   }
-  let viewing = false;
+  let viewing = false, liveCue = null;
   const applySettings = () => { const s = state?.settings ?? {}; if (s.volumes) audio.setVolumes(s.volumes); input.setKeys(s.keys); };
   function react(action, events) {
     if (action.type === 'settings.set') applySettings();
     if (action.type === 'offer.buy') sfx('coin');
     for (const e of events) if (e.type === 'mail.arrived' || e.type === 'postcard.arrived') ui.toast('郵便受けに、絵葉書が届いています');
+      else if (e.type === 'chapter.done') play.onChapter(e);
     if (/^exhibit\.(open|close)$/.test(action.type)) showExhibit();
     if (action.type.startsWith('furniture.')) world.setFurniture(state.furniture);
+    if (/^(project|decor|instance|festival|exhibit\.close)/.test(action.type) || events.some(e => e.type === 'chapter.done')) play.syncWorld();
     if (action.type !== 'player.move' && action.type !== 'tick') refreshAmbience();
   }
 
   // --- 会話 ---
-  const NAMES = {perne: 'ペルネ', sepio: 'セピオ', ryumi: 'リュミ'};
+  const NAMES = Object.fromEntries(PEOPLE.map(id => [id, talk.residents[id].name]));
   async function say(who, lines, choices, mood = 'happy') {
     const a = actors[who], prev = a.motion ?? 'idle';
     a.c.setMotion('talk'); a.c.setMood(mood); a.heading = Math.atan2(P.x - a.x, P.z - a.z); audio.duck(true);
@@ -137,11 +140,19 @@ async function start() {
   const bag = () => state.instances.filter(i => i.owner === 'player' && i.location === 'bag');
 
   async function talkSepio() {
+    if (await play.greet('sepio')) return;
     const pub = core.publicOffers(state, data), sale = pub.filter(o => o.status === 'forSale'), first = !Object.keys(state.guesses).length;
-    if (!sale.length) return say('sepio', ['きょうの額は、ぜんぶ旅立ちました。', '選んだ一枚を、ペルネ館長に見せてごらんなさい。']);
+    const unseen = bag().some(i => i.owner === 'player' && !state.appraisals[i.id]), days = (Date.parse(getClock().dayKey) - Date.parse(state.shipment.day)) / 864e5;
+    if (!sale.length || days >= 3) {
+      const c = await play.smallTalk('sepio', [{id: 'ship', label: 'つぎの船荷をひらいてもらう'}, ...(sale.length ? [{id: 'look', label: 'いまの額を見る'}] : [])]);
+      if (c === 'ship') { if (!must(act({type: 'shipment.next'}))) return; sfx('frame.open'); await say('sepio', ['おや、よい風です。新しい額が三つ、届きました。', ...(unseen ? ['先の包みも、館長にお見せするのをお忘れなく。'] : [])]); }
+      else if (c !== 'look') return;
+      await view(() => ui.openAppraisal()); return;
+    }
     const c = await say('sepio', first
       ? ['おや、お目が高い。船旅の額が三つ、いま開いたところです。', 'ほんものも、模写もまじっています。買う前に、じっと見くらべてくださいな。']
-      : ['額はまだありますよ。いそがず、どうぞじっくり。'], [{id: 'look', label: '額を見る'}, {id: 'later', label: '今日は見送る'}]);
+      : ['額はまだありますよ。いそがず、どうぞじっくり。'], [{id: 'look', label: '額を見る'}, ...(first ? [] : [{id: 'chat', label: 'おしゃべりをする'}]), {id: 'later', label: '今日は見送る'}]);
+    if (c === 'chat') return play.smallTalk('sepio');
     if (c !== 'look') return;
     sfx('frame.open'); await view(() => ui.openAppraisal());
     const n = bag().filter(i => !state.appraisals[i.id]).length;
@@ -150,24 +161,27 @@ async function start() {
   async function view(fn) { viewing = true; refreshAmbience(); try { return await fn(); } finally { viewing = false; refreshAmbience(); } }
 
   async function talkPerne() {
-    const fresh = bag().filter(i => !state.appraisals[i.id]);
+    if (await play.greet('perne')) return;
+    const fresh = bag().filter(i => i.owner === 'player' && !state.appraisals[i.id]);
     for (const inst of fresh) {
       await say('perne', ['ほうほう、これはよい包みだねぇ。', 'では、じっくりねぇ。きみの見立ても、いっしょに見せておくれ。'], null, 'think');
       const r = act({type: 'appraise', instanceId: inst.id}); if (!must(r)) return;
       sfx('stamp'); input.rumble(); actors.perne.c.setMood('joy');
       if (await afterVerdict(await view(() => ui.showVerdict(inst.id)), inst.id)) return;
     }
-    const ready = bag().filter(i => state.appraisals[i.id]), ex = openExhibit();
+    const ready = bag().filter(i => i.owner === 'player' && state.appraisals[i.id]), ex = openExhibit();
     if (ex) {
       if (core.visitDue(state, getClock())?.first) return say('perne', ['リュミが、こちらへ向かっているよ。展示室で、いっしょに待っていてあげておくれ。']);
       const c = await say('perne', [ex.visits.length ? 'リュミの感想、もう読んだかい。よい一枚展だねぇ。' : '開いたばかりの展示室は、すこし静かで、よい匂いがするねぇ。'],
-        [{id: 'keep', label: 'このまま続ける'}, {id: 'close', label: '会期を閉じる'}]);
+        [{id: 'keep', label: 'このまま続ける'}, {id: 'close', label: '会期を閉じる'}, {id: 'chat', label: 'おしゃべりをする'}]);
+      if (c === 'chat') return play.smallTalk('perne');
       if (c === 'close') { const r = act({type: 'exhibit.close', id: ex.id}); if (must(r)) await say('perne', ['おつかれさま。精算は手帳に書いておいたよ。絵も、きみのかばんへ戻したからねぇ。']); }
       return;
     }
     if (!ready.length) return say('perne', ['やあ、よく来たねぇ。わたしは館長のペルネ。', '港でセピオが額をひらいているよ。気になる一枚を、じっと見ておいで。', 'まちがえても大丈夫。模写からも、学べることがたくさんあるんだよ。']);
-    const c = await say('perne', ['どの一枚を飾ろうかねぇ。'], [...ready.slice(0, 3).map(i => ({id: i.id, label: `『${data.artworks.find(a => a.id === i.artId).titles.ja}』`})), {id: 'no', label: 'またあとで'}]);
-    const inst = ready.find(i => i.id === c); if (!inst) return;
+    const c = await say('perne', ['どの一枚を飾ろうかねぇ。'], [...(ready.length <= 3 ? ready.map(i => ({id: i.id, label: `『${data.artworks.find(a => a.id === i.artId).titles.ja}』`})) : [{id: 'pick', label: '絵をえらぶ'}]), {id: 'chat', label: 'おしゃべりをする'}, {id: 'no', label: 'またあとで'}]);
+    if (c === 'chat') return play.smallTalk('perne');
+    const picked = c === 'pick' ? (await ui.openExhibitPicker({room: 'gallery', max: 1}))?.[0] : c, inst = ready.find(i => i.id === picked); if (!inst) return;
     await afterVerdict(await view(() => ui.showVerdict(inst.id)), inst.id);
   }
   async function afterVerdict(result, instanceId) {
@@ -178,66 +192,56 @@ async function start() {
   }
 
   async function plan(instanceId) {
-    let ex = state.exhibitions.find(e => ['draft', 'preview'].includes(e.state) && e.placements.some(p => p.instanceId === instanceId));
-    if (!ex) { if (!must(act({type: 'exhibit.create', instanceId}))) return; ex = state.exhibitions.findLast(e => e.placements.some(p => p.instanceId === instanceId)); }
+    let ex = state.exhibitions.find(e => ['draft', 'preview'].includes(e.state) && (e.room ?? 'gallery') === 'gallery' && e.placements.some(p => p.instanceId === instanceId));
+    if (!ex) { if (!must(act({type: 'exhibit.create', instanceId}))) return; ex = state.exhibitions.at(-1); }
+    return runPlanner(ex);
+  }
+  async function runPlanner(ex) {
+    const room = ex.room ?? 'gallery';
     planning = true; showExhibit(ex);
     let r; try { r = await ui.openExhibitPlanner(ex.id, {onPreview: e => showExhibit(e)}); } finally { planning = false; showExhibit(); }
-    if (r === 'open' && openExhibit()) { sfx('frame.latch'); await wait(700); sfx('bell'); if (core.visitDue(state, getClock())) await visitRyumi(); else ui.caption('静かな開幕です。リュミは、またべつの日に来るかもしれません'); }
+    if (r === 'open' && openExhibit(room)) { sfx('frame.latch'); await wait(700); sfx('bell'); const due = play.dueHere(); if (due) await play.visit(due); else ui.caption('静かな開幕です。お客さまは、またべつの日に来るかもしれません'); }
   }
   let planning = false;
 
-  async function visitRyumi() {
-    const ex = openExhibit(), R = actors.ryumi, due = core.visitDue(state, getClock()); if (!due || R.path) return;
-    if (area !== 'gallery') return;
-    const e = spots.galleryInside; place(R, {area: 'gallery', x: 5, z: 7.6, heading: Math.PI}); R.motion = 'idle'; R.c.setMotion('idle'); R.c.setMood('surprise');
-    ui.caption('扉のむこうから、小さな足音がします');
-    if (Math.hypot(P.x - 5, P.z - 7) < 1.4) { P.x = Math.min(8.6, e.x + 1.8); P.z = 5.2; }
-    await walk(R, [spots.ryumiView]); R.heading = Math.PI;
-    R.c.setMood('think'); await wait(1500); R.c.setMood('joy');
-    const r = act({type: 'visit.complete', exhibitionId: ex.id, resident: 'ryumi'}); if (!must(r)) return;
-    const comment = openExhibit().visits.findLast(v => v.resident === 'ryumi').comment;
-    await say('ryumi', due.first ? ['わあ。扉をあけたら、絵がこっちを見ていたの。', comment, 'この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。'] : ['また来ちゃった。絵って、日によってちがう顔をするの。', comment], null, 'joy');
-    // 帰り道は待たせない。見送りながら自由に動ける
-    walk(R, [{x: 5, z: 7.6}]).then(() => { place(R, painting); R.motion = 'work'; R.c.setMotion('work'); R.c.setMood('happy'); });
-  }
   const walk = (a, pts) => new Promise(done => { a.path = {pts: pts.map(p => ({x: p.x, z: p.z})), done}; a.speed = 1.7; a.c.setMotion('walk'); });
 
-  async function talkRyumi() {
-    const seen = state.memories.some(m => m.resident === 'ryumi');
-    await say('ryumi', seen ? ['きらりん。きのうの絵の色が、まだ耳の先にのこってるみたい。'] : ['きらりん。海の色って、まばたきのあいだに変わるの。', '展示室に絵がかかったら、いちばんに見に行くね。']);
-  }
-  async function mailbox() {
-    const m = state.mail.findLast(m => !m.read) ?? state.mail.at(-1);
-    if (!m) return ui.toast('郵便受けは、まだからっぽです');
-    sfx('paper'); await ui.openMail(m.id); if (!m.read) act({type: 'mail.read', id: m.id});
-  }
   let seated = null;
+  const readMail = async m => { sfx('paper'); await ui.openMail(m.id); if (!m.read) act({type: 'mail.read', id: m.id}); };
+  // --- 近くで見る・景色を見る: カメラだけを動かし、どのボタンでも戻る ---
+  let scenicCam = null, endLook = null;
+  const hold = cam => new Promise(done => { scenicCam = cam; endLook = () => { endLook = null; scenicCam = null; done(); }; });
+  const scenic = v => hold({pos: new THREE.Vector3(...v.position), look: new THREE.Vector3(...v.target), fov: v.fov});
+  const lookAt = (r, a) => { const d = Math.max(r.h * 1.35, r.w * 1.35 / camera.aspect) / (2 * Math.tan(16 * Math.PI / 180)); ui.caption(a.hitokoto); return hold({pos: new THREE.Vector3(r.x, r.y, (r.z ?? .1) + d), look: new THREE.Vector3(r.x, r.y, 0), fov: 32}); };
+  const play = createPlay({core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P, painting, lookAt, scenic, readMail, saveMove: () => saveMove(), runPlanner, state: () => state, area: () => area,
+    weather: () => weatherFor(getClock()), rumble: () => input.rumble(), live: id => { liveCue = id; refreshAmbience(); }, flash: () => { P.c.setMood('surprise'); setTimeout(() => P.c.setMood('neutral'), 2500); }});
   async function interact(it) {
-    if (it.actor) return {sepio: talkSepio, perne: talkPerne, ryumi: talkRyumi}[it.actor]();
+    if (it.actor) return ({sepio: talkSepio, perne: talkPerne}[it.actor] ?? (() => play.talk(it.actor)))();
+    if (area !== 'gallery' && !['sepio', 'perne', 'door', 'bench'].includes(it.kind)) return play.interact(it);
     switch (it.kind) {
       case 'sepio': return talkSepio();
       case 'perne': return talkPerne();
       case 'door': return travel(spots.galleryInside);
       case 'exit': return travel(spots.galleryDoor);
-      case 'mailbox': return mailbox();
-      case 'bench': seated = it; P.c.setSeatHeight(area === 'gallery' ? 0.46 : 0.45); P.x = it.x; P.z = it.z; P.heading = it.heading ?? (area === 'gallery' ? Math.PI : 0); P.c.setMotion('sit'); return;
+      case 'bench': seated = it; P.c.setSeatHeight(it.seat ?? 0.46); P.x = it.x; P.z = it.z; P.heading = it.heading ?? (area === 'outdoor' ? 0 : Math.PI); P.c.setMotion('sit'); return;
       case 'artwallslot': {
         const ex = openExhibit(); if (ex) { ui.caption(`『${ex.title}』 ${ex.kind === 'study' ? '模写研究' : ''}`.trim()); return; }
-        const ready = bag().filter(i => state.appraisals[i.id]);
+        const ready = bag().filter(i => i.owner === 'player' && state.appraisals[i.id]);
         if (!ready.length) return ui.toast('ここに、最初の一枚が飾られるのを待っています');
         return ready.length === 1 ? plan(ready[0].id) : talkPerneFor(ready);
       }
     }
   }
   async function talkPerneFor(ready) {
+    if (ready.length > 3) { const id = (await ui.openExhibitPicker({room: 'gallery', max: 1}))?.[0]; return id && plan(id); }
     const c = await ui.dialogue({speaker: null, name: '展示の壁', lines: ['どの一枚を飾りますか。'], choices: [...ready.slice(0, 3).map(i => ({id: i.id, label: data.artworks.find(a => a.id === i.artId).titles.ja})), {id: 'no', label: 'やめる'}]});
     if (ready.some(i => i.id === c)) return plan(c);
   }
   function nearest() {
     let best = null, bd = 1e9;
     const list = [...world.interactables(area).filter(i => !['sepio', 'perne'].includes(i.kind)),
-      ...['sepio', 'perne', 'ryumi'].filter(k => actors[k].area === area && !actors[k].path).map(k => ({id: k, actor: k, x: actors[k].x, z: actors[k].z, r: 2.1, label: `${NAMES[k]}と話す`}))];
-    for (const i of list) { const d = Math.hypot(i.x - P.x, i.z - P.z); if (d < (i.r ?? 1.6) && d < bd) { bd = d; best = i; } }
+      ...play.extraPoints(), ...PEOPLE.filter(k => actors[k].area === area && !actors[k].path).map(k => ({id: k, actor: k, x: actors[k].x, z: actors[k].z, r: 2.1, label: `${NAMES[k]}と話す`}))];
+    for (const i of list) { const d = Math.hypot(i.x - P.x, i.z - P.z); const near = d - (i.first ? 9 : i.actor ? 0.9 : 0); if (d < (i.r ?? 1.6) && near < bd) { bd = near; best = i; } }   // 住民は立て札より先に選ぶ
     return best;
   }
 
@@ -247,14 +251,16 @@ async function start() {
   const input = createInput({onAction(name, ev) {
     audio.resume();
     if (ui.isModal() || !started) return ui.handleInput(name, ev);
+    if (endLook) { if (['interact', 'back'].includes(name)) endLook(); return; }
     if (busy) return;
     if (name === 'interact') { if (seated) return stand(); const it = nearest(); if (it) run(() => interact(it)); }
     else if (name === 'notebook') { sfx('ui.page'); ui.openNotebook(); }
+    else if (name === 'compare') run(() => play.decorate());
     else if (name === 'menu') ui.openSettings();
     else if (name === 'back') { if (seated) stand(); else ui.openSettings(); }
   }, passKeys: () => ui.isModal() || !started, onDevice: d => { ui.setInputDevice(d); shown = undefined; },
     onPad: on => ui.toast(on ? 'コントローラーがつながりました' : 'コントローラーの接続が切れました')});
-  const stand = () => { P.c.setSeatHeight(null); P.c.setMotion('idle'); P.z += area === 'gallery' ? 0.9 : 0.9; seated = null; };
+  const stand = () => { P.c.setSeatHeight(null); P.c.setMotion('idle'); P.z += 0.9; const q = world.collide(area, P.x, P.z, 0.32); P.x = q.x; P.z = q.z; seated = null; };
   addEventListener('pointerdown', () => audio.resume());
 
   // --- 毎フレーム ---
@@ -269,7 +275,7 @@ async function start() {
     if (d <= s) { a.x = p.x; a.z = p.z; a.path.pts.shift(); } else { a.x += dx / d * s; a.z += dz / d * s; a.heading = turn(a.heading, Math.atan2(dx, dz), 1 - Math.exp(-10 * dt)); }
     a.c.setSpeed(a.speed);
   }
-  const samples = [];
+  const samples = [], roomCam = {position: new THREE.Vector3(), look: new THREE.Vector3()}, vec = v => v.isVector3 ? [v.x, v.y, v.z] : v;
   function frame(now) {
     requestAnimationFrame(frame);
     const raw = now - last; last = now; const dt = Math.min(raw / 1000, 0.05);
@@ -294,7 +300,13 @@ async function start() {
     const py = world.heightAt(area, P.x, P.z), k = snapCamera ? 1 : 1 - Math.exp(-(reduced() ? 9 : 4.5) * dt);
     if (area === 'gallery') { tmp.set(planning ? 5.9 : 5 + (P.x - 5) * 0.45, 1.45, planning ? 1.2 : P.z * 0.35 + 0.6); camPos.set(tmp.x, planning ? 2.3 : 4.3, planning ? 9.2 : tmp.z + 10.2); }
     else { tmp.set(P.x, py + 0.9, P.z - 0.6); camPos.set(P.x, py + 8.4, P.z + 12.6); }
+    let fov = 32; const rc = area === 'gallery' || area === 'outdoor' ? null : world.areaCamera();
+    if (rc) { const r = world.room(area), v = r.cameraAt?.({x: P.x, y: py, z: P.z}, roomCam); fov = rc.fov ?? 32; if (planning && area === 'museum') { camPos.set(12.6, 3.6, 13.4); tmp.set(12.6, 2.1, 0); } else if (v) { camPos.set(...vec(v.position)); tmp.set(...vec(v.look)); } else { camPos.set(P.x + rc.offset[0], py + rc.offset[1], P.z + rc.offset[2]); tmp.set(P.x + rc.look[0], py + rc.look[1], P.z + rc.look[2]); } }
+    if (scenicCam) { camPos.copy(scenicCam.pos); tmp.copy(scenicCam.look); fov = scenicCam.fov; }
+    if (Math.abs(camera.fov - fov) > .01) { camera.fov += (fov - camera.fov) * k; camera.updateProjectionMatrix(); }
+    P.c.group.visible = P.area === area && !scenicCam;
     look.lerp(tmp, k); camera.position.lerp(camPos, k); camera.lookAt(look); snapCamera = false;
+    if (play.hasCards() && free() && !seated) run(play.showCards);
     focus.set(P.x, py + 0.7, P.z); world.update(dt, {focus, reducedMotion: reduced()});
     const it = free() && !seated ? nearest() : null, label = seated ? '立つ' : it?.label ?? null;
     if (label !== shown) { shown = label; ui.prompt(label); }
@@ -325,15 +337,19 @@ async function start() {
   started = true; applySettings();
   // 内覧の途中で終わっていた展示は、下書きへ戻して続きができるようにする
   for (const e of state.exhibitions.filter(e => e.state === 'preview')) act({type: 'exhibit.back', id: e.id});
-  if (t.mode === 'continue') { place(P, {...state.player}); const q = world.collide(P.area, P.x, P.z, 0.32); P.x = q.x; P.z = q.z; }
-  setArea(P.area); world.setFurniture(state.furniture); showExhibit(); act({type: 'tick'}); refreshAmbience();
+  if (t.mode === 'continue') { place(P, {...state.player}); if (!await world.prepareArea(P.area)) place(P, spots.spawn); world.setUnlocks(state.unlocks); const q = world.collide(P.area, P.x, P.z, 0.32); P.x = q.x; P.z = q.z; }
+  setArea(P.area); world.setFurniture(state.furniture); play.syncWorld(); showExhibit(); act({type: 'tick'}); refreshAmbience();
   if (t.mode !== 'continue') ui.caption('波の音。船着場で、だれかが額をひらいています');
   // 中断で来訪が済んでいない開催中の展示は、再開時に必ず続ける
-  if (core.visitDue(state, getClock())?.first) { place(P, spots.galleryInside); setArea('gallery'); run(visitRyumi); }
-  setInterval(() => { if (free() && !stale && area === 'gallery' && core.visitDue(state, getClock())) run(visitRyumi); }, 1500);
+  if (core.visitDue(state, getClock())?.first) { place(P, spots.galleryInside); setArea('gallery'); run(() => play.visit(play.dueHere())); }
+  setInterval(() => { if (!free() || stale || seated || play.hasCards()) return; const due = play.dueHere(); if (due) run(() => play.visit(due)); }, 1500);
 
   if (dev) window.__atelier = {get state() { return state; }, act, world, actors, ui, audio, renderer, spots, input,
     advance(h) { clockOffset += h * 3600e3; act({type: 'tick'}); refreshAmbience(); return getClock(); },
+    // 通しの確認用。いまの場所で調べられる点を、IDや種類で引く
+    points: () => [...world.interactables(area), ...play.extraPoints(), ...PEOPLE.filter(k => actors[k].area === area).map(k => ({id: k, kind: 'actor', x: actors[k].x, z: actors[k].z + 1}))],
+    find(id) { const i = this.points().filter(i => i.id === id).at(-1); return i ? {x: i.x, z: i.z} : null; }, kind(k) { return this.points().find(i => i.kind === k)?.id ?? null; }, wall() { return this.kind('artwallslot'); }, host() { return this.kind('host'); }, borrow() { return this.kind('borrow'); }, exit() { return this.kind('exit'); },
+    near: () => nearest()?.id ?? null, next: () => play.nextStep(), busy: () => busy, area: () => area, day: () => getClock().dayKey, appraising: () => viewing,
     warp(x, z, a = area) { P.x = x; P.z = z; if (a !== area) { P.area = a; setArea(a); } snapCamera = true; }, go: () => { const it = nearest(); if (it) run(() => interact(it)); return it?.id; },
     perf() { const s = [...samples].sort((a, b) => a - b); return {n: s.length, median: s[s.length >> 1], p95: s[Math.floor(s.length * .95)], calls: renderer.info.render.calls, tris: renderer.info.render.triangles}; }};
 }

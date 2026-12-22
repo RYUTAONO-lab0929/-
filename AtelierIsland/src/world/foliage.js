@@ -1,9 +1,10 @@
 // 木・茂み・草・花。小さな葉を何百枚も重ねた形を1つ作り、まとめて並べる。
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
-import {rng, noise, groundHeight, roadDist, tileAt, inRect, TILE, HARBOUR, WIDTH, HEIGHT} from './terrain.js';
+import {rng, noise, groundHeight, roadDist, tileAt, inRect, TILE, HARBOUR, BUILT, WIDTH, HEIGHT} from './terrain.js';
 import {Kit, cyl, tube, mat4, lumpy, ball, col} from './kit.js';
 import {felt} from './shading.js';
+import {met} from './districts/layout.js';
 
 const PAL = {
   round:['#4f7449','#83a45e','#b7c579'], olive:['#5d7a5c','#94ab82','#c6cea2'], pine:['#38594c','#5d8266','#93ab7d'],
@@ -63,17 +64,18 @@ export function createFoliage(t, extra) {
   const field=(geo,mat,list,near,far,max,cast)=>{ if(!list.length) return; const n=Math.min(max,list.length),m=new THREE.InstancedMesh(geo,mat,n); m.castShadow=cast; m.receiveShadow=true; m.frustumCulled=false; for(const p of list){p.m=mat4(p.x,p.y,p.z,p.tx||0,p.r||0,0,p.s||1);} m.setColorAt(0,new THREE.Color(1,1,1)); fields.push({m,list,near,far,n}); group.add(m); };
   const r=rng(t.seed*13+7), white=new THREE.Color(1,1,1), trees=[...t.plants,...extra.trees];
   for(const p of trees){p.y??=groundHeight(t,p.x,p.z)-.05; p.c=white.clone().setHSL(.1+r()*.08,.25*r(),.88+r()*.12);}
-  let i=0; for(const kind of ['round','olive','pine','blossom','fruit']){const [hi,lo]=treeGeo(kind,31+i++*7),list=trees.filter(p=>p.kind===kind); field(hi,mTree,list,-1,22,40,true); field(lo,mTree,list,22,1e9,260,true);}
+  let i=0; for(const kind of ['round','olive','pine','blossom','fruit']){const [hi,lo]=treeGeo(kind,31+i++*7),list=trees.filter(p=>p.kind===kind); field(hi,mTree,list,-1,20,80,true); field(lo,mTree,list,20,62,260,true);}
   const bushes=[...extra.bushes], tufts=[], flowers=[...extra.flowers.map(f=>({...f,r:r()*6,tx:(r()-.5)*.3,s:f.s||1.1,c:col(FLOWER[f.color]||f.color)}))];
-  const grass=(x,z)=>tileAt(t,x,z)===TILE.grass&&roadDist(x,z)>.35&&!inRect(x,z,HARBOUR.gallery,.4)&&!inRect(x,z,HARBOUR.home,.3)&&!inRect(x,z,HARBOUR.quay,.25);
-  for(let z=3;z<HEIGHT-3;z+=.8)for(let x=3;x<WIDTH-3;x+=.8){const hand=x>41&&x<72&&z>62; for(let q=0;q<(hand?4:1);q++){const px=x+r()*.8,pz=z+r()*.8; if(!grass(px,pz)) continue; const cl=noise(px*.35,pz*.35,55);
+  const avoid=extra.avoid||[], near2=(x,z)=>BUILT.some(b=>inRect(x,z,b));
+  const grass=(x,z)=>tileAt(t,x,z)===TILE.grass&&roadDist(x,z)>.35&&!inRect(x,z,HARBOUR.gallery,.4)&&!inRect(x,z,HARBOUR.home,.3)&&!inRect(x,z,HARBOUR.quay,.25)&&!avoid.some(b=>inRect(x,z,b,.12));
+  for(let z=3;z<HEIGHT-3;z+=.8)for(let x=3;x<WIDTH-3;x+=.8){const hand=(x>41&&x<72&&z>62)||near2(x,z); for(let q=0;q<(hand?3:1);q++){const px=x+r()*.8,pz=z+r()*.8; if(!grass(px,pz)) continue; const cl=noise(px*.35,pz*.35,55);
       if(r()<(hand?.78:.3)+cl*.5) tufts.push({x:px,z:pz,y:groundHeight(t,px,pz),r:r()*6.28,s:.75+r()*.7,c:white.clone().setHSL(.17+r()*.05,.3,.82+r()*.16)});
       if(cl>.25&&r()<(hand?.36:.13)) {const names=noise(px*.12,pz*.12,3)>0?['cream','lilac','sky']:['coral','yellow','cream']; flowers.push({x:px,z:pz,y:groundHeight(t,px,pz),r:r()*6.28,s:.75+r()*.45,tx:(r()-.5)*.35,c:col(FLOWER[names[r()*3|0]])});}
-      if(r()<(hand?.006:.02)&&roadDist(px,pz)>1.2) bushes.push({x:px,z:pz,s:.7+r()*.8,r:r()*6}); }}
+      if(r()<(near2(px,pz)?0:hand?.006:.02)&&roadDist(px,pz)>1.2) bushes.push({x:px,z:pz,s:.7+r()*.8,r:r()*6}); }}
   for(const b of bushes){b.y??=groundHeight(t,b.x,b.z)-.05;b.c??=white.clone().setHSL(.12+r()*.1,.2,.88+r()*.1);}
   field(bushGeo(),mBush,bushes,-1,46,300,true); field(tuftGeo(),mSmall,tufts,-1,24,5200,false); field(flowerGeo(),mSmall,flowers,-1,27,2600,false);
-  let lx=1e9,lz=1e9,lr=0;
+  let lx=1e9,lz=1e9,lr=0,on=new Set();
   const update=(x,z,reach=1)=>{ if(Math.hypot(x-lx,z-lz)<2&&Math.abs(reach-lr)<.2) return; lx=x;lz=z;lr=reach;
-    for(const f of fields){ let n=0; const near=f.near<0?-1:f.near*reach, far=f.far*reach; for(const p of f.list){ const d=Math.hypot(p.x-x,p.z-(z-5)); if(d<near||d>=far||n>=f.n) continue; f.m.setMatrixAt(n,p.m); f.m.setColorAt(n,p.c); n++; } f.m.count=n; f.m.visible=n>0; f.m.instanceMatrix.needsUpdate=true; f.m.instanceColor.needsUpdate=true; } };
-  return {group, update, materials:[mTree]};
+    for(const f of fields){ let n=0; const near=f.near<0?-1:f.near*reach, far=f.far*reach; for(const p of f.list){ const d=Math.hypot(p.x-x,p.z-(z-5)); if(d<near||d>=far||n>=f.n||(p.w&&!met(p.w,on))) continue; f.m.setMatrixAt(n,p.m); f.m.setColorAt(n,p.c); n++; } f.m.count=n; f.m.visible=n>0; f.m.instanceMatrix.needsUpdate=true; f.m.instanceColor.needsUpdate=true; } };
+  return {group, update, setUnlocks(s){on=s;lx=1e9;}, materials:[mTree]};
 }

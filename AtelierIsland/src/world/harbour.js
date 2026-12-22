@@ -4,6 +4,7 @@ import {Kit, mat4, rbox, cyl, ball, lathe, tube, extrude, lumpy, col} from './ki
 import {canvas, tex, stitchBorder, sprig, signTexture, FONT} from './textures.js';
 import {felt} from './shading.js';
 import {rng} from './terrain.js';
+import {HARBOUR_TREES} from './districts/layout.js';
 
 export const P = {cream:'#f5e8cf',plaster:'#fbecd3',wine:'#7c2f48',wineLight:'#96405a',gold:'#dcae50',forest:'#41604a',sage:'#9fb58d',coral:'#e58f7b',terra:'#d1866a',mint:'#aad3c2',sky:'#9fc4dc',lilac:'#a99ccd',blue:'#7f9dbd',wood:'#b08660',dark:'#76523c',light:'#d2ad83',stone:'#cfc1aa',iron:'#55695f',rope:'#dcc79c'};
 export const Y = .9;
@@ -141,7 +142,7 @@ export function createHarbour(T, mats, fadeMats, island) {
   for(let i=0;i<54;i++) flowers.push({x:47.5+r()*6.2,z:81.0+r()*.6,y:Y-.03,color:['coral','cream','lilac','yellow'][r()*4|0],s:1+r()*.5}); for(let i=0;i<5;i++) bushes.push({x:47.7+i*1.45+r()*.3,z:81.35,y:Y-.08,s:.55+r()*.25,r:r()*6});
   for(const [x,z,c,s] of [[55.0,80.2,['coral','cream'],1.15],[59.7,81.2,['lilac','sky'],1],[65.5,83.4,['yellow','coral'],1.1],[65.2,79.2,['cream','lilac','coral'],1.25],[58.5,75.7,['coral','cream'],1.2],[61.5,75.7,['coral','cream'],1.2],[55.35,87.2,['coral','yellow'],.95],[57.7,87.2,['lilac','cream'],.95],[62.6,84.5,['cream','sky'],.9]]) flowerPot(k,flowers,x,Y+.03,z,c,s);
   // 手置きの木。カメラの通り道(人の南側)には背の高い物を置かない
-  trees.push({kind:'blossom',x:65.4,z:85.7,s:.98,r:.6},{kind:'round',x:53.1,z:73.6,s:1.05,r:1},{kind:'olive',x:67.2,z:78.6,s:1.1,r:2},{kind:'blossom',x:50.6,z:74.4,s:.9,r:3},{kind:'round',x:67.8,z:73.6,s:1.25,r:4},{kind:'pine',x:67.6,z:69,s:1.3,r:1},{kind:'pine',x:52.2,z:67.3,s:1.2,r:2},{kind:'round',x:56.8,z:65.4,s:1.2,r:0},{kind:'olive',x:62.4,z:65.2,s:1.3,r:2},{kind:'round',x:65.6,z:66,s:1.2,r:5},{kind:'fruit',x:41.4,z:72.4,s:1,r:1},{kind:'fruit',x:40.8,z:68.6,s:1.05,r:3},{kind:'round',x:44.4,z:67.2,s:1.2,r:2},{kind:'blossom',x:48.7,z:67.8,s:1.1,r:4},{kind:'olive',x:43.8,z:81.6,s:.95,r:1},{kind:'pine',x:43.7,z:86.2,s:.9,r:1},{kind:'round',x:69.4,z:82.4,s:1.1,r:1},{kind:'olive',x:69.3,z:88.3,s:1,r:5},{kind:'pine',x:70.3,z:76.2,s:1.2,r:5});
+  trees.push(...HARBOUR_TREES.map(p=>({...p})));
   for(const [x,z,s] of [[66.7,80.8,.9],[66.6,83.2,1.05],[66.8,76.9,.95],[67.1,87.3,.8],[53.3,75.6,.75],[54.2,73.2,1.1],[54.2,70.8,1.2],[65.9,74.2,1],[66,71.6,1.2],[49.6,75.4,.7],[42.1,75.4,.8],[45.6,80.6,1.0],[44.3,84.2,.8],[43.4,79.2,.9]]) bushes.push({x,z,s,r:r()*6});
   // 浜の石・流木・小舟の浮き玉
   for(const [x,z,s] of [[61.6,88.6,.4],[62.3,88.9,.26],[67.4,90.2,.5],[45.9,88.4,.5],[45,89.4,.34],[46.4,84.6,.42],[46.2,86.6,.3],[43,89.5,.46],[64.8,90.2,.24],[70.2,90.4,.38]]) k.add(lumpy(ball(1,2),.35,1.4,x|0),'stone',r()>.5?'#c2b29b':'#a99b8b',mat4(x,.12+s*.1,z,0,r()*6,0,s,s*.66,s*.85),{ao:.3}); k.add(tube([[62.6,.62,88.1],[63.4,.68,87.9],[64.3,.6,88.25]],.07,10,7),'wood','#c4ad90'); for(const [x,z,c] of [[59.3,88.6,P.coral],[59.7,89.2,P.cream],[48.2,90.4,P.coral]]) { k.add(ball(.17,2),'felt',c,mat4(x,.06,z)); k.add(cyl(.02,.02,.22,5),'wood',P.dark,mat4(x,.26,z)); }

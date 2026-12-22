@@ -14,14 +14,54 @@ export const HARBOUR = {
 export const ROADS = [
   {w:1.5, pts:[[60,79],[60,75.4]]},
   {w:1.25, pts:[[57,79],[53.4,77.2],[49.5,77.2],[45.5,76.4],[45.5,75]]},
-  {w:1.2, pts:[[53.4,77.2],[52,72],[51.6,66],[53.6,60],[56,56]]},
-  {w:.9, pts:[[56,56],[56.5,49],[55,42],[57,34],[59,26],[64,20]]},
-  {w:.9, pts:[[56,56],[47,55.5],[38,55],[29,56],[21,58]]},
-  {w:.85, pts:[[56,56],[66,57],[75,55],[84,58]]},
-  {w:.8, pts:[[55,42],[66,40],[76,41]]},
+  {w:1.25, pts:[[53.4,77.2],[52,72],[51.6,66],[53.4,61],[56,56]]},               // 港 → 広場
+  {w:2.6, pts:[[56,52],[56,41]]},                                               // 広場 → 大美術館の大階段
+  {w:1.2, pts:[[65,79.6],[69,77.4],[71,74],[72,72.6]]},                         // 港 → 商店街
+  {w:1.7, pts:[[67.6,72.4],[84,72.4]]},                                         // 商店街
+  {w:1.0, pts:[[67.6,72.4],[66.9,68],[66.7,62],[66.6,57]]},                     // 商店街 → 工房
+  {w:1.0, pts:[[71,75],[73.6,80],[74,87.5]]},                                   // 商店街 → 連絡船
+  {w:1.45, pts:[[56,56],[66,56.8],[80,56.8]]},                                  // 広場 → 工房
+  {w:1.0, pts:[[80,56.8],[83,60],[92,60],[95.2,60.6]]},                         // 工房 → 音楽堂
+  {w:.95, pts:[[84,72.4],[84,66],[83,60]]},
+  {w:.9, pts:[[80,56.8],[80.4,50],[80.4,46.6]]},                                // 工房 → 湖畔
+  {w:1.0, pts:[[56,41.4],[66,41],[80.4,42.6],[80.4,46.6],[92,46.6]]},           // 大美術館 → 庭園 → 湖畔
+  {w:1.0, pts:[[66,41],[66.2,34],[67.4,29],[74.6,28.4],[81,27]]},               // 庭園 → 花畑
+  {w:.9, pts:[[74.6,28.4],[74.6,17.4]]},                                        // 花畑の中の道
+  {w:.9, pts:[[67.4,29],[65,22],[61.6,17.4]]},                                  // 花畑 → みはらしの丘
+  {w:.95, pts:[[81,27],[86,27.6],[91.5,26],[92,21.4],[87.5,19.4],[83.4,21.4],[81,27]]}, // 彫刻の森をめぐる道
+  {w:.9, pts:[[92,46.6],[95.4,42],[95.6,34],[91.5,26]]},                        // 湖の東
+  {w:1.0, pts:[[56,56],[47,55.2],[38,55],[29,55.6],[22,57]]},                   // 石橋 → 西
+  {w:.9, pts:[[28,55.6],[25,50],[24,40]]},                                      // 果樹園
+  {w:.85, pts:[[22,57],[17,64],[14,72]]},                                       // 西の浜
 ];
-const PLAZAS = [{x:56,z:56,r:3.2},{x:56,z:41,r:3.8},{x:22,z:57,r:2.2},{x:75,z:55,r:2.2}];
-export const BRIDGE = {x0:33, x1:43, z:55, w:3};
+export const PLAZAS = [{x:56,z:55,r:7},{x:56,z:41.4,r:4.4},{x:22,z:57,r:2.2},{x:75,z:56.4,r:2.6},{x:95.2,z:60.8,r:3.6},{x:60.6,z:16,r:2.4},{x:74,z:86.4,r:1.8},{x:87.6,z:23.6,r:1.6},{x:92.6,z:46.4,r:1.7}];
+export const BRIDGE = {x0:33, x1:43, z:55, w:3, rise:.75};
+export const BRIDGES = [BRIDGE, {x0:84.2, x1:90.4, z:60, w:2.4, rise:.42}, {x0:82.4, x1:88, z:46.6, w:2, rise:.5, wood:true}];
+export const FERRY_PIER = {x0:72.6, z0:87, x1:75.4, z1:94};
+export const LAKE = {x:88, z:38.2, rx:6, rz:4, y:2.18};
+export const lakeDist = (x,z) => { const a = Math.atan2((z-LAKE.z)/LAKE.rz,(x-LAKE.x)/LAKE.rx), k = 1+.07*Math.sin(a*3+.6)+.05*Math.sin(a*5+2), u = (x-LAKE.x)/LAKE.rx, v = (z-LAKE.z)/LAKE.rz; return (Math.hypot(u,v)-k)*4.6; };
+// 平らにならした場所。h は南端、h2 があれば北端の高さ
+export const PADS = [
+  {id:'plaza', x0:47.5, z0:48.6, x1:65.6, z1:59.4, h:2.5, m:4.6},
+  {id:'museum', x0:46.6, z0:28.8, x1:65.4, z1:44.2, h:4.1, m:5},
+  {id:'park', x0:65, z0:31, x1:79.6, z1:44.4, h:4.1, m:5},
+  {id:'workshop', x0:65, z0:47.8, x1:81.4, z1:59, h:2.5, m:4.6},
+  {id:'market', x0:66, z0:64.6, x1:85, z1:79, h:GROUND_Y, m:4},
+  {id:'flowerfield', x0:66.6, z0:16.4, x1:81, z1:29, h:3.3, h2:4.9, m:5},
+  {id:'lookout', x0:57, z0:11.4, x1:64.4, z1:18.6, h:4.1, m:5.4},
+  {id:'lake', x0:80.6, z0:33.4, x1:96.6, z1:48.6, h:2.5, m:5},
+  {id:'sculpture', x0:81.4, z0:16.4, x1:96, z1:29.4, h:2.5, m:4.6},
+  {id:'musichall', x0:89.6, z0:48.6, x1:101, z1:65, h:1.3, m:4.4},
+  {id:'bridge-e', x0:43.4, z0:52, x1:48, z1:58, h:2.5, m:3.4},
+  {id:'bridge-w', x0:17, z0:49.4, x1:32.6, z1:59.4, h:2.5, m:4.4},
+  {id:'orchard', x0:17.4, z0:36, x1:31, z1:47.4, h:2.5, m:4.4},
+];
+/** 手で作った区画。自動の木や草むらを置かない */
+export const BUILT = [
+  {x0:42.6,z0:56.6,x1:48,z1:61.5},
+  {x0:47,z0:47.4,x1:81.6,z1:62.4}, {x0:47,z0:29,x1:80,z1:47.4}, {x0:66,z0:63,x1:86,z1:81}, {x0:66.4,z0:15.4,x1:81.4,z1:30},
+  {x0:56.4,z0:9,x1:65,z1:20}, {x0:80,z0:33,x1:97,z1:49}, {x0:81,z0:16,x1:96.6,z1:29.6}, {x0:89,z0:48.4,x1:101.6,z1:65}, {x0:69,z0:80,x1:80,z1:96}, {x0:17,z0:49,x1:33,z1:60}, {x0:17,z0:35.6,x1:31.4,z1:48},
+];
 
 const clamp = (v,a,b) => v < a ? a : v > b ? b : v;
 const mix = (a,b,t) => a + (b-a)*t;
@@ -43,7 +83,8 @@ export function pathDist(px,pz,pts) {
   for (let i=0;i<pts.length-1;i++) { const r = segDist(px,pz,pts[i],pts[i+1]); if (r.d<best.d) best = {d:r.d,t:r.t,i}; }
   return best;
 }
-export const roadDist = (x,z) => { let d = 1e9; for (const r of ROADS) d = Math.min(d, pathDist(x,z,r.pts).d - r.w); for (const p of PLAZAS) d = Math.min(d, Math.hypot(x-p.x,z-p.z)-p.r); return d; };
+const BOUNDS = ROADS.map(r => ({x0:Math.min(...r.pts.map(p=>p[0])),x1:Math.max(...r.pts.map(p=>p[0])),z0:Math.min(...r.pts.map(p=>p[1])),z1:Math.max(...r.pts.map(p=>p[1]))}));
+export const roadDist = (x,z) => { let d = 1e9; for (let i=0;i<ROADS.length;i++) { const r = ROADS[i], b = BOUNDS[i], dx = Math.max(b.x0-x,x-b.x1,0), dz = Math.max(b.z0-z,z-b.z1,0); if (Math.sqrt(dx*dx+dz*dz)-r.w < d) d = Math.min(d, pathDist(x,z,r.pts).d - r.w); } for (const p of PLAZAS) d = Math.min(d, Math.hypot(x-p.x,z-p.z)-p.r); return d; };
 export const inRect = (x,z,r,m=0) => x>=r.x0-m && x<=r.x1+m && z>=r.z0-m && z<=r.z1+m;
 const rectDist = (x,z,r) => { const dx = Math.max(r.x0-x,x-r.x1), dz = Math.max(r.z0-z,z-r.z1); return dx<0&&dz<0 ? Math.max(dx,dz) : Math.hypot(Math.max(dx,0),Math.max(dz,0)); };
 // 1なら完全に固定、0ならseed任せ
@@ -55,8 +96,8 @@ export function generateTerrain(seed = 1) {
   const n2 = (x,z,f,salt,mx=x,mz=z) => { const m = fixedMask(mx,mz), a = m<1 ? fbm(x*f,z*f,seed*17+salt) : 0, b = m>0 ? fbm(x*f,z*f,90210+salt) : 0; return mix(a,b,m); };
   // 川。河口と橋の近くは固定
   const j = i => (hash(i,5,seed)-.5)*4;
-  const river = [[52+j(1),14],[49+j(2),20],[42+j(3),27],[39+j(4),36],[37+j(5),45],[38,55],[37.5,63],[38.5,71],[37.5,79],[38,86],[39,95]];
-  const brook = [[86+j(6),42],[84+j(7),50],[88+j(8),62],[87+j(9),72],[89+j(10),82],[90+j(11),94]];
+  const river = [[52+j(1),14],[49+j(2),20],[42+j(3),27],[39+j(4),36],[37+j(5)*.4,45],[38,55],[37.5,63],[38.5,71],[37.5,79],[38,86],[39,95]];
+  const brook = [[87,41.6],[85.2,46.6],[85.4,53],[87.3,60],[87.4,72],[89+j(10),82],[90+j(11),94]];
   const heights = new Float32Array(NX*NZ), land = new Float32Array(NX*NZ);
   const elev = (x,z,s) => {
     const north = 1 - z/HEIGHT;
@@ -81,6 +122,9 @@ export function generateTerrain(seed = 1) {
     const el = elev(x,z,s), rd = roadDist(x,z);
     if (s>4) { const t = terrace(el), ramp = GROUND_Y + STEP_Y*clamp(el-.35,0,3.2); h = Math.max(h, mix(t, ramp, 1-smooth(.6,3.4,rd))); }
     else if (s>0) h = Math.max(h, Math.min(GROUND_Y, h));
+    { let sum=0, top=0, mix2=0; for (const p of PADS) { const d=rectDist(x,z,p); if (d>=p.m) continue; const w=1-smooth(0,p.m,Math.max(0,d)), y=p.h2===undefined?p.h:mix(p.h2,p.h,clamp((z-p.z0)/(p.z1-p.z0),0,1)); sum+=w*w; mix2+=w*w*y; top=Math.max(top,w); }
+      if (top>0 && s>0) h = mix(h, mix2/sum, top*smooth(0,3,s)); }
+    { const d=lakeDist(x,z); if (d<1.2) h = mix(h, LAKE.y-1.1, 1-smooth(-1.3,.5,d)); }
     // 岸壁の外側は垂直に落とす（石積みの模型で隠れる）
     if (inRect(x,z,{x0:54.5,z0:78,x1:66,z1:86.5})) h = GROUND_Y - .02;
     else if (z>86.5 && x>=54 && x<=60) h = Math.min(h, -1.7);
@@ -116,13 +160,14 @@ export function generateTerrain(seed = 1) {
     const a = hAt0(x,z), b = hAt0(x+1,z), c = hAt0(x,z+1), d = hAt0(x+1,z+1), slope = Math.max(a,b,c,d)-Math.min(a,b,c,d);
     let t = TILE.grass, ok = 1;
     if (h < -1.2) { t = TILE.deep; ok = 0; } else if (h < .06) { t = TILE.sea; ok = 0; }
-    else if (riverMask[(z*2+1)*NX+x*2+1]) { t = TILE.river; ok = 0; }
+    else if (riverMask[(z*2+1)*NX+x*2+1] || lakeDist(cx,cz)<-.1) { t = TILE.river; ok = 0; }
     else if (slope > (roadDist(cx,cz)<.2 ? 1.15 : .95)) { t = z<26 && s<6 ? TILE.rock : TILE.cliff; ok = 0; }
     else if (s < 4.4) t = z<20 ? TILE.rock : TILE.sand;
     if (ok && roadDist(cx,cz) < .1) t = TILE.stone;
     if (inRect(cx,cz,HARBOUR.quay)) { t = TILE.stone; ok = 1; }
     if (inRect(cx,cz,HARBOUR.pier)) { t = TILE.wood; ok = 1; }
-    if (inRect(cx,cz,{x0:BRIDGE.x0,x1:BRIDGE.x1,z0:BRIDGE.z-1.5,z1:BRIDGE.z+1.5})) { t = TILE.stone; ok = 1; }
+    if (inRect(cx,cz,FERRY_PIER)) { t = TILE.wood; ok = 1; }
+    for (const b of BRIDGES) if (inRect(cx,cz,{x0:b.x0,x1:b.x1,z0:b.z-b.w/2,z1:b.z+b.w/2})) { t = b.wood ? TILE.wood : TILE.stone; ok = 1; }
     tiles[o] = t; walkable[o] = ok; level[o] = clamp(Math.round((h-GROUND_Y)/STEP_Y),0,3);
   }
   const terrain = {seed, width:WIDTH, height:HEIGHT, tiles, level, walkable, heights, land, nx:NX, nz:NZ, streams, plants:null};
@@ -136,12 +181,13 @@ function sample(H,x,z) {
   return u+v<1 ? H[o]+(H[o+1]-H[o])*u+(H[o+NX]-H[o])*v : H[o+NX+1]+(H[o+NX]-H[o+NX+1])*(1-u)+(H[o+1]-H[o+NX+1])*(1-v);
 }
 export const groundHeight = (t,x,z) => sample(t.heights,x,z);
-export const bridgeHeight = (t,x) => { const u = clamp((x-BRIDGE.x0)/(BRIDGE.x1-BRIDGE.x0),0,1), a = sample(t.heights,BRIDGE.x0-.5,BRIDGE.z), b = sample(t.heights,BRIDGE.x1+.5,BRIDGE.z); return mix(a,b,u)+Math.sin(u*Math.PI)*.75+.04; };
+export const bridgeHeight = (t,x,b=BRIDGE) => { const u = clamp((x-b.x0)/(b.x1-b.x0),0,1), y0 = sample(t.heights,b.x0-.5,b.z), y1 = sample(t.heights,b.x1+.5,b.z); return mix(y0,y1,u)+Math.sin(u*Math.PI)*b.rise+.04; };
 /** 足元の高さ。桟橋と橋の上も含む。 */
 export function heightAt(t,x,z) {
   if (inRect(x,z,HARBOUR.pier,.05)) return GROUND_Y+.02;
   if (inRect(x,z,HARBOUR.quay)) return GROUND_Y+.04;
-  if (x>=BRIDGE.x0 && x<=BRIDGE.x1 && Math.abs(z-BRIDGE.z)<=1.6) return bridgeHeight(t,x);
+  if (inRect(x,z,FERRY_PIER,.05)) return GROUND_Y+.02;
+  for (const b of BRIDGES) if (x>=b.x0 && x<=b.x1 && Math.abs(z-b.z)<=b.w/2+.1) return bridgeHeight(t,x,b);
   return Math.max(sample(t.heights,x,z), -.3);
 }
 export const tileAt = (t,x,z) => x<0||z<0||x>=WIDTH||z>=HEIGHT ? TILE.deep : t.tiles[Math.floor(z)*WIDTH+Math.floor(x)];
@@ -153,7 +199,7 @@ function scatterPlants(t) {
   const list = [], r = rng(t.seed*7919+3), hand = {x0:41,z0:64.5,x1:71,z1:96};
   for (let z=2;z<HEIGHT-2;z+=2.3) for (let x=2;x<WIDTH-2;x+=2.3) {
     const px = x+(r()-.5)*2.2, pz = z+(r()-.5)*2.2, a = r(), k = r(), sc = r();
-    if (inRect(px,pz,hand)) continue;
+    if (inRect(px,pz,hand) || BUILT.some(b=>inRect(px,pz,b))) continue;
     const tile = tileAt(t,px,pz), den = DENSITY[Math.min(5,Math.floor(pz/16))][Math.min(6,Math.floor(px/16))];
     if (tile!==TILE.grass || roadDist(px,pz)<1.5 || a>den*(1.7+noise(px*.16,pz*.16,t.seed+9)*2.2) || inRect(px,pz,{x0:BRIDGE.x0-2,x1:BRIDGE.x1+2,z0:52,z1:58})) continue;
     let ok = true; for (const d of [[.9,0],[-.9,0],[0,.9],[0,-.9]]) if (tileAt(t,px+d[0],pz+d[1])!==TILE.grass) ok = false;

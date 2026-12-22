@@ -22,8 +22,8 @@ export function createWeather(hTex, t) {
     rain.visible=splash.visible=rainAmt>.01; snow.visible=snowAmt>.01; petals.visible=petU.uAmt.value>.02; splash.visible&&=!reduced; } };
 }
 /** 灯りのまわりの、やわらかいにじみ */
-export function createHalos(points) {
-  const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(points.flatMap(p=>[p.x,p.y,p.z]),3)); const uni={uK:{value:0},uH:{value:810}};
+export function createHalos(max=400) {
+  const g=new THREE.BufferGeometry(), A=new THREE.Float32BufferAttribute(max*3,3); g.setAttribute('position',A); g.setDrawRange(0,0); const uni={uK:{value:0},uH:{value:810}};
   const m=new THREE.Points(g,new THREE.ShaderMaterial({uniforms:uni,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,vertexShader:'uniform float uH;void main(){vec4 v=viewMatrix*vec4(position,1.);v.z+=.35;gl_Position=projectionMatrix*v;gl_PointSize=uH*2.6*projectionMatrix[1][1]*.5/gl_Position.w;}',fragmentShader:'uniform float uK;void main(){float d=length(gl_PointCoord-.5)*2.;float a=pow(max(0.,1.-d),2.6);gl_FragColor=vec4(vec3(1.,.66,.3)*a*uK*.62,a);}'})); m.frustumCulled=false; m.renderOrder=7;
-  return {mesh:m, set(k,h){uni.uK.value=k;uni.uH.value=h;m.visible=k>.01;}};
+  return {mesh:m, points(list){ const n=Math.min(max,list.length); for(let i=0;i<n;i++) A.setXYZ(i,list[i].x,list[i].y,list[i].z); A.needsUpdate=true; g.setDrawRange(0,n); }, set(k,h){uni.uK.value=k;uni.uH.value=h;m.visible=k>.01;}};
 }

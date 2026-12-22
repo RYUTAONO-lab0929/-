@@ -1,6 +1,6 @@
 // 地面・敷石・海・川。地面は区画ごとの網、色は重み地図と刺繍の下地で決める。
 import * as THREE from 'three';
-import {WIDTH, HEIGHT, HARBOUR, BRIDGE, roadDist, groundHeight, inRect, noise, rng, bridgeHeight, smooth} from './terrain.js';
+import {WIDTH, HEIGHT, HARBOUR, LAKE, lakeDist, roadDist, groundHeight, inRect, noise, rng, smooth} from './terrain.js';
 import {felt, U, RIPPLE} from './shading.js';
 import {Kit, rbox, mat4, cyl} from './kit.js';
 
@@ -78,8 +78,7 @@ export function buildWaterfront(kit, t, P) {
   for (const x of [55.25,57.75]) kit.add(rbox(.16,.18,7,.03),'wood','#7b583f',mat4(x,.74,90.5));
   for (let z=87.6;z<94.2;z+=2.1) for (const x of [54.95,58.05]) { kit.add(cyl(.13,.15,2.9,9),'wood','#8a6547',mat4(x,.0,z)); kit.add(new THREE.SphereGeometry(.15,9,5,0,6.3,0,1.6),'wood','#a27a56',mat4(x,1.44,z,0,0,0,1,.6,1)); kit.add(new THREE.TorusGeometry(.155,.03,5,12),'cloth','#e4d3ae',mat4(x,1.2,z,1.57)); }
   for (const x of [54.95,58.05]) for (let z=87.6;z<92.5;z+=2.1) kit.add(new THREE.TubeGeometry(new THREE.QuadraticBezierCurve3(new THREE.Vector3(x,1.2,z),new THREE.Vector3(x,.82,z+1.05),new THREE.Vector3(x,1.2,z+2.1)),10,.028,5),'cloth','#d9c49a');
-  // 石橋
-  for (let x=BRIDGE.x0-.3;x<BRIDGE.x1+.3;x+=.5) { const y=bridgeHeight(t,x+.25); kit.add(rbox(.49,.3,3.3,.05),'stone','#cdbfa8',mat4(x+.25,y-.17,BRIDGE.z)); for (const s of [-1,1]) kit.add(rbox(.47,.55,.3,.07),'stone','#c0b096',mat4(x+.25,y+.22,BRIDGE.z+s*1.62),{vary:.12}); }
+  // 石橋は districts/works.js（直る前と後がある）
 }
 
 export function createWater(t, hTex) {
@@ -91,8 +90,8 @@ export function createWater(t, hTex) {
       vpars:stream?'varying vec2 vSt;':'', vmain:stream?'vSt=uv;':'transformed.y+=.035*sin(uTime*.9+wp0.x*.5)*cos(uTime*.7+wp0.z*.42)*uWind;',
       pars:`uniform sampler2D uH;${stream?'varying vec2 vSt;':''}float gFoam;vec2 gN;
 float dash(vec2 p,float t){vec2 c=floor(p);float r=h21(c);vec2 f=fract(p)-.5;f.x+=(r-.5)*.4;f.y+=(h21(c+9.)-.5)*.5+f.x*f.x*1.1-.06;float life=sin(t*(.5+r*.4)+r*40.);return smoothstep(.075,.035,abs(f.y))*smoothstep(.3,.24,abs(f.x))*smoothstep(.35,.9,life)*step(.45,h21(c+4.));}`,
-      color:stream?`{vec2 p=vec2(vSt.x*1.2,vSt.y-uTime*.9);float n=vnoise(p*vec2(3.,1.1));float n2=vnoise(p*vec2(6.,2.3)+7.);float fall=1.-smoothstep(.75,.97,vWNor.y);
-gN=(vec2(vnoise(p*3.+.1),vnoise(p*3.+5.))-.5)*.5;gFoam=max(smoothstep(.78,.96,abs(vSt.x)+n2*.22)*.7,fall*smoothstep(.25,.6,n));gFoam=max(gFoam,dash(vec2(vSt.x*3.,p.y*1.7),uTime)*.5);
+      color:stream?`{vec2 p=vec2(vSt.x*1.2,vSt.y-uTime*.9);float n=vnoise(p*vec2(3.,1.1));float n2=vnoise(p*vec2(6.,2.3)+7.);float fall=1.-smoothstep(.62,.9,vWNor.y);float st=vnoise(vec2(vSt.x*9.,p.y*.8));
+gN=(vec2(vnoise(p*3.+.1),vnoise(p*3.+5.))-.5)*.5;gFoam=max(smoothstep(.78,.96,abs(vSt.x)+n2*.22)*.7,fall*smoothstep(.42,.72,st*.65+n*.4));gFoam=max(gFoam,dash(vec2(vSt.x*3.,p.y*1.7),uTime)*.5);
 diffuseColor.rgb=mix(mix(${c3('#79c3bd')},${c3('#4f9fa8')},n*.6),${c3('#fff8ea')},gFoam);diffuseColor.a=mix(.8,.96,gFoam);}`
       :`{vec2 uvh=(vWPos.xz*2.+.5)/vec2(${t.nx}.,${t.nz}.);float inside=step(0.,uvh.x)*step(uvh.x,1.)*step(0.,uvh.y)*step(uvh.y,1.);vec2 ed=min(vWPos.xz,vec2(${WIDTH}.,${HEIGHT}.)-vWPos.xz);float bed=mix(-2.6,texture2D(uH,uvh).r,inside*smoothstep(0.,6.,min(ed.x,ed.y)));float dep=vWPos.y-bed;
 vec2 p=vWPos.xz;float n=vnoise(p*.55+uTime*.12),n2=vnoise(p*1.4-uTime*.2);
@@ -114,6 +113,8 @@ diffuseColor.rgb=mix(c,${c3('#fffaee')},gFoam);diffuseColor.a=mix(mix(.55,.93,sm
     const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); g.setAttribute('normal',new THREE.Float32BufferAttribute(nor,3)); g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2)); g.setIndex(idx);
     // 海に入った先は海の板に任せる
     const m=new THREE.Mesh(g,sm); sm.side=THREE.DoubleSide; m.receiveShadow=true; m.renderOrder=1; group.add(m); }
+  { const pos=[],nor=[],uv=[],idx=[],N=56,K=5; for(let i=0;i<=N;i++){ const a=i/N*Math.PI*2; let R=1.2; for(let n=0;n<12;n++) R-=(lakeDist(LAKE.x+Math.cos(a)*LAKE.rx*R,LAKE.z+Math.sin(a)*LAKE.rz*R)-.35)/4.6*.7; for(let k=0;k<=K;k++){const q=k/K*R; pos.push(LAKE.x+Math.cos(a)*LAKE.rx*q,LAKE.y,LAKE.z+Math.sin(a)*LAKE.rz*q); nor.push(0,1,0); uv.push(k/K*.96,(LAKE.z+Math.sin(a)*LAKE.rz*q)*.5); if(i&&k){const o=(i-1)*(K+1)+k-1; idx.push(o,o+1,o+K+1,o+1,o+K+2,o+K+1);}} }
+    const g=new THREE.BufferGeometry(); g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3)); g.setAttribute('normal',new THREE.Float32BufferAttribute(nor,3)); g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2)); g.setIndex(idx); const lk=make(true); lk.side=THREE.DoubleSide; const f=lk.onBeforeCompile; lk.onBeforeCompile=sh=>{f(sh); sh.fragmentShader=sh.fragmentShader.replace('uTime*.9)','uTime*.12)');}; lk.customProgramCacheKey=()=>'felt|lake'; const m=new THREE.Mesh(g,lk); m.receiveShadow=true; m.renderOrder=1; m.name='lake'; group.add(m); }
   // 魚影：水面のすぐ下をゆっくり回る
   const fg=new THREE.ShapeGeometry((()=>{const s=new THREE.Shape();s.moveTo(.34,0);s.quadraticCurveTo(.12,.13,-.2,.03);s.lineTo(-.38,.12);s.lineTo(-.33,0);s.lineTo(-.38,-.12);s.lineTo(-.2,-.03);s.quadraticCurveTo(.12,-.13,.34,0);return s;})()); fg.rotateX(-Math.PI/2);
   const fish=new THREE.InstancedMesh(fg,new THREE.MeshBasicMaterial({color:'#1f5560',transparent:true,opacity:.34,depthWrite:false}),14); fish.renderOrder=3; fish.frustumCulled=false;
