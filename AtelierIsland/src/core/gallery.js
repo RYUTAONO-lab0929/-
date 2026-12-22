@@ -181,6 +181,7 @@ export function galleryAction(s,a,data,events,clock) {
         if(i.loan) discardDrafts(s,i.id)
         i.loan=null
       }
+      for(const i of s.instances) if(i.loan?.exhibitionId===ex.id) i.loan.exhibitionId=null
       ex.state='settled'
       ex.settled=true
       s.wallet+=ex.earnings

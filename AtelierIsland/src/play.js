@@ -29,11 +29,14 @@ export function createPlay(env) {
   }
   /** 章が終わったら、手があいた時に扉絵を出す */
   const onChapter = e => cards.push(e.chapter);
+  /** 扉絵を見る前に閉じていたら、続きから見せる。印のない古い記録は、見終えたものとする */
+  function resumeCards() { const done = Object.keys(S().story.done).length, shown = S().settings.chapterCard; if (shown === undefined) act({type: 'settings.set', patch: {chapterCard: done}}); else for (let n = shown + 1; n <= done; n++) if (!cards.includes(n)) cards.push(n); }
   async function showCards() {
     while (cards.length) {
-      const n = cards.shift(), all = data.story.chapters; sfx('bell');
+      const n = cards[0], all = data.story.chapters; sfx('bell');
       await ui.openChapterCard(n, 'outro'); if (n < all.length) await ui.openChapterCard(n + 1, 'intro');
       else await narrate('みんなのアトリエじま', ['大芸術祭は、島の新しい一日になりました。', 'このあとも、絵を集めたり、飾ったり、好きなように暮らせます。']);
+      act({type: 'settings.set', patch: {chapterCard: Math.max(n, S().settings.chapterCard ?? 0)}}); cards.shift();
     }
   }
   function syncWorld() {
@@ -120,10 +123,11 @@ export function createPlay(env) {
   async function planMuseum() {
     const old = S().exhibitions.filter(e => e.room === 'museum' && ['draft', 'preview'].includes(e.state));
     let ex = old.at(-1);
-    if (ex) { const c = await narrate('大展示室', ['前に考えた、企画の下書きがあります。'], [{id: 'go', label: '続きから考える'}, {id: 'new', label: '新しく絵を選ぶ'}, {id: 'no', label: 'あとにする'}]); if (!c || c === 'no') return; if (c === 'new') { for (const e of old) act({type: 'exhibit.discard', id: e.id}); ex = null; } }
+    if (ex) { const c = await narrate('大展示室', ['前に考えた、企画の下書きがあります。'], [{id: 'go', label: '続きから考える'}, {id: 'new', label: '新しく絵を選ぶ'}, {id: 'no', label: 'あとにする'}]); if (!c || c === 'no') return; if (c === 'new') ex = null; }
     if (!ex) {
       const ids = await ui.openExhibitPicker({room: 'museum'}); if (!ids?.length) return;
       const r = act({type: 'exhibit.create', instanceIds: ids, room: 'museum'}); if (!must(r)) return; ex = S().exhibitions.at(-1);
+      for (const e of old) act({type: 'exhibit.discard', id: e.id});   // 新しい企画ができてから、前の下書きを片づける
     }
     return env.runPlanner(ex);
   }
@@ -241,5 +245,5 @@ export function createPlay(env) {
       case 'mailbox': return mailbox();
     }
   }
-  return {present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow};
+  return {present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, resumeCards, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow};
 }

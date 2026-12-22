@@ -196,6 +196,9 @@ function checked(state) {
   if(!validateSave(state)) throw new Error('INVALID_SAVE')
   return state
 }
+// 作品と画像の番号が、いまの台帳にあり、組み合わせも正しいか。形の検査とは別に、台帳を持つ側が確かめる。
+export const knownWorks=(state,data)=>state.instances.every(i=>data.artworks.some(a=>a.id===i.artId)&&
+  data.variants.some(v=>v.id===i.variantId&&v.artId===i.artId))
 export const serialize=state=>JSON.stringify(checked(state))
 export function parseSave(text) {
   const s=JSON.parse(text)
@@ -226,6 +229,7 @@ export function createSaveStore(storage) {
   }
   const failed=()=>({ok:false,error:{code:'WRITE_FAILED',message:'記録を書き込めませんでした。'}})
   return {
+    peekBackup() { return read(backup) },
     load() { known=storage.getItem(main); return read(main) },
     // 新しく始める。前の記録は消さず、別の名前で残す。
     startOver(stamp) {

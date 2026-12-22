@@ -157,7 +157,7 @@ export function archiveWorks(state, artworks) { return artworks.map(work => ({wo
 // 記録 -----------------------------------------------------------------
 const TX = {'offer.buy': '額を買った', 'instance.return': '模写を返した', 'instance.sell': '作品を売った', 'instance.donate': '館に寄贈した', 'shop.buy': '店で買った', 'item.sell': 'ものを売った', 'creation.sell': '自作の絵を売った', 'project.fund': '島の復旧', 'request.done': '依頼のお礼'};
 export function moneyRecord(state) {
-  const tx = Object.values(state?.transactions ?? {}).map(t => ({label: TX[t.type] ?? '取引', amount: t.amount ?? 0, day: t.day})), fee = (state?.exhibitions ?? []).filter(e => e.settled && e.earnings).map(e => ({label: `『${e.title}』の入場料`, amount: e.earnings, day: e.settledDay ?? e.visits?.at(-1)?.day ?? null}));
+  const tx = Object.values(state?.transactions ?? {}).filter(t => t.type !== 'exhibit.close').map(t => ({label: TX[t.type] ?? '取引', amount: t.amount ?? 0, day: t.day})), fee = (state?.exhibitions ?? []).filter(e => e.settled && e.earnings).map(e => ({label: `『${e.title}』の入場料`, amount: e.earnings, day: e.settledDay ?? e.visits?.at(-1)?.day ?? null}));
   const all = [...tx, ...fee].filter(t => t.amount).sort((a, b) => String(b.day ?? '').localeCompare(String(a.day ?? '')));
   return {wallet: state?.wallet ?? 0, income: all.reduce((n, t) => n + Math.max(0, t.amount), 0), spent: all.reduce((n, t) => n - Math.min(0, t.amount), 0), lines: all};
 }

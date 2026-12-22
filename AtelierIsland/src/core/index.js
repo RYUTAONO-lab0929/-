@@ -220,4 +220,4 @@ function other(s,a,data,events,clock) {
       galleryAction(s,a,data,events,clock):storyAction(s,a,data,events)
   }
 }
-export {validateSave,serialize,parseSave,createSaveStore} from './save.js'
+export {knownWorks,validateSave,serialize,parseSave,createSaveStore} from './save.js'

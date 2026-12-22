@@ -47,7 +47,7 @@ async function start() {
     const a = !['player.move', 'tick'].includes(action.type) && !action.txId ? {...action, txId: crypto.randomUUID()} : action;
     const r = core.dispatch(state, a, {clock: getClock(), data});
     if (r.ok) {
-      if (r.state !== state && !persist(r.state) && !['player.move', 'tick'].includes(a.type)) return {ok: false, events: [], error: {code: 'SAVE_FAILED', message: '保存できなかったので、まだ決まっていません。もう一度ためしてください。'}};
+      if (r.state !== state && !persist(r.state) && !(['player.move', 'tick', 'painting.leave'].includes(a.type) || a.type === 'travel.go' && a.to === 'home')) return {ok: false, events: [], error: {code: 'SAVE_FAILED', message: '保存できなかったので、まだ決まっていません。もう一度ためしてください。'}};
       if (stale) return {ok: false, events: [], error: {code: 'STALE', message: '別の窓で続きが進んでいます'}};
       state = r.state; react(a, r.events ?? []);
     }
@@ -115,7 +115,7 @@ async function start() {
     const ctx = {hour: c.hour, weather, viewing: !!viewing, exhibitCueId: ['gallery', 'museum'].includes(area) && ex?.music || null, special: null, live: liveCue, holiday: null, ...musicFor(area), ...(started ? {} : {special: 'title'})};
     const key = JSON.stringify(ctx); if (key !== ambienceKey) { ambienceKey = key; audio.setContext(ctx); }
   }
-  let viewing = false, liveCue = null;
+  let viewing = false, liveCue = null, shownDay = null;
   const applySettings = () => { const s = state?.settings ?? {}; if (s.volumes) audio.setVolumes(s.volumes); input.setKeys(s.keys); };
   function react(action, events) {
     if (action.type === 'settings.set') applySettings();
@@ -123,6 +123,7 @@ async function start() {
     for (const e of events) if (e.type === 'mail.arrived' || e.type === 'postcard.arrived') ui.toast('郵便受けに、絵葉書が届いています');
       else if (e.type === 'chapter.done') play.onChapter(e);
     if (/^exhibit\.(open|close)$/.test(action.type)) showExhibit();
+    if (shownDay !== state.clock.lastDayKey) { shownDay = state.clock.lastDayKey; play.syncGathered(); }
     if (action.type.startsWith('furniture.')) world.setFurniture(state.furniture);
     if (/^(project|decor|instance|festival|exhibit\.close)/.test(action.type) || events.some(e => e.type === 'chapter.done')) play.syncWorld();
     if (action.type !== 'player.move' && action.type !== 'tick') refreshAmbience();
@@ -266,7 +267,8 @@ async function start() {
   // --- 毎フレーム ---
   let last = performance.now(), snapCamera = true, moved = 0, slowTimer = 0, shown;
   const focus = new THREE.Vector3(), camPos = new THREE.Vector3(), look = new THREE.Vector3(), tmp = new THREE.Vector3();
-  const saveMove = () => { if (state) { act({type: 'player.move', area: P.area, x: P.x, z: P.z, heading: P.heading}); moved = 0; } };
+  const away = a => a === 'painting' || a === 'abroad';
+  const saveMove = () => { if (state && (P.area === state.player.area || !away(P.area) && !away(state.player.area))) { act({type: 'player.move', area: P.area, x: P.x, z: P.z, heading: P.heading}); moved = 0; } };
   const turn = (a, b, t) => a + Math.atan2(Math.sin(b - a), Math.cos(b - a)) * t;
   function step(a, dt) {
     if (!a.path) return; const p = a.path.pts[0];
@@ -320,25 +322,31 @@ async function start() {
   // 別の窓が始まったら、操作を待たずにすぐ手を引く
   addEventListener('storage', e => { if (state && e.key === OWNER && lost()) handOver(); });
   addEventListener('pagehide', saveMove); document.addEventListener('visibilitychange', () => { if (document.hidden) saveMove(); });
-  const loaded = store.load();
+  // 台帳にない作品を指す記録は、遊び始めると壊れるので、読めない記録として扱う
+  const checked = r => r?.ok && r.state && !core.knownWorks(r.state, data) ? {ok: false, error: {code: 'INVALID_SAVE'}} : r;
+  // 前の窓が書きかけの保存を終えるまで、少し待ってから読む
+  const own = async () => { claim(); await wait(250); };
+  const loaded = checked(store.load());
   let saved = loaded?.ok === false ? null : loaded?.state ?? null;
   if (loaded?.ok === false && loaded.error?.code !== 'EMPTY') {
     const c = await ui.dialogue({speaker: null, name: '島の記録', lines: ['いちばん新しい記録が読めませんでした。元の記録は、そのまま残してあります。'], choices: [{id: 'restore', label: 'ひとつ前の記録で続ける'}, {id: 'title', label: 'タイトルへ'}]});
-    if (c === 'restore') { const b = store.restoreBackup(); if (b?.ok) saved = b.state; else ui.toast('前の記録も見つかりませんでした'); }
+    if (c === 'restore') { await own(); const again = checked(store.load()), b = again.ok ? again : checked(store.peekBackup()).ok ? store.restoreBackup() : null; if (b?.ok) saved = b.state; else ui.toast('前の記録も見つかりませんでした'); }
   }
-  const t = await ui.titleScreen({hasSave: !!saved});
-  claim();
+  let t; for (;;) {
+  t = await ui.titleScreen({hasSave: !!saved}); await own();
   // タイトルで待つあいだに別の窓が進んでいることがあるので、始める直前に読みなおす
-  if (t.mode === 'continue' && saved) { const now = store.load(); state = now.ok && now.state ? now.state : saved; }
-  else {
+  if (t.mode === 'continue' && saved) { const now = checked(store.load()); state = now.ok && now.state ? now.state : saved; break; }
+  {
     // 前の記録は消さずに別名で残し、新しい記録を書けるようにする
-    const fresh = store.startOver(Date.now()); if (!fresh.ok) ui.toast(fresh.error.message);
-    state = core.createGame({seed: dev && params.get('seed') ? +params.get('seed') : crypto.getRandomValues(new Uint32Array(1))[0], clock: getClock(), data}); act({type: 'profile.set', name: t.name, islandName: t.islandName}); }
+    const fresh = store.startOver(Date.now()); if (!fresh.ok) { await ui.dialogue({speaker: null, name: '島の記録', lines: ['前の記録をしまう場所が足りないので、新しい島は始めていません。', '前の記録は、そのまま残っています。空き容量を確かめてください。']}); continue; }
+    state = core.createGame({seed: dev && params.get('seed') ? +params.get('seed') : crypto.getRandomValues(new Uint32Array(1))[0], clock: getClock(), data}); act({type: 'profile.set', name: t.name, islandName: t.islandName}); break; }
+  }
   started = true; applySettings();
   // 内覧の途中で終わっていた展示は、下書きへ戻して続きができるようにする
   for (const e of state.exhibitions.filter(e => e.state === 'preview')) act({type: 'exhibit.back', id: e.id});
   if (t.mode === 'continue') { place(P, {...state.player}); if (!await world.prepareArea(P.area)) place(P, spots.spawn); world.setUnlocks(state.unlocks); const q = world.collide(P.area, P.x, P.z, 0.32); P.x = q.x; P.z = q.z; }
   setArea(P.area); world.setFurniture(state.furniture); play.syncWorld(); showExhibit(); act({type: 'tick'}); refreshAmbience();
+  play.resumeCards();
   if (t.mode !== 'continue') ui.caption('波の音。船着場で、だれかが額をひらいています');
   // 中断で来訪が済んでいない開催中の展示は、再開時に必ず続ける
   if (core.visitDue(state, getClock())?.first) { place(P, spots.galleryInside); setArea('gallery'); run(() => play.visit(play.dueHere())); }
