@@ -17,7 +17,7 @@ namespace Atelier.Play
         Json Home(string id)
         {
             var places = Data["island"]["places"]; if (Fair) { var c = places["musichall"]; double a = (Array.IndexOf(People, id) - 2.5) * .5; var p = World.Collide("outdoor", c["x"].N + Math.Sin(a) * 4.6, c["z"].N - .9 + Math.Cos(a) * 3.6, .4); return Json.O("area", "outdoor", "x", p.x, "z", p.z, "heading", Math.Atan2(c["x"].N - p.x, c["z"].N - .5 - p.z)); }
-            var sp = Data["island"]["spots"]; var h = id == "ryumi" ? sp["ryumiEasel"].Or(sp["ryumi"]) : places[id].Or(sp[id]); return h;
+            return places[id].Or(Data["island"]["spots"][id]);
         }
         Task<string> Narrate(string name, IEnumerable<string> lines, params (string, string)[] c) => Ui.Dialogue(name, lines, c);
         public async Task<string> Say(string who, IEnumerable<string> lines, string mood = "happy", params (string, string)[] c)

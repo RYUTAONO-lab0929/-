@@ -50,7 +50,7 @@ namespace Atelier.Play
         {
             string first = null; for (;;)
             {
-                string open = null; List<Ui.Row> Rows() => Game.PublicOffers(State, Data).Rows.Reverse().Take(3).Reverse().Select(o => { var a = Work(o["artId"].S); return new Ui.Row {Id = o["offerId"].S, Title = a["titles"]["ja"].S, Sub = a["artist"]["ja"].S, Tag = o["status"].S == "sold" ? "旅立ち" : Money(o["price"].N) + " P", Pic = Files.Pic(o["asset"].S), Detail = l => Offer(l, o, a)}; }).ToList();
+                string open = null; List<Ui.Row> Rows() => Game.PublicOffers(State, Data).Rows.Select(o => { var a = Work(o["artId"].S); return new Ui.Row {Id = o["offerId"].S, Title = a["titles"]["ja"].S, Sub = a["artist"]["ja"].S, Tag = o["status"].S == "sold" ? "旅立ち" : Money(o["price"].N) + " P", Pic = Files.Pic(o["asset"].S), Detail = l => Offer(l, o, a)}; }).ToList();
                 IEnumerable<VisualElement> Offer(Ui.ListApi l, Json o, Json a) { yield return El.Pic(Files.Pic(o["asset"].S), 620, 330, s => s.alignSelf = Align.Center); yield return Head($"『{a["titles"]["ja"].S}』"); yield return Para($"{a["artist"]["ja"].S}　{a["date"]["text"].S}", 18, true); yield return o["status"].S == "sold" ? Para("この額は、もう旅立ちました。") : new Btn("見くらべる", () => { open = o["offerId"].S; l.Close(); }, true); }
                 await Ui.List("セピオのトランク", $"手もと {Money(State["wallet"].N)} P", first, null, new Ui.Tab {Name = "船荷", Rows = Rows}); if (open == null) return; first = open; if (await CompareOffer(open)) return;
             }

@@ -2,20 +2,25 @@
 using System; using System.Collections.Generic; using System.IO; using System.Linq; using System.Threading.Tasks; using UnityEngine; using UnityEngine.UIElements;
 namespace Atelier.Play
 {
-    public sealed class AutoPlay : MonoBehaviour
+    public sealed partial class AutoPlay : MonoBehaviour
     {
         static string outDir, tour; static readonly List<string> log = new List<string>(); GameMain G => GameMain.I; readonly List<float> frames = new List<float>();
         static string Arg(string n) { var a = Environment.GetCommandLineArgs(); int i = Array.IndexOf(a, n); return i >= 0 && i + 1 < a.Length ? a[i + 1] : null; }
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)] static void Boot() { outDir = Arg("-autoplay"); if (outDir == null) return; Directory.CreateDirectory(outDir); GameMain.SaveDir = Path.Combine(outDir, "save"); tour = Arg("-tour"); Application.logMessageReceived += (m, s, t) => { if (t is LogType.Error or LogType.Exception or LogType.Assert) log.Add("エラー " + m + "\n" + s); }; new GameObject("AutoPlay").AddComponent<AutoPlay>(); }
         void Update() => frames.Add(Time.unscaledDeltaTime * 1000);
-        async void Start() { string end; try { await (tour == null ? FirstDay() : Tour()); end = "合格"; } catch (Exception e) { end = "不合格 " + e.Message + "\n" + e.StackTrace; await Shot("99-fail"); } var f = frames.Skip(60).OrderBy(x => x).ToList(); if (f.Count > 0) log.Add($"描画 中央値 {f[f.Count / 2]:0.0} ms / 95% {f[(int)(f.Count * .95)]:0.0} ms"); File.WriteAllText(Path.Combine(outDir, "result.txt"), end + "\n" + string.Join("\n", log)); Application.Quit(); }
+        async void Start() { string end; try { await (Arg("-story") != null ? Story(int.Parse(Arg("-story")), int.Parse(Arg("-until") ?? "11")) : tour == null ? FirstDay() : Tour()); end = "合格"; } catch (Exception e) { end = "不合格 " + e.Message + "\n" + e.StackTrace; await Shot("99-fail"); } var f = frames.Skip(60).OrderBy(x => x).ToList(); if (f.Count > 0) log.Add($"描画 中央値 {f[f.Count / 2]:0.0} ms / 95% {f[(int)(f.Count * .95)]:0.0} ms"); File.WriteAllText(Path.Combine(outDir, "result.txt"), end + "\n" + string.Join("\n", log)); Application.Quit(); }
         static async Task Frames(int n) { for (int i = 0; i < n; i++) await Awaitable.NextFrameAsync(); }
         async Task Press(string n) { G.Input.Virtual.Add(n); await Frames(3); G.Input.Virtual.Remove(n); await Frames(4); }
         async Task Shot(string n) { await Awaitable.EndOfFrameAsync(); ScreenCapture.CaptureScreenshot(Path.Combine(outDir, n + ".png")); await Frames(3); }
         string Text => string.Join("|", (G.Ui.Top?.El ?? G.Ui.Root).Query<Label>().ToList().Select(l => l.text)); void Need(bool ok, string why) { if (!ok) throw new Exception(why + " / 画面: " + G.Ui.Top?.Name + " " + Text.Substring(0, Math.Min(300, Text.Length))); }
         async Task Until(Func<bool> f, string why, float sec = 15) { float t = Time.unscaledTime + sec; while (!f()) { Need(Time.unscaledTime < t, why); await Frames(2); } }
         /// 名前の一部で押すものを探し、十字ボタンだけで行く
-        async Task Choose(string part) { await Until(() => G.Ui.Top != null && G.Ui.Top.Items().Any(b => b.Name.Contains(part)), "ボタンがない: " + part); var target = G.Ui.Top.Items().First(b => b.Name.Contains(part)); for (int i = 0; i < 60 && G.Ui.Top.Focus != target; i++) { var a = G.Ui.Top.Focus.worldBound; var b = target.worldBound; var before = G.Ui.Top.Focus; bool vertical = Mathf.Abs(b.center.y - a.center.y) > 8; string v = b.center.y > a.center.y ? "down" : "up", h = b.center.x > a.center.x ? "right" : "left"; await Press(vertical && !(Mathf.Abs(b.center.x - a.center.x) > 260) ? v : h); if (G.Ui.Top.Focus == before) await Press(vertical ? v : h); } Need(G.Ui.Top.Focus == target, "十字ボタンで届かない: " + part); await Press("interact"); await Frames(6); }
+        async Task Choose(string part) { await Until(() => G.Ui.Top != null && G.Ui.Top.Items().Any(b => b.Name.Contains(part)), "ボタンがない: " + part); await Pick(G.Ui.Top.Items().FirstOrDefault(b => b.Name == part) ?? G.Ui.Top.Items().First(b => b.Name.Contains(part))); }
+        async Task Pick(Btn target)
+        {
+            for (int i = 0; i < 160 && G.Ui.Top.Focus != target; i++) { var a = G.Ui.Top.Focus.worldBound; var b = target.worldBound; var before = G.Ui.Top.Focus; bool vertical = Mathf.Abs(b.center.y - a.center.y) > 8; string v = b.center.y > a.center.y ? "down" : "up", h = b.center.x > a.center.x ? "right" : "left"; await Press(vertical && !(Mathf.Abs(b.center.x - a.center.x) > 260) ? v : h); if (G.Ui.Top.Focus == before) await Press(vertical ? v : h); }
+            Need(G.Ui.Top.Focus == target, "十字ボタンで届かない: " + target.Name); await Press("interact"); await Frames(6);
+        }
         /// 会話を送る。選択肢か別の画面が出たら止まる
         async Task Read() { for (int i = 0; i < 80 && G.Ui.Top?.Name == "say" && G.Ui.Top.Items().Count == 0; i++) await Press("interact"); await Wait(.3f); } static Task Wait(float s) => Task.Delay((int)(s * 1000));
         /// 会話や扉絵を、手があくまで送る
