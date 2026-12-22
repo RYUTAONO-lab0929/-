@@ -241,7 +241,7 @@ async function start() {
     let best = null, bd = 1e9;
     const list = [...world.interactables(area).filter(i => !['sepio', 'perne'].includes(i.kind)),
       ...play.extraPoints(), ...PEOPLE.filter(k => actors[k].area === area && !actors[k].path).map(k => ({id: k, actor: k, x: actors[k].x, z: actors[k].z, r: 2.1, label: `${NAMES[k]}と話す`}))];
-    for (const i of list) { const d = Math.hypot(i.x - P.x, i.z - P.z); const near = d - (i.first ? 9 : i.actor ? 0.9 : 0); if (d < (i.r ?? 1.6) && near < bd) { bd = near; best = i; } }   // 住民は立て札より先に選ぶ
+    for (const i of list) { const d = Math.hypot(i.x - P.x, i.z - P.z); const near = d + (i.first ? -9 : i.kind === 'sign' ? 0.9 : 0); if (d < (i.r ?? 1.6) && near < bd) { bd = near; best = i; } }   // 立て札は、そばの人や物に先をゆずる
     return best;
   }
 
@@ -301,7 +301,7 @@ async function start() {
     if (area === 'gallery') { tmp.set(planning ? 5.9 : 5 + (P.x - 5) * 0.45, 1.45, planning ? 1.2 : P.z * 0.35 + 0.6); camPos.set(tmp.x, planning ? 2.3 : 4.3, planning ? 9.2 : tmp.z + 10.2); }
     else { tmp.set(P.x, py + 0.9, P.z - 0.6); camPos.set(P.x, py + 8.4, P.z + 12.6); }
     let fov = 32; const rc = area === 'gallery' || area === 'outdoor' ? null : world.areaCamera();
-    if (rc) { const r = world.room(area), v = r.cameraAt?.({x: P.x, y: py, z: P.z}, roomCam); fov = rc.fov ?? 32; if (planning && area === 'museum') { camPos.set(12.6, 3.6, 13.4); tmp.set(12.6, 2.1, 0); } else if (v) { camPos.set(...vec(v.position)); tmp.set(...vec(v.look)); } else { camPos.set(P.x + rc.offset[0], py + rc.offset[1], P.z + rc.offset[2]); tmp.set(P.x + rc.look[0], py + rc.look[1], P.z + rc.look[2]); } }
+    if (rc) { const r = world.room(area), v = r.cameraAt?.({x: P.x, y: py, z: P.z}, roomCam); fov = rc.fov ?? 32; if (planning && area === 'museum') { camPos.set(14.4, 4.6, 26); tmp.set(14.4, 2.3, 0); } else if (v) { camPos.set(...vec(v.position)); tmp.set(...vec(v.look)); } else { camPos.set(P.x + rc.offset[0], py + rc.offset[1], P.z + rc.offset[2]); tmp.set(P.x + rc.look[0], py + rc.look[1], P.z + rc.look[2]); } }
     if (scenicCam) { camPos.copy(scenicCam.pos); tmp.copy(scenicCam.look); fov = scenicCam.fov; }
     if (Math.abs(camera.fov - fov) > .01) { camera.fov += (fov - camera.fov) * k; camera.updateProjectionMatrix(); }
     P.c.group.visible = P.area === area && !scenicCam;

@@ -54,7 +54,7 @@ const messages={
   BLOCKED_EXIT:'出口と展示壁までの通り道を空けてください。',BLOCKED:'そこには置けません。通り道を空けてください。',
   GATHERED:'きょうはもう採りました。',GIFTED:'きょうはもう贈りました。',WRONG_TIME:'時間や季節を変えてみましょう。',
   VISITED:'きょうはもう来てくれました。',STILL_FOR_SALE:'売り切れるか、船が来てから三日たつと、次の船を呼べます。',
-  COME_TOMORROW:'次の船は明日です。',DONE:'もう済んでいます。'
+  COME_TOMORROW:'次の船は明日です。',SOLD_TODAY:'きょうの買い手は、もう帰りました。また、あした。',DONE:'もう済んでいます。'
 }
 const unit=n=>Number.isFinite(n)&&n>=0&&n<=1
 const trades=['offer.buy','instance.return','instance.sell','instance.donate']

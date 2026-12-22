@@ -107,5 +107,5 @@ try {
     const now = await stepNow(), spec = STORY.chapters.flatMap(c => c.steps).find(s => s.id === now.id); if (spec.id === g.stuck?.id && now.progress[0] === g.stuck.p) { if (++g.stuck.n > 6) throw new Error(`「${spec.text}」が進まない`); } else g.stuck = {id: spec.id, p: now.progress[0], n: 0};
     log(`  ${spec.id} ${now.progress.join('/')}`); await solve({...spec, need: spec.scene && !spec.need?.length ? [{count: 'seen:' + spec.id, gte: 1}] : spec.need});
   }
-  const s = await S(); if (+until >= 11) assert.ok(s.story.finished, '終わりまで進んでいない'); await g.shot('end'); assert.deepEqual(g.errors, []); log(`物語の通し合格 seed=${seed} 第${s.story.chapter}章 所持 ${s.wallet} P`);
+  const s = await S(); if (+until >= 11) assert.ok(s.story.finished, '終わりまで進んでいない'); await g.shot('end'); assert.deepEqual(g.errors, []); assert.deepEqual(await g.page.evaluate(() => performance.getEntriesByType('resource').filter(r => r.responseStatus >= 400).map(r => r.name)), []); log(`物語の通し合格 seed=${seed} 第${s.story.chapter}章 所持 ${s.wallet} P`);
 } catch (e) { await g.shot('99-fail'); console.log('不合格', e.stack.slice(0, 900), g.errors.slice(0, 5), JSON.stringify(await ui()).slice(0, 500)); process.exitCode = 1; } finally { await g.close(); }

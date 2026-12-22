@@ -130,6 +130,8 @@ export function economyAction(s,a,data,events,clock) {
     case 'creation.sell': {
       const pic=find(s.creations,a.id)
       if(pic?.location!=='bag') return 'NOT_OWNED'
+      // 描いて売るだけで、いくらでも増えないように、買い手がつくのは一日に一枚
+      if(Object.values(s.transactions).some(t=>t.type==='creation.sell'&&t.day===day)) return 'SOLD_TODAY'
       pic.location='sold'
       s.wallet+=1000
       break

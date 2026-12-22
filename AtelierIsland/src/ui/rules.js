@@ -20,7 +20,7 @@ export function buyState(offer, wallet) {
 export const errorText = e => ({
   SOLD: 'この額は、もう旅立ちました。', NO_FUNDS: 'パレットが足りません。推理の記録は残っています。', NO_GUESS: '先に、ほんものか模写かをえらんでください。',
   IN_USE: 'いま飾っているか、貸し出し中の作品です。', NOT_OWNED: '手元にない作品です。', NO_ITEMS: '持ちものが足りません。', NOT_UNLOCKED: 'いまは、まだできません。物語を進めてみましょう。', DONE: 'もう済んでいます。',
-  STILL_FOR_SALE: 'まだ、旅立っていない額があります。', COME_TOMORROW: '次の船荷は、またあした。',
+  STILL_FOR_SALE: 'まだ、旅立っていない額があります。', COME_TOMORROW: '次の船荷は、またあした。', SOLD_TODAY: '自分の絵の買い手は、一日にひとり。また、あした。',
 }[e?.code] ?? e?.message ?? 'うまくいきませんでした。もう一度ためしてください。');
 
 export function verdictWords({truth, correct, regionHit}) {

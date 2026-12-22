@@ -50,7 +50,8 @@ gather {spotId}                        // island の gather 点。1日1回。err
 fish.land {spotId, hit:boolean}        // hit なら seed+日+回数で魚が決まる
 craft {recipeId, n?}                   // errors: NO_ITEMS
 item.sell {itemId, n, txId}  shop.buy {wareId, txId}   // errors: NO_FUNDS, NOT_UNLOCKED
-creation.save {id?, title, palette, cells}  creation.gift {id, to}  creation.sell {id, txId}
+creation.save {id?, title, palette, cells}  creation.gift {id, to}  creation.sell {id, txId}  // 売れるのは1日1枚。errors: SOLD_TODAY
+exhibit.discard {id}                    // 下書きを捨てる。借りた作品は手もとに残る
 resident.talk {resident}               // 1日1回だけ friendship+1。met を true に
 resident.gift {resident, itemId}       // 1日1回。friendship+2（好物は+4）
 request.done {id, txId}                // その日の依頼（story.json の requests から seed+日で最大2件。tick で作る）

@@ -10,7 +10,7 @@ async function choose(label, keys = [B.DOWN, B.RIGHT, B.UP, B.LEFT], max = 40) {
 async function talkUntil(label, max = 12) { for (let i = 0; i < max; i++) { const u = await g.ui(); if (label ? u.text.includes(label) && !u.focus.includes('つぎへ') : !u.modal) return; await g.press(B.A); await g.wait(350); } throw new Error(`会話が「${label}」まで進まない: ${JSON.stringify(await g.ui())}`); }
 const warp = (spot, dz = 1.3) => g.page.evaluate(([s, dz]) => { const p = __atelier.spots[s]; __atelier.warp(p.x, p.z + dz, p.area); }, [spot, dz]).then(() => g.wait(350));
 try {
-  await g.open(`?dev=1&seed=${seed}&at=2026-12-22T08:30:00%2B09:00`); await g.shot('00-title'); await choose('島へわたる'); await g.wait(700); await g.shot('01-harbour');
+  await g.open(`?dev=1&seed=${seed}&at=2026-12-22T08:30:00%2B09:00`); await g.shot('00-title'); await choose('島へわたる'); await g.page.waitForFunction(() => window.__atelier?.state); await g.wait(700); await g.shot('01-harbour');
   await warp('sepio', 1.4); await g.press(B.A); await talkUntil('額を見る'); await g.shot('02-sepio'); await choose('額を見る'); await g.wait(1300); await g.shot('03-offers');
   let s = await g.state(); const n = s.offers.findIndex(o => (V.find(v => v.id === s.instances.find(i => i.id === o.instanceId).variantId).truth === 'original') === (want === '真作')); assert.ok(n >= 0, 'このseedに該当の絵がない');
   await choose(['一の額', '二の額', '三の額'][n]); await g.wait(1300); await g.press(B.X); await g.press(B.RT, 500); await g.shot('04-compare');

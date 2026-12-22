@@ -14,7 +14,7 @@ export async function pageOf(kind, page, read = shard, idx = index) {
   return {works: out, more: false};
 }
 const web = u => /^https:\/\//.test(u ?? '') ? u : null, known = t => t && t !== '不明';
-const pic = (w, alt) => h('img', {src: new URL(w.image.path, root).href, alt, loading: 'lazy', decoding: 'async', width: w.image.width, height: w.image.height, style: {maxWidth: '100%', maxHeight: '100%', width: 'auto', height: 'auto', objectFit: 'contain'}});
+const pic = (w, alt, box) => h('img', {src: new URL(w.image.path, root).href, alt, loading: 'lazy', decoding: 'async', style: {display: 'block', objectFit: 'contain', ...box}});
 
 export async function openWorldBook(ctx) {
   try { index ??= await json('data/catalog/index.json'); } catch (e) { console.warn('世界の図録', e); ctx.toast('世界の図録を、いまはひらけません'); return null; }
@@ -28,8 +28,8 @@ export async function openWorldBook(ctx) {
     items: () => now.works, none: () => empty('この種類の作品は、ありません', 'ほかの種類をえらんでみましょう。'),
     aside: () => [h('span', {text: `${KINDS[kind]}　${page + 1}頁め`})], hints: [[['tabPrev', 'tabNext'], '頁'], [['compare'], '種類']],
     keys: {tabNext: api => now.more ? turn(api, kind, page + 1) : ctx.toast('ここが、最後の頁です'), tabPrev: api => page && turn(api, kind, page - 1), compare: api => turn(api, (kind + 1) % KINDS.length, 0)},
-    row: w => [h('span.row-pic', {}, pic(w, '')), h('span.row-text', {}, h('b.mincho', {text: w.titles.ja}), h('small', {text: `${known(w.artist.ja) ? w.artist.ja : '作者不明'}　${w.date.text}`}))],
-    detail: w => [h('div.detail-pic', {style: {minHeight: '300px', height: '42vh'}}, pic(w, `${w.titles.ja}の写真`)), h('h2.work-title', {text: w.titles.ja}), h('p.work-by', {text: known(w.artist.ja) ? w.artist.ja : '作者不明'}),
+    row: w => [h('span.row-pic', {style: {position: 'relative'}}, pic(w, '', {position: 'absolute', inset: '4px', width: 'calc(100% - 8px)', height: 'calc(100% - 8px)'})), h('span.row-text', {}, h('b.mincho', {text: w.titles.ja}), h('small', {text: `${known(w.artist.ja) ? w.artist.ja : '作者不明'}　${w.date.text}`}))],
+    detail: w => [h('div.detail-pic', {style: {width: '100%'}}, pic(w, `${w.titles.ja}の写真`, {width: 'auto', height: 'auto', maxWidth: '100%', maxHeight: 'calc(46vh)'})), h('h2.work-title', {text: w.titles.ja}), h('p.work-by', {text: known(w.artist.ja) ? w.artist.ja : '作者不明'}),
       h('dl.facts', {}, [['もとの題', w.titles.original], ['年代', w.date.text], ['技法', w.medium], ['文化', w.culture], ['大きさ', w.dimensions?.h ? `縦 ${w.dimensions.h}　横 ${w.dimensions.w} cm` : '不明'], ['所蔵', `${w.museum}　${w.accession}`]].map(([t, d]) => h('div', {}, h('dt', {text: t}), h('dd', {text: d || '不明'})))),
       h('p.notice', {}, icon('compare'), h('span', {text: '題と作者名の日本語は、このゲームのための訳です。もとの題もあわせて読んでください。'})),
       web(w.url) && h('p', {}, h('a', {href: w.url, target: '_blank', rel: 'noopener noreferrer', text: `${w.museum}の頁`}), h('small', {text: `　${w.rights.status}　${w.rights.checkedOn} 確認`}))],

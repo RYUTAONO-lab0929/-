@@ -1,4 +1,5 @@
 // 物語・暮らしの流れ。main.js から道具（env）を受け取り、会話、店、工房、部屋、来訪、章の進行だけを扱う。規則は core に置く。
+import {pickLine, shardPaths} from './core/lines.js';
 export const PEOPLE = ['perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta'];
 const FIND_TEXT = {
   viewpoint: 'ここに立つと、波と富士が、絵と同じ場所にそろって見えます', boat: '波をくぐる舟。漕ぎ手たちが、体をふせています', foam: 'つめのような波しぶき。ひとつずつ、形がちがいます',
@@ -43,6 +44,19 @@ export function createPlay(env) {
   const syncGathered = () => { const day = getClock().dayKey + ':'; world.setGathered(Object.keys(S().gathered).filter(k => k.startsWith(day)).map(k => k.slice(day.length))); };
 
   // --- 会話 ---
+  // 三万件の会話は、話しかけた住民の分だけ読む。間に合わない時や読めない時は、手もとの台詞で話す
+  const book = new Map(), said = []; let lineIndex = null;
+  const fetchJson = async p => { const r = await fetch(new URL('../' + p, import.meta.url)); if (!r.ok) throw new Error(`${p} ${r.status}`); return r.json(); };
+  const shown = () => { const s = S(), open = s.exhibitions.filter(e => e.state === 'open').flatMap(e => e.placements); const i = open.length && s.instances.find(i => i.id === open[Math.floor(Math.random() * open.length)].instanceId); return i ? i.artId : undefined; };
+  function linesOf(id, artId) {
+    const key = `${id}|${artId ?? ''}`; if (!book.has(key)) book.set(key, (async () => { const index = await (lineIndex ??= fetchJson('data/lines/index.json')); return Promise.all(shardPaths(index, {resident: id, artId}).map(p => { if (!book.has(p)) book.set(p, fetchJson(p)); return book.get(p); })); })().catch(e => { console.warn('会話の台帳', e); lineIndex = null; for (const [k, v] of book) if (k === key || k.startsWith(`data/lines/${id}/`)) book.delete(k); return null; }));
+    return book.get(key);
+  }
+  async function chat(id) {
+    const s = S(), c = getClock(), artId = shown(), shards = await Promise.race([linesOf(id, artId), wait(900)]); if (!shards || Math.random() < .3) return daily(id);
+    const l = pickLine(shards, {resident: id, recent: said, seed: Math.floor(Math.random() * 2 ** 31), context: {weather: env.weather(), hour: c.hour, month: c.month, friendship: s.residents[id].friendship, unlocks: s.unlocks, chapter: s.story.chapter, area: env.area(), artId}});
+    if (!l) return daily(id); said.push(l.id); if (said.length > 300) said.shift(); return l.lines;
+  }
   function daily(id) {
     const s = S(), c = getClock(), weather = env.weather(), ok = (w = {}) => (!w.weather || w.weather === weather) && (!w.hours || between(c.hour, w.hours)) && (!w.chapter || s.story.chapter >= w.chapter[0] && s.story.chapter <= w.chapter[1]) && (!w.unlock || s.unlocks.includes(w.unlock)) && (!w.months || w.months.includes(c.month));
     const list = data.talk.residents[id].daily.map((d, i) => ({...d, key: id + i})).filter(d => ok(d.when)), fresh = list.filter(d => !recent.includes(d.key)), pool = fresh.length ? fresh : list;
@@ -69,7 +83,7 @@ export function createPlay(env) {
     const spec = sceneAt(id); if (!spec) return first && !['perne', 'sepio', 'ryumi'].includes(id); await playScene(spec); return true;
   }
   async function smallTalk(id, extra = []) {
-    const lines = daily(id), choices = [...extra, ...(canGift(id) ? [{id: 'gift', label: '贈りものをする'}] : [])];
+    const lines = await chat(id), choices = [...extra, ...(canGift(id) ? [{id: 'gift', label: '贈りものをする'}] : [])];
     if (!choices.length) { await say(id, lines); return null; }
     const c = await say(id, lines, [...choices, {id: 'bye', label: 'またね'}]); if (c === 'gift') { await gift(id); return null; } return c;
   }
