@@ -1,7 +1,7 @@
 // 開発専用: 元の画面と、書き出しだけで描き直した画面を並べる。 node verify.mjs 出力先 [場面の名前…]
 import path from 'node:path'; import {mkdir, writeFile, readFile} from 'node:fs/promises'; import {serve, chrome} from './server.mjs';
 const dir = process.argv[2], only = process.argv.slice(3); if (!dir) throw new Error('出力先を書いてください'); await mkdir(dir, {recursive: true});
-const walk = (x, y, z) => ({focus: [x, y, z], pos: [x, y + 8.4, z + 12.6], look: [x, y + .9, z - .6]}), IDS = ['player', 'perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta'];
+const walk = (x, y, z) => ({focus: [x, y, z], pos: [x, y + 8.4, z + 12.6], look: [x, y + .9, z - .6]}), IDS = ['player', 'perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta', 'polka', 'fuki', 'loupe', 'marino', 'coco', 'oribe'];
 const ART = JSON.parse(await readFile(new URL('../../../AtelierIsland/data/artworks.json', import.meta.url))).artworks, art = Object.fromEntries(ART.slice(0, 8).map((a, i) => ['i' + i, {url: '/' + a.image.path, file: a.image.path, title: a.titles.ja, artist: a.artist.ja, widthCm: a.dimensions.w, heightCm: a.dimensions.h}]));
 const hang = (ids, frames, more) => ({ex: {id: 'e', kind: 'authentic', title: '光をみつける展', labels: ids.map(() => '真作'), placements: ids.map((i, k) => ({instanceId: 'i' + i, wall: 'north', ...(more.free ? {} : {x: 5, y: 1.6}), frame: frames[k]})), floor: 'wood', wallColor: '#b9c7b0', light: {angle: 30, temperature: 3600, intensity: 1}, ...more}, art});
 export const SHOTS = {

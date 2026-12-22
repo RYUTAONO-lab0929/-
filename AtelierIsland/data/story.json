@@ -780,6 +780,150 @@
    "reward":{"wallet":450},
    "thanks":"静かになった。休符の音まで聞こえるよ。",
    "unlock":"nocta"
+  },
+  {
+   "id": "polka-orange",
+   "resident": "polka",
+   "text": "オレンジの皮をパンに入れたいのさ。二つ、急ぎで頼むよ！",
+   "itemId": "fruit-orange",
+   "n": 2,
+   "reward": {
+    "wallet": 500
+   },
+   "thanks": "いい香り！ 焼けるまで、そこを動いちゃだめだよ。",
+   "unlock": "market"
+  },
+  {
+   "id": "polka-ochre",
+   "resident": "polka",
+   "text": "かまどのふちを塗りなおすんだ。黄土を二つおくれよ。",
+   "itemId": "stone-ochre",
+   "n": 2,
+   "reward": {
+    "wallet": 520
+   },
+   "thanks": "これで火が逃げないよ。最初の一個は、あんたのぶんさ。",
+   "unlock": "market"
+  },
+  {
+   "id": "fuki-paper",
+   "resident": "fuki",
+   "text": "小さな傘を張りたくてねえ。白い紙を三枚ほしいんだなあ。",
+   "itemId": "gift-paper",
+   "n": 3,
+   "reward": {
+    "wallet": 450
+   },
+   "thanks": "うん、いい紙だ。ココくらいの背なら、すっぽり入るねえ。",
+   "unlock": "bridge"
+  },
+  {
+   "id": "fuki-indigo",
+   "resident": "fuki",
+   "text": "傘の柄が消えかけてねえ。藍の顔料を一つ、いいかなあ。",
+   "itemId": "pigment-indigo",
+   "n": 1,
+   "reward": {
+    "wallet": 620
+   },
+   "thanks": "きれいだなあ。これでまた、雨を待つのが楽しみだねえ。",
+   "unlock": "bridge"
+  },
+  {
+   "id": "loupe-iris",
+   "resident": "loupe",
+   "text": "図鑑の絵と見くらべたいので、アイリスを二本お願いします。",
+   "itemId": "flower-iris",
+   "n": 2,
+   "reward": {
+    "wallet": 520
+   },
+   "thanks": "花びらの筋は、図鑑より多いですね。書きたしておきます。",
+   "unlock": "archive"
+  },
+  {
+   "id": "loupe-postcard",
+   "resident": "loupe",
+   "text": "今の島の姿も残したいんです。絵葉書を一枚いただけますか。",
+   "itemId": "gift-postcard",
+   "n": 1,
+   "reward": {
+    "wallet": 450
+   },
+   "thanks": "今日の日付を入れました。もう、りっぱな資料です。",
+   "unlock": "archive"
+  },
+  {
+   "id": "marino-red",
+   "resident": "marino",
+   "text": "郵便船の旗がうすくなりました。赤の顔料を一つ、願います！",
+   "itemId": "pigment-red",
+   "n": 1,
+   "reward": {
+    "wallet": 600
+   },
+   "thanks": "沖からでもよく見えます。もう通りすぎずにすむのであります。",
+   "unlock": "ferry"
+  },
+  {
+   "id": "marino-cloth",
+   "resident": "marino",
+   "text": "かばんの底に穴であります！ 布を一枚、お願いできますか。",
+   "itemId": "furniture-cloth",
+   "n": 1,
+   "reward": {
+    "wallet": 450
+   },
+   "thanks": "手紙が落ちなくなりました。小石の重しも、もう卒業です。",
+   "unlock": "ferry"
+  },
+  {
+   "id": "coco-sunflower",
+   "resident": "coco",
+   "text": "ねえねえ、ひまわり一本ちょうだい。せいくらべするの！",
+   "itemId": "flower-sunflower",
+   "n": 1,
+   "reward": {
+    "wallet": 400
+   },
+   "thanks": "まけたー！ でも、しっぽをたしたら、ココのかち！",
+   "unlock": "flowerfield"
+  },
+  {
+   "id": "coco-whelk",
+   "resident": "coco",
+   "text": "海の音がするかい、二こほしいの。みぎとひだりのぶん！",
+   "itemId": "shell-whelk",
+   "n": 2,
+   "reward": {
+    "wallet": 480
+   },
+   "thanks": "すごーい！ りょうほうの耳が、海になったよ！",
+   "unlock": "flowerfield"
+  },
+  {
+   "id": "oribe-tea",
+   "resident": "oribe",
+   "text": "客に出したい。オレンジの茶を一つ、頼めるかな。",
+   "itemId": "gift-tea",
+   "n": 1,
+   "reward": {
+    "wallet": 550
+   },
+   "thanks": "日なたの香りである。……客は、おぬしであるなあ。",
+   "unlock": "garden"
+  },
+  {
+   "id": "oribe-marble",
+   "resident": "oribe",
+   "text": "庭に飛び石がいる。大理石を二つ、急がずともよい。",
+   "itemId": "stone-marble",
+   "n": 2,
+   "reward": {
+    "wallet": 560
+   },
+   "thanks": "よい間で置けた。これで、みな少しゆっくり歩く。",
+   "unlock": "garden"
   }
  ]
 }

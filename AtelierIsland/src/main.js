@@ -14,8 +14,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const json = async p => { const r = await fetch(p); if (!r.ok) throw new Error(`${p} を読めません (${r.status})`); return r.json(); };
 
 async function start() {
-  const [art, vari, cueFile, island, voices, story, items, talk] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices', 'story', 'items', 'talk'].map(n => json(`./data/${n}.json`)));
-  const data = {artworks: art.artworks, variants: vari.variants, voices, story, items, talk, island};
+  const [art, vari, cueFile, island, voices, story, items, talk, tastes, reactions, soundtrack] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices', 'story', 'items', 'talk', 'tastes', 'reactions', 'soundtrack'].map(n => json(`./data/${n}.json`)));
+  const data = {artworks: art.artworks, variants: vari.variants, voices, story, items, talk, tastes, reactions, soundtrack, island};
 
   // --- 時計（devのときだけずらせる） ---
   const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -66,7 +66,7 @@ async function start() {
   const audio = createAudio({cues: cueFile.cues});
   const sfx = n => audio.sfx(n);
   const ui = createUI({root: document.getElementById('ui'), getState: () => state, act, sfx, getClock,
-    data: {...data, cues: cueFile.cues, storyView: () => state ? core.storyView(state, data) : null, shopView: id => state ? core.shopView(state, data, id) : [], giftLikes: id => core.giftLikes(data, id), publicOffers: () => state ? core.publicOffers(state, data) : [], hints: id => state ? core.hintsFor(state, data, id) : []}});
+    data: {...data, cues: cueFile.cues, storyView: () => state ? core.storyView(state, data) : null, shopView: id => state ? core.shopView(state, data, id) : [], giftLikes: id => core.giftLikes(data, id), reputation: () => state ? core.reputation(state, data) : null, publicOffers: () => state ? core.publicOffers(state, data) : [], hints: id => state ? core.hintsFor(state, data, id) : []}});
   const world = createWorld({renderer, scene, camera, island, seed: 1});
   const spots = world.spots, painting = {area: 'outdoor', x: 53.2, z: 80.4, heading: -0.9};   // リュミがふだん海を描く場所
 
@@ -79,7 +79,7 @@ async function start() {
   const place = (a, s) => { a.area = s.area; a.x = s.x; a.z = s.z; a.heading = s.heading ?? a.heading; a.path = null; };
   const P = actors.player;
   place(P, spots.spawn); place(actors.sepio, spots.sepio); place(actors.perne, spots.perne); place(actors.ryumi, painting);
-  for (const id of ['mimosa', 'grano', 'nocta']) actors[id].area = 'away';
+  for (const id of PEOPLE.slice(3)) actors[id].area = 'away';
   actors.sepio.c.setMotion('work'); actors.perne.c.setMotion('idle'); actors.ryumi.c.setMotion('work');
   P.c.onFootstep(() => sfx('step.' + world.surfaceAt(P.area, P.x, P.z)));
 
@@ -112,7 +112,7 @@ async function start() {
     const c = getClock(), weather = weatherFor(c), ex = openExhibit(area === 'museum' ? 'museum' : 'gallery');
     world.setTime({hour: c.hour, minute: c.minute}); world.setWeather(weather);
     if (state) ui.hud({wallet: state.wallet, clock: c, weather, area});
-    const ctx = {hour: c.hour, weather, viewing: !!viewing, exhibitCueId: ['gallery', 'museum'].includes(area) && ex?.music || null, special: null, live: liveCue, holiday: null, ...musicFor(area, ['gallery', 'museum'].includes(area) ? ex?.music : null), ...(started ? {} : {special: 'title'})};
+    const ctx = {hour: c.hour, weather, viewing: !!viewing, special: null, live: liveCue, holiday: null, ...musicFor(area, ['gallery', 'museum'].includes(area) ? ex?.music : null, soundtrack, c, weather, !!viewing), ...(started ? {} : {special: 'title'})};
     const key = JSON.stringify(ctx); if (key !== ambienceKey) { ambienceKey = key; audio.setContext(ctx); }
   }
   let viewing = false, liveCue = null, shownDay = null;
@@ -172,7 +172,7 @@ async function start() {
     }
     const ready = bag().filter(i => i.owner === 'player' && state.appraisals[i.id]), ex = openExhibit();
     if (ex) {
-      if (core.visitDue(state, getClock())?.first) return say('perne', ['リュミが、こちらへ向かっているよ。展示室で、いっしょに待っていてあげておくれ。']);
+      if (core.visitDue(state, getClock(), data)?.first) return say('perne', ['リュミが、こちらへ向かっているよ。展示室で、いっしょに待っていてあげておくれ。']);
       const c = await say('perne', [ex.visits.length ? 'リュミの感想、もう読んだかい。よい一枚展だねぇ。' : '開いたばかりの展示室は、すこし静かで、よい匂いがするねぇ。'],
         [{id: 'keep', label: 'このまま続ける'}, {id: 'close', label: '会期を閉じる'}, {id: 'chat', label: 'おしゃべりをする'}]);
       if (c === 'chat') return play.smallTalk('perne');
@@ -349,7 +349,7 @@ async function start() {
   play.resumeCards();
   if (t.mode !== 'continue') play.theme('piece.story-01'); if (t.mode !== 'continue') ui.caption('波の音。船着場で、だれかが額をひらいています');
   // 中断で来訪が済んでいない開催中の展示は、再開時に必ず続ける
-  if (core.visitDue(state, getClock())?.first) { place(P, spots.galleryInside); setArea('gallery'); run(() => play.visit(play.dueHere())); }
+  if (core.visitDue(state, getClock(), data)?.first) { place(P, spots.galleryInside); setArea('gallery'); run(() => play.visit(play.dueHere())); }
   setInterval(() => { if (!free() || stale || seated || play.hasCards()) return; const due = play.dueHere(); if (due) run(() => play.visit(due)); }, 1500);
 
   if (dev) window.__atelier = {get state() { return state; }, act, world, actors, ui, audio, renderer, spots, input,

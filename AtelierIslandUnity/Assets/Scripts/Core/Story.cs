@@ -12,7 +12,7 @@ namespace Atelier.Core
         static Json InitialProgress(Json day)
         {
             var residents=O();
-            foreach (var id in People) residents[id]=O("met",false,"friendship",0,"lastTalk",Null,"lastGift",Null,"firstVisitDone",false);
+            foreach (var id in People) residents[id]=Newcomer();
             return O("shipment",O("n",1,"day",day,"today",1),"items",O(),"tools",A(),"gathered",O(),"creations",A(),
                 "residents",residents,"story",O("chapter",1,"done",O(),"seen",O(),"counts",O(),"finished",false),
                 "projects",O(),"decor",A(),"painting",O("found",A(),"visits",0),"requests",A());
@@ -153,7 +153,7 @@ namespace Atelier.Core
                     break;
                 case "festival.open":
                     if (counts["festival"].Truthy) return "DONE";
-                    if (s["story"]["chapter"].N<11 || !counts["rehearsal"].Truthy || !People.All(k=>s["residents"][k]["met"].B) ||
+                    if (s["story"]["chapter"].N<11 || !counts["rehearsal"].Truthy || !Founders.All(k=>s["residents"][k]["met"].B) ||
                         !s["exhibitions"].Rows.Any(e=>e["room"].S=="museum" && e["state"].S=="open")) return "NOT_UNLOCKED";
                     Count(s,"festival");
                     break;
@@ -210,23 +210,29 @@ namespace Atelier.Core
         }
         static bool VisitedSince(Json s,string resident,string day) => s["exhibitions"].Rows.Any(e=>
             e["visits"].Rows.Any(v=>v["resident"].S==resident && string.CompareOrdinal(v["day"].S,day)>=0));
-        public static Json VisitsDue(Json s,Json clock)
+        static Json Newcomer() => O("met",false,"friendship",0,"lastTalk",Null,"lastGift",Null,"firstVisitDone",false);
+        public static Json VisitsDue(Json s,Json clock,Json data=null)
         {
             var open=s["exhibitions"].Rows.Where(e=>e["state"].S=="open").ToArray();
-            var due=A();
-            if (open.Length==0) return due;
+            var due=new List<Json>();
+            if (open.Length==0) return A();
             string day=clock["dayKey"].S;
+            var tastes=data?["tastes"] ?? Missing;
+            int came=People.Count(id=>VisitedSince(s,id,day));
             foreach (var id in People)
             {
                 if (!Present(s,id) || VisitedSince(s,id,day)) continue;
                 bool first=!s["residents"][id]["firstVisitDone"].B;
                 uint hash=Roll(s["seed"]+":"+day+":"+id);
                 var ex=id=="ryumi" ? open[0] : open[hash%open.Length];
-                if (id=="ryumi" ? first || Roll(s["seed"]+":"+ex["id"].S+":"+day)%100<60 : hash%100<45)
+                double odds=tastes.Truthy ? Chance(s,ex,data,id) : id=="ryumi" ? 60 : 45;
+                if (id=="ryumi" ? first || Roll(s["seed"]+":"+ex["id"].S+":"+day)%100<odds : hash%100<odds)
                     due.Add(O("exhibitionId",ex["id"],"resident",id,"first",first));
             }
-            return due;
+            double Turn(Json v) => v["resident"].S=="ryumi" && v["first"].B ? -1 : Roll(s["seed"]+":turn:"+day+":"+v["resident"].S);
+            int room=Math.Max(0,(tastes.Truthy ? (int)tastes["visits"]["perDay"].N : 3)-came);
+            return ArrayOf(due.OrderBy(Turn).Take(room));
         }
-        public static Json VisitDue(Json s,Json clock) => VisitsDue(s,clock).First(v=>v["resident"].S=="ryumi").Or(Null);
+        public static Json VisitDue(Json s,Json clock,Json data=null) => VisitsDue(s,clock,data).First(v=>v["resident"].S=="ryumi").Or(Null);
     }
 }

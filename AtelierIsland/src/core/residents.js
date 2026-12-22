@@ -1,4 +1,5 @@
 import {count,find,people,present,roll,spend} from './rules.js'
+import {chance} from './taste.js'
 
 // 台詞の like は返事。好物の指定がないときは住民の仕事に合わせる。
 const favorites={
@@ -8,7 +9,7 @@ const favorites={
 export function giftLikes(data,id) {
   if(!people.includes(id)) return []
   const r=data.talk?.residents?.[id]
-  const likes=r?.likes??r?.gift?.likes??favorites[id]
+  const likes=r?.likes??r?.gift?.likes??favorites[id]??[]
   return likes.filter(key=>!data.items||find(data.items.items,key))
 }
 
@@ -43,18 +44,22 @@ export function socialAction(s,a,data) {
 }
 
 export const visitedSince=(s,resident,day)=>s.exhibitions.some(e=>e.visits.some(v=>v.resident===resident&&v.day>=day))
-export function visitsDue(s,clock) {
+/** きょう見に来る住民。一日に来る人数には限りがあり、好きな展示ほど来やすい */
+export function visitsDue(s,clock,data) {
   const open=s.exhibitions.filter(e=>e.state==='open')
   if(!open.length) return []
-  const day=clock.dayKey, due=[]
+  const day=clock.dayKey, due=[], came=people.filter(id=>visitedSince(s,id,day)).length
   for(const resident of people) {
     if(!present(s,resident)||visitedSince(s,resident,day)) continue
     const first=!s.residents[resident].firstVisitDone
     const hash=roll(s.seed+':'+day+':'+resident)
     const ex=resident==='ryumi'?open[0]:open[hash%open.length]
-    if(resident==='ryumi'?first||roll(s.seed+':'+ex.id+':'+day)%100<60:hash%100<45)
+    const odds=data?.tastes?chance(s,ex,data,resident):resident==='ryumi'?60:45
+    if(resident==='ryumi'?first||roll(s.seed+':'+ex.id+':'+day)%100<odds:hash%100<odds)
       due.push({exhibitionId:ex.id,resident,first})
   }
-  return due
+  // 島に来た順ではなく、その日のくじの順。最初の来訪を待つリュミだけは先に来る。
+  const turn=v=>v.resident==='ryumi'&&v.first?-1:roll(s.seed+':turn:'+day+':'+v.resident)
+  return due.sort((a,b)=>turn(a)-turn(b)).slice(0,Math.max(0,(data?.tastes?.visits.perDay??3)-came))
 }
-export const visitDue=(s,clock)=>visitsDue(s,clock).find(v=>v.resident==='ryumi')??null
+export const visitDue=(s,clock,data)=>visitsDue(s,clock,data).find(v=>v.resident==='ryumi')??null

@@ -35,7 +35,7 @@ test('図録: 30点を、出会い・手もと・寄贈・借用で分ける', (
   assert.equal(B.workStatus({offers: [], appraisals: {}, instances: [{id: 'q', artId: 'x', owner: 'player', location: 'bag'}]}, 'x').label, '判定はこれから');
 });
 test('住民: 好物は、贈って喜ばれたものだけ分かる', () => {
-  const r = B.residentRows(S, D), by = id => r.find(x => x.id === id); assert.equal(r.length, 6); assert.deepEqual(by('mimosa').likes, ['ひまわり']); assert.deepEqual(by('perne').likes, []); assert.equal(by('nocta').name, '？？？'); assert.equal(by('ryumi').label, '大のなかよし'); assert.equal(B.friendship(0).level, 1); assert.equal(B.friendship(99).next, 0);
+  const r = B.residentRows(S, D), by = id => r.find(x => x.id === id); assert.equal(r.length, 12); assert.deepEqual(by('mimosa').likes, ['ひまわり']); assert.deepEqual(by('perne').likes, []); assert.equal(by('nocta').name, '？？？'); assert.equal(by('ryumi').label, '大のなかよし'); assert.equal(B.friendship(0).level, 1); assert.equal(B.friendship(99).next, 0);
 });
 test('持ちものは種類ごと。知らない品も消えない', () => { const g = B.itemGroups({items: {'flower-iris': 2, 'nazo': 1, 'gift-tea': 0}}, D); assert.deepEqual(g.map(x => x.label), ['花', 'そのほか']); });
 test('依頼と計画は、足りないものを言う', () => {

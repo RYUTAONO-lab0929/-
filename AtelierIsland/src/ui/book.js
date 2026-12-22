@@ -1,9 +1,10 @@
 // 手帳、掲示板、企画の判断のうち、DOMに触らないもの。規則そのものは core が決め、ここは見せ方に直すだけ。
 import {ownership} from './rules.js';
 
-export const RESIDENTS = ['perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta'];
-const NAMES = {perne: 'ペルネ', sepio: 'セピオ', ryumi: 'リュミ', mimosa: 'ミモザ', grano: 'グラノ', nocta: 'ノクタ'};
-const ROLES = {perne: '美術館の館長', sepio: '旅の画商', ryumi: '風景の画家', mimosa: '花屋', grano: '彫刻家', nocta: '音楽堂の支配人'};
+const ARRIVALS = {mimosa: 'mimosa', grano: 'grano', nocta: 'nocta', polka: 'market', fuki: 'bridge', loupe: 'archive', marino: 'ferry', coco: 'flowerfield', oribe: 'garden'};
+export const RESIDENTS = ['perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta', 'polka', 'fuki', 'loupe', 'marino', 'coco', 'oribe'];
+const NAMES = {perne: 'ペルネ', sepio: 'セピオ', ryumi: 'リュミ', mimosa: 'ミモザ', grano: 'グラノ', nocta: 'ノクタ', polka: 'ポルカ', fuki: 'フキ', loupe: 'ルーペ', marino: 'マリノ', coco: 'ココ', oribe: 'オリベ'};
+const ROLES = {perne: '美術館の館長', sepio: '旅の画商', ryumi: '風景の画家', mimosa: '花屋', grano: '彫刻家', nocta: '音楽堂の支配人', polka: '喫茶ひだまりのパン屋', fuki: '紙と傘の職人', loupe: '資料庫の調べもの係', marino: '船の郵便屋', coco: '見習いの探検家', oribe: '庭の茶人'};
 export const residentName = (id, data) => data?.talk?.residents?.[id]?.name ?? NAMES[id] ?? id ?? '島のだれか';
 export const roleName = (id, data) => data?.talk?.residents?.[id]?.role ?? ROLES[id] ?? '';
 export const PLACE_NAMES = {flowerfield: '花畑', workshop: '工房', museum: '大展示室', archive: '資料庫', market: '商店街', bridge: '石橋', mimosa: 'ミモザの花屋', grano: 'グラノの仕事場', nocta: 'ノクタの家', musichall: '音楽堂', portal: '光る額', ferry: '連絡船の乗り場', garden: '庭園', sculpture: '彫刻の森', festival: '芸術祭の広場'};
@@ -107,13 +108,19 @@ export function learntLikes(state, id, likes = []) {
 }
 export function residentRows(state, data) {
   return RESIDENTS.map(id => {
-    const r = state?.residents?.[id] ?? {}, first = ['perne', 'sepio', 'ryumi'].includes(id), here = first || (state?.unlocks ?? []).includes(id), met = !!r.met || !!r.firstVisitDone;
+    const r = state?.residents?.[id] ?? {}, here = !ARRIVALS[id] || (state?.unlocks ?? []).includes(ARRIVALS[id]), met = !!r.met || !!r.firstVisitDone;
     const visits = (state?.exhibitions ?? []).flatMap(e => (e.visits ?? []).filter(v => v.resident === id).map(v => ({...v, title: e.title})));
     return {id, met, here, name: met || here ? residentName(id, data) : '？？？', role: met || here ? roleName(id, data) : '', friendship: r.friendship ?? 0, ...friendship(r.friendship ?? 0),
       likes: met ? learntLikes(state, id, data?.giftLikes?.(id) ?? []).map(i => itemName(i, data)) : [], visits, last: visits.at(-1) ?? null,
       note: met ? '' : here ? 'まだ話していません。声をかけてみましょう。' : 'まだ島に来ていません。物語が進むと、会えます。'};
   });
 }
+
+// 評判 -----------------------------------------------------------------
+export const FEEL = {love: 'だいすき', like: 'すき', calm: 'おだやか'};
+export const feeling = n => Number.isInteger(n) ? FEEL[n >= 80 ? 'love' : n >= 62 ? 'like' : 'calm'] : '';
+const FAME = {love: ['島じゅうの話題です', '「また行こうね」という声が、あちこちから聞こえます。'], like: ['うれしい評判です', '来た人の足どりが、帰り道もはずんでいます。'], calm: ['おだやかな評判です', '来た人のことばに、つぎの展示のヒントがあります。']};
+export function fame(rep) { return rep ? {title: FAME[rep.band][0], text: FAME[rep.band][1], petals: Math.max(1, Math.min(5, Math.ceil((rep.score - 40) / 11))), visits: rep.visits} : null; }
 
 // 持ちもの -------------------------------------------------------------
 const KINDS = [['flower', '花'], ['pigment', '顔料'], ['shell', '貝がら'], ['stone', '石'], ['fruit', '果物'], ['fish', '魚'], ['plant', '植物'], ['furniture', '家具'], ['decor', '島の飾り'], ['gift', '贈りもの']];

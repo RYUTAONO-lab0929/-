@@ -41,7 +41,8 @@ function dispatch(s,action,ctx,expect) {
   const views={
     story:core.storyView(state,data),shops:(data.story?.shops??[]).map(sh=>core.shopView(state,data,sh.id)),
     offers:core.publicOffers(state,data),hints:state.offers.map(o=>core.hintsFor(state,data,o.id)),
-    visits:core.visitsDue(state,clock),visit:core.visitDue(state,clock),
+    visits:core.visitsDue(state,clock,data),visit:core.visitDue(state,clock,data),fame:data.tastes?core.reputation(state,data):null,
+    fond:data.tastes?state.exhibitions.filter(e=>e.state==='open').map(e=>Object.keys(data.tastes.residents).map(id=>core.fondness(state,e,data,id))):[],
     known:core.knownWorks(state,data),valid:core.validateSave(state)
   }
   record({kind:'step',action,clock,result,views,expect,serialized:views.valid?core.serialize(state):null})
@@ -56,6 +57,27 @@ for (const seed of [3,4,77]) {
   const result=driver({seed})
   assert.equal(result.state.story.finished,true)
   assert.deepEqual(result,runStory({seed}))
+  // 物語のあと24日。壁・光・曲・入館料を変えながら、来た住民みんなの感想と評判を突き合わせる
+  let g=result.state, day=0, n=0
+  const T=data.tastes, came=new Set(), pick=(o,i)=>Object.keys(o)[i%Object.keys(o).length]
+  const from=g.clock.lastEpochMs, act=(type,fields)=>{
+    const clock=core.makeClock(from+day*86400000,'Asia/Tokyo'), r=dispatch(g,{type,txId:'after'+ ++n,...fields},{clock,data})
+    assert.ok(r.ok,type+' '+r.error?.code); g=r.state
+  }
+  for (const id of Object.values(core.arrivals)) assert.ok(g.unlocks.includes(id),id)
+  for (day=1;day<=24;day++) {
+    if (day%4===1) {
+      for (const e of g.exhibitions.filter(e=>e.state==='open')) act('exhibit.close',{id:e.id})
+      const free=g.instances.filter(i=>i.owner==='player'&&i.location==='bag'&&g.appraisals[i.id])
+      const works=free.filter((i,k)=>free.findIndex(x=>x.artId===i.artId)===k).slice(0,2), k=day>>2
+      assert.ok(works.length); act('exhibit.create',works.length>1?{room:'museum',instanceIds:works.map(i=>i.id)}:{instanceId:works[0].id})
+      const {id}=g.exhibitions.at(-1)
+      act('exhibit.update',{id,patch:{wallColor:pick(T.walls,k),floor:pick(T.floors,k),music:pick(T.songs,k),fee:[0,50,100,200,300,0][k],light:{intensity:[.5,1,1.5][k%3],temperature:[3000,4000,6000][k%3]}}})
+      act('exhibit.preview',{id}); act('exhibit.open',{id})
+    }
+    for (let due;(due=core.visitsDue(g,core.makeClock(from+day*86400000,'Asia/Tokyo'),data)).length;) { came.add(due[0].resident); act('visit.complete',due[0]) }
+  }
+  console.log('その後の来訪', seed, came.size+'人', JSON.stringify(core.reputation(g,data)))
 }
 
 let old

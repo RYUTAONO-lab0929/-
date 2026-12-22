@@ -7,6 +7,8 @@ import {socialAction} from './residents.js'
 export {storyView} from './story.js'
 export {shopView} from './economy.js'
 export {visitDue,visitsDue,giftLikes} from './residents.js'
+export {fondness,reputation} from './taste.js'
+export {arrivals} from './rules.js'
 
 export function makeClock(epochMs,timeZone) {
   if(!Number.isSafeInteger(epochMs)||typeof timeZone!=='string') throw new RangeError('INVALID_CLOCK')

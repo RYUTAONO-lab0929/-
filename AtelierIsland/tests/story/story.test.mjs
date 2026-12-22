@@ -3,6 +3,7 @@ import test from 'node:test'; import assert from 'node:assert/strict'; import {r
 const load = n => JSON.parse(readFileSync(new URL(`../../data/${n}.json`, import.meta.url), 'utf8'));
 const story = load('story'), items = load('items'), talk = load('talk');
 const people = ['perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta'], first = people.slice(0, 3);
+const COMES = {mimosa: 'mimosa', grano: 'grano', nocta: 'nocta', polka: 'market', fuki: 'bridge', loupe: 'archive', marino: 'ferry', coco: 'flowerfield', oribe: 'garden'}, everyone = [...first, ...Object.keys(COMES)];
 const CH = 'move-in first-atelier old-museum market settlers lost-picture into-picture voyage landscape festival-prep festival'.split(' ');
 const UNLOCK = 'flowerfield workshop museum archive market bridge mimosa grano nocta musichall portal ferry garden sculpture festival'.split(' ');
 const PROJECT = 'museum market bridge musichall ferry garden sculpture'.split(' '), FIND = ['viewpoint', 'boat', 'foam', 'fuji', 'shell-cave'];
@@ -52,8 +53,8 @@ test('事業、店、依頼', () => {
   uniq(ids(story.shops), '店'); uniq(ids(wares), '商品'); uniq(ids(story.requests), '依頼');
   for (const s of story.shops) assert.ok(s.name && people.includes(s.keeper) && s.wares.length);
   for (const w of wares) assert.ok(itemIds.has(w.itemId) && UNLOCK.includes(w.unlock) && w.price > item(w.itemId).sell, w.id);
-  for (const r of story.requests) { assert.ok(people.includes(r.resident) && r.text && r.thanks && positive(r.reward.wallet), r.id); bag({[r.itemId]: r.n});
-    assert.equal(r.unlock, first.includes(r.resident) ? undefined : r.resident); assert.ok(r.reward.wallet > item(r.itemId).sell * r.n, `${r.id} は売るよりうれしい`); }
+  for (const r of story.requests) { assert.ok(everyone.includes(r.resident) && r.text && r.thanks && positive(r.reward.wallet), r.id); bag({[r.itemId]: r.n});
+    assert.equal(r.unlock, COMES[r.resident]); assert.ok(r.reward.wallet > item(r.itemId).sell * r.n, `${r.id} は売るよりうれしい`); }
 });
 
 test('品物: 必須ID、形、だれも損も無限の得もしない制作', () => {
@@ -79,19 +80,20 @@ test('すべての品物が手に入る', () => {
   assert.deepEqual([...itemIds].filter(id => !have.has(id)), []);
 });
 
-test('会話: 六人の形と条件', () => {
-  assert.deepEqual(Object.keys(talk.residents).sort(), [...people].sort());
-  const fits = (w, clock, n) => !w || (!w.weather || w.weather === clock.weather) && (!w.hours || clock.hour >= w.hours[0] && clock.hour < w.hours[1]) && (!w.chapter || n >= w.chapter[0] && n <= w.chapter[1]) && !w.unlock;
+test('会話: 十二人の形と条件', () => {
+  assert.deepEqual(Object.keys(talk.residents).sort(), [...everyone].sort());
+  const fits = (w, clock, n) => !w || (!w.weather || w.weather === clock.weather) && (!w.hours || clock.hour >= w.hours[0] && clock.hour < w.hours[1]) && (!w.chapter || n >= w.chapter[0] && n <= w.chapter[1]) && !w.unlock && !w.months;
   for (const [id, r] of Object.entries(talk.residents)) {
     assert.ok(r.name && r.role && r.catchphrase && r.meet.length && r.daily.length >= 12 && r.festival.length, id);
     for (const d of r.daily) { assert.ok(d.lines.length); const w = d.when ?? {};
-      assert.ok(Object.keys(w).every(k => ['weather', 'hours', 'chapter', 'unlock'].includes(k)));
+      assert.ok(Object.keys(w).every(k => ['weather', 'hours', 'chapter', 'unlock', 'months'].includes(k)));
       if (w.weather) assert.ok(['clear', 'rain', 'snow'].includes(w.weather)); if (w.unlock) assert.ok(UNLOCK.includes(w.unlock));
       if (w.hours) assert.ok(w.hours[0] >= 0 && w.hours[0] < w.hours[1] && w.hours[1] <= 24); if (w.chapter) assert.ok(w.chapter[0] >= 1 && w.chapter[0] <= w.chapter[1] && w.chapter[1] <= 11); }
     for (const weather of ['clear', 'rain', 'snow']) for (let hour = 0; hour < 24; hour++) for (let n = 1; n <= 11; n++) assert.ok(r.daily.filter(d => fits(d.when, {weather, hour}, n)).length >= 5, `${id} が黙る時間`);
     assert.ok(r.gift.likes.length && r.gift.likes.every(x => itemIds.has(x)) && r.gift.like.length && r.gift.ok.length && r.art.default.length >= 3); for (const l of Object.values(r.art.byHue)) assert.ok(l.length);
+    // 花畑（ココ）は一章、資料庫（ルーペ）は三章で開くので、あとから来る住民は知っている
     // まだ来ていない住民の話を、条件なしの台詞でしない
-    if (first.includes(id)) for (const d of r.daily) for (const p of people.slice(3)) if (d.lines.join('').includes(talk.residents[p].name)) assert.ok(UNLOCK.includes(d.when?.unlock), `${id}: ${d.lines[0]}`);
+    if (first.includes(id) || everyone.indexOf(id) > 5) for (const d of r.daily) for (const p of everyone.slice(3).filter(p => p !== id && !(p === 'coco' || p === 'loupe' && id !== 'coco') || first.includes(id))) if (d.lines.join('').includes(talk.residents[p].name)) assert.equal(d.when?.unlock, COMES[p], `${id}: ${d.lines[0]}`);
     // 天気と時刻に触れる台詞は、条件つきだけ
     for (const d of r.daily) if (/^(雨の日は|雪の日は|おはよう|今日のしずく)/.test(d.lines[0])) assert.ok(d.when, d.lines[0]);
     const own = strings([r.meet, r.daily, r.gift.like, r.gift.ok, r.art, r.festival]); assert.ok(own.filter(l => l.includes(r.catchphrase)).length <= own.length * .2, `${id} の口癖が多い`);

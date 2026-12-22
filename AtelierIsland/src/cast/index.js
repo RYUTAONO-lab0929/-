@@ -11,9 +11,15 @@ import {build as ryumi} from './chars/ryumi.js';
 import {build as mimosa} from './chars/mimosa.js';
 import {build as grano} from './chars/grano.js';
 import {build as nocta} from './chars/nocta.js';
+import {build as polka} from './chars/polka.js';
+import {build as fuki} from './chars/fuki.js';
+import {build as loupe} from './chars/loupe.js';
+import {build as marino} from './chars/marino.js';
+import {build as coco} from './chars/coco.js';
+import {build as oribe} from './chars/oribe.js';
 import {build as player} from './chars/player.js';
 
-const CAST={perne,sepio,ryumi,mimosa,grano,nocta,player},SHELLS=3,cache=new Map();
+const CAST={perne,sepio,ryumi,mimosa,grano,nocta,polka,fuki,loupe,marino,coco,oribe,player},SHELLS=3,cache=new Map();
 export const CAST_IDS=Object.freeze(Object.keys(CAST));
 export {MOTIONS,MOODS};
 

@@ -9,7 +9,13 @@ namespace Atelier.Core
 {
     public static partial class Game
     {
-        static readonly string[] People = "ryumi perne sepio mimosa grano nocta".Split(' ');
+        static readonly string[] People = "ryumi perne sepio mimosa grano nocta polka fuki loupe marino coco oribe".Split(' ');
+        // 物語に出てくる最初の6人と、島に来るきっかけ（書いていない3人は初めからいる）
+        static readonly string[] Founders = People.Take(6).ToArray();
+        public static readonly Dictionary<string,string> Arrivals = new Dictionary<string,string> {
+            {"mimosa","mimosa"},{"grano","grano"},{"nocta","nocta"},{"polka","market"},{"fuki","bridge"},
+            {"loupe","archive"},{"marino","ferry"},{"coco","flowerfield"},{"oribe","garden"}
+        };
         static readonly string[] Discoveries = "viewpoint boat foam fuji shell-cave".Split(' ');
         static readonly CultureInfo Inv = CultureInfo.InvariantCulture;
         static bool Safe(double n) => Math.Abs(n) <= 9007199254740991 && n == Math.Truncate(n);
@@ -29,7 +35,7 @@ namespace Atelier.Core
             return Finite(a["heading"]) && a["x"].N >= 0 && a["z"].N >= 0 && a["x"].N <= w && a["z"].N <= h;
         }
         static bool Unlocked(Json s,string id) => string.IsNullOrEmpty(id) || s["unlocks"].Has(id);
-        static bool Present(Json s,string id) => People.Contains(id) && (Array.IndexOf(People,id)<3 || Unlocked(s,id));
+        static bool Present(Json s,string id) => People.Contains(id) && Unlocked(s,Arrivals.TryGetValue(id,out var by) ? by : null);
         static string Today(Json s) => s["clock"]["lastDayKey"].S;
 
         // for..of yields code points, charCodeAt(0) uses only the leading UTF-16 code unit.

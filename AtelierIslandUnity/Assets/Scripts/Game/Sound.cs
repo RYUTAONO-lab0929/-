@@ -9,6 +9,9 @@ namespace Atelier.Play
         public Sound(GameObject host, Json cues) { this.cues = cues; for (int i = 0; i < 2; i++) { mouth[i] = host.AddComponent<AudioSource>(); mouth[i].playOnAwake = false; } sfx = host.AddComponent<AudioSource>(); rain = host.AddComponent<AudioSource>(); rain.loop = true; rain.clip = Noise(); rain.volume = 0; rain.Play(); }
         Json Can(string id) { if (string.IsNullOrEmpty(id)) return Json.Null; var c = cues.Find(id); return c.Empty ? Json.Null : c["path"].S != null ? c : Can(c["sourceCueId"].S); }
         Json Hourly(int h, string w) { var c = cues.First(x => x["conditions"]["hour"].N == h && x["conditions"]["weather"].S == w); return c.Empty ? Json.Null : Can(c["id"].S); }
+        /// 場面ごとの曲の候補から一つ選ぶ。ブラウザ版 src/audio/soundtrack.js と同じ
+        public static string Pick(Json track, string scene, int turn) { var l = track["pools"][scene]; return l.Length > 0 ? l[(turn % l.Length + l.Length) % l.Length].S : scene; }
+        public static int Turn(Json track, string dayKey, int hour, int minute) { int each = (int)track["minutes"].N, day = (int)(DateTime.ParseExact(dayKey, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture) - new DateTime(1970, 1, 1)).TotalDays; return day * (1 + 1440 / each) + (hour * 60 + minute) / each; }
         public Json Select(int hour, string weather, string area, bool viewing, string exhibit, string special, string live)
         {
             foreach (var id in new[] {special, live, viewing ? "viewing" : null, exhibit, area == "gallery" || area == "museum" || area == "abroad" ? "gallery" : null}) { var c = Can(id); if (!c.Empty) return c; }

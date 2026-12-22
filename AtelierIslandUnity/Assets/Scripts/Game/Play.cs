@@ -12,11 +12,11 @@ namespace Atelier.Play
         Json Spec(Json next) => next.Empty ? Json.Null : Data["story"]["chapters"].Rows.SelectMany(c => c["steps"].Rows).FirstOrDefault(s => s["id"].S == next["id"].S) ?? Json.Null;
         Json SceneAt(string id) { var s = Spec(NextStep()); return s["scene"].Truthy && s["spot"]["id"].S == id ? s : Json.Null; }
         public string ItemName(string id) => Data["items"]["items"].Find(id)["name"].S ?? id;
-        bool Unlocked(string id) => Ids(State["unlocks"]).Contains(id); bool Present(string id) => Array.IndexOf(People, id) < 3 || Unlocked(id);
+        bool Unlocked(string id) => Ids(State["unlocks"]).Contains(id); bool Present(string id) => !Game.Arrivals.TryGetValue(id, out var by) || Unlocked(by);
         bool Fair => State != null && State["story"]["counts"]["festival"].Truthy && !State["story"]["finished"].B;
         Json Home(string id)
         {
-            var places = Data["island"]["places"]; if (Fair) { var c = places["musichall"]; double a = (Array.IndexOf(People, id) - 2.5) * .5; var p = World.Collide("outdoor", c["x"].N + Math.Sin(a) * 4.6, c["z"].N - .9 + Math.Cos(a) * 3.6, .4); return Json.O("area", "outdoor", "x", p.x, "z", p.z, "heading", Math.Atan2(c["x"].N - p.x, c["z"].N - .5 - p.z)); }
+            var places = Data["island"]["places"]; if (Fair) { var c = places["musichall"]; int i = Array.IndexOf(People, id); double row = i > 5 ? 1.5 : 0, a = (i % 6 - (i > 5 ? 2 : 2.5)) * .5; var p = World.Collide("outdoor", c["x"].N + Math.Sin(a) * (4.6 + row), c["z"].N - .9 + Math.Cos(a) * (3.6 + row), .4); return Json.O("area", "outdoor", "x", p.x, "z", p.z, "heading", Math.Atan2(c["x"].N - p.x, c["z"].N - .5 - p.z)); }
             return places[id].Or(Data["island"]["spots"][id]);
         }
         Task<string> Narrate(string name, IEnumerable<string> lines, params (string, string)[] c) => Ui.Dialogue(name, lines, c);
@@ -29,7 +29,7 @@ namespace Atelier.Play
         async Task<bool> Scene(Json spec)
         {
             var sc = spec["scene"]; string who = sc["speaker"].S, name = names.TryGetValue(who ?? "", out var n) ? n : who == "abroad" || who == "host" ? Data["talk"]["abroad"]["name"].S : null; var ch = sc["choices"].Rows.ToList();
-            var r = await During(who != null && People.Contains(who) ? $"piece.resident-{who}-1" : null, () => Ui.Talk(name, Lines(sc["lines"]), true, ch.Select(x => (x["id"].S, x["label"].S)).ToArray())); if (r.closed) return false;
+            var r = await During(who != null && People.Contains(who) ? $"resident.{who}" : null, () => Ui.Talk(name, Lines(sc["lines"]), true, ch.Select(x => (x["id"].S, x["label"].S)).ToArray())); if (r.closed) return false;
             var re = ch.FirstOrDefault(x => x["id"].S == r.answer)?["reply"] ?? Json.Null; if (re.Truthy) { var w = re["speaker"].S; await Ui.Dialogue(names.TryGetValue(w ?? "", out var rn) ? rn : name, Lines(re["lines"])); } Must(Act("story.seen", "stepId", spec["id"])); return true;
         }
         void ResumeCards() { int done = State["story"]["done"].Keys.Count(); var shownCard = State["settings"]["chapterCard"]; if (shownCard.Empty) Act("settings.set", "patch", Json.O("chapterCard", done)); else for (int n = (int)shownCard.N + 1; n <= done; n++) if (!cards.Contains(n)) cards.Enqueue(n); }
@@ -76,7 +76,7 @@ namespace Atelier.Play
                 var key = c.Substring(2); bool pic = c[0] == 'c'; if (!Must(pic ? Act("creation.gift", "id", key, "to", id) : Act("resident.gift", "resident", id, "itemId", key))) return; Sound.Sfx("paper"); bool love = pic || Ids(Game.GiftLikes(Data, id)).Contains(key); await Say(id, new[] {Pick(Lines(Res(id)["gift"][love ? "like" : "ok"]))}, love ? "joy" : "happy"); return;
             }
         }
-        async Task<bool> Greet(string id) { bool first = !State["residents"][id]["met"].B, late = Array.IndexOf(People, id) > 2; Act("resident.talk", "resident", id); if (first && late) await Say(id, Lines(Res(id)["meet"])); var s = SceneAt(id); if (s.Empty) return first && late; await Scene(s); return true; }
+        async Task<bool> Greet(string id) { bool first = !State["residents"][id]["met"].B, late = Array.IndexOf(People, id) > 2; Act("resident.talk", "resident", id); if (first && late) await During($"resident.{id}", () => Say(id, Lines(Res(id)["meet"]))); var s = SceneAt(id); if (s.Empty) return first && late; await Scene(s); return true; }
         async Task<string> SmallTalk(string id, params (string, string)[] extra) { var lines = await Chat(id); var c = extra.ToList(); if (CanGift(id)) c.Add(C("gift", "贈りものをする")); if (c.Count == 0) { await Say(id, lines); return null; } c.Add(C("bye", "またね")); var r = await Say(id, lines, "happy", c.ToArray()); if (r == "gift") { await Gift(id); return null; } return r; }
         async Task Talk(string id)
         {
@@ -102,7 +102,7 @@ namespace Atelier.Play
             var ready = Bag().Where(Known).ToList(); var ex = OpenIn("gallery"); string c;
             if (!ex.Empty)
             {
-                if (Game.VisitDue(State, Clock())["first"].B) { await Say("perne", new[] {"リュミが、こちらへ向かっているよ。展示室で、いっしょに待っていてあげておくれ。"}); return; }
+                if (Game.VisitDue(State, Clock(), Data)["first"].B) { await Say("perne", new[] {"リュミが、こちらへ向かっているよ。展示室で、いっしょに待っていてあげておくれ。"}); return; }
                 c = await Say("perne", new[] {ex["visits"].Length > 0 ? "リュミの感想、もう読んだかい。よい一枚展だねぇ。" : "開いたばかりの展示室は、すこし静かで、よい匂いがするねぇ。"}, "happy", C("keep", "このまま続ける"), C("close", "会期を閉じる"), C("chat", "おしゃべりをする")); if (c == "chat") await SmallTalk("perne"); if (c == "close" && Must(Act("exhibit.close", "id", ex["id"]))) await Say("perne", new[] {"おつかれさま。精算は手帳に書いておいたよ。絵も、きみのかばんへ戻したからねぇ。"}); return;
             }
             if (ready.Count == 0) { await Say("perne", new[] {"やあ、よく来たねぇ。わたしは館長のペルネ。", "港でセピオが額をひらいているよ。気になる一枚を、じっと見ておいで。", "まちがえても大丈夫。模写からも、学べることがたくさんあるんだよ。"}); return; }
@@ -121,11 +121,12 @@ namespace Atelier.Play
 
         // --- 音楽堂と芸術祭 ---
         // themeCue は時間で終わる曲、overCue は画面や場面のあいだの曲。overCue が先
-        string themeCue, overCue; void Tune() { Live = overCue ?? themeCue; Refresh(); }
-        async void LiveFor(string cue, int ms) { themeCue = cue; Tune(); await Wait(ms); if (themeCue == cue) { themeCue = null; Tune(); } }
-        async Task<T> During<T>(string cue, Func<Task<T>> f) { if (cue == null) return await f(); var before = overCue; overCue = cue; Tune(); try { return await f(); } finally { overCue = before; Tune(); } }
+        string themeCue, overCue; string NextTune(string scene) { if (scene == null) return null; var track = Data["soundtrack"]; int n = turns.TryGetValue(scene, out var v) ? v : Sound.Turn(track, Clock()["dayKey"].S, 0, 0); turns[scene] = n + 1; return Sound.Pick(track, scene, n); } readonly Dictionary<string, int> turns = new Dictionary<string, int>();
+        void Tune() { Live = overCue ?? themeCue; Refresh(); }
+        async void LiveFor(string scene, int ms) { var cue = NextTune(scene); themeCue = cue; Tune(); await Wait(ms); if (themeCue == cue) { themeCue = null; Tune(); } }
+        async Task<T> During<T>(string cue, Func<Task<T>> f) { if (cue == null) return await f(); var before = overCue; overCue = NextTune(cue); Tune(); try { return await f(); } finally { overCue = before; Tune(); } }
         Task During(string cue, Func<Task> f) => During(cue, async () => { await f(); return true; });
-        static string ShopCue(string shop) => shop switch {"market" => "piece.shop-02", "flower" => "piece.resident-mimosa-1", "stone" => "piece.resident-grano-1", _ => null};
+        static string ShopCue(string shop) => shop switch {"market" => "piece.shop-02", "flower" => "flower", "stone" => "stone", _ => null};
         static string ChapterCue(int n) => n switch {4 => "piece.story-06", 6 => "piece.story-11", 7 => "piece.story-14", 10 => "piece.story-21", 11 => "piece.story-22", 12 => "piece.story-24", _ => null};
         async Task Concert() { var n = Actors["nocta"]; n.Body.Motion("work"); LiveFor("piece.special-03", 49000); Sound.Sfx("bell"); Ui.Caption("ノクタの指揮で、音楽堂がゆっくり鳴りはじめます"); await Wait(4000); await Say("nocta", new[] {"耳をすませてごらん。最後の音は、きみの足音に渡しておくよ。"}); n.Body.Motion("idle"); }
         async Task MusicHall()
@@ -136,8 +137,8 @@ namespace Atelier.Play
         async Task Festival()
         {
             const string N = "広場の舞台"; if (State["story"]["counts"]["festival"].Truthy) { await Concert(); return; } if (NextStep()["id"].S != "open-festival") { await Narrate(N, new[] {State["story"]["chapter"].N < 11 ? "芸術祭の準備が進むと、ここから始まりを告げられます。" : "まだ、先にすることがあります。手帳の「物語」を見てみましょう。"}); return; }
-            if (OpenIn("museum").Empty) { await Narrate(N, new[] {"先に、大展示室で展示をひらきましょう。", "芸術祭は、展示がひらいている間に始められます。"}); return; } var miss = People.FirstOrDefault(id => !State["residents"][id]["met"].B); if (miss != null) { await Narrate(N, new[] {$"まだ、{Name(miss)}に声をかけていません。"}); return; }
-            if (await Narrate(N, new[] {"みんなが、こちらを見ています。", "大芸術祭の始まりを告げますか。"}, C("yes", "始まりを告げる"), C("no", "もう少し待つ")) != "yes" || !Must(Act("festival.open"))) return; World.SetFestival(true); Sound.Sfx("bell"); LiveFor("piece.special-05", 180000); Input.Rumble(); foreach (var id in People) { Actors[id].Body.Mood("joy"); await Narrate(Name(id), Lines(Res(id)["festival"]).Take(1)); }
+            if (OpenIn("museum").Empty) { await Narrate(N, new[] {"先に、大展示室で展示をひらきましょう。", "芸術祭は、展示がひらいている間に始められます。"}); return; } var miss = People.Take(6).FirstOrDefault(id => !State["residents"][id]["met"].B); if (miss != null) { await Narrate(N, new[] {$"まだ、{Name(miss)}に声をかけていません。"}); return; }
+            if (await Narrate(N, new[] {"みんなが、こちらを見ています。", "大芸術祭の始まりを告げますか。"}, C("yes", "始まりを告げる"), C("no", "もう少し待つ")) != "yes" || !Must(Act("festival.open"))) return; World.SetFestival(true); Sound.Sfx("bell"); LiveFor("piece.special-05", 180000); Input.Rumble(); foreach (var id in People.Where(Present)) { Actors[id].Body.Mood("joy"); await Narrate(Name(id), Lines(Res(id)["festival"]).Take(1)); }
         }
 
         // --- 展示 ---
@@ -153,15 +154,15 @@ namespace Atelier.Play
             if (c == "look" && r != null) await Look(() => { float d = Mathf.Max(r.H * 1.35f, r.W * 1.35f / Cam.aspect) / (2 * Mathf.Tan(16 * Mathf.Deg2Rad)); Ui.Caption(a["hitokoto"].S); return Hold((new Vector3(r.X, r.Y, r.Z + d), new Vector3(r.X, r.Y, 0), 32)); }); if (c == "close") await CloseShow(ex);
         }
         Task Hold((Vector3, Vector3, float) cam) { var t = new TaskCompletionSource<bool>(); Scenic = cam; EndLook = () => { EndLook = null; Scenic = null; t.TrySetResult(true); }; return t.Task; }
-        Json DueHere() => Area is "gallery" or "museum" ? Game.VisitsDue(State, Clock()).First(v => (State["exhibitions"].Find(v["exhibitionId"].S)["room"].S ?? "gallery") == Area).Or(Json.Null) : Json.Null;
+        Json DueHere() => Area is "gallery" or "museum" ? Game.VisitsDue(State, Clock(), Data).First(v => (State["exhibitions"].Find(v["exhibitionId"].S)["room"].S ?? "gallery") == Area).Or(Json.Null) : Json.Null;
         async Task Visit(Json due)
         {
             string who = due["resident"].S, room = Area; var R = Actors[who]; var ex = State["exhibitions"].Find(due["exhibitionId"].S); if (ex.Empty || R.Path != null) return; double dx = 5, dz = 7.6; var v = Data["island"]["spots"]["ryumiView"]; double sx = v["x"].N, sz = v["z"].N; if (room == "museum") { var e = World.Entry(room); dx = e.x; dz = e.z; var w = World.ViewSpot(room) ?? (10, 5); sx = w.x; sz = w.z; }
             R.Put(room, dx, dz, Math.PI); R.Rest = "idle"; R.Body.Motion("idle"); R.Body.Mood("surprise"); Ui.Caption("扉のむこうから、小さな足音がします"); if (Math.Abs(P.X - dx) + Math.Abs(P.Z - dz) < 1.6) { var q = World.Collide(room, dx + 1.8, dz - 2, .32); P.X = q.x; P.Z = q.z; }
             await Walk(R, sx, sz); R.Heading = Math.PI; R.Body.Mood("think"); await Wait(1500); R.Body.Mood("joy");
             async void Leave() { await Walk(R, dx, dz); Place(R, Home(who)); R.Area = "outdoor"; R.Rest = who == "ryumi" ? "work" : "idle"; R.Body.Motion(R.Rest); R.Body.Mood("happy"); }
-            if (!Must(Act("visit.complete", "exhibitionId", ex["id"], "resident", who))) { Leave(); return; } var comment = State["exhibitions"].Find(ex["id"].S)["visits"].Rows.Last(x => x["resident"].S == who)["comment"].S;
-            await Say(who, who != "ryumi" ? new[] {comment} : due["first"].B ? new[] {"わあ。扉をあけたら、絵がこっちを見ていたの。", comment, "この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。"} : new[] {"また来ちゃった。絵って、日によってちがう顔をするの。", comment}, "joy"); Leave();
+            if (!Must(Act("visit.complete", "exhibitionId", ex["id"], "resident", who))) { Leave(); return; } var seen = State["exhibitions"].Find(ex["id"].S)["visits"].Rows.Last(x => x["resident"].S == who); var says = new[] {"comment", "reaction", "hint"}.Select(k => seen[k].S).Where(x => !string.IsNullOrEmpty(x));
+            await Say(who, (who != "ryumi" ? says : due["first"].B ? says.Prepend("わあ。扉をあけたら、絵がこっちを見ていたの。").Append("この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。") : says.Prepend("また来ちゃった。絵って、日によってちがう顔をするの。")).ToArray(), "joy"); Leave();
         }
 
         // --- 部屋の行き来 ---

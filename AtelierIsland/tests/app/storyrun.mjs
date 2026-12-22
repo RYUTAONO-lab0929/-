@@ -1,7 +1,7 @@
 // 本物の台帳と規則で、第1章から終わりまで進める。章の始まりごとの記録は、画面の確認を章ごとに分けて同時に回すために使う。
 import {readFileSync} from 'node:fs'; import * as core from '../../src/core/index.js';
 const j = n => JSON.parse(readFileSync(new URL(`../../data/${n}.json`, import.meta.url)));
-export const data = {artworks: j('artworks').artworks, variants: j('variants').variants, voices: j('voices'), story: j('story'), items: j('items'), talk: j('talk'), island: j('island')};
+export const data = {artworks: j('artworks').artworks, variants: j('variants').variants, voices: j('voices'), story: j('story'), items: j('items'), talk: j('talk'), island: j('island'), tastes: j('tastes'), reactions: j('reactions')};
 export function runStory({seed = 3, start = Date.UTC(2026, 11, 21, 23, 30), onChapter = () => {}} = {}) {
   let now = start, tx = 0, s, lowest = 1e9; const clock = () => core.makeClock(now, 'Asia/Tokyo'), {story, items, island} = data;
   const tryGo = a => { const r = core.dispatch(s, {txId: 't' + ++tx, ...a}, {clock: clock(), data}); if (r.ok) { s = r.state; lowest = Math.min(lowest, s.wallet); } return r; };
@@ -30,7 +30,7 @@ export function runStory({seed = 3, start = Date.UTC(2026, 11, 21, 23, 30), onCh
       if (['painting', 'abroad'].includes(s.player.area) && !['painting.find', 'borrow', 'seen'].includes(k)) go(s.player.area === 'painting' ? {type: 'painting.leave'} : {type: 'travel.go', to: 'home'});
       if (k === 'talk') go({type: 'resident.talk', resident: a}); else if (k === 'seen') go({type: 'story.seen', stepId: a}); else if (k === 'fund') { const p = story.projects.find(p => p.id === a); for (const [id, q] of Object.entries(p.items ?? {})) get(id, q); earn(p.cost); go({type: 'project.fund', projectId: a}); }
       else if (k === 'craft' && a) craft(items.recipes.find(r => r.id === a)); else if (k === 'shop.buy' && a) { const shop = story.shops.find(k => k.wares.some(w => w.id === a)); earn(shop.wares.find(w => w.id === a).price); go({type: 'shop.buy', shopId: shop.id, wareId: a}); }
-      else if (k === 'visit') { const v = core.visitDue(s, clock()); if (v) go({type: 'visit.complete', exhibitionId: v.exhibitionId, resident: a}); else day(); } else if (k === 'painting.find' && a) { if (s.player.area !== 'painting') go({type: 'painting.enter'}); go({type: 'painting.find', spotId: a}); } else DO[count](gte); break; }
+      else if (k === 'visit') { const v = core.visitDue(s, clock(), data); if (v) go({type: 'visit.complete', exhibitionId: v.exhibitionId, resident: a}); else day(); } else if (k === 'painting.find' && a) { if (s.player.area !== 'painting') go({type: 'painting.enter'}); go({type: 'painting.find', spotId: a}); } else DO[count](gte); break; }
   }
   onChapter(12, structuredClone(s), now); return {state: s, now, lowest};
 }

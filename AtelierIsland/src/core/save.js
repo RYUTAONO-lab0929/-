@@ -1,5 +1,5 @@
-import {initialProgress} from './story.js'
-import {count,discoveries,inside,people,positive,validPixels,validDate as date} from './rules.js'
+import {initialProgress,newcomers} from './story.js'
+import {count,discoveries,founders,inside,people,positive,validPixels,validDate as date} from './rules.js'
 import {accessible,validPlan} from './gallery.js'
 
 const map=v=>v!==null&&typeof v==='object'&&!Array.isArray(v)
@@ -10,6 +10,13 @@ const unique=list=>Array.isArray(list)&&distinct(list.map(x=>x?.id))
 const truth=v=>['original','altered'].includes(v)
 const flags=(obj,day)=>Object.entries(obj).every(([k,v])=>v===true&&day(k.slice(0,10))&&k[10]===':'&&key(k.slice(11)))
 const tradeCounts={'offer.buy':'buy','instance.sell':'sell.art','instance.donate':'donate','instance.return':'return'}
+
+// 住民が6人だったころの記録に、新しい住民を「まだ会っていない」で足す。
+function welcome(s) {
+  if(map(s?.residents)&&founders.every(id=>map(s.residents[id])))
+    for(const [id,r] of Object.entries(newcomers())) if(!Object.hasOwn(s.residents,id)) s.residents[id]=r
+  return s
+}
 
 // parseSave が読み取ったオブジェクトだけを移行する。残っている履歴から進行も引き継ぐ。
 function migrate(s) {
@@ -119,7 +126,8 @@ function exhibitions(s,items,day) {
     if(!e.settled&&e.state!=='closed'&&study!==(e.kind==='study')) return false
     for(const v of e.visits) {
       const k=v?.day+':'+v?.resident
-      if(!day(v?.day)||!key(v.resident)||!key(v.comment)||visits.has(k)) return false
+      if(!day(v?.day)||!key(v.resident)||!key(v.comment)||visits.has(k)||
+        v.liking!==undefined&&(!money(v.liking)||v.liking>100||!key(v.reaction)||v.hint!==null&&!key(v.hint))) return false
       visits.add(k)
       visitors.set(v.resident,(visitors.get(v.resident)??0)+1)
     }
@@ -202,7 +210,7 @@ export const knownWorks=(state,data)=>state.instances.every(i=>data.artworks.som
 export const serialize=state=>JSON.stringify(checked(state))
 export function parseSave(text) {
   const s=JSON.parse(text)
-  return checked(s?.schemaVersion===1?migrate(s):s)
+  return checked(s?.schemaVersion===1?migrate(s):welcome(s))
 }
 
 // localStorageと同じ同期API。空きと破損を区別し、復元は明示的な操作だけで行う。

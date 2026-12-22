@@ -146,8 +146,9 @@ test('複数室で入場料は住民ごとに一日一回。全員の感想を�
   g.go('loan.borrow',{artId:'e'})
   g.go('loan.borrow',{artId:'f'},'UNAVAILABLE')
   g.go('travel.go',{to:'home'})
+  g.s.unlocks.push(...['bridge','archive','flowerfield','garden'].filter(u=>!g.s.unlocks.includes(u)))
   const seen=new Set()
-  for(let d=1;d<=20;d++) {
+  for(let d=1;d<=60;d++) {
     g.clock=at(d)
     const due=visitsDue(g.s,g.clock)
     for(const v of due) {
@@ -157,6 +158,7 @@ test('複数室で入場料は住民ごとに一日一回。全員の感想を�
       assert.ok(data.artworks.some(a=>comment.includes('「'+a.highlights[0].title+'」')))
       g.go('visit.complete',v,'VISITED')
     }
+    assert.ok(due.length<=3)
     assert.deepEqual(visitsDue(g.s,g.clock),[])
   }
   assert.deepEqual(seen,new Set(people))
@@ -169,7 +171,7 @@ test('複数室で入場料は住民ごとに一日一回。全員の感想を�
   g.go('exhibit.preview',{id})
   g.go('exhibit.open',{id})
   assert.equal(g.s.story.counts['exhibit.works'],5)
-  g.clock=at(21)
+  g.clock=at(61)
   const due=visitsDue(g.s,g.clock)
   for(const v of due) g.go('visit.complete',v)
   const wallet=g.s.wallet

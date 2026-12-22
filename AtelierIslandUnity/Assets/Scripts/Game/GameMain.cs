@@ -9,7 +9,7 @@ namespace Atelier.Play
         public Json Data, State; public Ui Ui; public Inputs Input; public Sound Sound; public IWorld World; public Camera Cam; public readonly Dictionary<string, Actor> Actors = new Dictionary<string, Actor>(); public Actor P => Actors["player"];
         public string Area = "outdoor", Weather = "clear"; public bool Busy, Started, Viewing, Planning; public string Live; public TimeSpan Shift; public Point Seated; SaveStore store; bool storageOk = true, snap = true; float slow, moved, stepGap; Vector3 look; string ambience, shown = "?", shownDay; int hudHour = -1;
         public (Vector3 at, Vector3 look, float fov)? Scenic; public Action EndLook; readonly Dictionary<string, string> names = new Dictionary<string, string>();
-        public static readonly string[] People = {"perne", "sepio", "ryumi", "mimosa", "grano", "nocta"}; static readonly System.Random dice = new System.Random();
+        public static readonly string[] People = {"perne", "sepio", "ryumi", "mimosa", "grano", "nocta", "polka", "fuki", "loupe", "marino", "coco", "oribe"}; static readonly System.Random dice = new System.Random();
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)] static void Boot() { if (I == null && UnityEngine.SceneManagement.SceneManager.GetActiveScene().name == "Island") new GameObject("みんなのアトリエじま").AddComponent<GameMain>(); }
         public Json Clock() => Game.MakeClock(DateTimeOffset.UtcNow.Add(Shift).ToUnixTimeMilliseconds(), TimeZone);
         static string TimeZone { get { try { var p = Path.GetFullPath("/etc/localtime"); var t = new FileInfo(p).LinkTarget() ?? ""; int i = t.IndexOf("zoneinfo/"); if (i >= 0) return t.Substring(i + 9); } catch { } return TimeZoneInfo.Local.Id.Contains("/") ? TimeZoneInfo.Local.Id : "Asia/Tokyo"; } }
@@ -36,7 +36,7 @@ namespace Atelier.Play
             }
             Started = true; ApplySettings(); foreach (var e in State["exhibitions"].Rows.Where(e => e["state"].S == "preview").ToList()) Act("exhibit.back", "id", e["id"]);
             World.SetUnlocks(Ids(State["unlocks"])); if (!await World.Prepare(P.Area)) Place(P, sp["spawn"]); var q = World.Collide(P.Area, P.X, P.Z, .32); P.X = q.x; P.Z = q.z; SetArea(P.Area); SyncWorld(); ShowExhibit(); Act("tick"); if (fresh) LiveFor("piece.story-01", 100000); Refresh(); ResumeCards();
-            if (Game.VisitDue(State, Clock())["first"].B) { Place(P, sp["galleryInside"]); SetArea("gallery"); }
+            if (Game.VisitDue(State, Clock(), Data)["first"].B) { Place(P, sp["galleryInside"]); SetArea("gallery"); }
         }
         bool ready; public long? Seed;
         Result Checked(Result r) => r.Ok && !r.State.Empty && !Game.KnownWorks(r.State, Data) ? new Result(r.State, Json.A(), "INVALID_SAVE", "") : r;
@@ -74,7 +74,9 @@ namespace Atelier.Play
         public void Refresh()
         {
             var c = Clock(); Weather = WeatherFor(c); World.SetTime(c["hour"].N + c["minute"].N / 60); World.SetWeather(Weather); int h = (int)c["hour"].N; if (State != null) { var n = NextStep(); var p = n["progress"]; string aim = n.Empty ? null : n["text"].S + (p[1].N > 1 ? $"　{p[0]}/{p[1]}" : ""); Ui.Hud($"{Places[Area]}　{h}:{(int)c["minute"].N:00}　{(Weather == "rain" ? "雨" : Weather == "snow" ? "雪" : "晴れ")}", aim, $"{State["wallet"].N:N0} P"); }
-            var ex = OpenIn(Area == "museum" ? "museum" : "gallery"); Sound.Play(Sound.Select(h, Weather, Area, Viewing, (Area is "gallery" or "museum" ? ex["music"].S : null) ?? (Area == "museum" ? "piece.gallery-02" : Area == "abroad" ? "piece.travel-02" : Area == "painting" ? "piece.painting-01" : null), !Started ? "title" : null, Live));
+            var ex = OpenIn(Area == "museum" ? "museum" : "gallery"); var track = Data["soundtrack"]; var now = Clock(); int turn = Sound.Turn(track, now["dayKey"].S, h, (int)now["minute"].N);
+            var scene = Area switch {"gallery" => "gallery", "museum" => "piece.gallery-02", "abroad" => "piece.travel-02", "painting" => "piece.painting-01", _ => $"hour.{h:00}.{Weather}"}; var chosen = Area is "gallery" or "museum" ? ex["music"].S : null; // 展示に選んだ曲があれば、それを守る
+            Sound.Play(Sound.Select(h, Weather, Area, Viewing, chosen ?? Sound.Pick(track, scene, turn), !Started ? "title" : null, Live ?? (Viewing ? Sound.Pick(track, "viewing", turn) : null)));
         }
         public static readonly Dictionary<string, string> Places = new Dictionary<string, string> {{"outdoor", "港"}, {"gallery", "展示室"}, {"museum", "大展示室"}, {"painting", "絵の中の岸"}, {"abroad", "海外の工房"}};
         public void SetArea(string a) { Area = a; World.SetArea(a); snap = true; Refresh(); }

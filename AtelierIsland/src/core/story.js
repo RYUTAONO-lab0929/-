@@ -1,9 +1,10 @@
-import {count,discoveries,find,grant,people,roll,spend,unlocked} from './rules.js'
+import {count,discoveries,find,founders,grant,people,roll,spend,unlocked} from './rules.js'
 
+export const newcomers=()=>Object.fromEntries(people.map(id=>[id,{met:false,friendship:0,lastTalk:null,lastGift:null,firstVisitDone:false}]))
 export function initialProgress(day) {
   return {
     shipment:{n:1,day,today:1},items:{},tools:[],gathered:{},creations:[],
-    residents:Object.fromEntries(people.map(id=>[id,{met:false,friendship:0,lastTalk:null,lastGift:null,firstVisitDone:false}])),
+    residents:newcomers(),
     story:{chapter:1,done:{},seen:{},counts:{},finished:false},projects:{},decor:[],
     painting:{found:[],visits:0},requests:[]
   }
@@ -133,7 +134,7 @@ export function storyAction(s,a,data,events) {
       break
     case 'festival.open':
       if(s.story.counts.festival) return 'DONE'
-      if(s.story.chapter<11||!s.story.counts.rehearsal||!people.every(id=>s.residents[id].met)||
+      if(s.story.chapter<11||!s.story.counts.rehearsal||!founders.every(id=>s.residents[id].met)||
         !s.exhibitions.some(e=>e.room==='museum'&&e.state==='open')) return 'NOT_UNLOCKED'
       count(s,'festival')
       break

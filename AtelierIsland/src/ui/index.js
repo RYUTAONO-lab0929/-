@@ -14,7 +14,7 @@ import {openWorldBook} from './worldbook.js';
 import {AREA_NAMES, ROOM, exhibitable, progressText, guideView, residentName} from './book.js';
 
 const WEATHER = {clear: '晴れ', rain: '雨', snow: '雪'};
-const NAME_TAG = {perne: 'green', sepio: 'wine', ryumi: 'lilac', mimosa: 'leaf', grano: 'stone', nocta: 'night'};
+const NAME_TAG = {perne: 'green', sepio: 'wine', ryumi: 'lilac', mimosa: 'leaf', grano: 'stone', nocta: 'night', polka: 'wine', fuki: 'night', loupe: 'green', marino: 'night', coco: 'leaf', oribe: 'stone'};
 
 export function createUI({root, data, getState = () => null, act, sfx = () => {}, getClock}) {
   let device = 'keys', keys = resolveKeys(), seen, immersive = false, drawnHud = '', hudState = null, toastTimer = 0, captionTimer = 0;

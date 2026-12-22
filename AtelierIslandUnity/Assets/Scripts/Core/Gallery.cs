@@ -115,7 +115,10 @@ namespace Atelier.Core
             string line=lines.Length>0 ? lines[(int)(hash%lines.Length)].S : lines.S;
             string comment=data["voices"][resident][art["id"].S]["comment"].S ?? (!string.IsNullOrEmpty(line)
                 ? line+(string.IsNullOrEmpty(art["highlights"][0]["title"].S) ? "" : "　目がとまったのは、「"+art["highlights"][0]["title"].S+"」。") : (resident=="ryumi"?"きらりん。":"")+Features(art)+"。もう少し、ここで眺めていたいな。");
-            ex["visits"].Add(O("resident",resident,"day",day,"comment",comment));
+            var more=data["tastes"].Truthy && data["reactions"].Truthy ? Reaction(s,ex,data,resident,day) : O();
+            var seen=O("resident",resident,"day",day,"comment",comment);
+            seen.Merge(more);
+            ex["visits"].Add(seen);
             Inc(ex,"earnings",ex["fee"].N);
             var r=s["residents"][resident];
             if (!r["firstVisitDone"].B)
@@ -124,7 +127,9 @@ namespace Atelier.Core
                 s["memories"].Add(O("resident",resident,"event","firstVisit","target",art["id"],"day",day));
             }
             Count(s,"visit:"+resident);
-            events.Add(O("type","visited","resident",resident,"exhibitionId",ex["id"],"comment",comment));
+            var told=O("type","visited","resident",resident,"exhibitionId",ex["id"],"comment",comment);
+            told.Merge(more);
+            events.Add(told);
         }
         static void DiscardDrafts(Json s,string id)
         {
@@ -186,13 +191,13 @@ namespace Atelier.Core
                     var counts=s["story"]["counts"];
                     counts["exhibit.works"]=Math.Max(Get(counts,"exhibit.works"),ids.Length);
                     events.Add(O("type","exhibit.opened","id",id));
-                    if (!s["residents"]["ryumi"]["firstVisitDone"].B && VisitsDue(s,clock)[0]["exhibitionId"].S==id)
+                    if (!s["residents"]["ryumi"]["firstVisitDone"].B && VisitsDue(s,clock,data)[0]["exhibitionId"].S==id)
                         events.Add(O("type","visit.scheduled","resident","ryumi","exhibitionId",id));
                     break;
                 case "visit.complete":
                     if (state!="open") return "NOT_OPEN";
                     if (VisitedSince(s,resident,day)) return "VISITED";
-                    if (!VisitsDue(s,clock).Rows.Any(v=>v["resident"].S==resident && v["exhibitionId"].Same(ex["id"]))) return "NOT_DUE";
+                    if (!VisitsDue(s,clock,data).Rows.Any(v=>v["resident"].S==resident && v["exhibitionId"].Same(ex["id"]))) return "NOT_DUE";
                     Visit(s,ex,data,resident,day,events);
                     break;
                 case "exhibit.close":

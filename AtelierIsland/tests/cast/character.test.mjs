@@ -4,7 +4,7 @@ const THREE=await import('three'),{createCharacter,preload,CAST_IDS,MOTIONS,MOOD
 const finite=(c)=>{c.group.updateMatrixWorld(true);let good=true;c.group.traverse(o=>{for(const v of o.matrixWorld.elements)if(!Number.isFinite(v))good=false;});return good;};
 const box=(c)=>{const m=c.group.children[0],b=new THREE.Box3(),v=new THREE.Vector3(),n=m.geometry.attributes.position.count;c.group.updateMatrixWorld(true);m.skeleton.update();for(let i=0;i<n;i+=3){m.getVertexPosition(i,v).applyMatrix4(m.matrixWorld);b.expandByPoint(v);}return b;};
 
-test('契約どおりの6人とプレイヤーがそろう',()=>assert.deepEqual([...CAST_IDS],['perne','sepio','ryumi','mimosa','grano','nocta','player']));
+test('契約どおりの12人とプレイヤーがそろう',()=>assert.deepEqual([...CAST_IDS],['perne','sepio','ryumi','mimosa','grano','nocta','polka','fuki','loupe','marino','coco','oribe','player']));
 test('知らないidは断る',()=>assert.throws(()=>createCharacter('nobody')));
 for(const id of CAST_IDS){
   test(`${id}: 形・大きさ・予算`,()=>{

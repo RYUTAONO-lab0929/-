@@ -1,7 +1,8 @@
 import test from 'node:test';import assert from 'node:assert/strict';
 import {createMotion,CH,MOTIONS,MOODS,NCH} from '../../src/cast/motion.js';
 const {build:perne}=await import('../../src/cast/chars/perne.js'),{build:sepio}=await import('../../src/cast/chars/sepio.js'),{build:ryumi}=await import('../../src/cast/chars/ryumi.js'),{build:mimosa}=await import('../../src/cast/chars/mimosa.js'),{build:grano}=await import('../../src/cast/chars/grano.js'),{build:nocta}=await import('../../src/cast/chars/nocta.js'),{build:player}=await import('../../src/cast/chars/player.js');
-const specs=[perne,sepio,ryumi,mimosa,grano,nocta,player].map(b=>b().spec),ok=(p)=>{for(let i=0;i<NCH;i++)if(!Number.isFinite(p[i]))return false;return true;};
+const more=await Promise.all(['polka','fuki','loupe','marino','coco','oribe'].map(n=>import(`../../src/cast/chars/${n}.js`).then(m=>m.build)));
+const specs=[perne,sepio,ryumi,mimosa,grano,nocta,...more,player].map(b=>b().spec),ok=(p)=>{for(let i=0;i<NCH;i++)if(!Number.isFinite(p[i]))return false;return true;};
 const run=(m,s,dt=1/60)=>{for(let t=0;t<s-1e-9;t+=dt)m.update(dt);};
 
 for(const spec of specs){

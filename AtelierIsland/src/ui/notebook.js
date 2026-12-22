@@ -12,7 +12,7 @@ import {openRequests} from './boards.js';
 import {openChapterCard} from './chapter.js';
 const {dayText} = B;
 const TABS = [['story', '物語'], ['map', '地図'], ['catalogue', '図録'], ['residents', '住民'], ['items', '持ちもの'], ['requests', '依頼'], ['mail', '手紙'], ['records', '記録']], ALIAS = {exhibitions: 'records', 展示: 'records', 音盤: 'records'};
-const STATE = {draft: '下書き', preview: '内覧中', open: '開催中', closed: '閉幕', settled: '閉幕・精算ずみ'}, SIGN = {ryumi: 'Ryumi', perne: 'Perne', sepio: 'Sepio', mimosa: 'Mimosa', grano: 'Grano', nocta: 'Nocta'};
+const STATE = {draft: '下書き', preview: '内覧中', open: '開催中', closed: '閉幕', settled: '閉幕・精算ずみ'}, SIGN = {ryumi: 'Ryumi', perne: 'Perne', sepio: 'Sepio', mimosa: 'Mimosa', grano: 'Grano', nocta: 'Nocta', polka: 'Polka', fuki: 'Fuki', loupe: 'Loupe', marino: 'Marino', coco: 'Coco', oribe: 'Oribe'};
 export const senderName = f => B.residentName(f);
 
 export function openNotebook(ctx, first) {
@@ -68,7 +68,7 @@ export function openNotebook(ctx, first) {
   function residentsPage() {
     const rows = B.residentRows(getState(), data);
     return h('div.people', {}, rows.map(r => h('article.person' + (r.met ? '' : '.stranger'), {tabindex: '0', 'data-who': r.id}, h('header', {}, r.met || r.here ? emblem(r.id) : h('span.emblem.no-face', {text: '？'}), h('div', {}, h('h3', {text: r.name}), h('small', {text: r.role}))),
-      r.met ? [h('p.friend', {'aria-label': `なかよし度 ${r.friendship}、${r.label}`}, h('b', {text: r.label}), h('span.pips', {}, [1, 2, 3, 4, 5].map(i => h('i' + (i <= r.level ? '.on' : '')))), h('small', {text: `なかよし度 ${r.friendship}`})), h('p.likes', {}, h('b', {text: 'よろこんだもの'}), h('span', {text: r.likes.length ? r.likes.join('、') : 'まだ分かりません。何か贈ってみましょう。'})), r.last && h('blockquote', {}, h('p', {text: r.last.comment}), h('cite', {text: `『${r.last.title}』で　${dayText(r.last.day)}`}))] : h('p.quiet', {text: r.note}))));
+      r.met ? [h('p.friend', {'aria-label': `なかよし度 ${r.friendship}、${r.label}`}, h('b', {text: r.label}), h('span.pips', {}, [1, 2, 3, 4, 5].map(i => h('i' + (i <= r.level ? '.on' : '')))), h('small', {text: `なかよし度 ${r.friendship}`})), h('p.likes', {}, h('b', {text: 'よろこんだもの'}), h('span', {text: r.likes.length ? r.likes.join('、') : 'まだ分かりません。何か贈ってみましょう。'})), r.last && h('blockquote', {}, h('p', {text: r.last.reaction ?? r.last.comment}), r.last.hint && h('p', {text: r.last.hint}), h('cite', {text: `『${r.last.title}』で　${dayText(r.last.day)}`}))] : h('p.quiet', {text: r.note}))));
   }
 
   // 持ちもの -----------------------------------------------------------
@@ -84,10 +84,14 @@ export function openNotebook(ctx, first) {
   function recordsPage() {
     const s = getState(), m = B.moneyRecord(s), list = [...(s?.exhibitions ?? [])].reverse(), sum = (l, v) => h('div', {}, h('dt', {text: l}), h('dd', {}, h('b', {text: money(v)}), h('small', {text: ' P'})));
     return h('div.records', {}, h('section.money', {tabindex: '0', 'aria-label': 'お金の記録'}, h('h3', {text: 'お金の記録'}), h('dl.sums', {}, sum('手もと', m.wallet), sum('入ったお金', m.income), sum('使ったお金', m.spent)), m.lines.length ? h('ul.ledger', {}, m.lines.slice(0, 12).map(t => h('li', {}, h('small', {text: dayText(t.day)}), h('span', {text: t.label}), h('b', {text: `${t.amount > 0 ? '＋' : '−'}${money(Math.abs(t.amount))} P`})))) : h('p.quiet', {text: 'まだ、出入りはありません。'})),
-      h('h3', {text: '展示と、来た人のことば'}), list.length ? h('div.shows', {}, list.map(ex => { const works = ex.placements.map(p => data.artworks.find(x => x.id === s.instances.find(i => i.id === p.instanceId)?.artId)).filter(Boolean);
+      famePart(), h('h3', {text: '展示と、来た人のことば'}), list.length ? h('div.shows', {}, list.map(ex => { const works = ex.placements.map(p => data.artworks.find(x => x.id === s.instances.find(i => i.id === p.instanceId)?.artId)).filter(Boolean);
         return h('article.show', {tabindex: '0'}, h('div.show-pic' + (works.length > 1 ? '.show-many' : ''), {style: {background: ex.wallColor}}, works.map(a => thumb(a))), h('div', {}, h('div.show-tags', {}, h('span.state.state-' + ex.state, {text: STATE[ex.state] ?? ex.state}), h('span.kind' + (ex.kind === 'study' ? '.kind-study' : ''), {text: kindLabel(ex)}), ex.room === 'museum' && h('span.state', {text: '大展示室'})),
-          h('h3', {text: ex.title}), h('p', {text: [works.map(titleOf).join('、'), ex.theme && `主題「${ex.theme}」`].filter(Boolean).join('　')}), noteOf(ex) && h('p', {text: noteOf(ex)}), ex.visits.map(v => h('blockquote', {}, h('p', {text: v.comment}), h('cite', {text: `${senderName(v.resident)}　${dayText(v.day)}`}))),
+          h('h3', {text: ex.title}), h('p', {text: [works.map(titleOf).join('、'), ex.theme && `主題「${ex.theme}」`].filter(Boolean).join('　')}), noteOf(ex) && h('p', {text: noteOf(ex)}), ex.visits.map(v => h('blockquote', {}, h('p', {text: v.comment}), v.reaction && h('p', {text: [v.reaction, v.hint].filter(Boolean).join('　')}), h('cite', {text: [senderName(v.resident), dayText(v.day), B.feeling(v.liking)].filter(Boolean).join('　')}))),
           h('p.quiet', {text: ex.state === 'draft' ? '続きは、展示室の壁の前でできます。' : `来館 ${ex.visits.length}人・入場料 ${money(ex.earnings)} P${ex.state === 'open' ? '' : ''}`}), closing(ex))); })) : h('p.quiet', {text: '展示の記録は、まだありません。ペルネ館長に絵を見せると、展示室の壁に飾れるようになります。'}));
+  }
+  function famePart() {
+    const f = B.fame(data.reputation?.()); if (!f) return null;
+    return h('section.fame', {tabindex: '0', 'aria-label': `島の評判。${f.title}。5つのうち${f.petals}`}, h('h3', {text: '島の評判'}), h('p.friend', {}, h('b', {text: f.title}), h('span.pips', {}, [1, 2, 3, 4, 5].map(i => h('i' + (i <= f.petals ? '.on' : '')))), h('small', {text: `最近の来館 ${f.visits}人ぶん`})), h('p.quiet', {text: f.text}));
   }
   function closing(ex) {
     const can = B.closable(getState(), ex); if (!can) return null; if (can === 'wait') return h('p.quiet', {text: 'はじめてのお客さまが来るまで、会期を続けます。展示室で待ってみましょう。'});

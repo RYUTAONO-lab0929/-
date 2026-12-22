@@ -36,7 +36,8 @@ static class Program
         "shops",ArrayOf(data["story"]["shops"].Rows.Select(sh=>Game.ShopView(state,data,sh["id"].S))),
         "offers",Game.PublicOffers(state,data),
         "hints",ArrayOf(state["offers"].Rows.Select(o=>Game.HintsFor(state,data,o["id"].S))),
-        "visits",Game.VisitsDue(state,clock),"visit",Game.VisitDue(state,clock),
+        "visits",Game.VisitsDue(state,clock,data),"visit",Game.VisitDue(state,clock,data),"fame",data["tastes"].Truthy?Game.Reputation(state,data):Null,
+        "fond",data["tastes"].Truthy?ArrayOf(state["exhibitions"].Rows.Where(e=>e["state"].S=="open").Select(e=>ArrayOf(data["tastes"]["residents"].Keys.Select(id=>Game.Fondness(state,e,data,id))))):A(),
         "known",Game.KnownWorks(state,data),"valid",Game.ValidateSave(state));
 
     static int Main(string[] args)
@@ -72,7 +73,7 @@ static class Program
                     data=row["data"];
                     s=Game.CreateGame((long)row["seed"].N,clock,data);
                     Compare(row["state"],s,"create");
-                    Compare(row["likes"],ArrayOf("ryumi perne sepio mimosa grano nocta".Split(' ').Select(k=>Game.GiftLikes(data,k))),"likes");
+                    Compare(row["likes"],ArrayOf("ryumi perne sepio mimosa grano nocta polka fuki loupe marino coco oribe".Split(' ').Select(k=>Game.GiftLikes(data,k))),"likes");
                     break;
                 case "step":
                     var a=row["action"];

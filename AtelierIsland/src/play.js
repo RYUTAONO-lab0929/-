@@ -1,24 +1,29 @@
 // 物語・暮らしの流れ。main.js から道具（env）を受け取り、会話、店、工房、部屋、来訪、章の進行だけを扱う。規則は core に置く。
 import {pickLine, shardPaths} from './core/lines.js';
-export const PEOPLE = ['perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta'];
+import {createRotation, outdoorScene, pickTune, turnOf} from './audio/soundtrack.js';
+export const PEOPLE = ['perne', 'sepio', 'ryumi', 'mimosa', 'grano', 'nocta', 'polka', 'fuki', 'loupe', 'marino', 'coco', 'oribe'];
 const FIND_TEXT = {
   viewpoint: 'ここに立つと、波と富士が、絵と同じ場所にそろって見えます', boat: '波をくぐる舟。漕ぎ手たちが、体をふせています', foam: 'つめのような波しぶき。ひとつずつ、形がちがいます',
   fuji: '大きな波の谷間に、小さな富士。遠さが、よくわかります', 'shell-cave': '岩のかげに、潮の音をためた貝がらがあります',
 };
 // 場所の曲。展示の曲と、その時だけの曲（live）が、これより先に選ばれる
 const ROOM_CUE = {museum: 'piece.gallery-02', abroad: 'piece.travel-02', painting: 'piece.painting-01'};
-export const musicFor = (area, exhibitCue) => ROOM_CUE[area] ? {area: 'gallery', exhibitCueId: exhibitCue || ROOM_CUE[area]} : {area};
+/** いまの場所の曲。展示に選んだ曲があれば、それを守る。なければ候補の中を、時間で入れかえる */
+export function musicFor(area, exhibitCue, track, clock, weather, viewing) {
+  const inside = area === 'gallery' || !!ROOM_CUE[area], scene = ROOM_CUE[area] ?? (inside ? 'gallery' : outdoorScene(clock.hour, weather)), turn = turnOf(track, clock);
+  return {area: inside ? 'gallery' : area, exhibitCueId: inside && exhibitCue || pickTune(track, scene, turn), viewCueId: viewing ? pickTune(track, 'viewing', turn) : null};
+}
 /** 章の始まりに一度だけ流す曲 */
 const CHAPTER_CUE = {4: 'piece.story-06', 6: 'piece.story-11', 7: 'piece.story-14', 10: 'piece.story-21', 11: 'piece.story-22', 12: 'piece.story-24'};
-const SHOP_CUE = {market: 'piece.shop-02', flower: 'piece.resident-mimosa-1', stone: 'piece.resident-grano-1'};
+const SHOP_CUE = {market: 'piece.shop-02', flower: 'flower', stone: 'stone'};
 const between = (h, [a, b]) => a < b ? h >= a && h < b : h >= a || h < b;
 
 export function createPlay(env) {
   const {core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P, lookAt} = env;
   const S = () => env.state(), spots = world.spots, recent = [], cards = [];
-  const present = id => PEOPLE.indexOf(id) < 3 || S().unlocks.includes(id);
+  const present = id => !core.arrivals[id] || S().unlocks.includes(core.arrivals[id]);
   const fair = () => !!S()?.story.counts.festival && !S().story.finished;
-  function fairSpot(id) { const c = world.places.musichall, i = PEOPLE.indexOf(id), a = (i - 2.5) * .5, p = world.collide('outdoor', c.x + Math.sin(a) * 4.6, c.z - .9 + Math.cos(a) * 3.6, .4); return {...p, heading: Math.atan2(c.x - p.x, c.z - .5 - p.z)}; }
+  function fairSpot(id) { const c = world.places.musichall, i = PEOPLE.indexOf(id), row = i > 5 ? 1.5 : 0, a = (i % 6 - (row ? 2 : 2.5)) * .5, p = world.collide('outdoor', c.x + Math.sin(a) * (4.6 + row), c.z - .9 + Math.cos(a) * (3.6 + row), .4); return {...p, heading: Math.atan2(c.x - p.x, c.z - .5 - p.z)}; }
   const home = id => fair() ? fairSpot(id) : id === 'ryumi' ? env.painting : world.places[id] ?? spots[id];
   const nextStep = () => S() ? core.storyView(S(), data).next : null;
   const stepSpec = id => data.story.chapters.flatMap(c => c.steps).find(s => s.id === id);
@@ -29,13 +34,14 @@ export function createPlay(env) {
 
   // --- その時だけの曲 ---
   // base は時間で終わる曲、over は画面や場面のあいだの曲。over が先
+  const next = createRotation(data.soundtrack), tune = id => id && next(id, turnOf(data.soundtrack, {...getClock(), hour: 0, minute: 0}));
   let base = null, over = null; const sync = () => env.live(over ?? base);
-  function theme(id, ms = 100000) { base = id; sync(); setTimeout(() => { if (base === id) { base = null; sync(); } }, ms); }
-  async function during(id, fn) { if (!id) return fn(); const before = over; over = id; sync(); try { return await fn(); } finally { over = before; sync(); } }
+  function theme(scene, ms = 100000) { const id = tune(scene); base = id; sync(); setTimeout(() => { if (base === id) { base = null; sync(); } }, ms); }
+  async function during(scene, fn) { if (!scene) return fn(); const before = over; over = tune(scene); sync(); try { return await fn(); } finally { over = before; sync(); } }
 
   // --- 物語 ---
   async function playScene(spec) {
-    const who = spec.scene.speaker, r = await during(PEOPLE.includes(who) ? `piece.resident-${who}-1` : null, () => ui.openScene(spec)); if (r.seen) must(act({type: 'story.seen', stepId: spec.id})); return r.seen;
+    const who = spec.scene.speaker, r = await during(PEOPLE.includes(who) ? `resident.${who}` : null, () => ui.openScene(spec)); if (r.seen) must(act({type: 'story.seen', stepId: spec.id})); return r.seen;
   }
   /** 章が終わったら、手があいた時に扉絵を出す */
   const onChapter = e => cards.push(e.chapter);
@@ -92,7 +98,7 @@ export function createPlay(env) {
   /** 会話の始まり。初対面のあいさつと、物語の場面を先に済ませる。場面を見たら true */
   async function greet(id) {
     const first = !S().residents[id].met; act({type: 'resident.talk', resident: id});
-    if (first && !['perne', 'sepio', 'ryumi'].includes(id)) await say(id, data.talk.residents[id].meet);
+    if (first && !['perne', 'sepio', 'ryumi'].includes(id)) await during(`resident.${id}`, () => say(id, data.talk.residents[id].meet));
     const spec = sceneAt(id); if (!spec) return first && !['perne', 'sepio', 'ryumi'].includes(id); await playScene(spec); return true;
   }
   async function smallTalk(id, extra = []) {
@@ -122,10 +128,10 @@ export function createPlay(env) {
     const s = S(); if (s.story.counts.festival) return concert();
     const view = nextStep(); if (view?.id !== 'open-festival') return narrate('広場の舞台', [s.story.chapter < 11 ? '芸術祭の準備が進むと、ここから始まりを告げられます。' : 'まだ、先にすることがあります。手帳の「物語」を見てみましょう。']);
     if (!openIn('museum')) return narrate('広場の舞台', ['先に、大展示室で展示をひらきましょう。', '芸術祭は、展示がひらいている間に始められます。']);
-    const missing = PEOPLE.filter(id => !s.residents[id].met); if (missing.length) return narrate('広場の舞台', [`まだ、${data.talk.residents[missing[0]].name}に声をかけていません。`]);
+    const missing = PEOPLE.slice(0, 6).filter(id => !s.residents[id].met); if (missing.length) return narrate('広場の舞台', [`まだ、${data.talk.residents[missing[0]].name}に声をかけていません。`]);
     if (await narrate('広場の舞台', ['みんなが、こちらを見ています。', '大芸術祭の始まりを告げますか。'], [{id: 'yes', label: '始まりを告げる'}, {id: 'no', label: 'もう少し待つ'}]) !== 'yes') return;
     if (!must(act({type: 'festival.open'}))) return; world.setFestival(true); sfx('bell'); theme('piece.special-05', 180000); env.rumble();
-    for (const id of PEOPLE) { const f = [data.talk.residents[id].festival].flat(); actors[id].c.setMood('joy'); await narrate(data.talk.residents[id].name, [f[0]]); }
+    for (const id of PEOPLE.filter(present)) { const f = [data.talk.residents[id].festival].flat(); actors[id].c.setMood('joy'); await narrate(data.talk.residents[id].name, [f[0]]); }
   }
 
   // --- 展示 ---
@@ -149,7 +155,7 @@ export function createPlay(env) {
     if (c === 'look' && rect) { await view(() => lookAt(rect, art)); } if (c === 'close') return closeShow(ex);
   }
   /** 来訪。部屋にいる時だけ、一人ずつ */
-  const dueHere = () => { const room = env.area(); return !['gallery', 'museum'].includes(room) ? null : core.visitsDue(S(), getClock()).find(v => (S().exhibitions.find(e => e.id === v.exhibitionId)?.room ?? 'gallery') === room) ?? null; };
+  const dueHere = () => { const room = env.area(); return !['gallery', 'museum'].includes(room) ? null : core.visitsDue(S(), getClock(), data).find(v => (S().exhibitions.find(e => e.id === v.exhibitionId)?.room ?? 'gallery') === room) ?? null; };
   async function visit(due) {
     const room = env.area(), R = actors[due.resident], ex = S().exhibitions.find(e => e.id === due.exhibitionId); if (!ex || R.path) return;
     const back = {...home(due.resident), area: 'outdoor'}, rs = roomSpots(room), door = rs ? {...rs.entry} : {x: 5, z: 7.6}, stand = rs ? rs.view?.[0] ?? rs.artwall : spots.ryumiView;
@@ -158,8 +164,8 @@ export function createPlay(env) {
     await walk(R, [stand]); R.heading = Math.PI; R.c.setMood('think'); await wait(1500); R.c.setMood('joy');
     const leave = () => walk(R, [door]).then(() => { place(R, back); R.motion = due.resident === 'ryumi' ? 'work' : 'idle'; R.c.setMotion(R.motion); R.c.setMood('happy'); });
     const r = act({type: 'visit.complete', exhibitionId: ex.id, resident: due.resident}); if (!must(r)) { leave(); return; }
-    const comment = S().exhibitions.find(e => e.id === ex.id).visits.findLast(v => v.resident === due.resident).comment;
-    const lines = due.resident !== 'ryumi' ? [comment] : due.first ? ['わあ。扉をあけたら、絵がこっちを見ていたの。', comment, 'この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。'] : ['また来ちゃった。絵って、日によってちがう顔をするの。', comment];
+    const {comment, reaction, hint} = S().exhibitions.find(e => e.id === ex.id).visits.findLast(v => v.resident === due.resident), more = [reaction, hint].filter(Boolean);
+    const lines = due.resident !== 'ryumi' ? [comment, ...more] : due.first ? ['わあ。扉をあけたら、絵がこっちを見ていたの。', comment, ...more, 'この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。'] : ['また来ちゃった。絵って、日によってちがう顔をするの。', comment, ...more];
     await say(due.resident, lines, null, 'joy'); leave();   // 帰り道は待たせない。見送りながら自由に動ける
   }
 

@@ -1,5 +1,6 @@
 import {count,find,positive,roll} from './rules.js'
 import {visitsDue,visitedSince} from './residents.js'
+import {reaction} from './taste.js'
 
 // 家具の中心座標と回転角（ラジアン）から、安全側の外接矩形を求める。
 export function bounds({x,z,w,d,rot}) {
@@ -103,7 +104,8 @@ function visit(s,ex,data,resident,day,events) {
   // その絵のために書いた感想があれば、いちばんに使う
   const comment=data.voices?.[resident]?.[art.id]?.comment??(line?line+(art.highlights?.[0]?.title?'　目がとまったのは、「'+art.highlights[0].title+'」。':''):
     (resident==='ryumi'?'きらりん。':'')+features(art)+'。もう少し、ここで眺めていたいな。')
-  ex.visits.push({resident,day,comment})
+  const more=data.tastes&&data.reactions?reaction(s,ex,data,resident,day):null
+  ex.visits.push({resident,day,comment,...more})
   ex.earnings+=ex.fee
   const r=s.residents[resident]
   if(!r.firstVisitDone) {
@@ -111,7 +113,7 @@ function visit(s,ex,data,resident,day,events) {
     s.memories.push({resident,event:'firstVisit',target:art.id,day})
   }
   count(s,'visit:'+resident)
-  events.push({type:'visited',resident,exhibitionId:ex.id,comment})
+  events.push({type:'visited',resident,exhibitionId:ex.id,comment,...more})
 }
 
 export function discardDrafts(s,id) {
@@ -165,13 +167,13 @@ export function galleryAction(s,a,data,events,clock) {
       if(ex.room==='museum') count(s,'exhibit.open:museum')
       s.story.counts['exhibit.works']=Math.max(s.story.counts['exhibit.works']??0,ids.length)
       events.push({type:'exhibit.opened',id})
-      if(!s.residents.ryumi.firstVisitDone&&visitsDue(s,clock)[0]?.exhibitionId===id)
+      if(!s.residents.ryumi.firstVisitDone&&visitsDue(s,clock,data)[0]?.exhibitionId===id)
         events.push({type:'visit.scheduled',resident:'ryumi',exhibitionId:id})
       break
     case 'visit.complete':
       if(ex?.state!=='open') return 'NOT_OPEN'
       if(visitedSince(s,resident,clock.dayKey)) return 'VISITED'
-      if(!visitsDue(s,clock).some(v=>v.resident===resident&&v.exhibitionId===ex.id)) return 'NOT_DUE'
+      if(!visitsDue(s,clock,data).some(v=>v.resident===resident&&v.exhibitionId===ex.id)) return 'NOT_DUE'
       visit(s,ex,data,resident,clock.dayKey,events)
       break
     case 'exhibit.close':

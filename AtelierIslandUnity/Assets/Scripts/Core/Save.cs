@@ -161,6 +161,7 @@ namespace Atelier.Core
                 {
                     string id=v["resident"].S;
                     if (!day(v["day"]) || !Key(id) || !Key(v["comment"].S) || !visits.Add(v["day"].S+":"+id)) return false;
+                    if (v["liking"]!=Missing && (!Money(v["liking"]) || v["liking"].N>100 || !Key(v["reaction"].S) || v["hint"]!=Null && !Key(v["hint"].S))) return false;
                     Inc(visitors,id);
                 }
             }
@@ -231,6 +232,8 @@ namespace Atelier.Core
         {
             var s=Json.Parse(text);
             if (s["schemaVersion"].N==1) Migrate(s);
+            else if (s["residents"].IsObject && Founders.All(id=>s["residents"][id].IsObject)) // 住民が6人だったころの記録
+                foreach (var id in People) if (s["residents"][id]==Missing) s["residents"][id]=Newcomer();
             return Checked(s);
         }
     }

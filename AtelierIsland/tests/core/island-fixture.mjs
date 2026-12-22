@@ -30,7 +30,7 @@ const items={items:[
 ],recipes:[{id:'mix',out:'blue',needs:{flower:1},n:1}],fish:[{itemId:'fish',weight:1}]}
 const island={gather:[{id:'field',itemId:'flower'},{id:'garden',table:[{itemId:'flower',weight:2}]},
   {id:'night',itemId:'flower',hours:[20,5],months:[12]}],fishing:[{id:'sea'}],keepClear:[{x:4,z:5,w:2,d:1}]}
-export const people=['ryumi','perne','sepio','mimosa','grano','nocta']
+export const people=['ryumi','perne','sepio','mimosa','grano','nocta','polka','fuki','loupe','marino','coco','oribe']
 const talk={residents:Object.fromEntries(people.map(id=>[id,{likes:['flower'],art:{default:['額の前で。'],byHue:{青:['青が好き。']}}}]))}
 export const data={artworks,variants,story,items,island,talk}
 export const at=(d=0)=>makeClock(Date.UTC(2026,11,1+d,1),'Asia/Tokyo')
