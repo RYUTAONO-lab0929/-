@@ -1,81 +1,2559 @@
-{"schemaVersion":1,"cues":[
-{"id": "hour.00.clear", "title": "00時のナイトジャズ（晴れ）", "placeholder": true, "conditions": {"hour": 0, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ナイトジャズ", "instruments": "エレピ・ベース", "bpm": 72, "lead": "rhodes", "back": "bass", "key": 60, "mode": "jazz", "chords": "1642", "pattern": "b...c..b..c.....", "beat": "soft"}, "loopStart": 0, "loopEnd": 26.666666666666668, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.00.rain", "sourceCueId": "hour.00.clear", "title": "00時のナイトジャズ（雨）", "placeholder": true, "conditions": {"hour": 0, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ナイトジャズ", "instruments": "エレピ・ベース", "bpm": 72, "lead": "rhodes", "back": "bass", "key": 60, "mode": "jazz", "chords": "1642", "pattern": "b...c..b..c.....", "beat": "soft"}, "loopStart": 0, "loopEnd": 26.666666666666668, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.00.snow", "sourceCueId": "hour.00.clear", "title": "00時のナイトジャズ（雪）", "placeholder": true, "conditions": {"hour": 0, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ナイトジャズ", "instruments": "エレピ・ベース", "bpm": 72, "lead": "rhodes", "back": "bass", "key": 60, "mode": "jazz", "chords": "1642", "pattern": "b...c..b..c.....", "beat": "soft"}, "loopStart": 0, "loopEnd": 26.666666666666668, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.01.clear", "title": "01時のアンビエント（晴れ）", "placeholder": true, "conditions": {"hour": 1, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "アンビエント", "instruments": "パッド・ベル", "bpm": 60, "lead": "bell", "back": "pad", "key": 62, "mode": "major", "chords": "1451", "pattern": "c.........a.....", "beat": "none"}, "loopStart": 0, "loopEnd": 32.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.01.rain", "sourceCueId": "hour.01.clear", "title": "01時のアンビエント（雨）", "placeholder": true, "conditions": {"hour": 1, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "アンビエント", "instruments": "パッド・ベル", "bpm": 60, "lead": "bell", "back": "pad", "key": 62, "mode": "major", "chords": "1451", "pattern": "c.........a.....", "beat": "none"}, "loopStart": 0, "loopEnd": 32.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.01.snow", "sourceCueId": "hour.01.clear", "title": "01時のアンビエント（雪）", "placeholder": true, "conditions": {"hour": 1, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "アンビエント", "instruments": "パッド・ベル", "bpm": 60, "lead": "bell", "back": "pad", "key": 62, "mode": "major", "chords": "1451", "pattern": "c.........a.....", "beat": "none"}, "loopStart": 0, "loopEnd": 32.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.02.clear", "title": "02時のバラード（晴れ）", "placeholder": true, "conditions": {"hour": 2, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "バラード", "instruments": "フェルトピアノ", "bpm": 58, "lead": "felt", "back": "felt", "key": 57, "mode": "minor", "chords": "1634", "pattern": "b...a...d...a...", "beat": "none"}, "loopStart": 0, "loopEnd": 33.10344827586207, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.02.rain", "sourceCueId": "hour.02.clear", "title": "02時のバラード（雨）", "placeholder": true, "conditions": {"hour": 2, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "バラード", "instruments": "フェルトピアノ", "bpm": 58, "lead": "felt", "back": "felt", "key": 57, "mode": "minor", "chords": "1634", "pattern": "b...a...d...a...", "beat": "none"}, "loopStart": 0, "loopEnd": 33.10344827586207, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.02.snow", "sourceCueId": "hour.02.clear", "title": "02時のバラード（雪）", "placeholder": true, "conditions": {"hour": 2, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "バラード", "instruments": "フェルトピアノ", "bpm": 58, "lead": "felt", "back": "felt", "key": 57, "mode": "minor", "chords": "1634", "pattern": "b...a...d...a...", "beat": "none"}, "loopStart": 0, "loopEnd": 33.10344827586207, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.03.clear", "title": "03時のユーモラスジャズ（晴れ）", "placeholder": true, "conditions": {"hour": 3, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ユーモラスジャズ", "instruments": "ファゴット・ピチカート", "bpm": 76, "lead": "bassoon", "back": "pizz", "key": 55, "mode": "dorian", "chords": "1425", "pattern": "b..a..d.b...c...", "beat": "skip"}, "loopStart": 0, "loopEnd": 25.263157894736842, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.03.rain", "sourceCueId": "hour.03.clear", "title": "03時のユーモラスジャズ（雨）", "placeholder": true, "conditions": {"hour": 3, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ユーモラスジャズ", "instruments": "ファゴット・ピチカート", "bpm": 76, "lead": "bassoon", "back": "pizz", "key": 55, "mode": "dorian", "chords": "1425", "pattern": "b..a..d.b...c...", "beat": "skip"}, "loopStart": 0, "loopEnd": 25.263157894736842, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.03.snow", "sourceCueId": "hour.03.clear", "title": "03時のユーモラスジャズ（雪）", "placeholder": true, "conditions": {"hour": 3, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ユーモラスジャズ", "instruments": "ファゴット・ピチカート", "bpm": 76, "lead": "bassoon", "back": "pizz", "key": 55, "mode": "dorian", "chords": "1425", "pattern": "b..a..d.b...c...", "beat": "skip"}, "loopStart": 0, "loopEnd": 25.263157894736842, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.04.clear", "title": "04時のドリームポップ（晴れ）", "placeholder": true, "conditions": {"hour": 4, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ドリームポップ", "instruments": "パッド・ギター", "bpm": 64, "lead": "pad", "back": "clean", "key": 59, "mode": "major", "chords": "4165", "pattern": "a..d...a..e...d.", "beat": "none"}, "loopStart": 0, "loopEnd": 30.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.04.rain", "sourceCueId": "hour.04.clear", "title": "04時のドリームポップ（雨）", "placeholder": true, "conditions": {"hour": 4, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ドリームポップ", "instruments": "パッド・ギター", "bpm": 64, "lead": "pad", "back": "clean", "key": 59, "mode": "major", "chords": "4165", "pattern": "a..d...a..e...d.", "beat": "none"}, "loopStart": 0, "loopEnd": 30.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.04.snow", "sourceCueId": "hour.04.clear", "title": "04時のドリームポップ（雪）", "placeholder": true, "conditions": {"hour": 4, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ドリームポップ", "instruments": "パッド・ギター", "bpm": 64, "lead": "pad", "back": "clean", "key": 59, "mode": "major", "chords": "4165", "pattern": "a..d...a..e...d.", "beat": "none"}, "loopStart": 0, "loopEnd": 30.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.05.clear", "title": "05時の印象主義（晴れ）", "placeholder": true, "conditions": {"hour": 5, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "印象主義", "instruments": "ピアノ・ハープ", "bpm": 68, "lead": "piano", "back": "harp", "key": 65, "mode": "lydian", "chords": "1241", "pattern": "b.a.d.e...d.a...", "beat": "none"}, "loopStart": 0, "loopEnd": 28.235294117647058, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.05.rain", "sourceCueId": "hour.05.clear", "title": "05時の印象主義（雨）", "placeholder": true, "conditions": {"hour": 5, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "印象主義", "instruments": "ピアノ・ハープ", "bpm": 68, "lead": "piano", "back": "harp", "key": 65, "mode": "lydian", "chords": "1241", "pattern": "b.a.d.e...d.a...", "beat": "none"}, "loopStart": 0, "loopEnd": 28.235294117647058, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.05.snow", "sourceCueId": "hour.05.clear", "title": "05時の印象主義（雪）", "placeholder": true, "conditions": {"hour": 5, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "印象主義", "instruments": "ピアノ・ハープ", "bpm": 68, "lead": "piano", "back": "harp", "key": 65, "mode": "lydian", "chords": "1241", "pattern": "b.a.d.e...d.a...", "beat": "none"}, "loopStart": 0, "loopEnd": 28.235294117647058, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.06.clear", "title": "06時のアコースティック（晴れ）", "placeholder": true, "conditions": {"hour": 6, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "アコースティック", "instruments": "ギター・フルート", "bpm": 82, "lead": "flute", "back": "guitar", "key": 62, "mode": "major", "chords": "1564", "pattern": "b...c...a.d.c...", "beat": "soft"}, "loopStart": 0, "loopEnd": 23.414634146341463, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.06.rain", "sourceCueId": "hour.06.clear", "title": "06時のアコースティック（雨）", "placeholder": true, "conditions": {"hour": 6, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "アコースティック", "instruments": "ギター・フルート", "bpm": 82, "lead": "flute", "back": "guitar", "key": 62, "mode": "major", "chords": "1564", "pattern": "b...c...a.d.c...", "beat": "soft"}, "loopStart": 0, "loopEnd": 23.414634146341463, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.06.snow", "sourceCueId": "hour.06.clear", "title": "06時のアコースティック（雪）", "placeholder": true, "conditions": {"hour": 6, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "アコースティック", "instruments": "ギター・フルート", "bpm": 82, "lead": "flute", "back": "guitar", "key": 62, "mode": "major", "chords": "1564", "pattern": "b...c...a.d.c...", "beat": "soft"}, "loopStart": 0, "loopEnd": 23.414634146341463, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.07.clear", "title": "07時の朝のポップ（晴れ）", "placeholder": true, "conditions": {"hour": 7, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "朝のポップ", "instruments": "ウクレレ・クラリネット", "bpm": 102, "lead": "clarinet", "back": "uke", "key": 60, "mode": "major", "chords": "1465", "pattern": "b.c...c.b.c...c.", "beat": "pop"}, "loopStart": 0, "loopEnd": 18.823529411764707, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.07.rain", "sourceCueId": "hour.07.clear", "title": "07時の朝のポップ（雨）", "placeholder": true, "conditions": {"hour": 7, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "朝のポップ", "instruments": "ウクレレ・クラリネット", "bpm": 102, "lead": "clarinet", "back": "uke", "key": 60, "mode": "major", "chords": "1465", "pattern": "b.c...c.b.c...c.", "beat": "pop"}, "loopStart": 0, "loopEnd": 18.823529411764707, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.07.snow", "sourceCueId": "hour.07.clear", "title": "07時の朝のポップ（雪）", "placeholder": true, "conditions": {"hour": 7, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "朝のポップ", "instruments": "ウクレレ・クラリネット", "bpm": 102, "lead": "clarinet", "back": "uke", "key": 60, "mode": "major", "chords": "1465", "pattern": "b.c...c.b.c...c.", "beat": "pop"}, "loopStart": 0, "loopEnd": 18.823529411764707, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.08.clear", "title": "08時のボサノバ（晴れ）", "placeholder": true, "conditions": {"hour": 8, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ボサノバ", "instruments": "ナイロンギター", "bpm": 108, "lead": "nylon", "back": "nylon", "key": 65, "mode": "jazz", "chords": "1625", "pattern": "b..c..c.b...c.c.", "beat": "latin"}, "loopStart": 0, "loopEnd": 17.77777777777778, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.08.rain", "sourceCueId": "hour.08.clear", "title": "08時のボサノバ（雨）", "placeholder": true, "conditions": {"hour": 8, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ボサノバ", "instruments": "ナイロンギター", "bpm": 108, "lead": "nylon", "back": "nylon", "key": 65, "mode": "jazz", "chords": "1625", "pattern": "b..c..c.b...c.c.", "beat": "latin"}, "loopStart": 0, "loopEnd": 17.77777777777778, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.08.snow", "sourceCueId": "hour.08.clear", "title": "08時のボサノバ（雪）", "placeholder": true, "conditions": {"hour": 8, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ボサノバ", "instruments": "ナイロンギター", "bpm": 108, "lead": "nylon", "back": "nylon", "key": 65, "mode": "jazz", "chords": "1625", "pattern": "b..c..c.b...c.c.", "beat": "latin"}, "loopStart": 0, "loopEnd": 17.77777777777778, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.09.clear", "title": "09時のスウィング（晴れ）", "placeholder": true, "conditions": {"hour": 9, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "スウィング", "instruments": "ピアノ・ウッドベース", "bpm": 116, "lead": "piano", "back": "bass", "key": 63, "mode": "jazz", "chords": "3625", "pattern": "b..c.a..d..c.a..", "beat": "swing"}, "loopStart": 0, "loopEnd": 16.551724137931036, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.09.rain", "sourceCueId": "hour.09.clear", "title": "09時のスウィング（雨）", "placeholder": true, "conditions": {"hour": 9, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "スウィング", "instruments": "ピアノ・ウッドベース", "bpm": 116, "lead": "piano", "back": "bass", "key": 63, "mode": "jazz", "chords": "3625", "pattern": "b..c.a..d..c.a..", "beat": "swing"}, "loopStart": 0, "loopEnd": 16.551724137931036, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.09.snow", "sourceCueId": "hour.09.clear", "title": "09時のスウィング（雪）", "placeholder": true, "conditions": {"hour": 9, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "スウィング", "instruments": "ピアノ・ウッドベース", "bpm": 116, "lead": "piano", "back": "bass", "key": 63, "mode": "jazz", "chords": "3625", "pattern": "b..c.a..d..c.a..", "beat": "swing"}, "loopStart": 0, "loopEnd": 16.551724137931036, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.10.clear", "title": "10時のカントリー（晴れ）", "placeholder": true, "conditions": {"hour": 10, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "カントリー", "instruments": "バンジョー・ギター", "bpm": 112, "lead": "banjo", "back": "guitar", "key": 62, "mode": "major", "chords": "1415", "pattern": "b.c.a.c.b.c.d.c.", "beat": "skip"}, "loopStart": 0, "loopEnd": 17.142857142857142, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.10.rain", "sourceCueId": "hour.10.clear", "title": "10時のカントリー（雨）", "placeholder": true, "conditions": {"hour": 10, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "カントリー", "instruments": "バンジョー・ギター", "bpm": 112, "lead": "banjo", "back": "guitar", "key": 62, "mode": "major", "chords": "1415", "pattern": "b.c.a.c.b.c.d.c.", "beat": "skip"}, "loopStart": 0, "loopEnd": 17.142857142857142, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.10.snow", "sourceCueId": "hour.10.clear", "title": "10時のカントリー（雪）", "placeholder": true, "conditions": {"hour": 10, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "カントリー", "instruments": "バンジョー・ギター", "bpm": 112, "lead": "banjo", "back": "guitar", "key": 62, "mode": "major", "chords": "1415", "pattern": "b.c.a.c.b.c.d.c.", "beat": "skip"}, "loopStart": 0, "loopEnd": 17.142857142857142, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.11.clear", "title": "11時のアコースティックポップ（晴れ）", "placeholder": true, "conditions": {"hour": 11, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "アコースティックポップ", "instruments": "ギター・マリンバ", "bpm": 105, "lead": "marimba", "back": "guitar", "key": 59, "mode": "major", "chords": "6415", "pattern": "b...c..a..c.d...", "beat": "pop"}, "loopStart": 0, "loopEnd": 18.285714285714285, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.11.rain", "sourceCueId": "hour.11.clear", "title": "11時のアコースティックポップ（雨）", "placeholder": true, "conditions": {"hour": 11, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "アコースティックポップ", "instruments": "ギター・マリンバ", "bpm": 105, "lead": "marimba", "back": "guitar", "key": 59, "mode": "major", "chords": "6415", "pattern": "b...c..a..c.d...", "beat": "pop"}, "loopStart": 0, "loopEnd": 18.285714285714285, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.11.snow", "sourceCueId": "hour.11.clear", "title": "11時のアコースティックポップ（雪）", "placeholder": true, "conditions": {"hour": 11, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "アコースティックポップ", "instruments": "ギター・マリンバ", "bpm": 105, "lead": "marimba", "back": "guitar", "key": 59, "mode": "major", "chords": "6415", "pattern": "b...c..a..c.d...", "beat": "pop"}, "loopStart": 0, "loopEnd": 18.285714285714285, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.12.clear", "title": "12時のラテンジャズ（晴れ）", "placeholder": true, "conditions": {"hour": 12, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ラテンジャズ", "instruments": "コンガ・ピアノ", "bpm": 118, "lead": "piano", "back": "piano", "key": 60, "mode": "dorian", "chords": "1414", "pattern": "b..c..a...c..d..", "beat": "conga"}, "loopStart": 0, "loopEnd": 16.271186440677965, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.12.rain", "sourceCueId": "hour.12.clear", "title": "12時のラテンジャズ（雨）", "placeholder": true, "conditions": {"hour": 12, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ラテンジャズ", "instruments": "コンガ・ピアノ", "bpm": 118, "lead": "piano", "back": "piano", "key": 60, "mode": "dorian", "chords": "1414", "pattern": "b..c..a...c..d..", "beat": "conga"}, "loopStart": 0, "loopEnd": 16.271186440677965, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.12.snow", "sourceCueId": "hour.12.clear", "title": "12時のラテンジャズ（雪）", "placeholder": true, "conditions": {"hour": 12, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ラテンジャズ", "instruments": "コンガ・ピアノ", "bpm": 118, "lead": "piano", "back": "piano", "key": 60, "mode": "dorian", "chords": "1414", "pattern": "b..c..a...c..d..", "beat": "conga"}, "loopStart": 0, "loopEnd": 16.271186440677965, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.13.clear", "title": "13時のトロピカル（晴れ）", "placeholder": true, "conditions": {"hour": 13, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "トロピカル", "instruments": "スティールパン", "bpm": 106, "lead": "pan", "back": "uke", "key": 64, "mode": "major", "chords": "1545", "pattern": "b.c..a..b..c..d.", "beat": "latin"}, "loopStart": 0, "loopEnd": 18.11320754716981, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.13.rain", "sourceCueId": "hour.13.clear", "title": "13時のトロピカル（雨）", "placeholder": true, "conditions": {"hour": 13, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "トロピカル", "instruments": "スティールパン", "bpm": 106, "lead": "pan", "back": "uke", "key": 64, "mode": "major", "chords": "1545", "pattern": "b.c..a..b..c..d.", "beat": "latin"}, "loopStart": 0, "loopEnd": 18.11320754716981, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.13.snow", "sourceCueId": "hour.13.clear", "title": "13時のトロピカル（雪）", "placeholder": true, "conditions": {"hour": 13, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "トロピカル", "instruments": "スティールパン", "bpm": 106, "lead": "pan", "back": "uke", "key": 64, "mode": "major", "chords": "1545", "pattern": "b.c..a..b..c..d.", "beat": "latin"}, "loopStart": 0, "loopEnd": 18.11320754716981, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.14.clear", "title": "14時のファンク（晴れ）", "placeholder": true, "conditions": {"hour": 14, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ファンク", "instruments": "クラビネット・ベース", "bpm": 104, "lead": "clav", "back": "bass", "key": 57, "mode": "dorian", "chords": "1474", "pattern": "b..a.c.b..d..c.a", "beat": "funk"}, "loopStart": 0, "loopEnd": 18.46153846153846, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.14.rain", "sourceCueId": "hour.14.clear", "title": "14時のファンク（雨）", "placeholder": true, "conditions": {"hour": 14, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ファンク", "instruments": "クラビネット・ベース", "bpm": 104, "lead": "clav", "back": "bass", "key": 57, "mode": "dorian", "chords": "1474", "pattern": "b..a.c.b..d..c.a", "beat": "funk"}, "loopStart": 0, "loopEnd": 18.46153846153846, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.14.snow", "sourceCueId": "hour.14.clear", "title": "14時のファンク（雪）", "placeholder": true, "conditions": {"hour": 14, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ファンク", "instruments": "クラビネット・ベース", "bpm": 104, "lead": "clav", "back": "bass", "key": 57, "mode": "dorian", "chords": "1474", "pattern": "b..a.c.b..d..c.a", "beat": "funk"}, "loopStart": 0, "loopEnd": 18.46153846153846, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.15.clear", "title": "15時のフュージョン（晴れ）", "placeholder": true, "conditions": {"hour": 15, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "フュージョン", "instruments": "エレピ・ギター", "bpm": 100, "lead": "rhodes", "back": "clean", "key": 62, "mode": "lydian", "chords": "2145", "pattern": "b.a...c..d..c..a", "beat": "funk"}, "loopStart": 0, "loopEnd": 19.2, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.15.rain", "sourceCueId": "hour.15.clear", "title": "15時のフュージョン（雨）", "placeholder": true, "conditions": {"hour": 15, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "フュージョン", "instruments": "エレピ・ギター", "bpm": 100, "lead": "rhodes", "back": "clean", "key": 62, "mode": "lydian", "chords": "2145", "pattern": "b.a...c..d..c..a", "beat": "funk"}, "loopStart": 0, "loopEnd": 19.2, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.15.snow", "sourceCueId": "hour.15.clear", "title": "15時のフュージョン（雪）", "placeholder": true, "conditions": {"hour": 15, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "フュージョン", "instruments": "エレピ・ギター", "bpm": 100, "lead": "rhodes", "back": "clean", "key": 62, "mode": "lydian", "chords": "2145", "pattern": "b.a...c..d..c..a", "beat": "funk"}, "loopStart": 0, "loopEnd": 19.2, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.16.clear", "title": "16時のソフトロック（晴れ）", "placeholder": true, "conditions": {"hour": 16, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ソフトロック", "instruments": "クリーンギター", "bpm": 96, "lead": "clean", "back": "guitar", "key": 55, "mode": "major", "chords": "1564", "pattern": "b...a.c.b.d...c.", "beat": "pop"}, "loopStart": 0, "loopEnd": 20.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.16.rain", "sourceCueId": "hour.16.clear", "title": "16時のソフトロック（雨）", "placeholder": true, "conditions": {"hour": 16, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ソフトロック", "instruments": "クリーンギター", "bpm": 96, "lead": "clean", "back": "guitar", "key": 55, "mode": "major", "chords": "1564", "pattern": "b...a.c.b.d...c.", "beat": "pop"}, "loopStart": 0, "loopEnd": 20.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.16.snow", "sourceCueId": "hour.16.clear", "title": "16時のソフトロック（雪）", "placeholder": true, "conditions": {"hour": 16, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ソフトロック", "instruments": "クリーンギター", "bpm": 96, "lead": "clean", "back": "guitar", "key": 55, "mode": "major", "chords": "1564", "pattern": "b...a.c.b.d...c.", "beat": "pop"}, "loopStart": 0, "loopEnd": 20.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.17.clear", "title": "17時のメロウジャズ（晴れ）", "placeholder": true, "conditions": {"hour": 17, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "メロウジャズ", "instruments": "サックス・エレピ", "bpm": 88, "lead": "sax", "back": "rhodes", "key": 58, "mode": "jazz", "chords": "1625", "pattern": "b....c....a.c...", "beat": "swing"}, "loopStart": 0, "loopEnd": 21.818181818181817, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.17.rain", "sourceCueId": "hour.17.clear", "title": "17時のメロウジャズ（雨）", "placeholder": true, "conditions": {"hour": 17, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "メロウジャズ", "instruments": "サックス・エレピ", "bpm": 88, "lead": "sax", "back": "rhodes", "key": 58, "mode": "jazz", "chords": "1625", "pattern": "b....c....a.c...", "beat": "swing"}, "loopStart": 0, "loopEnd": 21.818181818181817, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.17.snow", "sourceCueId": "hour.17.clear", "title": "17時のメロウジャズ（雪）", "placeholder": true, "conditions": {"hour": 17, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "メロウジャズ", "instruments": "サックス・エレピ", "bpm": 88, "lead": "sax", "back": "rhodes", "key": 58, "mode": "jazz", "chords": "1625", "pattern": "b....c....a.c...", "beat": "swing"}, "loopStart": 0, "loopEnd": 21.818181818181817, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.18.clear", "title": "18時のフォーク（晴れ）", "placeholder": true, "conditions": {"hour": 18, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "フォーク", "instruments": "ギター・弦", "bpm": 80, "lead": "guitar", "back": "strings", "key": 62, "mode": "major", "chords": "1451", "pattern": "b...d...c.....a.", "beat": "none"}, "loopStart": 0, "loopEnd": 24.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.18.rain", "sourceCueId": "hour.18.clear", "title": "18時のフォーク（雨）", "placeholder": true, "conditions": {"hour": 18, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "フォーク", "instruments": "ギター・弦", "bpm": 80, "lead": "guitar", "back": "strings", "key": 62, "mode": "major", "chords": "1451", "pattern": "b...d...c.....a.", "beat": "none"}, "loopStart": 0, "loopEnd": 24.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.18.snow", "sourceCueId": "hour.18.clear", "title": "18時のフォーク（雪）", "placeholder": true, "conditions": {"hour": 18, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "フォーク", "instruments": "ギター・弦", "bpm": 80, "lead": "guitar", "back": "strings", "key": 62, "mode": "major", "chords": "1451", "pattern": "b...d...c.....a.", "beat": "none"}, "loopStart": 0, "loopEnd": 24.0, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.19.clear", "title": "19時のシャンソン（晴れ）", "placeholder": true, "conditions": {"hour": 19, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "シャンソン", "instruments": "アコーディオン", "bpm": 84, "lead": "accordion", "back": "pizz", "key": 60, "mode": "minor", "chords": "1451", "pattern": "b...c.c.b...c.c.", "beat": "soft"}, "loopStart": 0, "loopEnd": 22.857142857142858, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.19.rain", "sourceCueId": "hour.19.clear", "title": "19時のシャンソン（雨）", "placeholder": true, "conditions": {"hour": 19, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "シャンソン", "instruments": "アコーディオン", "bpm": 84, "lead": "accordion", "back": "pizz", "key": 60, "mode": "minor", "chords": "1451", "pattern": "b...c.c.b...c.c.", "beat": "soft"}, "loopStart": 0, "loopEnd": 22.857142857142858, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.19.snow", "sourceCueId": "hour.19.clear", "title": "19時のシャンソン（雪）", "placeholder": true, "conditions": {"hour": 19, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "シャンソン", "instruments": "アコーディオン", "bpm": 84, "lead": "accordion", "back": "pizz", "key": 60, "mode": "minor", "chords": "1451", "pattern": "b...c.c.b...c.c.", "beat": "soft"}, "loopStart": 0, "loopEnd": 22.857142857142858, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.20.clear", "title": "20時のスムースジャズ（晴れ）", "placeholder": true, "conditions": {"hour": 20, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "スムースジャズ", "instruments": "サックス・ピアノ", "bpm": 82, "lead": "sax", "back": "piano", "key": 63, "mode": "jazz", "chords": "2516", "pattern": "b..a..c....d..c.", "beat": "soft"}, "loopStart": 0, "loopEnd": 23.414634146341463, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.20.rain", "sourceCueId": "hour.20.clear", "title": "20時のスムースジャズ（雨）", "placeholder": true, "conditions": {"hour": 20, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "スムースジャズ", "instruments": "サックス・ピアノ", "bpm": 82, "lead": "sax", "back": "piano", "key": 63, "mode": "jazz", "chords": "2516", "pattern": "b..a..c....d..c.", "beat": "soft"}, "loopStart": 0, "loopEnd": 23.414634146341463, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.20.snow", "sourceCueId": "hour.20.clear", "title": "20時のスムースジャズ（雪）", "placeholder": true, "conditions": {"hour": 20, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "スムースジャズ", "instruments": "サックス・ピアノ", "bpm": 82, "lead": "sax", "back": "piano", "key": 63, "mode": "jazz", "chords": "2516", "pattern": "b..a..c....d..c.", "beat": "soft"}, "loopStart": 0, "loopEnd": 23.414634146341463, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.21.clear", "title": "21時のラウンジ（晴れ）", "placeholder": true, "conditions": {"hour": 21, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "ラウンジ", "instruments": "Rhodes・ベース", "bpm": 78, "lead": "rhodes", "back": "bass", "key": 61, "mode": "jazz", "chords": "4261", "pattern": "b.....c.b..a..d.", "beat": "swing"}, "loopStart": 0, "loopEnd": 24.615384615384617, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.21.rain", "sourceCueId": "hour.21.clear", "title": "21時のラウンジ（雨）", "placeholder": true, "conditions": {"hour": 21, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "ラウンジ", "instruments": "Rhodes・ベース", "bpm": 78, "lead": "rhodes", "back": "bass", "key": 61, "mode": "jazz", "chords": "4261", "pattern": "b.....c.b..a..d.", "beat": "swing"}, "loopStart": 0, "loopEnd": 24.615384615384617, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.21.snow", "sourceCueId": "hour.21.clear", "title": "21時のラウンジ（雪）", "placeholder": true, "conditions": {"hour": 21, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "ラウンジ", "instruments": "Rhodes・ベース", "bpm": 78, "lead": "rhodes", "back": "bass", "key": 61, "mode": "jazz", "chords": "4261", "pattern": "b.....c.b..a..d.", "beat": "swing"}, "loopStart": 0, "loopEnd": 24.615384615384617, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.22.clear", "title": "22時のチルアウト（晴れ）", "placeholder": true, "conditions": {"hour": 22, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "チルアウト", "instruments": "シンセ・ギター", "bpm": 74, "lead": "pad", "back": "clean", "key": 57, "mode": "dorian", "chords": "1741", "pattern": "b..d....a....e..", "beat": "soft"}, "loopStart": 0, "loopEnd": 25.945945945945947, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.22.rain", "sourceCueId": "hour.22.clear", "title": "22時のチルアウト（雨）", "placeholder": true, "conditions": {"hour": 22, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "チルアウト", "instruments": "シンセ・ギター", "bpm": 74, "lead": "pad", "back": "clean", "key": 57, "mode": "dorian", "chords": "1741", "pattern": "b..d....a....e..", "beat": "soft"}, "loopStart": 0, "loopEnd": 25.945945945945947, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.22.snow", "sourceCueId": "hour.22.clear", "title": "22時のチルアウト（雪）", "placeholder": true, "conditions": {"hour": 22, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "チルアウト", "instruments": "シンセ・ギター", "bpm": 74, "lead": "pad", "back": "clean", "key": 57, "mode": "dorian", "chords": "1741", "pattern": "b..d....a....e..", "beat": "soft"}, "loopStart": 0, "loopEnd": 25.945945945945947, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.23.clear", "title": "23時の深夜ジャズ（晴れ）", "placeholder": true, "conditions": {"hour": 23, "weather": "clear"}, "priority": 10, "path": null, "synth": {"genre": "深夜ジャズ", "instruments": "コントラバス・ブラシ", "bpm": 68, "lead": "bass", "back": "rhodes", "key": 58, "mode": "jazz", "chords": "6251", "pattern": "c......d..c.....", "beat": "brush"}, "loopStart": 0, "loopEnd": 28.235294117647058, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.23.rain", "sourceCueId": "hour.23.clear", "title": "23時の深夜ジャズ（雨）", "placeholder": true, "conditions": {"hour": 23, "weather": "rain"}, "priority": 20, "path": null, "synth": {"genre": "深夜ジャズ", "instruments": "コントラバス・ブラシ", "bpm": 68, "lead": "bass", "back": "rhodes", "key": 58, "mode": "jazz", "chords": "6251", "pattern": "c......d..c.....", "beat": "brush"}, "loopStart": 0, "loopEnd": 28.235294117647058, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "hour.23.snow", "sourceCueId": "hour.23.clear", "title": "23時の深夜ジャズ（雪）", "placeholder": true, "conditions": {"hour": 23, "weather": "snow"}, "priority": 20, "path": null, "synth": {"genre": "深夜ジャズ", "instruments": "コントラバス・ブラシ", "bpm": 68, "lead": "bass", "back": "rhodes", "key": 58, "mode": "jazz", "chords": "6251", "pattern": "c......d..c.....", "beat": "brush"}, "loopStart": 0, "loopEnd": 28.235294117647058, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "gallery", "title": "白い回廊", "placeholder": true, "conditions": {"area": "gallery"}, "priority": 50, "path": null, "synth": {"genre": "白い回廊", "instruments": "フェルトピアノ・弦", "bpm": 72, "lead": "felt", "back": "strings", "key": 60, "mode": "major", "chords": "1425", "pattern": "b.......c.......", "beat": "none"}, "loopStart": 0, "loopEnd": 26.666666666666668, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "impressionism", "title": "光の粒", "placeholder": true, "conditions": {"exhibitCueId": "impressionism"}, "priority": 60, "path": null, "synth": {"genre": "光の粒", "instruments": "ハープ・パッド", "bpm": 66, "lead": "harp", "back": "pad", "key": 65, "mode": "lydian", "chords": "1214", "pattern": "b...d..e...a....", "beat": "none"}, "loopStart": 0, "loopEnd": 29.09090909090909, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "romantic", "title": "宵の手紙", "placeholder": true, "conditions": {"exhibitCueId": "romantic"}, "priority": 60, "path": null, "synth": {"genre": "宵の手紙", "instruments": "チェロ・ピアノ", "bpm": 62, "lead": "cello", "back": "felt", "key": 57, "mode": "minor", "chords": "1645", "pattern": "b..a..d...e.d...", "beat": "none"}, "loopStart": 0, "loopEnd": 30.967741935483872, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "ukiyoe", "title": "橋のたもと", "placeholder": true, "conditions": {"exhibitCueId": "ukiyoe"}, "priority": 60, "path": null, "synth": {"genre": "橋のたもと", "instruments": "三味線・笛", "bpm": 82, "lead": "shamisen", "back": "flute", "key": 62, "mode": "pent", "chords": "1415", "pattern": "b.....a.....d...", "beat": "none"}, "loopStart": 0, "loopEnd": 23.414634146341463, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "viewing", "title": "額の向こう", "placeholder": true, "conditions": {"viewing": true}, "priority": 70, "path": null, "synth": {"genre": "額の向こう", "instruments": "ピアノ・弦", "bpm": 56, "lead": "felt", "back": "strings", "key": 62, "mode": "major", "chords": "1641", "pattern": "c...........a...", "beat": "none"}, "loopStart": 0, "loopEnd": 34.285714285714285, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "water-lilies", "title": "睡蓮の水面", "placeholder": true, "conditions": {"artId": "water-lilies"}, "priority": 70, "path": null, "synth": {"genre": "睡蓮の水面", "instruments": "ハープ・ベル", "bpm": 58, "lead": "harp", "back": "bell", "key": 60, "mode": "whole", "chords": "1321", "pattern": "a.....d...e.....", "beat": "none"}, "loopStart": 0, "loopEnd": 33.10344827586207, "rights": "本作用の独自作曲・合成音（仮音源）"},
-{"id": "title", "title": "みんなのアトリエじま", "placeholder": true, "conditions": {"special": "title"}, "priority": 90, "path": null, "synth": {"genre": "みんなのアトリエじま", "instruments": "フルート・ハープ", "bpm": 86, "lead": "flute", "back": "harp", "key": 60, "mode": "major", "chords": "1465", "pattern": "b.a.d...c...e.a.", "beat": "soft"}, "loopStart": 0, "loopEnd": 22.325581395348838, "rights": "本作用の独自作曲・合成音（仮音源）"}
-]}
+{
+  "schemaVersion": 1,
+  "cues": [
+    {
+      "id": "hour.00.clear",
+      "title": "00時のナイトジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 0,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/d79cf9737b9c.mp3",
+      "synth": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72,
+        "lead": "rhodes",
+        "back": "bass",
+        "key": 60,
+        "mode": "jazz",
+        "chords": "1642",
+        "pattern": "b...c..b..c.....",
+        "beat": "soft"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 145.882,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "d79cf9737b9c765821db5a6ca0d61fd0f86062e81b96689d7fafbc8b359f2915",
+      "bpm": 70.8,
+      "key": "D#m (推定)",
+      "duration": 149.36,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.49,
+      "peakDbTP": -2.91,
+      "loopStartSample": 5712,
+      "loopEndSample": 7002336,
+      "gain": -5.5
+    },
+    {
+      "id": "hour.00.rain",
+      "sourceCueId": "hour.00.clear",
+      "title": "00時のナイトジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 0,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72,
+        "lead": "rhodes",
+        "back": "bass",
+        "key": 60,
+        "mode": "jazz",
+        "chords": "1642",
+        "pattern": "b...c..b..c.....",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 26.666666666666668,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.00.snow",
+      "sourceCueId": "hour.00.clear",
+      "title": "00時のナイトジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 0,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72,
+        "lead": "rhodes",
+        "back": "bass",
+        "key": 60,
+        "mode": "jazz",
+        "chords": "1642",
+        "pattern": "b...c..b..c.....",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 26.666666666666668,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.01.clear",
+      "title": "01時のアンビエント（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 1,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/51e170b50f51.mp3",
+      "synth": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60,
+        "lead": "bell",
+        "back": "pad",
+        "key": 62,
+        "mode": "major",
+        "chords": "1451",
+        "pattern": "c.........a.....",
+        "beat": "none"
+      },
+      "loopStart": 0.096,
+      "loopEnd": 120.096,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "51e170b50f515036665dd6003a1c26b32c62dea4a2fc3e97fbe50a3abee3e06e",
+      "bpm": 60,
+      "key": "F#m (推定)",
+      "duration": 123.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.33,
+      "peakDbTP": -3.66,
+      "loopStartSample": 4608,
+      "loopEndSample": 5764608,
+      "gain": -6.7
+    },
+    {
+      "id": "hour.01.rain",
+      "sourceCueId": "hour.01.clear",
+      "title": "01時のアンビエント（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 1,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60,
+        "lead": "bell",
+        "back": "pad",
+        "key": 62,
+        "mode": "major",
+        "chords": "1451",
+        "pattern": "c.........a.....",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 32,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.01.snow",
+      "sourceCueId": "hour.01.clear",
+      "title": "01時のアンビエント（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 1,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60,
+        "lead": "bell",
+        "back": "pad",
+        "key": 62,
+        "mode": "major",
+        "chords": "1451",
+        "pattern": "c.........a.....",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 32,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.02.clear",
+      "title": "02時のバラード（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 2,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/156385601312.mp3",
+      "synth": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58,
+        "lead": "felt",
+        "back": "felt",
+        "key": 57,
+        "mode": "minor",
+        "chords": "1634",
+        "pattern": "b...a...d...a...",
+        "beat": "none"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 135.968,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "156385601312fa6844761983e1d462634222ddc13e80d64bef266fd5520a2fe9",
+      "bpm": 58.3,
+      "key": "D# (推定)",
+      "duration": 137.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.44,
+      "peakDbTP": -2.96,
+      "loopStartSample": 5712,
+      "loopEndSample": 6526464,
+      "gain": -6.6
+    },
+    {
+      "id": "hour.02.rain",
+      "sourceCueId": "hour.02.clear",
+      "title": "02時のバラード（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 2,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58,
+        "lead": "felt",
+        "back": "felt",
+        "key": 57,
+        "mode": "minor",
+        "chords": "1634",
+        "pattern": "b...a...d...a...",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 33.10344827586207,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.02.snow",
+      "sourceCueId": "hour.02.clear",
+      "title": "02時のバラード（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 2,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58,
+        "lead": "felt",
+        "back": "felt",
+        "key": 57,
+        "mode": "minor",
+        "chords": "1634",
+        "pattern": "b...a...d...a...",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 33.10344827586207,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.03.clear",
+      "title": "03時のユーモラスジャズ（晴れ）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 3,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": null,
+      "synth": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76,
+        "lead": "bassoon",
+        "back": "pizz",
+        "key": 55,
+        "mode": "dorian",
+        "chords": "1425",
+        "pattern": "b..a..d.b...c...",
+        "beat": "skip"
+      },
+      "loopStart": 0,
+      "loopEnd": 25.263157894736842,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.03.rain",
+      "sourceCueId": "hour.03.clear",
+      "title": "03時のユーモラスジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 3,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76,
+        "lead": "bassoon",
+        "back": "pizz",
+        "key": 55,
+        "mode": "dorian",
+        "chords": "1425",
+        "pattern": "b..a..d.b...c...",
+        "beat": "skip"
+      },
+      "loopStart": 0,
+      "loopEnd": 25.263157894736842,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.03.snow",
+      "sourceCueId": "hour.03.clear",
+      "title": "03時のユーモラスジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 3,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76,
+        "lead": "bassoon",
+        "back": "pizz",
+        "key": 55,
+        "mode": "dorian",
+        "chords": "1425",
+        "pattern": "b..a..d.b...c...",
+        "beat": "skip"
+      },
+      "loopStart": 0,
+      "loopEnd": 25.263157894736842,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.04.clear",
+      "title": "04時のドリームポップ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 4,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/ff656b34bb0b.mp3",
+      "synth": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64,
+        "lead": "pad",
+        "back": "clean",
+        "key": 59,
+        "mode": "major",
+        "chords": "4165",
+        "pattern": "a..d...a..e...d.",
+        "beat": "none"
+      },
+      "loopStart": 0.131,
+      "loopEnd": 134.71,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "ff656b34bb0bf4857dd68b341633aebd0e3db825bd3549f8463a1440cbc25e2c",
+      "bpm": 64.2,
+      "key": "E (推定)",
+      "duration": 141,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.5,
+      "peakDbTP": -3.8,
+      "loopStartSample": 6288,
+      "loopEndSample": 6466080,
+      "gain": -6.5
+    },
+    {
+      "id": "hour.04.rain",
+      "sourceCueId": "hour.04.clear",
+      "title": "04時のドリームポップ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 4,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64,
+        "lead": "pad",
+        "back": "clean",
+        "key": 59,
+        "mode": "major",
+        "chords": "4165",
+        "pattern": "a..d...a..e...d.",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 30,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.04.snow",
+      "sourceCueId": "hour.04.clear",
+      "title": "04時のドリームポップ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 4,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64,
+        "lead": "pad",
+        "back": "clean",
+        "key": 59,
+        "mode": "major",
+        "chords": "4165",
+        "pattern": "a..d...a..e...d.",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 30,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.05.clear",
+      "title": "05時の印象主義（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 5,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/fa691edd3b93.mp3",
+      "synth": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68,
+        "lead": "piano",
+        "back": "harp",
+        "key": 65,
+        "mode": "lydian",
+        "chords": "1241",
+        "pattern": "b.a.d.e...d.a...",
+        "beat": "none"
+      },
+      "loopStart": 0.108,
+      "loopEnd": 134.423,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "fa691edd3b9306c92a9ce4b616483902daf0d6ef36a6365d25ca931b723f9805",
+      "bpm": 67.9,
+      "key": "C (推定)",
+      "duration": 138.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.63,
+      "peakDbTP": -2.91,
+      "loopStartSample": 5184,
+      "loopEndSample": 6452304,
+      "gain": -7.4
+    },
+    {
+      "id": "hour.05.rain",
+      "sourceCueId": "hour.05.clear",
+      "title": "05時の印象主義（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 5,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68,
+        "lead": "piano",
+        "back": "harp",
+        "key": 65,
+        "mode": "lydian",
+        "chords": "1241",
+        "pattern": "b.a.d.e...d.a...",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.05.snow",
+      "sourceCueId": "hour.05.clear",
+      "title": "05時の印象主義（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 5,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68,
+        "lead": "piano",
+        "back": "harp",
+        "key": 65,
+        "mode": "lydian",
+        "chords": "1241",
+        "pattern": "b.a.d.e...d.a...",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.06.clear",
+      "title": "06時のアコースティック（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 6,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/0bb9c2e81d2a.mp3",
+      "synth": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82,
+        "lead": "flute",
+        "back": "guitar",
+        "key": 62,
+        "mode": "major",
+        "chords": "1564",
+        "pattern": "b...c...a.d.c...",
+        "beat": "soft"
+      },
+      "loopStart": 0.177,
+      "loopEnd": 137.237,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "0bb9c2e81d2a911dff30415256fb9ca50da9473cc871012e9a799ae9368aed45",
+      "bpm": 82.3,
+      "key": "F (推定)",
+      "duration": 141.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.39,
+      "peakDbTP": -3.57,
+      "loopStartSample": 8496,
+      "loopEndSample": 6587376,
+      "gain": -6.6
+    },
+    {
+      "id": "hour.06.rain",
+      "sourceCueId": "hour.06.clear",
+      "title": "06時のアコースティック（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 6,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82,
+        "lead": "flute",
+        "back": "guitar",
+        "key": 62,
+        "mode": "major",
+        "chords": "1564",
+        "pattern": "b...c...a.d.c...",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 23.414634146341463,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.06.snow",
+      "sourceCueId": "hour.06.clear",
+      "title": "06時のアコースティック（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 6,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82,
+        "lead": "flute",
+        "back": "guitar",
+        "key": 62,
+        "mode": "major",
+        "chords": "1564",
+        "pattern": "b...c...a.d.c...",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 23.414634146341463,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.07.clear",
+      "title": "07時の朝のポップ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 7,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/8aa8acbffa79.mp3",
+      "synth": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102,
+        "lead": "clarinet",
+        "back": "uke",
+        "key": 60,
+        "mode": "major",
+        "chords": "1465",
+        "pattern": "b.c...c.b.c...c.",
+        "beat": "pop"
+      },
+      "loopStart": 0.108,
+      "loopEnd": 136.262,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "8aa8acbffa7993fdd21fb1bf4ade8c19172089e47297b98be76115cf150a73b7",
+      "bpm": 104,
+      "key": "D# (推定)",
+      "duration": 137.68,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.08,
+      "peakDbTP": -3.29,
+      "loopStartSample": 5184,
+      "loopEndSample": 6540576,
+      "alternates": [
+        {
+          "path": "assets/music/d9886a2f42f2.mp3",
+          "sha256": "d9886a2f42f24504998f0722b2c610af775f270a948eab106ccba489d32b2457",
+          "rights": {
+            "plan": "Premier",
+            "url": "https://suno.com/terms",
+            "downloadedOn": "2026-12-22"
+          },
+          "bpm": 103.2,
+          "key": "B (推定)",
+          "loopStart": 0.096,
+          "loopEnd": 141.957,
+          "duration": 144,
+          "sampleRate": 48000,
+          "loudnessLUFS": -14.45,
+          "peakDbTP": -3.9,
+          "loopStartSample": 4608,
+          "loopEndSample": 6813936,
+          "gain": -7.6
+        }
+      ],
+      "gain": -7.9
+    },
+    {
+      "id": "hour.07.rain",
+      "sourceCueId": "hour.07.clear",
+      "title": "07時の朝のポップ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 7,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102,
+        "lead": "clarinet",
+        "back": "uke",
+        "key": 60,
+        "mode": "major",
+        "chords": "1465",
+        "pattern": "b.c...c.b.c...c.",
+        "beat": "pop"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.823529411764707,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.07.snow",
+      "sourceCueId": "hour.07.clear",
+      "title": "07時の朝のポップ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 7,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102,
+        "lead": "clarinet",
+        "back": "uke",
+        "key": 60,
+        "mode": "major",
+        "chords": "1465",
+        "pattern": "b.c...c.b.c...c.",
+        "beat": "pop"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.823529411764707,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.08.clear",
+      "title": "08時のボサノバ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 8,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/388ec4c0979c.mp3",
+      "synth": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108,
+        "lead": "nylon",
+        "back": "nylon",
+        "key": 65,
+        "mode": "jazz",
+        "chords": "1625",
+        "pattern": "b..c..c.b...c.c.",
+        "beat": "latin"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 145.371,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "388ec4c0979c34f6f0d0f9d83eb0b201a141c233073707ce9e21eeae7da98b58",
+      "bpm": 107.4,
+      "key": "Am (推定)",
+      "duration": 147.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.32,
+      "peakDbTP": -4.36,
+      "loopStartSample": 5712,
+      "loopEndSample": 6977808,
+      "gain": -6.7
+    },
+    {
+      "id": "hour.08.rain",
+      "sourceCueId": "hour.08.clear",
+      "title": "08時のボサノバ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 8,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108,
+        "lead": "nylon",
+        "back": "nylon",
+        "key": 65,
+        "mode": "jazz",
+        "chords": "1625",
+        "pattern": "b..c..c.b...c.c.",
+        "beat": "latin"
+      },
+      "loopStart": 0,
+      "loopEnd": 17.77777777777778,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.08.snow",
+      "sourceCueId": "hour.08.clear",
+      "title": "08時のボサノバ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 8,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108,
+        "lead": "nylon",
+        "back": "nylon",
+        "key": 65,
+        "mode": "jazz",
+        "chords": "1625",
+        "pattern": "b..c..c.b...c.c.",
+        "beat": "latin"
+      },
+      "loopStart": 0,
+      "loopEnd": 17.77777777777778,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.09.clear",
+      "title": "09時のスウィング（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 9,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/dfb3d5eb3dae.mp3",
+      "synth": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116,
+        "lead": "piano",
+        "back": "bass",
+        "key": 63,
+        "mode": "jazz",
+        "chords": "3625",
+        "pattern": "b..c.a..d..c.a..",
+        "beat": "swing"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 143.869,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "dfb3d5eb3daee010bb5e3a2a77d69a3748b2051fce124464f06b4e8bb05b97ab",
+      "bpm": 115.2,
+      "key": "Cm (推定)",
+      "duration": 146.76,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.8,
+      "peakDbTP": -3.86,
+      "loopStartSample": 5712,
+      "loopEndSample": 6905712,
+      "gain": -7.2
+    },
+    {
+      "id": "hour.09.rain",
+      "sourceCueId": "hour.09.clear",
+      "title": "09時のスウィング（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 9,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116,
+        "lead": "piano",
+        "back": "bass",
+        "key": 63,
+        "mode": "jazz",
+        "chords": "3625",
+        "pattern": "b..c.a..d..c.a..",
+        "beat": "swing"
+      },
+      "loopStart": 0,
+      "loopEnd": 16.551724137931036,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.09.snow",
+      "sourceCueId": "hour.09.clear",
+      "title": "09時のスウィング（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 9,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116,
+        "lead": "piano",
+        "back": "bass",
+        "key": 63,
+        "mode": "jazz",
+        "chords": "3625",
+        "pattern": "b..c.a..d..c.a..",
+        "beat": "swing"
+      },
+      "loopStart": 0,
+      "loopEnd": 16.551724137931036,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.10.clear",
+      "title": "10時のカントリー（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 10,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/709c22212c1f.mp3",
+      "synth": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112,
+        "lead": "banjo",
+        "back": "guitar",
+        "key": 62,
+        "mode": "major",
+        "chords": "1415",
+        "pattern": "b.c.a.c.b.c.d.c.",
+        "beat": "skip"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 137.14,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "709c22212c1f1d4f421ffa9b24f9642228836ac31d28a5fe16340c071994d450",
+      "bpm": 112.1,
+      "key": "E (推定)",
+      "duration": 140.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.53,
+      "peakDbTP": -4.24,
+      "loopStartSample": 5712,
+      "loopEndSample": 6582720,
+      "gain": -6.5
+    },
+    {
+      "id": "hour.10.rain",
+      "sourceCueId": "hour.10.clear",
+      "title": "10時のカントリー（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 10,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112,
+        "lead": "banjo",
+        "back": "guitar",
+        "key": 62,
+        "mode": "major",
+        "chords": "1415",
+        "pattern": "b.c.a.c.b.c.d.c.",
+        "beat": "skip"
+      },
+      "loopStart": 0,
+      "loopEnd": 17.142857142857142,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.10.snow",
+      "sourceCueId": "hour.10.clear",
+      "title": "10時のカントリー（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 10,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112,
+        "lead": "banjo",
+        "back": "guitar",
+        "key": 62,
+        "mode": "major",
+        "chords": "1415",
+        "pattern": "b.c.a.c.b.c.d.c.",
+        "beat": "skip"
+      },
+      "loopStart": 0,
+      "loopEnd": 17.142857142857142,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.11.clear",
+      "title": "11時のアコースティックポップ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 11,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/bde2ee704979.mp3",
+      "synth": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105,
+        "lead": "marimba",
+        "back": "guitar",
+        "key": 59,
+        "mode": "major",
+        "chords": "6415",
+        "pattern": "b...c..a..c.d...",
+        "beat": "pop"
+      },
+      "loopStart": 0.096,
+      "loopEnd": 118.055,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "bde2ee7049792b3be957b382fb743a9a8961b8ba060bf24b8bf80c4cd1f5a42c",
+      "bpm": 105.8,
+      "key": "B (推定)",
+      "duration": 119.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.72,
+      "peakDbTP": -3.9,
+      "loopStartSample": 4608,
+      "loopEndSample": 5666640,
+      "gain": -6.3
+    },
+    {
+      "id": "hour.11.rain",
+      "sourceCueId": "hour.11.clear",
+      "title": "11時のアコースティックポップ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 11,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105,
+        "lead": "marimba",
+        "back": "guitar",
+        "key": 59,
+        "mode": "major",
+        "chords": "6415",
+        "pattern": "b...c..a..c.d...",
+        "beat": "pop"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.285714285714285,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.11.snow",
+      "sourceCueId": "hour.11.clear",
+      "title": "11時のアコースティックポップ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 11,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105,
+        "lead": "marimba",
+        "back": "guitar",
+        "key": 59,
+        "mode": "major",
+        "chords": "6415",
+        "pattern": "b...c..a..c.d...",
+        "beat": "pop"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.285714285714285,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.12.clear",
+      "title": "12時のラテンジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 12,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/e686acd419e9.mp3",
+      "synth": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118,
+        "lead": "piano",
+        "back": "piano",
+        "key": 60,
+        "mode": "dorian",
+        "chords": "1414",
+        "pattern": "b..c..a...c..d..",
+        "beat": "conga"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 138.659,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "e686acd419e90b23b8b3b4b6b11e6c8a09ff72a0082425f39af6d506de9bb242",
+      "bpm": 117.8,
+      "key": "E (推定)",
+      "duration": 142.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.82,
+      "peakDbTP": -4.25,
+      "loopStartSample": 5712,
+      "loopEndSample": 6655632,
+      "gain": -6.2
+    },
+    {
+      "id": "hour.12.rain",
+      "sourceCueId": "hour.12.clear",
+      "title": "12時のラテンジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 12,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118,
+        "lead": "piano",
+        "back": "piano",
+        "key": 60,
+        "mode": "dorian",
+        "chords": "1414",
+        "pattern": "b..c..a...c..d..",
+        "beat": "conga"
+      },
+      "loopStart": 0,
+      "loopEnd": 16.271186440677965,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.12.snow",
+      "sourceCueId": "hour.12.clear",
+      "title": "12時のラテンジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 12,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118,
+        "lead": "piano",
+        "back": "piano",
+        "key": 60,
+        "mode": "dorian",
+        "chords": "1414",
+        "pattern": "b..c..a...c..d..",
+        "beat": "conga"
+      },
+      "loopStart": 0,
+      "loopEnd": 16.271186440677965,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.13.clear",
+      "title": "13時のトロピカル（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 13,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/0791344f0b35.mp3",
+      "synth": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106,
+        "lead": "pan",
+        "back": "uke",
+        "key": 64,
+        "mode": "major",
+        "chords": "1545",
+        "pattern": "b.c..a..b..c..d.",
+        "beat": "latin"
+      },
+      "loopStart": 0.108,
+      "loopEnd": 85.822,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "0791344f0b35d3e9d5b5c46de92980c84e66da4ec6df70d104e7428c6d524653",
+      "bpm": 106.4,
+      "key": "A# (推定)",
+      "duration": 89.92,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.43,
+      "peakDbTP": -4.1,
+      "loopStartSample": 5184,
+      "loopEndSample": 4119456,
+      "gain": -6.6
+    },
+    {
+      "id": "hour.13.rain",
+      "sourceCueId": "hour.13.clear",
+      "title": "13時のトロピカル（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 13,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106,
+        "lead": "pan",
+        "back": "uke",
+        "key": 64,
+        "mode": "major",
+        "chords": "1545",
+        "pattern": "b.c..a..b..c..d.",
+        "beat": "latin"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.11320754716981,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.13.snow",
+      "sourceCueId": "hour.13.clear",
+      "title": "13時のトロピカル（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 13,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106,
+        "lead": "pan",
+        "back": "uke",
+        "key": 64,
+        "mode": "major",
+        "chords": "1545",
+        "pattern": "b.c..a..b..c..d.",
+        "beat": "latin"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.11320754716981,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.14.clear",
+      "title": "14時のファンク（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 14,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/f230f3b127f3.mp3",
+      "synth": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104,
+        "lead": "clav",
+        "back": "bass",
+        "key": 57,
+        "mode": "dorian",
+        "chords": "1474",
+        "pattern": "b..a.c.b..d..c.a",
+        "beat": "funk"
+      },
+      "loopStart": 0,
+      "loopEnd": 119.77,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "f230f3b127f3bb8d5594a5af656c44fcbc05a4ee378e4a0ae35d8e925139c84f",
+      "bpm": 104.2,
+      "key": "F (推定)",
+      "duration": 120.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.79,
+      "peakDbTP": -3.8,
+      "loopStartSample": 0,
+      "loopEndSample": 5748960,
+      "gain": -7.2
+    },
+    {
+      "id": "hour.14.rain",
+      "sourceCueId": "hour.14.clear",
+      "title": "14時のファンク（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 14,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104,
+        "lead": "clav",
+        "back": "bass",
+        "key": 57,
+        "mode": "dorian",
+        "chords": "1474",
+        "pattern": "b..a.c.b..d..c.a",
+        "beat": "funk"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.46153846153846,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.14.snow",
+      "sourceCueId": "hour.14.clear",
+      "title": "14時のファンク（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 14,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104,
+        "lead": "clav",
+        "back": "bass",
+        "key": 57,
+        "mode": "dorian",
+        "chords": "1474",
+        "pattern": "b..a.c.b..d..c.a",
+        "beat": "funk"
+      },
+      "loopStart": 0,
+      "loopEnd": 18.46153846153846,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.15.clear",
+      "title": "15時のフュージョン（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 15,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/019d741e2f8c.mp3",
+      "synth": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100,
+        "lead": "rhodes",
+        "back": "clean",
+        "key": 62,
+        "mode": "lydian",
+        "chords": "2145",
+        "pattern": "b.a...c..d..c..a",
+        "beat": "funk"
+      },
+      "loopStart": 0.096,
+      "loopEnd": 122.619,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "019d741e2f8c59a6f79bdd0adb8decc57f6ae5d54057e15bebd5330edc712d09",
+      "bpm": 99.9,
+      "key": "G# (推定)",
+      "duration": 127.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.93,
+      "peakDbTP": -4.41,
+      "loopStartSample": 4608,
+      "loopEndSample": 5885712,
+      "gain": -7.1
+    },
+    {
+      "id": "hour.15.rain",
+      "sourceCueId": "hour.15.clear",
+      "title": "15時のフュージョン（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 15,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100,
+        "lead": "rhodes",
+        "back": "clean",
+        "key": 62,
+        "mode": "lydian",
+        "chords": "2145",
+        "pattern": "b.a...c..d..c..a",
+        "beat": "funk"
+      },
+      "loopStart": 0,
+      "loopEnd": 19.2,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.15.snow",
+      "sourceCueId": "hour.15.clear",
+      "title": "15時のフュージョン（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 15,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100,
+        "lead": "rhodes",
+        "back": "clean",
+        "key": 62,
+        "mode": "lydian",
+        "chords": "2145",
+        "pattern": "b.a...c..d..c..a",
+        "beat": "funk"
+      },
+      "loopStart": 0,
+      "loopEnd": 19.2,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.16.clear",
+      "title": "16時のソフトロック（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 16,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/2c2f9425dfbe.mp3",
+      "synth": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96,
+        "lead": "clean",
+        "back": "guitar",
+        "key": 55,
+        "mode": "major",
+        "chords": "1564",
+        "pattern": "b...a.c.b.d...c.",
+        "beat": "pop"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 112.619,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "2c2f9425dfbe06909b531c0f5f538b6a96c15045567547692a07bdfdc4e12b1f",
+      "bpm": 96,
+      "key": "A (推定)",
+      "duration": 117.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.05,
+      "peakDbTP": -4.6,
+      "loopStartSample": 5712,
+      "loopEndSample": 5405712,
+      "gain": -6.9
+    },
+    {
+      "id": "hour.16.rain",
+      "sourceCueId": "hour.16.clear",
+      "title": "16時のソフトロック（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 16,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96,
+        "lead": "clean",
+        "back": "guitar",
+        "key": 55,
+        "mode": "major",
+        "chords": "1564",
+        "pattern": "b...a.c.b.d...c.",
+        "beat": "pop"
+      },
+      "loopStart": 0,
+      "loopEnd": 20,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.16.snow",
+      "sourceCueId": "hour.16.clear",
+      "title": "16時のソフトロック（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 16,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96,
+        "lead": "clean",
+        "back": "guitar",
+        "key": 55,
+        "mode": "major",
+        "chords": "1564",
+        "pattern": "b...a.c.b.d...c.",
+        "beat": "pop"
+      },
+      "loopStart": 0,
+      "loopEnd": 20,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.17.clear",
+      "title": "17時のメロウジャズ（晴れ）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 17,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": null,
+      "synth": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88,
+        "lead": "sax",
+        "back": "rhodes",
+        "key": 58,
+        "mode": "jazz",
+        "chords": "1625",
+        "pattern": "b....c....a.c...",
+        "beat": "swing"
+      },
+      "loopStart": 0,
+      "loopEnd": 21.818181818181817,
+      "rights": "本作用の独自作曲・合成音（仮音源）",
+      "sourceCueId": "hour.17.rain"
+    },
+    {
+      "id": "hour.17.rain",
+      "sourceCueId": "hour.17.clear",
+      "title": "17時のメロウジャズ（雨）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 17,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": "assets/music/bca1802e91d9.mp3",
+      "synth": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88,
+        "lead": "sax",
+        "back": "rhodes",
+        "key": 58,
+        "mode": "jazz",
+        "chords": "1625",
+        "pattern": "b....c....a.c...",
+        "beat": "swing"
+      },
+      "loopStart": 0.166,
+      "loopEnd": 129.97,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "bca1802e91d9edaa09a5a17abc08dad674f95c00b5a84dfb707bca4560bf1228",
+      "bpm": 86.9,
+      "key": "Cm (推定)",
+      "duration": 133.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.59,
+      "peakDbTP": -3.89,
+      "loopStartSample": 7968,
+      "loopEndSample": 6238560,
+      "alternates": [
+        {
+          "path": "assets/music/19e6e8fc8a8c.mp3",
+          "sha256": "19e6e8fc8a8c410b41a54954a6445dee3681aae95bc7b108d69d9c000a68558e",
+          "rights": {
+            "plan": "Premier",
+            "url": "https://suno.com/terms",
+            "downloadedOn": "2026-12-22"
+          },
+          "bpm": 84.9,
+          "key": "Am (推定)",
+          "loopStart": 0.154,
+          "loopEnd": 133.016,
+          "duration": 136.4,
+          "sampleRate": 48000,
+          "loudnessLUFS": -16.07,
+          "peakDbTP": -3.78,
+          "loopStartSample": 7392,
+          "loopEndSample": 6384768,
+          "gain": -5.9
+        }
+      ],
+      "gain": -6.4
+    },
+    {
+      "id": "hour.17.snow",
+      "sourceCueId": "hour.17.rain",
+      "title": "17時のメロウジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 17,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88,
+        "lead": "sax",
+        "back": "rhodes",
+        "key": 58,
+        "mode": "jazz",
+        "chords": "1625",
+        "pattern": "b....c....a.c...",
+        "beat": "swing"
+      },
+      "loopStart": 0,
+      "loopEnd": 21.818181818181817,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.18.clear",
+      "title": "18時のフォーク（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 18,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/c7bf6dae99a8.mp3",
+      "synth": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80,
+        "lead": "guitar",
+        "back": "strings",
+        "key": 62,
+        "mode": "major",
+        "chords": "1451",
+        "pattern": "b...d...c.....a.",
+        "beat": "none"
+      },
+      "loopStart": 0.166,
+      "loopEnd": 133.837,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "c7bf6dae99a86a5f41194fb37ff9767ede26cdc9929cea121316ecf9f927453c",
+      "bpm": 79,
+      "key": "G (推定)",
+      "duration": 136,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.69,
+      "peakDbTP": -2.43,
+      "loopStartSample": 7968,
+      "loopEndSample": 6424176,
+      "gain": -7.3
+    },
+    {
+      "id": "hour.18.rain",
+      "sourceCueId": "hour.18.clear",
+      "title": "18時のフォーク（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 18,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80,
+        "lead": "guitar",
+        "back": "strings",
+        "key": 62,
+        "mode": "major",
+        "chords": "1451",
+        "pattern": "b...d...c.....a.",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 24,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.18.snow",
+      "sourceCueId": "hour.18.clear",
+      "title": "18時のフォーク（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 18,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80,
+        "lead": "guitar",
+        "back": "strings",
+        "key": 62,
+        "mode": "major",
+        "chords": "1451",
+        "pattern": "b...d...c.....a.",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 24,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.19.clear",
+      "title": "19時のシャンソン（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 19,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/8100fa7c8e6a.mp3",
+      "synth": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84,
+        "lead": "accordion",
+        "back": "pizz",
+        "key": 60,
+        "mode": "minor",
+        "chords": "1451",
+        "pattern": "b...c.c.b...c.c.",
+        "beat": "soft"
+      },
+      "loopStart": 0.143,
+      "loopEnd": 144.312,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "8100fa7c8e6a3d87d2b83be49f7aa0937fc66715108b73b0f9c3f6c9667eff6d",
+      "bpm": 84.9,
+      "key": "Am (推定)",
+      "duration": 148.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.43,
+      "peakDbTP": -3.14,
+      "loopStartSample": 6864,
+      "loopEndSample": 6926976,
+      "gain": -7.6
+    },
+    {
+      "id": "hour.19.rain",
+      "sourceCueId": "hour.19.clear",
+      "title": "19時のシャンソン（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 19,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84,
+        "lead": "accordion",
+        "back": "pizz",
+        "key": 60,
+        "mode": "minor",
+        "chords": "1451",
+        "pattern": "b...c.c.b...c.c.",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 22.857142857142858,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.19.snow",
+      "sourceCueId": "hour.19.clear",
+      "title": "19時のシャンソン（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 19,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84,
+        "lead": "accordion",
+        "back": "pizz",
+        "key": 60,
+        "mode": "minor",
+        "chords": "1451",
+        "pattern": "b...c.c.b...c.c.",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 22.857142857142858,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.20.clear",
+      "title": "20時のスムースジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 20,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/3d4bc35b5f0d.mp3",
+      "synth": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82,
+        "lead": "sax",
+        "back": "piano",
+        "key": 63,
+        "mode": "jazz",
+        "chords": "2516",
+        "pattern": "b..a..c....d..c.",
+        "beat": "soft"
+      },
+      "loopStart": 0.177,
+      "loopEnd": 136.245,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "3d4bc35b5f0d5931802bd73c74dae2f4f9e7c11fef4e4111c3d822de2f92ad85",
+      "bpm": 82.9,
+      "key": "Bm (推定)",
+      "duration": 138.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.82,
+      "peakDbTP": -3.6,
+      "loopStartSample": 8496,
+      "loopEndSample": 6539760,
+      "gain": -6.2
+    },
+    {
+      "id": "hour.20.rain",
+      "sourceCueId": "hour.20.clear",
+      "title": "20時のスムースジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 20,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82,
+        "lead": "sax",
+        "back": "piano",
+        "key": 63,
+        "mode": "jazz",
+        "chords": "2516",
+        "pattern": "b..a..c....d..c.",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 23.414634146341463,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.20.snow",
+      "sourceCueId": "hour.20.clear",
+      "title": "20時のスムースジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 20,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82,
+        "lead": "sax",
+        "back": "piano",
+        "key": 63,
+        "mode": "jazz",
+        "chords": "2516",
+        "pattern": "b..a..c....d..c.",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 23.414634146341463,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.21.clear",
+      "title": "21時のラウンジ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 21,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/ac28ea74a516.mp3",
+      "synth": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78,
+        "lead": "rhodes",
+        "back": "bass",
+        "key": 61,
+        "mode": "jazz",
+        "chords": "4261",
+        "pattern": "b.....c.b..a..d.",
+        "beat": "swing"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 136.553,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "ac28ea74a5166c5776eafbd41fbe42b51175120f2156f8a03ab7cc8046a7c985",
+      "bpm": 77.4,
+      "key": "A#m (推定)",
+      "duration": 139.84,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.31,
+      "peakDbTP": -3.79,
+      "loopStartSample": 5712,
+      "loopEndSample": 6554544,
+      "gain": -6.7
+    },
+    {
+      "id": "hour.21.rain",
+      "sourceCueId": "hour.21.clear",
+      "title": "21時のラウンジ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 21,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78,
+        "lead": "rhodes",
+        "back": "bass",
+        "key": 61,
+        "mode": "jazz",
+        "chords": "4261",
+        "pattern": "b.....c.b..a..d.",
+        "beat": "swing"
+      },
+      "loopStart": 0,
+      "loopEnd": 24.615384615384617,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.21.snow",
+      "sourceCueId": "hour.21.clear",
+      "title": "21時のラウンジ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 21,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78,
+        "lead": "rhodes",
+        "back": "bass",
+        "key": 61,
+        "mode": "jazz",
+        "chords": "4261",
+        "pattern": "b.....c.b..a..d.",
+        "beat": "swing"
+      },
+      "loopStart": 0,
+      "loopEnd": 24.615384615384617,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.22.clear",
+      "title": "22時のチルアウト（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 22,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/49a5709fddd6.mp3",
+      "synth": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74,
+        "lead": "pad",
+        "back": "clean",
+        "key": 57,
+        "mode": "dorian",
+        "chords": "1741",
+        "pattern": "b..d....a....e..",
+        "beat": "soft"
+      },
+      "loopStart": 0.154,
+      "loopEnd": 127.156,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "49a5709fddd6a9872f43a8c6480492ab5dcd329746c425494c5dab43b0388532",
+      "bpm": 73.7,
+      "key": "B (推定)",
+      "duration": 129.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.38,
+      "peakDbTP": -3.78,
+      "loopStartSample": 7392,
+      "loopEndSample": 6103488,
+      "gain": -7.6
+    },
+    {
+      "id": "hour.22.rain",
+      "sourceCueId": "hour.22.clear",
+      "title": "22時のチルアウト（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 22,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74,
+        "lead": "pad",
+        "back": "clean",
+        "key": 57,
+        "mode": "dorian",
+        "chords": "1741",
+        "pattern": "b..d....a....e..",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 25.945945945945947,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.22.snow",
+      "sourceCueId": "hour.22.clear",
+      "title": "22時のチルアウト（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 22,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74,
+        "lead": "pad",
+        "back": "clean",
+        "key": 57,
+        "mode": "dorian",
+        "chords": "1741",
+        "pattern": "b..d....a....e..",
+        "beat": "soft"
+      },
+      "loopStart": 0,
+      "loopEnd": 25.945945945945947,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.23.clear",
+      "title": "23時の深夜ジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 23,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/0525c6dbfe0d.mp3",
+      "synth": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68,
+        "lead": "bass",
+        "back": "rhodes",
+        "key": 58,
+        "mode": "jazz",
+        "chords": "6251",
+        "pattern": "c......d..c.....",
+        "beat": "brush"
+      },
+      "loopStart": 0.201,
+      "loopEnd": 143.058,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "0525c6dbfe0d226b00aa54547c1b2f2a2f3a6acc4c31c537a01c4b0adb6eca4b",
+      "bpm": 67.2,
+      "key": "F#m (推定)",
+      "duration": 146.76,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.61,
+      "peakDbTP": -3.08,
+      "loopStartSample": 9648,
+      "loopEndSample": 6866784,
+      "gain": -5.4
+    },
+    {
+      "id": "hour.23.rain",
+      "sourceCueId": "hour.23.clear",
+      "title": "23時の深夜ジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 23,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68,
+        "lead": "bass",
+        "back": "rhodes",
+        "key": 58,
+        "mode": "jazz",
+        "chords": "6251",
+        "pattern": "c......d..c.....",
+        "beat": "brush"
+      },
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "hour.23.snow",
+      "sourceCueId": "hour.23.clear",
+      "title": "23時の深夜ジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 23,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "synth": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68,
+        "lead": "bass",
+        "back": "rhodes",
+        "key": 58,
+        "mode": "jazz",
+        "chords": "6251",
+        "pattern": "c......d..c.....",
+        "beat": "brush"
+      },
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "gallery",
+      "title": "白い回廊",
+      "placeholder": true,
+      "conditions": {
+        "area": "gallery"
+      },
+      "priority": 50,
+      "path": null,
+      "synth": {
+        "genre": "白い回廊",
+        "instruments": "フェルトピアノ・弦",
+        "bpm": 72,
+        "lead": "felt",
+        "back": "strings",
+        "key": 60,
+        "mode": "major",
+        "chords": "1425",
+        "pattern": "b.......c.......",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 26.666666666666668,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "impressionism",
+      "title": "光の粒",
+      "placeholder": false,
+      "conditions": {
+        "exhibitCueId": "impressionism"
+      },
+      "priority": 60,
+      "path": "assets/music/8a1cd3dfa853.mp3",
+      "synth": {
+        "genre": "光の粒",
+        "instruments": "ハープ・パッド",
+        "bpm": 66,
+        "lead": "harp",
+        "back": "pad",
+        "key": 65,
+        "mode": "lydian",
+        "chords": "1214",
+        "pattern": "b...d..e...a....",
+        "beat": "none"
+      },
+      "loopStart": 0.108,
+      "loopEnd": 94.653,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "8a1cd3dfa853d3b982912d59edf420acb8baaf954c1dbfc1370580dfd380ca8c",
+      "bpm": 66,
+      "key": "G (推定)",
+      "duration": 99.64,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.23,
+      "peakDbTP": -3.03,
+      "loopStartSample": 5184,
+      "loopEndSample": 4543344,
+      "alternates": [
+        {
+          "path": "assets/music/e18aacea823b.mp3",
+          "sha256": "e18aacea823b55d464d14693189e8c983baa0b9889af119e9ebfb8b721131ddc",
+          "rights": {
+            "plan": "Premier",
+            "url": "https://suno.com/terms",
+            "downloadedOn": "2026-12-22"
+          },
+          "bpm": 66.2,
+          "key": "Bm (推定)",
+          "loopStart": 0.108,
+          "loopEnd": 119.745,
+          "duration": 123.72,
+          "sampleRate": 48000,
+          "loudnessLUFS": -15.18,
+          "peakDbTP": -3.28,
+          "loopStartSample": 5184,
+          "loopEndSample": 5747760,
+          "gain": -6.8
+        }
+      ],
+      "gain": -6.8
+    },
+    {
+      "id": "romantic",
+      "title": "宵の手紙",
+      "placeholder": false,
+      "conditions": {
+        "exhibitCueId": "romantic"
+      },
+      "priority": 60,
+      "path": "assets/music/f0aa67175372.mp3",
+      "synth": {
+        "genre": "宵の手紙",
+        "instruments": "チェロ・ピアノ",
+        "bpm": 62,
+        "lead": "cello",
+        "back": "felt",
+        "key": 57,
+        "mode": "minor",
+        "chords": "1645",
+        "pattern": "b..a..d...e.d...",
+        "beat": "none"
+      },
+      "loopStart": 0.119,
+      "loopEnd": 133.453,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "f0aa6717537288c11c23dbc5a738f47be3e52af33d9e15f5237175e08473f37b",
+      "bpm": 63,
+      "key": "G (推定)",
+      "duration": 134.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.12,
+      "peakDbTP": -3.18,
+      "loopStartSample": 5712,
+      "loopEndSample": 6405744,
+      "gain": -6.9
+    },
+    {
+      "id": "ukiyoe",
+      "title": "橋のたもと",
+      "placeholder": false,
+      "conditions": {
+        "exhibitCueId": "ukiyoe"
+      },
+      "priority": 60,
+      "path": "assets/music/2c3d50f5d318.mp3",
+      "synth": {
+        "genre": "橋のたもと",
+        "instruments": "三味線・笛",
+        "bpm": 82,
+        "lead": "shamisen",
+        "back": "flute",
+        "key": 62,
+        "mode": "pent",
+        "chords": "1415",
+        "pattern": "b.....a.....d...",
+        "beat": "none"
+      },
+      "loopStart": 0.34,
+      "loopEnd": 133.512,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "2c3d50f5d3183a9e79a81ab29602dc8ec31d444b180d5ea13a932bffdd520491",
+      "bpm": 82.9,
+      "key": "F (推定)",
+      "duration": 137.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.85,
+      "peakDbTP": -3.21,
+      "loopStartSample": 16320,
+      "loopEndSample": 6408576,
+      "gain": -7.2
+    },
+    {
+      "id": "viewing",
+      "title": "額の向こう",
+      "placeholder": false,
+      "conditions": {
+        "viewing": true
+      },
+      "priority": 70,
+      "path": "assets/music/8b12641122f2.mp3",
+      "synth": {
+        "genre": "額の向こう",
+        "instruments": "ピアノ・弦",
+        "bpm": 56,
+        "lead": "felt",
+        "back": "strings",
+        "key": 62,
+        "mode": "major",
+        "chords": "1641",
+        "pattern": "c...........a...",
+        "beat": "none"
+      },
+      "loopStart": 0.084,
+      "loopEnd": 126.4,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "8b12641122f21087be2c53fe0e9b949da28c6652e080280280d43ba166be865e",
+      "bpm": 57,
+      "key": "D#m (推定)",
+      "duration": 132.12,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.82,
+      "peakDbTP": -3.18,
+      "loopStartSample": 4032,
+      "loopEndSample": 6067200,
+      "gain": -6.2
+    },
+    {
+      "id": "water-lilies",
+      "title": "睡蓮の水面",
+      "placeholder": true,
+      "conditions": {
+        "artId": "water-lilies"
+      },
+      "priority": 70,
+      "path": null,
+      "synth": {
+        "genre": "睡蓮の水面",
+        "instruments": "ハープ・ベル",
+        "bpm": 58,
+        "lead": "harp",
+        "back": "bell",
+        "key": 60,
+        "mode": "whole",
+        "chords": "1321",
+        "pattern": "a.....d...e.....",
+        "beat": "none"
+      },
+      "loopStart": 0,
+      "loopEnd": 33.10344827586207,
+      "rights": "本作用の独自作曲・合成音（仮音源）"
+    },
+    {
+      "id": "title",
+      "title": "みんなのアトリエじま",
+      "placeholder": false,
+      "conditions": {
+        "special": "title"
+      },
+      "priority": 90,
+      "path": "assets/music/2df85dd286b5.mp3",
+      "synth": {
+        "genre": "みんなのアトリエじま",
+        "instruments": "フルート・ハープ",
+        "bpm": 86,
+        "lead": "flute",
+        "back": "harp",
+        "key": 60,
+        "mode": "major",
+        "chords": "1465",
+        "pattern": "b.a.d...c...e.a.",
+        "beat": "soft"
+      },
+      "loopStart": 0.166,
+      "loopEnd": 110.892,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "2df85dd286b5fe5b24de4cc36a178ee34bd4a841310dfd9cd2ddd8c98bca093c",
+      "bpm": 86.7,
+      "key": "C (推定)",
+      "duration": 112.56,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.86,
+      "peakDbTP": -3.05,
+      "loopStartSample": 7968,
+      "loopEndSample": 5322816,
+      "gain": -7.1
+    }
+  ]
+}

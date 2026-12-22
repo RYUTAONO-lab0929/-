@@ -77,7 +77,8 @@ export function transport(synth,record) {
 }
 
 export function createAudio({cues,makeContext=()=>new AudioContext(),makeMedia=()=>new Audio(),
-  makeSynth=createSynth,schedule=setInterval,cancel=clearInterval}) {
+  makeSynth=createSynth,schedule=setInterval,cancel=clearInterval,
+  day=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5)}) {
   let ctx,synth,player,timer,context,lower=false,closed=false
   const volumes={music:1,ambience:1,sfx:1}
   function setVolumes(values) {
@@ -103,7 +104,7 @@ export function createAudio({cues,makeContext=()=>new AudioContext(),makeMedia=(
     if(!ctx) {
       ctx=makeContext()
       synth=makeSynth(ctx)
-      player=transport(synth,recordings(ctx,cues.cues??cues,makeMedia))
+      player=transport(synth,recordings(ctx,cues.cues??cues,makeMedia,day))
       setVolumes(volumes)
       duck(lower)
       if(context) {

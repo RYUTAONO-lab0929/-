@@ -53,7 +53,7 @@ state（必須の形）
  instances:[{id,variantId,artId,owner:'sepio'|'player'|'museum',location:'shop'|'bag'|'wall'|'returned',loan:null,transactionId}],
  appraisals:{[instanceId]:{truth,correct,regionHit,day}}, transactions:{[txId]:{type,instanceId,amount,day}},
  exhibitions:[{id,kind:'authentic'|'study',theme,title,period,placements:[{instanceId,wall:'north',x,y,frame}],labels,
-   wallColor,floor,light:{angle,temperature,intensity},music,fee,state:'draft'|'preview'|'open'|'closed'|'settled',settled,visits:[{resident,day,comment}],earnings}],
+   wallColor,floor,light:{angle(12..60 上から正面へ),temperature,intensity},music,fee,state:'draft'|'preview'|'open'|'closed'|'settled',settled,visits:[{resident,day,comment}],earnings}],
  furniture:[{id,kind,x,z,w,d,rot}], memories:[{resident,event,target,day}],
  mail:[{id,kind:'postcard',from,artId,hue,day,read,text}], processedDays:{['YYYY-MM-DD:対象ID']:true},
  unlocks:[], records:[], residents:{ryumi:{firstVisitDone:false}}, terrainDiff:[], settings:{}}
@@ -91,7 +91,7 @@ generateTerrain(seed) -> {width:112,height:96,tiles,...}, validateTerrain(t) -> 
 ## src/cast/index.js（cast担当）
 ```
 createCharacter(id, opts) -> {group, height, setMotion('idle'|'walk'|'sit'|'talk'|'work'), setMood('neutral'|'joy'|'anger'|'sad'|'happy'|'surprise'|'think'),
-  setSpeed(mps), lookAt(vec3|null), onFootstep(cb), update(dt), dispose()}
+  setSpeed(mps), lookAt(vec3|null), setSeatHeight(m|null), onFootstep(cb), update(dt), dispose()}
 ```
 id は `perne`, `sepio`, `ryumi`, `player`。+z が正面、足元が y=0、身長 1.1〜1.5。playerはベレー帽の小さな人間の移住者（opts.color）。
 

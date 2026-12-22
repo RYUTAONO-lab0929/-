@@ -5,7 +5,7 @@ import {createAudio} from '../../src/audio/index.js'
 
 async function setup(t,mode='ok',weather='rain'){
   const {cues}=JSON.parse(readFileSync(new URL('../../data/cues.json',import.meta.url)))
-  for(const c of cues) c.path=null
+  for(const c of cues){c.path=null;delete c.gain;delete c.alternates;if(c.weather!=='clear'&&/^hour\.17/.test(c.id)) delete c.sourceCueId}
   const file=cues.find(c=>c.id==='hour.07.clear')
   Object.assign(file,{path:'assets/music/test.wav',loopStart:1,loopEnd:5,gain:-6})
   if(mode==='own') Object.assign(cues.find(c=>c.id==='hour.07.rain'),{

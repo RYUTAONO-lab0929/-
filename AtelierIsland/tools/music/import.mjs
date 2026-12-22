@@ -22,7 +22,7 @@ function probe(file){
 }
 
 const hash=file=>createHash('sha256').update(readFileSync(file)).digest('hex')
-export function importFile(root,order,cue,file,options){
+export function importFile(root,order,cue,file,options,alternate=false){
   const bpm=Number(options.bpm),key=options.key
   const loopStart=Number(options['loop-start']),loopEnd=Number(options['loop-end'])
   const plan=options['rights-plan'],url=options['rights-url'],downloadedOn=options['downloaded-on']
@@ -42,7 +42,7 @@ export function importFile(root,order,cue,file,options){
     const sha256=hash(temp)
     const path='assets/music/'+sha256.slice(0,12)+ext
     const dest=join(root,path)
-    if(cue.path && cue.path!==path) throw Error('Cue already has a recording')
+    if(alternate ? !cue.path||cue.path===path : cue.path && cue.path!==path) throw Error('Cue already has a recording')
     try{
       if(hash(dest)!==sha256) throw Error('Hash prefix collision')
     }catch(error){
@@ -53,8 +53,11 @@ export function importFile(root,order,cue,file,options){
     const metadata={sha256,rights,bpm,key,loopStart,loopEnd,...measurements,
       loopStartSample:Math.round(loopStart*measurements.sampleRate),
       loopEndSample:Math.round(loopEnd*measurements.sampleRate)}
-    Object.assign(cue,metadata,{path,placeholder:false})
-    Object.assign(order,metadata,{plan,selected:path,status:'imported'})
+    if(alternate) cue.alternates=[...(cue.alternates??[]).filter(a=>a.path!==path),{path,...metadata}]
+    else{
+      Object.assign(cue,metadata,{path,placeholder:false})
+      Object.assign(order,metadata,{plan,selected:path,status:'imported'})
+    }
     if(!order.candidates.includes(path)) order.candidates.push(path)
   }finally{rmSync(temp,{force:true})}
 }

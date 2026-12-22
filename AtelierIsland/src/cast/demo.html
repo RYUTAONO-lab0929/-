@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>キャスト確認</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#f6e9da;font:14px/1.6 "Hiragino Maru Gothic ProN",sans-serif;color:#4a3428}canvas{display:block}#bar{position:fixed;left:12px;top:10px;display:flex;gap:8px;flex-wrap:wrap}select{font:inherit;padding:2px 6px;border:1px solid #c9a98a;border-radius:8px;background:#fff8ee;color:inherit}#info{position:fixed;left:12px;bottom:10px;white-space:pre;font-size:12px;opacity:.75}</style>
+<div id="bar"></div><div id="info"></div>
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/addons/":"../../vendor/three/addons/"}}</script>
+<script type="module">
+// ?id=perne|sepio|ryumi|player|all &motion= &mood= &view=front|side|back|turn|art|game|lineup|moods|motions &t=秒 &zoom= &speed= &color=
+import * as THREE from 'three';import {createCharacter,CAST_IDS,MOTIONS,MOODS} from './index.js';
+const q=new URLSearchParams(location.search),g=(k,d)=>q.get(k)??d;let id=g('id','perne'),motion=g('motion','idle'),mood=g('mood','neutral'),view=g('view','front');
+const R=new THREE.WebGLRenderer({antialias:true});R.setPixelRatio(Math.min(devicePixelRatio,2));R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFShadowMap;R.toneMapping=THREE.NeutralToneMapping;R.toneMappingExposure=1.0;document.body.append(R.domElement);
+const S=new THREE.Scene();const bg=new THREE.Color('#fbeedd');S.background=bg;
+S.add(new THREE.HemisphereLight('#fff6ea','#dcb99a',1.75));const sun=new THREE.DirectionalLight('#fff0da',2.3);sun.position.set(-2.6,5,4.2);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);const sc=sun.shadow.camera;sc.left=-4;sc.right=4;sc.top=4;sc.bottom=-4;sun.shadow.bias=-.0004;sun.shadow.normalBias=.02;sun.shadow.radius=5;S.add(sun);
+const rim=new THREE.DirectionalLight('#ffe9d8',.7);rim.position.set(3,3,-4);S.add(rim);
+const floor=new THREE.Mesh(new THREE.CircleGeometry(30,48).rotateX(-Math.PI/2),new THREE.MeshStandardMaterial({color:view==='game'?'#9dba74':'#f3dfc8',roughness:1}));floor.receiveShadow=true;S.add(floor);
+const cam=new THREE.PerspectiveCamera(view==='game'?32:26,1,.1,200),chars=[],logs=[];
+const add=(i,x,z,mo,m,ry=0)=>{const c=createCharacter(i,i==='player'&&g('color')?{color:'#'+g('color')}:{});c.group.position.set(x,0,z);c.group.rotation.y=ry;c.setMotion(mo);c.setMood(m);if(q.has('speed'))c.setSpeed(+g('speed'));S.add(c.group);chars.push(c);logs.push(i+' '+JSON.stringify({...c.stats,parts:undefined}));return c;};
+let look=[0,.68,0],dist=3.3,az=0,el=.10;
+if(view==='lineup'||view==='game'){['perne','sepio','ryumi','player'].forEach((i,k)=>add(i,(k-1.5)*1.35,0,motion,mood));dist=6.0;if(view==='game')dist=0;}
+else if(view==='moods'){const p=g('only')?g('only').split(','):MOODS;p.forEach((m,k)=>add(id,(k-(p.length-1)/2)*1.12,0,motion,m));dist=p.length*1.14+1;}
+else if(view==='motions'){MOTIONS.forEach((m,k)=>add(id,(k-2)*1.3,0,m,mood,+g('ry',0)));dist=7;}
+else if(view==='strip'){for(let k=0;k<6;k++){const c=add(id,(k-2.5)*1.15,0,motion,mood,+g('ry',0));for(let n=0;n<Math.round((+g('from',2)+k*+g('step',.11))*60);n++)c.update(1/60);}q.set('t','0');dist=6.6;}
+else if(view==='sits'){['perne','sepio','ryumi','player'].forEach((i,k)=>add(i,(k-1.5)*1.35,0,'sit',mood,+g('ry',0)));dist=6.2;}
+else if(view==='turn4'){[0,.7,Math.PI/2,Math.PI].forEach((a,k)=>add(id,(k-1.5)*1.4,0,motion,mood,a));dist=6;}
+else{add(id,0,0,motion,mood);az={side:Math.PI/2,back:Math.PI,art:-.42}[view]??0;}
+dist/=+g('zoom',1);if(q.has('y'))look[1]=+g('y');if(q.has('x'))look[0]=+g('x');if(q.has('az'))az=+g('az');if(q.has('el'))el=+g('el');
+if(g('look')){const [x,y,z]=g('look').split(',').map(Number);chars.forEach(c=>c.lookAt({x,y,z}));}
+const place=()=>{if(view==='game'){cam.position.set(0,9,13);cam.lookAt(0,.6,0);return;}cam.position.set(look[0]+Math.sin(az)*Math.cos(el)*dist,look[1]+Math.sin(el)*dist,look[2]+Math.cos(az)*Math.cos(el)*dist);cam.lookAt(...look);};
+const size=()=>{R.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();};addEventListener('resize',size);size();
+const bar=document.getElementById('bar'),sel=(n,l,v,f)=>{const s=document.createElement('select');s.ariaLabel=n;for(const o of l)s.add(new Option(o,o,false,o===v));s.onchange=()=>f(s.value);bar.append(s);},go=(k,v)=>{q.set(k,v);location.search=q;};
+if(!q.has('clean')){sel('キャラ',CAST_IDS,id,v=>go('id',v));sel('動き',MOTIONS,motion,v=>chars.forEach(c=>c.setMotion(v)));sel('気持ち',MOODS,mood,v=>chars.forEach(c=>c.setMood(v)));sel('向き',['front','side','back','turn','turn4','art','lineup','game','moods','motions'],view,v=>go('view',v));}
+window.cast=chars;window.logs=logs;const fixed=q.has('t');let last=performance.now(),n=0;if(fixed)for(let i=0;i<+g('t')*60;i++)chars.forEach(c=>c.update(1/60));
+R.setAnimationLoop(()=>{const now=performance.now(),dt=Math.min(.05,(now-last)/1000);last=now;if(!fixed)chars.forEach(c=>c.update(dt));if(view==='turn')az+=dt*.7;place();R.render(S,cam);if(n++===10&&!q.has('clean'))document.getElementById('info').textContent=logs.join('\n')+`\n描画 ${R.info.render.calls} 回 / 三角形 ${R.info.render.triangles}（影を含む）`;});
+</script></html>

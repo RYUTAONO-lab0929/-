@@ -1,0 +1,5 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import {existsSync, readFileSync} from 'node:fs'; import {createHash} from 'node:crypto';
+import {pickTake} from '../../src/audio/stream.js';
+const file = {path: 'a', alternates: [{path: 'b'}]}, root = new URL('../../', import.meta.url), cues = JSON.parse(readFileSync(new URL('data/cues.json', root))).cues;
+test('日替わりで交互に選び、読めない録音は飛ばす', () => { assert.equal(pickTake(file, 10).path, 'a'); assert.equal(pickTake(file, 11).path, 'b'); assert.equal(pickTake(file, 11, new Set(['b'])).path, 'a'); assert.equal(pickTake(file, 1, new Set(['a', 'b'])), undefined); assert.equal(pickTake(undefined, 3), undefined); });
+test('同梱の録音は実在し、ハッシュ・権利・くり返し範囲がそろう', () => { let n = 0; for (const c of cues) for (const r of [c, ...(c.alternates ?? [])]) if (r.path) { n++; const f = new URL(r.path, root); assert.ok(existsSync(f), r.path); assert.equal(createHash('sha256').update(readFileSync(f)).digest('hex'), r.sha256); assert.equal(r.rights.plan, 'Premier'); assert.ok(r.loopEnd - r.loopStart > 40 && r.loopEnd <= r.duration); assert.ok(r.peakDbTP + r.gain <= 0); } assert.ok(n > 0); });

@@ -26,7 +26,7 @@ export function plan(s,item) {
   return {
     id:'e'+(s.exhibitions.length+1),kind:study?'study':'authentic',theme:'',
     title:study?'模写研究展':'小さな一枚展',period:1,
-    placements:[{instanceId:item.id,wall:'north',x:5,y:1.6,frame:'wood'}],
+    placements:[{instanceId:item.id,wall:'north',x:5,y:1.6,frame:'gold'}],
     labels:[study?'模写研究':'真作'],wallColor:'#eee6d6',floor:'wood',
     light:{angle:30,temperature:4000,intensity:1},music:null,fee:0,
     state:'draft',settled:false,visits:[],earnings:0

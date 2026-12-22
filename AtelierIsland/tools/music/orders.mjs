@@ -38,6 +38,7 @@ function estimate(orders,options){
 export function run([cmd,...args],root=rootDir){
   const keys={plan:'credits-per-request songs-per-request downloads-per-month',
     approve:'',reserve:'model',mark:'job model',next:'',
+    alternate:'bpm key loop-start loop-end rights-plan rights-url downloaded-on',
     import:'bpm key loop-start loop-end rights-plan rights-url downloaded-on'}
   requireThat(Object.hasOwn(keys,cmd))
   const options=Object.fromEntries(keys[cmd].split(' ').filter(Boolean).map(k=>[k,{type:'string'}]))
@@ -73,10 +74,10 @@ export function run([cmd,...args],root=rootDir){
         o.status='submitted'
         o.model=values.model
         o.requestKey='atelier-'+id+'-'+randomUUID()
-      }else if(cmd==='import'){
-        valid(status==='downloaded')
+      }else if(cmd==='import'||cmd==='alternate'){
+        valid(status===(cmd==='import'?'downloaded':'imported'))
         const cuesFile=join(root,'data/cues.json'),data=read(cuesFile)
-        importFile(root,o,data.cues.find(c=>c.id===o.cueId),ids[1],values)
+        importFile(root,o,data.cues.find(c=>c.id===o.cueId),ids[1],values,cmd==='alternate')
         // Save cue first. A retry with the same hash is safe after interruption.
         save(cuesFile,data)
       }else{

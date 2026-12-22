@@ -4,11 +4,16 @@ const incoming=Float32Array.from({length:65},(_,i)=>Math.sin(i*Math.PI/128))
 const outgoing=incoming.slice().reverse()
 
 // Two preloaded decks. Media time locates the seam, AudioContext time drives gains.
-export function recordings(ctx,cues,makeMedia) {
+// 同じ場面に複数の録音(alternates)があれば day で日替わりに選ぶ。読めなかった録音は飛ばす。
+export function pickTake(file,day,failed=new Set()) {
+  const pool=[file,...(file?.alternates??[])].filter(f=>typeof f?.path==='string'&&f.path&&!failed.has(f.path))
+  return pool[((day%pool.length)+pool.length)%pool.length]
+}
+export function recordings(ctx,cues,makeMedia,day=()=>0) {
   const failed=new Set()
   return (cue,channel)=>{
-    const file=cue.path ? cue : cues.find(c=>c.id===cue.sourceCueId)
-    if(typeof file?.path!=='string'||!file.path||failed.has(file.path)) return
+    const file=pickTake(cue.path ? cue : cues.find(c=>c.id===cue.sourceCueId),day(),failed)
+    if(!file) return
     const {path,loopStart:start,loopEnd:end}=file
     const width=Math.min(.14,(end-start)/4)
     const decks=[]

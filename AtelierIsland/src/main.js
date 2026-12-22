@@ -1,7 +1,7 @@
 // 統合担当: 各モジュールをつなぎ、入力・カメラ・通しプレイの流れだけを持つ。規則は core に置く。
 import * as THREE from 'three';
 import * as core from './core/index.js';
-import {createWorld} from './world/index.js';
+import {createWorld, recommendRenderer} from './world/index.js';
 import {createCharacter} from './cast/index.js';
 import {createAudio} from './audio/index.js';
 import {createUI} from './ui/index.js';
@@ -40,8 +40,7 @@ async function start() {
   // --- 描画 ---
   const canvas = document.getElementById('stage');
   const renderer = new THREE.WebGLRenderer({canvas, antialias: true, powerPreference: 'high-performance'});
-  renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-  renderer.toneMapping = THREE.NeutralToneMapping;
+  recommendRenderer(renderer);
   let ratio = Math.min(devicePixelRatio, 2);
   const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(32, 1, 0.1, 260);
   const resize = () => { renderer.setPixelRatio(ratio); renderer.setSize(innerWidth, innerHeight, false); camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); };
@@ -52,7 +51,7 @@ async function start() {
   const ui = createUI({root: document.getElementById('ui'), getState: () => state, act, sfx, getClock,
     data: {...data, cues: cueFile.cues, island, publicOffers: () => state ? core.publicOffers(state, data) : [], hints: id => state ? core.hintsFor(state, data, id) : []}});
   const world = createWorld({renderer, scene, camera, island, seed: 1});
-  const spots = world.spots;
+  const spots = world.spots, painting = {area: 'outdoor', x: 53.4, z: 84.2, heading: -1.9};   // リュミがふだん海を描く場所
 
   // --- キャスト ---
   const actors = {};
@@ -62,7 +61,7 @@ async function start() {
   }
   const place = (a, s) => { a.area = s.area; a.x = s.x; a.z = s.z; a.heading = s.heading ?? a.heading; a.path = null; };
   const P = actors.player;
-  place(P, spots.spawn); place(actors.sepio, spots.sepio); place(actors.perne, spots.perne); place(actors.ryumi, spots.ryumiPath[0]);
+  place(P, spots.spawn); place(actors.sepio, spots.sepio); place(actors.perne, spots.perne); place(actors.ryumi, painting);
   actors.sepio.c.setMotion('work'); actors.perne.c.setMotion('idle'); actors.ryumi.c.setMotion('work');
   P.c.onFootstep(() => sfx('step.' + world.surfaceAt(P.area, P.x, P.z)));
 
@@ -180,7 +179,8 @@ async function start() {
     const r = act({type: 'visit.complete', exhibitionId: ex.id, resident: 'ryumi'}); if (!must(r)) return;
     const comment = openExhibit().visits.findLast(v => v.resident === 'ryumi').comment;
     await say('ryumi', ['わあ。扉をあけたら、絵がこっちを見ていたの。', ...[comment].flat(), 'この色、わすれないうちに帰って描かなくちゃ。あした、郵便受けを見てみてね。'], null, 'joy');
-    await walk(R, [{x: 5, z: 7.6}]); place(R, spots.ryumiPath[0]); R.motion = 'work'; R.c.setMotion('work'); R.c.setMood('happy');
+    // 帰り道は待たせない。見送りながら自由に動ける
+    walk(R, [{x: 5, z: 7.6}]).then(() => { place(R, painting); R.motion = 'work'; R.c.setMotion('work'); R.c.setMood('happy'); });
   }
   const walk = (a, pts) => new Promise(done => { a.path = {pts: pts.map(p => ({x: p.x, z: p.z})), done}; a.speed = 1.7; a.c.setMotion('walk'); });
 
@@ -202,7 +202,7 @@ async function start() {
       case 'door': return travel(spots.galleryInside);
       case 'exit': return travel(spots.galleryDoor);
       case 'mailbox': return mailbox();
-      case 'bench': seated = it; P.x = it.x; P.z = it.z; P.heading = it.heading ?? (area === 'gallery' ? Math.PI : 0); P.c.setMotion('sit'); return;
+      case 'bench': seated = it; P.c.setSeatHeight(area === 'gallery' ? 0.46 : 0.45); P.x = it.x; P.z = it.z; P.heading = it.heading ?? (area === 'gallery' ? Math.PI : 0); P.c.setMotion('sit'); return;
       case 'artwallslot': {
         const ex = openExhibit(); if (ex) { ui.caption(`『${ex.title}』 ${ex.kind === 'study' ? '模写研究' : ''}`.trim()); return; }
         const ready = bag().filter(i => state.appraisals[i.id]);
@@ -236,7 +236,7 @@ async function start() {
     else if (name === 'back') { if (seated) stand(); else ui.openSettings(); }
   }, passKeys: () => ui.isModal() || !started, onDevice: d => { ui.setInputDevice(d); shown = undefined; },
     onPad: on => ui.toast(on ? 'コントローラーがつながりました' : 'コントローラーの接続が切れました')});
-  const stand = () => { P.c.setMotion('idle'); P.z += area === 'gallery' ? 0.9 : 0.9; seated = null; };
+  const stand = () => { P.c.setSeatHeight(null); P.c.setMotion('idle'); P.z += area === 'gallery' ? 0.9 : 0.9; seated = null; };
   addEventListener('pointerdown', () => audio.resume());
 
   // --- 毎フレーム ---

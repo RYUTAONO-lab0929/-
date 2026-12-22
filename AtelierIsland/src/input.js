@@ -33,8 +33,9 @@ export function createInput({onAction, passKeys, onDevice = () => {}, onPad = ()
   const use = d => { if (d !== device) { device = d; onDevice(d); } };
   const find = code => Object.keys(keys).find(k => keys[k].includes(code));
   const typing = e => /^(INPUT|TEXTAREA|SELECT)$/.test(e.target?.tagName ?? '');
+  addEventListener('keydown', () => use('keys'), true);   // UIがキーを止めても案内表示は切り替える
   addEventListener('keydown', e => {
-    use('keys'); const name = find(e.code); if (!name || e.isComposing) return;
+    const name = find(e.code); if (!name || e.isComposing) return;
     held.add(e.code); if (passKeys() || typing(e)) return;   // 画面が開いている間のキーはUIが自分で受ける
     e.preventDefault(); if (!e.repeat) onAction(name, e);
   });
