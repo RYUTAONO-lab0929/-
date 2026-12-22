@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "variants": [
+    {
+      "id": "v-26527832",
+      "artId": "arcimboldo-four-seasons",
+      "asset": "assets/art/26527832e47e.jpg",
+      "sha256": "26527832e47eba7b446a869099e30a81433ce9b7488579794689336e02c584c6",
+      "width": 1318,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "耳の枝からさくらんぼが二つさがり、胸の大きなばらの上に緑のつぼみがある。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（2010.77.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/142008-four-seasons-one-head",
+        "altClue": "耳の赤い実と、胸もとの花の両方がそろっています。",
+        "explanation": "さくらんぼも、つぼみも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1590年ごろ、木や実を組み合わせて顔にした絵です。一つ一つの物が、季節のしるしになっています。",
+        "耳のあたりと、胸もとの花を見てみましょう。",
+        "短い枝の耳にさがるもの、それから大きなばらのすぐ上を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-65970bee",
+      "artId": "arcimboldo-four-seasons",
+      "asset": "assets/art/65970bee1fc5.jpg",
+      "sha256": "65970bee1fc56b37e39745a2492df475caf6376fec98c16b7dac239b6396b40a",
+      "width": 1318,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.434,
+          "y": 0.8594,
+          "w": 0.0736,
+          "h": 0.0756
+        }
+      ],
+      "evidence": {
+        "visual": "胸の大きなばらの上に、緑のつぼみがない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（2010.77.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/142008-four-seasons-one-head",
+        "altClue": "赤い花の右が、そのまま茶色い幹になっています。",
+        "explanation": "この模写では、つぼみが一つ足りません。館の作品では、大きなばらの右上に、緑のがくに包まれた桃色のつぼみが立っています。"
+      },
+      "hints": [
+        "1590年ごろ、木や実を組み合わせて顔にした絵です。一つ一つの物が、季節のしるしになっています。",
+        "下のほう、麦の束のあいだの花を大きくして見てみましょう。",
+        "大きなばらのすぐ上に何があるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-df94f4ce",
+      "artId": "arcimboldo-four-seasons",
+      "asset": "assets/art/df94f4ce64a7.jpg",
+      "sha256": "df94f4ce64a74da69b9074647fe3fd514b2f2f16717cc9690c9c2996d5cd718c",
+      "width": 1318,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.6328,
+          "y": 0.4611,
+          "w": 0.1093,
+          "h": 0.1194
+        }
+      ],
+      "evidence": {
+        "visual": "耳の枝に、赤いさくらんぼがさがっていない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（2010.77.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/142008-four-seasons-one-head",
+        "altClue": "顔の右側で、赤い実がりんごの下で終わっています。",
+        "explanation": "この模写では、耳のさくらんぼがなくなっています。館の作品では、短い枝に茎がかかり、赤い実が二つさがります。"
+      },
+      "hints": [
+        "1590年ごろ、木や実を組み合わせて顔にした絵です。一つ一つの物が、季節のしるしになっています。",
+        "顔の右側、耳のあたりを大きくして見てみましょう。",
+        "短く切れた枝の下に何がさがっているかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-5c8337d3",
+      "artId": "bosschaert-bouquet",
+      "asset": "assets/art/5c8337d37501.jpg",
+      "sha256": "5c8337d3750174baab4e6a32049d71eeb09bd03d8614535bc845de25513e2ad4",
+      "width": 1228,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "机の右にチョウがいて、黄色いアイリスの先に青いトンボの仲間がとまっている。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1996.35.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/94743-bouquet-flowers-glass-vase",
+        "altClue": "花瓶の右下と、花束のてっぺんの両方に虫がいます。",
+        "explanation": "チョウも、トンボの仲間も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1621年、銅の板に描かれた小さな花の絵です。花のほかにも、小さな生きものや文字がかくれています。",
+        "花だけでなく、花のまわりも見てみましょう。",
+        "花瓶の右の机の上、それから黄色いアイリスの先を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-9f50aa26",
+      "artId": "bosschaert-bouquet",
+      "asset": "assets/art/9f50aa26a9db.jpg",
+      "sha256": "9f50aa26a9db022b4b725ecf9a2cce2b876454f3373a008770453afa70d58674",
+      "width": 1228,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.5204,
+          "y": 0.0244,
+          "w": 0.1384,
+          "h": 0.0756
+        }
+      ],
+      "evidence": {
+        "visual": "黄色いアイリスの先に、青く細い虫がいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1996.35.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/94743-bouquet-flowers-glass-vase",
+        "altClue": "花びらの先と先のあいだに、灰色の背景だけが見えています。",
+        "explanation": "この模写では、花の先のトンボの仲間がいなくなっています。館の作品では、青く細い体の虫が、花びらの先に足をかけています。"
+      },
+      "hints": [
+        "1621年、銅の板に描かれた小さな花の絵です。花のほかにも、小さな生きものや文字がかくれています。",
+        "花束のてっぺんを、大きくして見てみましょう。",
+        "黄色いアイリスの花びらの、先のほうを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-d2a58ac8",
+      "artId": "bosschaert-bouquet",
+      "asset": "assets/art/d2a58ac85da2.jpg",
+      "sha256": "d2a58ac85da2254e0da8e92d1bc7ae6a84c8eb90813b7ece078df8a252117c7c",
+      "width": 1228,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7378,
+          "y": 0.7083,
+          "w": 0.1686,
+          "h": 0.1478
+        }
+      ],
+      "evidence": {
+        "visual": "花瓶の右の机の上に、チョウがいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1996.35.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/94743-bouquet-flowers-glass-vase",
+        "altClue": "落ちた花の茎が、はしからはしまで見えています。",
+        "explanation": "この模写では、机のチョウがいなくなっています。館の作品では、羽をとじた大きなチョウが、花の茎の上にとまっています。"
+      },
+      "hints": [
+        "1621年、銅の板に描かれた小さな花の絵です。花のほかにも、小さな生きものや文字がかくれています。",
+        "画面の下のほう、机の上を見てみましょう。",
+        "桃色の落ちた花の右に何がいるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-81710d75",
+      "artId": "botticelli-giuliano",
+      "asset": "assets/art/81710d7521fc.jpg",
+      "sha256": "81710d7521fc2d9c7446323a283dd4ecf1e00d03c160e2a29d79e376a5e855ce",
+      "width": 1211,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.5656,
+          "y": 0.4956,
+          "w": 0.1916,
+          "h": 0.2594
+        }
+      ],
+      "evidence": {
+        "visual": "赤い上着の胸に、毛皮の合わせ目がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1952.5.56）",
+        "sourceUrl": "https://www.nga.gov/artworks/41671-giuliano-de-medici",
+        "altClue": "えりの切れめの下が、そのまま赤い布になっています。",
+        "explanation": "この模写では、上着の前がひと続きの布になっています。館の作品では、えりもとから灰色の毛皮の合わせ目が下りてきます。"
+      },
+      "hints": [
+        "1480年ごろ、フィレンツェで活躍した画家の板絵です。輪郭の線がはっきりしているので、形を順にたどれます。",
+        "赤い上着の胸のあたりを、大きくして見てみましょう。",
+        "えりの切れめから下へ続く線があるかどうかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-c7089839",
+      "artId": "botticelli-giuliano",
+      "asset": "assets/art/c70898399117.jpg",
+      "sha256": "c708983991176a497ece958cc7cee3499222293361207f0e0fd7528402e9ceaf",
+      "width": 1211,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.6102,
+          "y": 0.3156,
+          "w": 0.2403,
+          "h": 0.1406
+        }
+      ],
+      "evidence": {
+        "visual": "奥のとびらの横木が、あごの下の高さまで下がっている。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1952.5.56）",
+        "sourceUrl": "https://www.nga.gov/artworks/41671-giuliano-de-medici",
+        "altClue": "上の四角い板が、館の画像より縦に長くなっています。",
+        "explanation": "この模写では、とびらの横木があごの近くを通ります。館の作品では、横木は口もとの高さにあります。"
+      },
+      "hints": [
+        "1480年ごろ、フィレンツェで活躍した画家の板絵です。輪郭の線がはっきりしているので、形を順にたどれます。",
+        "顔のすぐ右、うしろのとびらを大きくして見てみましょう。",
+        "とびらの横木が、口とあごのどちらの高さにあるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-e8f370f7",
+      "artId": "botticelli-giuliano",
+      "asset": "assets/art/e8f370f72377.jpg",
+      "sha256": "e8f370f72377c2a6c1afcbc16145419d293503d40c626bfb5bb4eae9dca9128a",
+      "width": 1211,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "上着の胸に毛皮の合わせ目が通り、とびらの横木は口もとの高さにある。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1952.5.56）",
+        "sourceUrl": "https://www.nga.gov/artworks/41671-giuliano-de-medici",
+        "altClue": "合わせ目は、えりもとから胸の下まで続いています。",
+        "explanation": "上着の形も、とびらの横木の高さも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1480年ごろ、フィレンツェで活躍した画家の板絵です。輪郭の線がはっきりしているので、形を順にたどれます。",
+        "服と、うしろのとびらを見てみましょう。",
+        "胸の前を通る線、それから顔の前にあるとびらの横木の高さを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-39552df1",
+      "artId": "bruegel-harvesters",
+      "asset": "assets/art/39552df125cb.jpg",
+      "sha256": "39552df125cb35c2e27d3d4977e3f1ccbf225a4189929cd35b16f9f7dee8f688",
+      "width": 1800,
+      "height": 1323,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "中央の刈り跡に立つ麦の束は一つ。右奥では、白い服の人と赤い上着の人がかがんでいる。",
+        "source": "メトロポリタン美術館の作品画像（19.164）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/435809",
+        "altClue": "麦の束の左は、刈り跡の地面だけがあいています。",
+        "explanation": "麦の束の数も、畑で働く人も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1565年、夏の刈り入れを描いた板の油絵です。小さな人や物が一つずつていねいに描かれています。",
+        "画面のまん中と、右の奥の畑を見てみましょう。",
+        "眠る人の左上に立つ麦の束の数、それから奥でかがむ人の数を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-40e516a7",
+      "artId": "bruegel-harvesters",
+      "asset": "assets/art/40e516a7fc69.jpg",
+      "sha256": "40e516a7fc69d995a6114004ebe09ba76cbab44ecd25893dbb338a96a5dc3d9c",
+      "width": 1800,
+      "height": 1323,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.3683,
+          "y": 0.7098,
+          "w": 0.0867,
+          "h": 0.1633
+        }
+      ],
+      "evidence": {
+        "visual": "画面の中央に、麦の束が二つ並んで立っている。",
+        "source": "メトロポリタン美術館の作品画像（19.164）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/435809",
+        "altClue": "水つぼを持つ人の右下の地面が、束でふさがれています。",
+        "explanation": "この模写では、麦の束が一つ多く立っています。館の作品では、そこは刈った麦が寝かされた地面です。"
+      },
+      "hints": [
+        "1565年、夏の刈り入れを描いた板の油絵です。小さな人や物が一つずつていねいに描かれています。",
+        "画面のまん中、眠る人の左のあたりを見てみましょう。",
+        "立っている麦の束がいくつあるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-ff5ddf7f",
+      "artId": "bruegel-harvesters",
+      "asset": "assets/art/ff5ddf7f9390.jpg",
+      "sha256": "ff5ddf7f93903fc0dda43ef01be9fe68c5feaf524a7474f73188a827695b8d05",
+      "width": 1800,
+      "height": 1323,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7389,
+          "y": 0.5896,
+          "w": 0.0706,
+          "h": 0.102
+        }
+      ],
+      "evidence": {
+        "visual": "右奥の畑に、白い服でかがむ人がいない。",
+        "source": "メトロポリタン美術館の作品画像（19.164）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/435809",
+        "altClue": "赤い上着の人の左下に、刈り跡だけが広がっています。",
+        "explanation": "この模写では、奥で働く人が一人足りません。館の作品では、赤い上着の人のそばで、白い服の人が麦を束ねています。"
+      },
+      "hints": [
+        "1565年、夏の刈り入れを描いた板の油絵です。小さな人や物が一つずつていねいに描かれています。",
+        "木の右側、奥の畑を大きくして見てみましょう。",
+        "赤い上着の人のそばに誰がいるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-406259b7",
+      "artId": "christus-goldsmith",
+      "asset": "assets/art/406259b73ab7.jpg",
+      "sha256": "406259b73ab7127d12b161c4d216a9b2f9a0fa16f05736b5d8164743204db87a",
+      "width": 1552,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.8144,
+          "y": 0.3872,
+          "w": 0.0677,
+          "h": 0.0978
+        }
+      ],
+      "evidence": {
+        "visual": "右の棚に、枝の形の赤いサンゴがない。",
+        "source": "メトロポリタン美術館の作品画像（1975.1.110）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/459052",
+        "altClue": "赤茶色の四角い石と、金のふたの入れ物のあいだがあいています。",
+        "explanation": "この模写では、棚のサンゴがなくなっています。館の作品では、赤い枝のようなサンゴが壁に立てかけてあります。"
+      },
+      "hints": [
+        "1449年、職人の店を描いた板の油絵です。小さな道具や飾りまで、手に取れそうなほど細かく描かれています。",
+        "右の棚の下の段を、大きくして見てみましょう。",
+        "四角い棒の形の石と、金のふたの入れ物のあいだを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-d4b90618",
+      "artId": "christus-goldsmith",
+      "asset": "assets/art/d4b90618fee6.jpg",
+      "sha256": "d4b90618fee6b5a45e4954bd06dfbf6586fb64762e3a3774cf626f3ec13b5cfc",
+      "width": 1552,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.3318,
+          "y": 0.0933,
+          "w": 0.0277,
+          "h": 0.0394
+        }
+      ],
+      "evidence": {
+        "visual": "黒い帽子の正面に、真珠と赤い石の飾りがない。",
+        "source": "メトロポリタン美術館の作品画像（1975.1.110）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/459052",
+        "altClue": "帽子の布のしわが、とぎれずに続いています。",
+        "explanation": "この模写では、帽子に飾りがありません。館の作品では、四つの真珠と、その下に赤い石がついています。"
+      },
+      "hints": [
+        "1449年、職人の店を描いた板の油絵です。小さな道具や飾りまで、手に取れそうなほど細かく描かれています。",
+        "うしろに立つ男性の頭のあたりを、大きくして見てみましょう。",
+        "黒い帽子の正面に何がついているかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-f356f9a7",
+      "artId": "christus-goldsmith",
+      "asset": "assets/art/f356f9a7b3f6.jpg",
+      "sha256": "f356f9a7b3f6f43df57f285fe5f894b8c334cce8d19b204963b4e9c8bb9a9c86",
+      "width": 1552,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "棚には赤いサンゴが立てかけてあり、黒い帽子には真珠と赤い石の飾りがつく。",
+        "source": "メトロポリタン美術館の作品画像（1975.1.110）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/459052",
+        "altClue": "棚の品物と、帽子の飾りの両方がそろっています。",
+        "explanation": "棚の品も、帽子の飾りも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1449年、職人の店を描いた板の油絵です。小さな道具や飾りまで、手に取れそうなほど細かく描かれています。",
+        "右の棚と、うしろの男性の帽子を見てみましょう。",
+        "棚の下の段に並ぶもの、それから黒い帽子の正面を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-676d57c3",
+      "artId": "greco-view-of-toledo",
+      "asset": "assets/art/676d57c3db55.jpg",
+      "sha256": "676d57c3db55efc543b35df9816a38de172b32c4c4c553b399433b2421998428",
+      "width": 1597,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.6594,
+          "y": 0.2817,
+          "w": 0.0557,
+          "h": 0.1217
+        }
+      ],
+      "evidence": {
+        "visual": "町の屋根の上に、細くとがった大聖堂の塔がない。",
+        "source": "メトロポリタン美術館の作品画像（29.100.6）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/436575",
+        "altClue": "王宮の左で、屋根の線が低いまま続いています。",
+        "explanation": "この模写では、大聖堂の塔がなくなっています。館の作品では、細い塔が暗い空へ高く伸びます。"
+      },
+      "hints": [
+        "1600年ごろ、スペインの町トレドを描いた油絵です。本当の町のならびを変えて、見せたいものを目立たせています。",
+        "丘の上の町を、大きくして見てみましょう。",
+        "大きな四角い建物の左に何が立っているかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-b7868b94",
+      "artId": "greco-view-of-toledo",
+      "asset": "assets/art/b7868b94f85c.jpg",
+      "sha256": "b7868b94f85c4aef419d17d3e1e361c43e84c63f8f5f9bee5fb4da9ade1f439f",
+      "width": 1597,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.3594,
+          "y": 0.7844,
+          "w": 0.1252,
+          "h": 0.0567
+        }
+      ],
+      "evidence": {
+        "visual": "手前の川の中に、大きな岩がない。",
+        "source": "メトロポリタン美術館の作品画像（29.100.6）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/436575",
+        "altClue": "石の小屋の左に、暗い水だけが広がっています。",
+        "explanation": "この模写では、川の水面に何もありません。館の作品では、石の小屋の左上に、丸みのある大きな岩があります。"
+      },
+      "hints": [
+        "1600年ごろ、スペインの町トレドを描いた油絵です。本当の町のならびを変えて、見せたいものを目立たせています。",
+        "橋の下を流れる川を、手前までたどって見てみましょう。",
+        "川の中の石の小屋の左上に何があるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-db4a5778",
+      "artId": "greco-view-of-toledo",
+      "asset": "assets/art/db4a5778e554.jpg",
+      "sha256": "db4a5778e55471021ad44e8084b78ec006a7b3fe80e0c5e895fd6c0cfcafb084",
+      "width": 1597,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "町の中ほどに細くとがった塔が立ち、下の川の中に大きな岩がある。",
+        "source": "メトロポリタン美術館の作品画像（29.100.6）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/436575",
+        "altClue": "塔の先は、暗い空の中まで届いています。",
+        "explanation": "塔も、川の岩も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1600年ごろ、スペインの町トレドを描いた油絵です。本当の町のならびを変えて、見せたいものを目立たせています。",
+        "丘の上の町と、手前の川を見てみましょう。",
+        "町の中でいちばんとがった建物、それから川の中にあるものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-11c201d4",
+      "artId": "rembrandt-mill",
+      "asset": "assets/art/11c201d42439.jpg",
+      "sha256": "11c201d42439a9a21c2c844a4b75f7d62af85b6ac0e6f282d4f82f0807ac659a",
+      "width": 1800,
+      "height": 1503,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.9122,
+          "y": 0.8649,
+          "w": 0.0756,
+          "h": 0.1211
+        }
+      ],
+      "evidence": {
+        "visual": "右下の舟に人がいない。櫂もない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1942.9.62）",
+        "sourceUrl": "https://www.nga.gov/artworks/1201-mill",
+        "altClue": "舟の上の明るい水面が、とぎれずに見えています。",
+        "explanation": "この模写では、舟だけが浮かんでいます。館の作品では、赤い帽子の人が舟に座り、櫂を水に入れています。"
+      },
+      "hints": [
+        "1640年代、オランダの油絵です。暗い土手と明るい空を向き合わせて、小さな形まで目にとまるように描いています。",
+        "右下の水辺を、大きくして見てみましょう。",
+        "舟の上に何があるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-3e6763c2",
+      "artId": "rembrandt-mill",
+      "asset": "assets/art/3e6763c2a098.jpg",
+      "sha256": "3e6763c2a098639e0cc98aceff593182435bf404b4898088fd6dde94abb14685",
+      "width": 1800,
+      "height": 1503,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.41,
+          "y": 0.2049,
+          "w": 0.0583,
+          "h": 0.1497
+        }
+      ],
+      "evidence": {
+        "visual": "風車に、空へまっすぐ伸びる羽根がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1942.9.62）",
+        "sourceUrl": "https://www.nga.gov/artworks/1201-mill",
+        "altClue": "風車の屋根の上に、空だけが広がっています。",
+        "explanation": "この模写では、羽根が三枚しかありません。館の作品では、いちばん高い羽根が屋根の上へ長く伸びます。"
+      },
+      "hints": [
+        "1640年代、オランダの油絵です。暗い土手と明るい空を向き合わせて、小さな形まで目にとまるように描いています。",
+        "丘の上の風車を、大きくして見てみましょう。",
+        "羽根が何枚あり、どちらへ伸びているかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-c465c77e",
+      "artId": "rembrandt-mill",
+      "asset": "assets/art/c465c77e8b28.jpg",
+      "sha256": "c465c77e8b28eb89f6264fc6edd716df85248389d95865f2e52462f39cfacd43",
+      "width": 1800,
+      "height": 1503,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "風車の羽根は四枚。右下の舟には、赤い帽子の人が乗って櫂をこいでいる。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1942.9.62）",
+        "sourceUrl": "https://www.nga.gov/artworks/1201-mill",
+        "altClue": "空へ伸びる羽根と、水面の人かげの両方がそろっています。",
+        "explanation": "羽根の数も、舟の人も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1640年代、オランダの油絵です。暗い土手と明るい空を向き合わせて、小さな形まで目にとまるように描いています。",
+        "丘の上と水辺の、両方を見てみましょう。",
+        "風車の羽根の数、それから舟の上にいる人を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-389a6f04",
+      "artId": "vermeer-water-pitcher",
+      "asset": "assets/art/389a6f043ddf.jpg",
+      "sha256": "389a6f043ddf009f5d763ebf804d5dd585d16ac2af5c359c1b1845945d3e023d",
+      "width": 1583,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.5963,
+          "y": 0.0133,
+          "w": 0.4037,
+          "h": 0.3983
+        }
+      ],
+      "evidence": {
+        "visual": "地図の下の端と青い軸が高く、下の壁が広い。",
+        "source": "メトロポリタン美術館の作品画像（89.15.21）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/437881",
+        "altClue": "地図の左下にある飾り枠も、館の画像よりつぶれています。",
+        "explanation": "この模写では、地図が短く、軸が高い位置にあります。館の作品では、軸は女性の肩に近い高さまで下がります。"
+      },
+      "hints": [
+        "1660年代のはじめ、オランダの室内を描いた油絵です。窓の光と、壁や机の上の物の置きかたも見どころです。",
+        "画面の右上、壁のあたりを見てみましょう。",
+        "地図の下の端と、女性の肩の高さの関係を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-525e593d",
+      "artId": "vermeer-water-pitcher",
+      "asset": "assets/art/525e593d1e1a.jpg",
+      "sha256": "525e593d1e1a1ebb67ec142cc253a433fafa553e199392fa619955db4a286991",
+      "width": 1583,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "地図の下の端は女性のあごより低い位置まで届き、青い軸の左端に丸い玉飾りがある。",
+        "source": "メトロポリタン美術館の作品画像（89.15.21）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/437881",
+        "altClue": "軸の左の先が、女性の肩の布のすぐ近くまで来ています。",
+        "explanation": "地図の大きさも、軸の飾りも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1660年代のはじめ、オランダの室内を描いた油絵です。窓の光と、壁や机の上の物の置きかたも見どころです。",
+        "画面の右上、壁のあたりを見てみましょう。",
+        "地図の下の端の高さ、それから青い軸の左の端の形を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-5778173f",
+      "artId": "vermeer-water-pitcher",
+      "asset": "assets/art/5778173f2c0c.jpg",
+      "sha256": "5778173f2c0c73743af6f91d6d62f8f36c4265c3044e7ea9f3e9e1c9b48bdab3",
+      "width": 1583,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.597,
+          "y": 0.33,
+          "w": 0.1194,
+          "h": 0.0589
+        }
+      ],
+      "evidence": {
+        "visual": "地図の青い軸の左端に、丸い玉飾りがない。",
+        "source": "メトロポリタン美術館の作品画像（89.15.21）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/437881",
+        "altClue": "頭巾と地図のあいだに、壁だけが見えています。",
+        "explanation": "この模写では、軸が地図の端で切れたように終わります。館の作品では、軸の先に丸い玉飾りがつきます。"
+      },
+      "hints": [
+        "1660年代のはじめ、オランダの室内を描いた油絵です。窓の光と、壁や机の上の物の置きかたも見どころです。",
+        "女性の頭の右どなりを、大きくして見てみましょう。",
+        "青い軸の左の端がどんな形で終わるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-5edb3b55",
+      "artId": "zurbaran-nazareth",
+      "asset": "assets/art/5edb3b559c2a.jpg",
+      "sha256": "5edb3b559c2a405c002a9b4abfa8c5d10331ea6bef4b42098390a7f540ecac26",
+      "width": 1800,
+      "height": 1336,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.3767,
+          "y": 0.2927,
+          "w": 0.0878,
+          "h": 0.0816
+        }
+      ],
+      "evidence": {
+        "visual": "机の上に、二つの洋梨がない。",
+        "source": "クリーブランド美術館の作品画像（1960.117）",
+        "sourceUrl": "https://clevelandart.org/art/1960.117",
+        "altClue": "開いた本と赤い本のあいだで、机の面があいています。",
+        "explanation": "この模写では、机の洋梨がなくなっています。館の作品では、葉のついた洋梨が二つ、本のあいだに置かれています。"
+      },
+      "hints": [
+        "1640年ごろ、スペインの油絵です。静かな部屋に、いくつもの小物が間をあけて置かれています。",
+        "二人のあいだの机を、大きくして見てみましょう。",
+        "開いた本と赤い本のあいだに何があるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-70ced495",
+      "artId": "zurbaran-nazareth",
+      "asset": "assets/art/70ced495cc2e.jpg",
+      "sha256": "70ced495cc2e4a792fb960c9e0e949d9931d690c2c015aacfb9c41de42afbb5f",
+      "width": 1800,
+      "height": 1336,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0294,
+          "y": 0.8862,
+          "w": 0.1244,
+          "h": 0.0883
+        }
+      ],
+      "evidence": {
+        "visual": "左下の床に、赤い鉢がない。",
+        "source": "クリーブランド美術館の作品画像（1960.117）",
+        "sourceUrl": "https://clevelandart.org/art/1960.117",
+        "altClue": "少年の服のすその下に、床と小枝だけが見えています。",
+        "explanation": "この模写では、床の鉢がなくなっています。館の作品では、少年の足もとの左に、赤い鉢が影を落としています。"
+      },
+      "hints": [
+        "1640年ごろ、スペインの油絵です。静かな部屋に、いくつもの小物が間をあけて置かれています。",
+        "画面の下のほう、床の上を見てみましょう。",
+        "少年の服のすその左下に何があるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-ff4540f8",
+      "artId": "zurbaran-nazareth",
+      "asset": "assets/art/ff4540f8f913.jpg",
+      "sha256": "ff4540f8f913fa95698daf34b7151add9e27d856288d700855d1e67e2deacdaf",
+      "width": 1800,
+      "height": 1336,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "左下の床に赤い鉢があり、机の上には葉のついた二つの洋梨がある。",
+        "source": "クリーブランド美術館の作品画像（1960.117）",
+        "sourceUrl": "https://clevelandart.org/art/1960.117",
+        "altClue": "鉢も洋梨も、右へ短い影を落としています。",
+        "explanation": "床の鉢も、机の洋梨も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1640年ごろ、スペインの油絵です。静かな部屋に、いくつもの小物が間をあけて置かれています。",
+        "机の上と、床の上を見てみましょう。",
+        "左下の床に置かれたもの、それから机の本のあいだにあるものを、館の画像と比べてみましょう。"
+      ]
+    }
+  ]
+}

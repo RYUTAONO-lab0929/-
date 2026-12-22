@@ -1,0 +1,1292 @@
+{
+  "schemaVersion": 1,
+  "artworks": [
+    {
+      "id": "arcimboldo-four-seasons",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "2010.77.1",
+      "titles": {
+        "ja": "四季をひとつの頭に",
+        "original": "Four Seasons in One Head"
+      },
+      "artist": {
+        "ja": "ジュゼッペ・アルチンボルド",
+        "original": "Giuseppe Arcimboldo",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1526,
+        "died": 1593,
+        "country": "イタリア"
+      },
+      "date": {
+        "text": "1590年ごろ",
+        "from": 1590,
+        "to": 1590,
+        "certainty": "館の記録による「ごろ」。1591年の本に説明がある"
+      },
+      "medium": "油彩",
+      "technique": "木、実、花を細かく描き、組み合わせて顔に見せる",
+      "support": "板",
+      "movement": "マニエリスム",
+      "dimensions": {
+        "h": 60.4,
+        "w": 44.7,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "右上の皮のむけた枝に「ARCIMBOLDUS F」",
+      "place": "不明",
+      "hitokoto": "木の幹がおじいさんの顔に。春夏秋冬が、いっしょに隠れています。",
+      "highlights": [
+        {
+          "title": "頭の上の実り",
+          "text": "頭の上には、ぶどうとりんご。館は、秋の実りとして紹介しています。",
+          "region": {
+            "x": 0.0607,
+            "y": 0.1278,
+            "w": 0.8194,
+            "h": 0.3611
+          }
+        },
+        {
+          "title": "耳のさくらんぼ",
+          "text": "短い枝の耳から、赤い実が二つさがります。麦の束といっしょに、夏を伝えます。",
+          "region": {
+            "x": 0.6297,
+            "y": 0.4611,
+            "w": 0.1138,
+            "h": 0.1222
+          }
+        },
+        {
+          "title": "胸もとの花",
+          "text": "麦のあいだに、ばらや白い花、小さなつぼみが見えます。春の飾りです。",
+          "region": {
+            "x": 0.349,
+            "y": 0.8333,
+            "w": 0.2276,
+            "h": 0.1667
+          }
+        }
+      ],
+      "detail": {
+        "composition": "暗い背景の前に、左を向いた頭と肩を大きく置く。枝が角のように上へ広がる。",
+        "color": "幹の茶色と黒が中心で、実の赤、葉の緑、麦の黄がところどころに明るい。",
+        "iconography": "裸の幹は冬、花は春、さくらんぼと麦は夏、りんごとぶどうは秋。館は、画家が自分の姿を重ねた絵かもしれないとも紹介している。",
+        "history": "友人の文人グレゴリオ・コマニーニに贈られ、1591年の彼の本『イル・フィジーノ』に説明が残る。",
+        "provenance": "1656年にヴェローナのコルトーニの財産目録に記録。2006年にイギリスで見いだされ、2010年に館が購入。",
+        "exhibitions": "不明",
+        "conservation": "不明",
+        "comparisons": "館は、幹と枝がルーヴルとウィーンにある《冬》の幹によく似ていると紹介している。",
+        "bibliography": "Gregorio Comanini, \"Il Figino\", 1591（英訳 University of Toronto, 2001, pp. 27-28）。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv 142008（年、寸法、来歴、書き込み、館番号）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：コマニーニの文章、《冬》との比較（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/142008-four-seasons-one-head",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 展覧会の小冊子（PDF）：四季の読みかた（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/sites/default/files/2025-07/arcimboldo_brochure.pdf",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 展覧会 Arcimboldo, 1526–1593（画家の生没年）（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/exhibitions/arcimboldo-1526-1593-nature-and-fantasy",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の公開方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "Courtesy National Gallery of Art, Washington. Paul Mellon Fund"
+      },
+      "image": {
+        "path": "assets/art/6ffd66bd4890.jpg",
+        "width": 1318,
+        "height": 1800,
+        "sha256": "6ffd66bd489035397c83d9b17292da540fa61760a9b62c0ed794b157b9c54f52",
+        "sourceUrl": "https://api.nga.gov/iiif/bbb48182-d0e5-4a88-8759-6dda58d05d90/full/!2800,2800/0/default.jpg",
+        "sourceSha256": "d6c1ed06f3a848822fdba6fe20c6d5830b233fe8b909c517de7356fd19975f34"
+      },
+      "tags": [
+        "木の顔",
+        "さくらんぼ",
+        "ぶどう",
+        "りんご",
+        "麦の束",
+        "ばら",
+        "四つの季節"
+      ],
+      "palette": [
+        "#1c1817",
+        "#915744",
+        "#392513",
+        "#583b1d",
+        "#78322f",
+        "#912523"
+      ],
+      "hue": "黒",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "bosschaert-bouquet",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1996.35.1",
+      "titles": {
+        "ja": "ガラスの花瓶の花束",
+        "original": "Bouquet of Flowers in a Glass Vase"
+      },
+      "artist": {
+        "ja": "アンブロシウス・ボスハールト",
+        "original": "Ambrosius Bosschaert",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1573,
+        "died": 1621,
+        "country": "オランダ"
+      },
+      "date": {
+        "text": "1621年",
+        "from": 1621,
+        "to": 1621,
+        "certainty": "館の記録と、画面の年記による"
+      },
+      "medium": "油彩",
+      "technique": "なめらかな銅の板に、花びらの筋や水滴まで細い筆で描く",
+      "support": "銅の板",
+      "movement": "オランダの花の静物画",
+      "dimensions": {
+        "h": 31.6,
+        "w": 21.6,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "右下に組み文字の「AB」と1621の年記",
+      "place": "不明",
+      "hitokoto": "ばら、チューリップ、アイリス。小さな虫たちも花束に会いに来ました。",
+      "highlights": [
+        {
+          "title": "てっぺんの二つの花",
+          "text": "赤いしまのチューリップと、黄色いアイリス。大きな花を上に置いて、花束を高く見せています。",
+          "region": {
+            "x": 0.1954,
+            "y": 0.0333,
+            "w": 0.5537,
+            "h": 0.2556
+          }
+        },
+        {
+          "title": "小さなお客さん",
+          "text": "机の上にはチョウ、花の先には細い体の虫がいます。命の気配が、しんとした絵に動きを足します。",
+          "region": {
+            "x": 0.7248,
+            "y": 0.7056,
+            "w": 0.2443,
+            "h": 0.1667
+          }
+        },
+        {
+          "title": "青い札の言葉",
+          "text": "下の札には、花の女神の偉大な画家アンブロシウスの、天使のような手をほめる言葉が、フランス語で書かれています。",
+          "region": {
+            "x": 0.1792,
+            "y": 0.8833,
+            "w": 0.6433,
+            "h": 0.0972
+          }
+        }
+      ],
+      "detail": {
+        "composition": "花瓶をまん中に置き、花を左右に広げる。花どうしをあまり重ねず、一つずつ形を見せる。",
+        "color": "灰色の背景に、黄、白、桃、赤の花が並ぶ。下の青い札が、小さく強い色になる。",
+        "iconography": "アイリスの先に細いトンボの仲間、机のシクラメンの上にヨーロッパアカタテハというチョウがいると、館は紹介している。",
+        "history": "画家が亡くなった年の作品。館は、ハーグのフレデリック・ファン・スフールマンのために描き、画家が自分で届けた花の絵だろうと考えている。",
+        "provenance": "1922年にロンドンのクリスティーズに出品。イギリスの個人の所蔵などをへて、1996年に館が購入。",
+        "exhibitions": "不明",
+        "conservation": "不明",
+        "comparisons": "館によると、このような札を描きこんだボスハールトの絵は、ほかに知られていない。",
+        "bibliography": "Abraham Bredius, \"De bloemschilders Bosschaert\", Oud-Holland 31 (1913), p. 138。館の来歴の注からの抜粋。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv 94743（年、寸法、来歴、書き込み、館番号）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：虫と花、札の言葉、画家の生没年（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/94743-bouquet-flowers-glass-vase",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の公開方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "Courtesy National Gallery of Art, Washington. Patrons' Permanent Fund and New Century Fund"
+      },
+      "image": {
+        "path": "assets/art/c575e006c8cf.jpg",
+        "width": 1228,
+        "height": 1800,
+        "sha256": "c575e006c8cf4d4df9c9d273a4b72e16e4055ba2846afe33a3e6e24143dc448a",
+        "sourceUrl": "https://api.nga.gov/iiif/9ef5f855-780f-4e5b-ab4b-5cc3b1480b8e/full/!2800,2800/0/default.jpg",
+        "sourceSha256": "e6ca0eda0cdbd3d940e837251f7c7a664c6c2700c53ac400a7de856c8da4278e"
+      },
+      "tags": [
+        "花束",
+        "黄色いアイリス",
+        "赤いしまの花",
+        "白いばら",
+        "ガラスの花瓶",
+        "チョウ",
+        "青い札"
+      ],
+      "palette": [
+        "#ebdd61",
+        "#d1bb66",
+        "#6d3736",
+        "#d6cab8",
+        "#617d84",
+        "#3d3a2d"
+      ],
+      "hue": "黄",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "botticelli-giuliano",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1952.5.56",
+      "titles": {
+        "ja": "ジュリアーノ・デ・メディチの肖像",
+        "original": "Giuliano de' Medici"
+      },
+      "artist": {
+        "ja": "サンドロ・ボッティチェリ",
+        "original": "Sandro Botticelli",
+        "aliases": [
+          "アレッサンドロ・フィリペーピ"
+        ],
+        "born": 1446,
+        "died": 1510,
+        "country": "イタリア"
+      },
+      "date": {
+        "text": "1478から1480年ごろ",
+        "from": 1478,
+        "to": 1480,
+        "certainty": "館の記録による「ごろ」"
+      },
+      "medium": "テンペラ",
+      "technique": "細い輪郭の線で形を決め、なめらかに影をつける",
+      "support": "板",
+      "movement": "イタリア・ルネサンス",
+      "dimensions": {
+        "h": 75.5,
+        "w": 52.5,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "不明",
+      "place": "不明",
+      "hitokoto": "窓の前の静かな横顔。足もとの枝には、鳥が一羽とまっています。",
+      "highlights": [
+        {
+          "title": "はっきりした横顔",
+          "text": "黒い髪と赤い上着のあいだに、明るい横顔が浮かびます。まぶたは、そっと伏せられています。",
+          "region": {
+            "x": 0.223,
+            "y": 0.0944,
+            "w": 0.5367,
+            "h": 0.3889
+          }
+        },
+        {
+          "title": "赤い上着",
+          "text": "細い影が、上から下へ流れます。胸の前には、毛皮でふちどった合わせ目がのぞきます。",
+          "region": {
+            "x": 0.1652,
+            "y": 0.4722,
+            "w": 0.8258,
+            "h": 0.5111
+          }
+        },
+        {
+          "title": "枝にとまる鳥",
+          "text": "左下の枯れ枝に、キジバトがとまっています。くちばしと足まで、細い線で描かれています。",
+          "region": {
+            "x": 0.0,
+            "y": 0.7722,
+            "w": 0.4955,
+            "h": 0.2278
+          }
+        }
+      ],
+      "detail": {
+        "composition": "窓わくの中に、胸から上を大きく置く。体は少しこちらへ向け、顔は横を向く。",
+        "color": "上着の赤と髪の黒が強く向き合い、灰色の窓わくと茶色のとびらが静かに支える。",
+        "iconography": "館は、伏せたまぶた、半分開いた窓、枯れ枝の鳥が、どれも死を表すしるしと読めると紹介している。",
+        "history": "フィレンツェのメディチ家の一人で、1478年に亡くなった。館は、この肖像はその後に描かれたと考えている。",
+        "provenance": "メディチ家のフェルディナンド1世、タコリ・カナッチ侯爵家などをへて、1940年にヴィットリオ・チーニ伯爵へ。1949年にクレス財団が購入し、1952年に館へ贈った。所蔵者には館が推定としているものを含む。",
+        "exhibitions": "不明",
+        "conservation": "不明",
+        "comparisons": "ジュリアーノの肖像は、ほかにもいくつか伝わっている。",
+        "bibliography": "不明"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv 41671（年、寸法、来歴、書き込み、館番号）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：窓と鳥の意味、制作の時期（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/41671-giuliano-de-medici",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画家ページ Sandro Botticelli（生没年、別の名前）（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artists/989-sandro-botticelli",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の公開方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "Courtesy National Gallery of Art, Washington. Samuel H. Kress Collection"
+      },
+      "image": {
+        "path": "assets/art/50a4341e3513.jpg",
+        "width": 1211,
+        "height": 1800,
+        "sha256": "50a4341e3513cd6f53302aebdb767477860a44026ffd9f479c121fde4d144514",
+        "sourceUrl": "https://api.nga.gov/iiif/6ef2731f-05c7-422c-be03-c49b37112e66/full/!2800,2800/0/default.jpg",
+        "sourceSha256": "3888d65d71cd94ae8f1399c7733b26ea938cf58db5e9d97fcdb35e3b75ce22d1"
+      },
+      "tags": [
+        "横顔",
+        "赤い上着",
+        "黒い髪",
+        "窓",
+        "木のとびら",
+        "キジバト",
+        "枯れ枝"
+      ],
+      "palette": [
+        "#7c101b",
+        "#201f1d",
+        "#cba554",
+        "#5b3b25",
+        "#799c8d",
+        "#51534c"
+      ],
+      "hue": "赤",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "bruegel-harvesters",
+      "museum": "メトロポリタン美術館",
+      "accession": "19.164",
+      "titles": {
+        "ja": "穀物の収穫",
+        "original": "The Harvesters"
+      },
+      "artist": {
+        "ja": "ピーテル・ブリューゲル（父）",
+        "original": "Pieter Bruegel the Elder",
+        "aliases": [
+          "不明"
+        ],
+        "born": "およそ1525",
+        "died": 1569,
+        "country": "ネーデルラント"
+      },
+      "date": {
+        "text": "1565年",
+        "from": 1565,
+        "to": 1565,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "technique": "薄い絵の具と細い線で、遠くの人まで描き分ける",
+      "support": "オーク材の板",
+      "movement": "北方ルネサンス",
+      "dimensions": {
+        "h": 119,
+        "w": 162,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "不明",
+      "place": "不明",
+      "hitokoto": "刈り入れの昼どき。木の下で、みんながお弁当を広げています。",
+      "highlights": [
+        {
+          "title": "木かげの昼休み",
+          "text": "大きな木の下に人が集まり、パンやおわんの食事をとっています。横では、足を投げ出して眠る人もいます。",
+          "region": {
+            "x": 0.4444,
+            "y": 0.6954,
+            "w": 0.4833,
+            "h": 0.2872
+          }
+        },
+        {
+          "title": "刈る人、束ねる人",
+          "text": "左では麦を刈り、右の奥では、かがんで麦を集めています。仕事と休みが、同じ画面に入っています。",
+          "region": {
+            "x": 0.1444,
+            "y": 0.6425,
+            "w": 0.2222,
+            "h": 0.2721
+          }
+        },
+        {
+          "title": "遠くの海",
+          "text": "丘のむこうに、村と入り江、小さな船が見えます。近づくほど、小さな暮らしが見つかります。",
+          "region": {
+            "x": 0.2111,
+            "y": 0.3023,
+            "w": 0.3222,
+            "h": 0.1965
+          }
+        }
+      ],
+      "detail": {
+        "composition": "手前の麦畑を高い所から見おろし、斜めの道と丘で遠くの海へ目を運ぶ。右寄りの木が、近くと遠くを分ける。",
+        "color": "麦の黄色が画面の下半分を占め、遠くは緑と灰色がかった青になる。",
+        "iconography": "夏の刈り入れと昼の食事。館は、7月から8月ごろの場面として紹介している。",
+        "history": "アントウェルペンの商人ニクラース・ヨンゲリンクの郊外の家のために描かれた、季節の連作の一枚。もとは六点だったと考えられ、五点が残る。",
+        "provenance": "1594年にアントウェルペン市が大公エルンストへ贈った六点の月の絵に入ると、館は紹介している。1919年、ロジャーズ基金で購入。途中の来歴の細部は不明。",
+        "exhibitions": "不明",
+        "conservation": "不明",
+        "comparisons": "同じ連作の《暗い日》《牛群の帰り》《雪中の狩人》はウィーンに、《干し草づくり》はプラハにある。",
+        "bibliography": "不明"
+      },
+      "sources": [
+        {
+          "label": "Met Collection API 435809（作品名、年、寸法、館番号、公開区分、画像の所在。画像は撮影の黒い背景と台枠の縁を切り落として使用）",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/435809",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 作品ページ：注文主、連作の点数、来歴（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/art/collection/search/435809",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 解説 Pieter Bruegel the Elder：連作（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/essays/pieter-bruegel-the-elder-ca-1525-1569",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 画像とデータの利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.metmuseum.org/policies/image-resources",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "The Metropolitan Museum of Art, New York. Rogers Fund, 1919"
+      },
+      "image": {
+        "path": "assets/art/085fab9e495c.jpg",
+        "width": 1800,
+        "height": 1323,
+        "sha256": "085fab9e495ce920dd9a3dbe70e9fabdbcfb669c004ac4261a725e0e19887824",
+        "sourceUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP119115.jpg",
+        "sourceSha256": "3d2a611f7787bee1a38ba1e9976535ea5497c2e4a26cd52ae2142c5f74dc6a49"
+      },
+      "tags": [
+        "麦畑",
+        "昼休み",
+        "麦の束",
+        "大きな木",
+        "遠くの海",
+        "夏の仕事",
+        "白いシャツ"
+      ],
+      "palette": [
+        "#d49a47",
+        "#d6c3ad",
+        "#ad7538",
+        "#595b42",
+        "#633611",
+        "#83301a"
+      ],
+      "hue": "黄",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "christus-goldsmith",
+      "museum": "メトロポリタン美術館",
+      "accession": "1975.1.110",
+      "titles": {
+        "ja": "店の中の金細工師",
+        "original": "A Goldsmith in his Shop"
+      },
+      "artist": {
+        "ja": "ペトルス・クリストゥス",
+        "original": "Petrus Christus",
+        "aliases": [
+          "不明"
+        ],
+        "born": "不明",
+        "died": 1476,
+        "country": "ネーデルラント"
+      },
+      "date": {
+        "text": "1449年",
+        "from": 1449,
+        "to": 1449,
+        "certainty": "館の記録と、画面の年記による"
+      },
+      "medium": "油彩",
+      "technique": "薄い油絵の具を重ね、金属や石のつやを細かく描く",
+      "support": "オーク材の板",
+      "movement": "初期ネーデルラント絵画",
+      "dimensions": {
+        "h": 100.1,
+        "w": 85.8,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "下の台に、名前と1449の年記",
+      "place": "不明",
+      "hitokoto": "結婚の指輪を選びに、二人がお店へやってきました。",
+      "highlights": [
+        {
+          "title": "棚の宝もの",
+          "text": "右の棚に、水晶、サンゴ、真珠、指輪が並びます。一つずつ、つやの出かたがちがいます。",
+          "region": {
+            "x": 0.6314,
+            "y": 0.0222,
+            "w": 0.3157,
+            "h": 0.5556
+          }
+        },
+        {
+          "title": "はかりを持つ手",
+          "text": "赤い服の金細工師は、小さなはかりを手にして、二人を見上げています。",
+          "region": {
+            "x": 0.3608,
+            "y": 0.3111,
+            "w": 0.451,
+            "h": 0.5111
+          }
+        },
+        {
+          "title": "丸い鏡",
+          "text": "右下の鏡には、店の外の町と、タカをつれた二人がうつっています。絵の外の世界が見える窓です。",
+          "region": {
+            "x": 0.8054,
+            "y": 0.5667,
+            "w": 0.1482,
+            "h": 0.2556
+          }
+        }
+      ],
+      "detail": {
+        "composition": "客の二人と店の主人を三角にまとめ、手前の台で見る人と店を分ける。右の棚と鏡が奥行きを足す。",
+        "color": "主人の服の赤が中心になり、客の金もようの服、緑の布、棚の白がまわりを囲む。",
+        "iconography": "館は、二人が指輪を選ぶ場面で、台から垂れる帯も結婚を思わせると紹介している。鏡の二人とタカは、おごりや欲のしるしと読まれている。",
+        "history": "棚には、職人の材料とできあがった品の両方が並ぶ。昔は主人の頭に光の輪があり聖人と見られていたが、調査で後から足されたものと分かり、取りのぞかれた。",
+        "provenance": "1975年、ロバート・リーマン・コレクションとして収蔵。それより前の来歴は不明。",
+        "exhibitions": "不明",
+        "conservation": "後から足された光の輪が取りのぞかれている。時期などの細部は不明。",
+        "comparisons": "不明",
+        "bibliography": "不明"
+      },
+      "sources": [
+        {
+          "label": "Met Collection API 459052（作品名、年、寸法、館番号、公開区分、画像の所在。画像は撮影の黒い背景と台枠の縁を切り落として使用）",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/459052",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 作品ページ：場面の意味、署名、光の輪（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/art/collection/search/459052",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 解説 Petrus Christus：指輪、帯、鏡、画家の活動した年（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/essays/petrus-christus-active-by-1444-died-147576",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 画像とデータの利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.metmuseum.org/policies/image-resources",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "The Metropolitan Museum of Art, New York. Robert Lehman Collection, 1975"
+      },
+      "image": {
+        "path": "assets/art/e5b1786a7c3e.jpg",
+        "width": 1552,
+        "height": 1800,
+        "sha256": "e5b1786a7c3ed9d0e069c1d0ff54cb356b0a8749a9cadfde8a72dde6e301da28",
+        "sourceUrl": "https://images.metmuseum.org/CRDImages/rl/original/DP-42353-001.jpg",
+        "sourceSha256": "44ed801e6304b3721c28a69d07bae67749166aeb2b42df9962344771d817b4f4"
+      },
+      "tags": [
+        "金細工師",
+        "赤い服",
+        "指輪",
+        "真珠",
+        "丸い鏡",
+        "宝石の棚",
+        "はかり"
+      ],
+      "palette": [
+        "#8d210c",
+        "#8e774f",
+        "#282811",
+        "#ae8f6a",
+        "#33201b",
+        "#252421"
+      ],
+      "hue": "赤",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "greco-view-of-toledo",
+      "museum": "メトロポリタン美術館",
+      "accession": "29.100.6",
+      "titles": {
+        "ja": "トレド風景",
+        "original": "View of Toledo"
+      },
+      "artist": {
+        "ja": "エル・グレコ",
+        "original": "El Greco (Domenikos Theotokopoulos)",
+        "aliases": [
+          "ドメニコス・テオトコプロス"
+        ],
+        "born": 1541,
+        "died": 1614,
+        "country": "ギリシャ"
+      },
+      "date": {
+        "text": "1599から1600年ごろ",
+        "from": 1599,
+        "to": 1600,
+        "certainty": "館の記録による「ごろ」"
+      },
+      "medium": "油彩",
+      "technique": "長い筆あとで、雲と草を波のように動かす",
+      "support": "カンヴァス",
+      "movement": "マニエリスム",
+      "dimensions": {
+        "h": 121.3,
+        "w": 108.6,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "右下の岩に、名前のような書き込み（読みは館の記録で未確認）",
+      "place": "スペイン、トレド",
+      "hitokoto": "嵐の前のような空の下で、町が白く光ります。",
+      "highlights": [
+        {
+          "title": "うねる空",
+          "text": "白い雲と暗い青が、ぶつかり合うように広がります。雲の切れめから光がこぼれています。",
+          "region": {
+            "x": 0.0,
+            "y": 0.0,
+            "w": 1.0,
+            "h": 0.3667
+          }
+        },
+        {
+          "title": "丘の上の町",
+          "text": "尾根にそって建物が並びます。細くとがった塔は大聖堂、大きな四角い建物は王宮です。",
+          "region": {
+            "x": 0.5636,
+            "y": 0.2889,
+            "w": 0.4364,
+            "h": 0.2444
+          }
+        },
+        {
+          "title": "川と橋",
+          "text": "緑の谷を川が流れ、石の橋がかかります。川の中や岸の、小さなものも探してみましょう。",
+          "region": {
+            "x": 0.2505,
+            "y": 0.5389,
+            "w": 0.3757,
+            "h": 0.3722
+          }
+        }
+      ],
+      "detail": {
+        "composition": "手前の緑の斜面から川と橋をへて、右上の町へ目がのぼる。画面の上の四割ほどを空が占める。",
+        "color": "草の明るい緑と、空の黒に近い青。建物の灰色がかった白が、光のように見える。",
+        "iconography": "画家が暮らしたトレドの町。館は、大聖堂の位置を動かすなど、町のならびを変えて描いたと紹介している。",
+        "history": "クレタ島に生まれ、のちにトレドで活躍した画家が、町そのものを主役に描いた風景。",
+        "provenance": "1929年、H・O・ハヴマイヤー夫人の遺贈により収蔵。それより前の来歴は不明。",
+        "exhibitions": "不明",
+        "conservation": "不明",
+        "comparisons": "不明",
+        "bibliography": "不明"
+      },
+      "sources": [
+        {
+          "label": "Met Collection API 436575（作品名、年、寸法、館番号、公開区分、画像の所在。画像は撮影の黒い背景と台枠の縁を切り落として使用）",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/436575",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 作品ページ：大聖堂の位置、町のならび（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/art/collection/search/436575",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 解説 El Greco (1541–1614)：画家の生涯（本文は検索索引に載った館の文で確認）",
+          "url": "https://metmuseum.org/toah/hd/grec/hd_grec.htm",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 画像とデータの利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.metmuseum.org/policies/image-resources",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "The Metropolitan Museum of Art, New York. H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929"
+      },
+      "image": {
+        "path": "assets/art/7cb5f76c58a2.jpg",
+        "width": 1597,
+        "height": 1800,
+        "sha256": "7cb5f76c58a2ed848b9cec8724ccd237780798d11e58d16a9870483dab4ac362",
+        "sourceUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP349564.jpg",
+        "sourceSha256": "c3c374cf56e99bfbe16c45c9b152f8fc3821d2bbc1cd30655fc966e6771cc35a"
+      },
+      "tags": [
+        "嵐の空",
+        "丘の町",
+        "大聖堂",
+        "石の橋",
+        "緑の谷",
+        "川",
+        "白い雲"
+      ],
+      "palette": [
+        "#555335",
+        "#1a4b52",
+        "#596462",
+        "#58643b",
+        "#363837",
+        "#1c2325"
+      ],
+      "hue": "緑",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "rembrandt-mill",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1942.9.62",
+      "titles": {
+        "ja": "風車",
+        "original": "The Mill"
+      },
+      "artist": {
+        "ja": "レンブラント・ファン・レイン",
+        "original": "Rembrandt van Rijn",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1606,
+        "died": 1669,
+        "country": "オランダ"
+      },
+      "date": {
+        "text": "1645から1648年",
+        "from": 1645,
+        "to": 1648,
+        "certainty": "館の記録による。昔は1650年代と見る人が多かった"
+      },
+      "medium": "油彩",
+      "technique": "暗い土手を厚くまとめ、空の明るさで風車の形を浮かび上がらせる",
+      "support": "カンヴァス",
+      "movement": "オランダ絵画の黄金時代",
+      "dimensions": {
+        "h": 87.6,
+        "w": 105.6,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "不明",
+      "place": "不明",
+      "hitokoto": "暗い丘の上で、風車の羽根だけが光を受けています。",
+      "highlights": [
+        {
+          "title": "光を受ける羽根",
+          "text": "風車の羽根は四枚あります。空に伸びる一枚が、いちばん高いところにあります。",
+          "region": {
+            "x": 0.3667,
+            "y": 0.2063,
+            "w": 0.15,
+            "h": 0.2994
+          }
+        },
+        {
+          "title": "水辺の舟",
+          "text": "右下の水面に、舟をこぐ人がいます。明るい水が、赤い帽子の小さな姿を見せています。",
+          "region": {
+            "x": 0.7611,
+            "y": 0.8583,
+            "w": 0.2389,
+            "h": 0.1397
+          }
+        },
+        {
+          "title": "岸辺の人々",
+          "text": "暗い道をよく見ると、子どもをつれた人や、水ぎわで布を洗う人がいます。",
+          "region": {
+            "x": 0.2944,
+            "y": 0.7851,
+            "w": 0.3556,
+            "h": 0.1929
+          }
+        }
+      ],
+      "detail": {
+        "composition": "高い土手の端に風車を置き、広い空と向き合わせる。右下の水面が、空の光をもう一度見せる。",
+        "color": "茶色の土手に、青と灰色の空。だいだい色の羽根が明るく目立つ。",
+        "iconography": "館は、土地と人々を守るもののように風車を描いた、想像の景色と紹介している。画家の父の風車を思い出して描いた可能性にもふれている。",
+        "history": "1911年にピーター・A・B・ワイドナーが手に入れた。館の研究は、修復で現れた色合いが1640年代の作品に近いと説明している。",
+        "provenance": "18世紀にはオルレアン公家の所蔵。1793年にロンドンで売りに出され、ウィリアム・スミス、ランズダウン侯爵家をへて、1911年にワイドナーへ。1942年に館へ贈られた。",
+        "exhibitions": "不明",
+        "conservation": "1977年から1979年の修復で、黒ずんだ古いワニスを取り、空の青と灰色がよみがえった。2001年にも手当てを受けた。",
+        "comparisons": "不明",
+        "bibliography": "National Gallery of Art, \"Dutch Paintings of the Seventeenth Century\" オンライン版の本作の項。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv 1201（年、寸法、来歴、書き込み、館番号）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：風車の意味、制作年（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/1201-mill",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA オンライン版カタログ The Mill：修復と制作年（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/research/publications/online-editions/dutch-paintings-seventeenth-century-mill-16451648",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "シカゴ美術館 API 95998（画家の生没年）",
+          "url": "https://api.artic.edu/api/v1/artworks/95998",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の公開方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "Courtesy National Gallery of Art, Washington. Widener Collection"
+      },
+      "image": {
+        "path": "assets/art/57d8ff7a1c0e.jpg",
+        "width": 1800,
+        "height": 1503,
+        "sha256": "57d8ff7a1c0e0c7a94d4cae48eb34a715f67f42cc3bcfb21b81b85344c5b11d6",
+        "sourceUrl": "https://api.nga.gov/iiif/b9d543b3-e55a-490c-b72e-5b038071bc9c/full/!2800,2800/0/default.jpg",
+        "sourceSha256": "378d3f9546e38a2b7bc367951fde0b84d28388c90f21c38b740ae079b4c774b3"
+      },
+      "tags": [
+        "風車",
+        "夕ぐれのような空",
+        "水辺の舟",
+        "高い土手",
+        "水面の光",
+        "赤い帽子",
+        "小さな人々"
+      ],
+      "palette": [
+        "#b08157",
+        "#292019",
+        "#94a69e",
+        "#dedfcc",
+        "#9a9582",
+        "#724815"
+      ],
+      "hue": "茶",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "vermeer-water-pitcher",
+      "museum": "メトロポリタン美術館",
+      "accession": "89.15.21",
+      "titles": {
+        "ja": "水差しを持つ若い女",
+        "original": "Young Woman with a Water Pitcher"
+      },
+      "artist": {
+        "ja": "ヨハネス・フェルメール",
+        "original": "Johannes Vermeer",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1632,
+        "died": 1675,
+        "country": "オランダ"
+      },
+      "date": {
+        "text": "1662年ごろ",
+        "from": 1657,
+        "to": 1667,
+        "certainty": "館の記録による「ごろ」"
+      },
+      "medium": "油彩",
+      "technique": "光のあたる面をなめらかにつなぎ、細かな反射を小さく置く",
+      "support": "カンヴァス",
+      "movement": "オランダ絵画の黄金時代",
+      "dimensions": {
+        "h": 45.7,
+        "w": 40.6,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "不明",
+      "place": "不明",
+      "hitokoto": "窓を開ける手と、水差しを持つ手。朝の光が部屋に入ってきます。",
+      "highlights": [
+        {
+          "title": "窓からの光",
+          "text": "左の窓から入る光が、白い布と壁をやわらかく照らします。壁の明るさが、右へいくほど変わるところを見てみましょう。",
+          "region": {
+            "x": 0.0,
+            "y": 0.0444,
+            "w": 0.2906,
+            "h": 0.6111
+          }
+        },
+        {
+          "title": "銀色の水差しと水盤",
+          "text": "水差しと大きな皿には、下に敷いた赤い布の模様がうつりこんでいます。",
+          "region": {
+            "x": 0.4548,
+            "y": 0.5722,
+            "w": 0.3474,
+            "h": 0.2056
+          }
+        },
+        {
+          "title": "壁の大きな地図",
+          "text": "右上の壁に地図がかかり、下には青い軸が通っています。軸の左の端には、丸い玉の飾りがつきます。",
+          "region": {
+            "x": 0.5875,
+            "y": 0.0111,
+            "w": 0.4125,
+            "h": 0.3722
+          }
+        }
+      ],
+      "detail": {
+        "composition": "女性を中央に立たせ、左の窓と右の机にそれぞれ手を伸ばさせる。右上の地図の角が、広い壁を引きしめる。",
+        "color": "衣服や椅子の布の青と、白い頭巾、赤い敷物、金色がかった水差しが響き合う。",
+        "iconography": "窓辺で水差しと水盤を使い、朝の身じたくを始める女性。館の解説は、水盤と水差しを清らかさの昔からのしるし、地図と宝石箱を世の中とのつながりを思わせるものとして紹介している。",
+        "history": "館の解説によると、フェルメールの絵の中で、アメリカの公の美術館に最初に入った作品。",
+        "provenance": "1889年、ヘンリー・G・マーカンドが寄贈。それより前の来歴は未確認で、不明。",
+        "exhibitions": "不明",
+        "conservation": "不明",
+        "comparisons": "館は、同じ画家の《リュートを調弦する女》にも壁の地図が描かれていると紹介している。",
+        "bibliography": "不明"
+      },
+      "sources": [
+        {
+          "label": "Met Collection API 437881（作品名、年、寸法、館番号、公開区分、画像の所在。画像は撮影の黒い背景と台枠の縁を切り落として使用）",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/437881",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 作品ページ：最初にアメリカの公の館に入ったこと、画面の説明（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/art/collection/search/437881",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 解説 Johannes Vermeer (1632–1675)：水差しと地図の意味（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/essays/johannes-vermeer-1632-1675",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 記事 A New Look at Vermeer：地図（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/perspectives/vermeer-new-look",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 画像とデータの利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.metmuseum.org/policies/image-resources",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "The Metropolitan Museum of Art, New York. Marquand Collection, Gift of Henry G. Marquand, 1889"
+      },
+      "image": {
+        "path": "assets/art/3a5915c4415c.jpg",
+        "width": 1583,
+        "height": 1800,
+        "sha256": "3a5915c4415c572770ad55aa5628bbf5d97be1dec66187502ecc78c5993d7924",
+        "sourceUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP353257.jpg",
+        "sourceSha256": "d14901b9c2124bd767cc1a4ca6286092eeedc3067a627449bd94869489bcefce"
+      },
+      "tags": [
+        "白い頭巾",
+        "水差し",
+        "開いた窓",
+        "壁の地図",
+        "青いスカート",
+        "赤い敷物",
+        "朝の光"
+      ],
+      "palette": [
+        "#091b30",
+        "#3f4b51",
+        "#5e4e33",
+        "#70736d",
+        "#1d1418",
+        "#878271"
+      ],
+      "hue": "青",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "zurbaran-nazareth",
+      "museum": "クリーブランド美術館",
+      "accession": "1960.117",
+      "titles": {
+        "ja": "ナザレの家のキリストと聖母",
+        "original": "Christ and the Virgin in the House at Nazareth"
+      },
+      "artist": {
+        "ja": "フランシスコ・デ・スルバラン",
+        "original": "Francisco de Zurbarán",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1598,
+        "died": 1664,
+        "country": "スペイン"
+      },
+      "date": {
+        "text": "1640年ごろ",
+        "from": 1635,
+        "to": 1645,
+        "certainty": "館の記録による「ごろ」"
+      },
+      "medium": "油彩",
+      "technique": "暗い背景に、布や器の形を強い光で浮かび上がらせる",
+      "support": "カンヴァス",
+      "movement": "スペイン・バロック",
+      "dimensions": {
+        "h": 165,
+        "w": 218.2,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "不明",
+      "place": "不明",
+      "hitokoto": "針仕事の手を止めた母が、少年を静かに見つめています。",
+      "highlights": [
+        {
+          "title": "考えこむ母",
+          "text": "赤い服の母は、ほおに手をあてています。ひざの上には、縫いかけの白い布があります。",
+          "region": {
+            "x": 0.5167,
+            "y": 0.232,
+            "w": 0.4222,
+            "h": 0.6961
+          }
+        },
+        {
+          "title": "机の上の静物",
+          "text": "開いた本、赤い本、二つの洋梨。机の面を少し傾けて、一つずつよく見えるように描いています。",
+          "region": {
+            "x": 0.2944,
+            "y": 0.2769,
+            "w": 0.3222,
+            "h": 0.2021
+          }
+        },
+        {
+          "title": "床の上の小さなもの",
+          "text": "左に赤い鉢、中央に布を入れたかご、右に二羽の白いハト。静かな部屋の中に、間をあけて置かれています。",
+          "region": {
+            "x": 0.0278,
+            "y": 0.8084,
+            "w": 0.9722,
+            "h": 0.1796
+          }
+        }
+      ],
+      "detail": {
+        "composition": "左右に二人を離して座らせ、間に机を置く。左上の光が、少年へ斜めに降りる。",
+        "color": "少年の青と母の赤が向き合い、布とハトの白が暗い部屋に光る。",
+        "iconography": "少年が、いばらの冠を編むうちに指を傷める場面。館は、のちの受難を予感させると説明している。画家は静物の名手でもあり、館は本や果物にも意味がこめられていると紹介している。",
+        "history": "キリストの子ども時代の物語が好まれた時代の作品。館は、聖書の一節を描いたのではなく、画家が考え出した場面だろうと説明している。",
+        "provenance": "1821年にパリの売り立てに出たと考えられる。フランスの個人の所蔵をへて、1960年にパリのフランソワ・エムから館が購入。",
+        "exhibitions": "2005から2006年 パリとベルリン「メランコリー」展、2006から2007年 フリック・コレクション（ニューヨーク）、2026年 ナショナル・ギャラリー（ロンドン）のスルバラン展。館の記録からの抜粋。",
+        "conservation": "不明",
+        "comparisons": "不明",
+        "bibliography": "Ann Tzeutchler Lurie, The Bulletin of The Cleveland Museum of Art 55 (1968), p. 227 に図版。館の記録からの抜粋。"
+      },
+      "sources": [
+        {
+          "label": "Cleveland Open Access API 1960.117（年、寸法、CC0の区分、解説、来歴、展覧会歴、文献、画像の所在）",
+          "url": "https://openaccess-api.clevelandart.org/api/artworks/1960.117",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Cleveland Museum of Art 作品ページ（APIに記された正式な所在。解説はAPIの同じ文で確認）",
+          "url": "https://clevelandart.org/art/1960.117",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Cleveland Museum of Art 公開方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.clevelandart.org/open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.clevelandart.org/open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "The Cleveland Museum of Art. Leonard C. Hanna Jr. Fund, 1960.117"
+      },
+      "image": {
+        "path": "assets/art/3216194e0ddd.jpg",
+        "width": 1800,
+        "height": 1336,
+        "sha256": "3216194e0dddbb4763215767505cc52a51e74afce743ddc5e2ebf1256d34edc8",
+        "sourceUrl": "https://openaccess-cdn.clevelandart.org/1960.117/1960.117_print.jpg",
+        "sourceSha256": "872e1ebb26fcbefc4808dc00773a457030a4397edaf7f99d7f0ff55b0c7178f0"
+      },
+      "tags": [
+        "赤い服の母",
+        "青い服の少年",
+        "白いハト",
+        "机の本",
+        "洋梨",
+        "白い布",
+        "斜めの光"
+      ],
+      "palette": [
+        "#8b5346",
+        "#30363b",
+        "#d09e64",
+        "#8a8580",
+        "#563327",
+        "#404142"
+      ],
+      "hue": "桃",
+      "updatedOn": "2026-12-22"
+    }
+  ]
+}
