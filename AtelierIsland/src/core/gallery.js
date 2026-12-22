@@ -51,9 +51,9 @@ function features(art) {
   return [art.hue,art.tags?.[0],art.highlights?.[0]?.title]
     .filter(v=>v&&v!=='不明').map(v=>'「'+v+'」').join('、')||'この絵'
 }
-export function visit(s,ex,art,resident,day,events) {
+export function visit(s,ex,art,resident,day,events,voice) {
   const comment=resident==='ryumi'
-    ? 'きらりん。'+features(art)+'。もう少し、ここで眺めていたいな。'
+    ? voice?.comment??'きらりん。'+features(art)+'。もう少し、ここで眺めていたいな。'
     : 'ゆっくり見られました。'
   ex.visits.push({resident,day,comment})
   ex.earnings+=ex.fee
@@ -77,6 +77,6 @@ export function deliver(s,data,day,events) {
   if(s.processedDays[key]) return
   s.processedDays[key]=true
   s.mail.push({id,kind:'postcard',from:'ryumi',artId:art.id,hue:art.hue,day:sent,read:false,
-    text:'きらりん。'+features(art)+'。あの一枚を思い出しながら、絵葉書を描いたよ。見せてくれてありがとう。'})
+    text:data.voices?.ryumi?.[art.id]?.postcard??'きらりん。'+features(art)+'。あの一枚を思い出しながら、絵葉書を描いたよ。見せてくれてありがとう。'})
   events.push({type:'mail.arrived',id})
 }

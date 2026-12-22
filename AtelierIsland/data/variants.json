@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "variants": [
+    {
+      "id": "v-94238df4",
+      "artId": "gogh-straw-hat",
+      "asset": "assets/art/94238df442a3.jpg",
+      "sha256": "94238df442a320f06835a8c3df2ca0a3a749e63d65d29d873411522ab97a5858",
+      "width": 1929,
+      "height": 2400,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.3038,
+          "y": 0.3725,
+          "w": 0.0866,
+          "h": 0.0442
+        },
+        {
+          "id": "r2",
+          "x": 0.4857,
+          "y": 0.3787,
+          "w": 0.0897,
+          "h": 0.0454
+        }
+      ],
+      "evidence": {
+        "visual": "左右の瞳がそろって画面の左へ寄り、右側の白目が広い。",
+        "source": "メトロポリタン美術館の作品画像（67.187.70a）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/436532",
+        "altClue": "帽子や上着は同じでも、正面に立ったとき目が合いにくくなります。",
+        "explanation": "この模写では、瞳が画面の左へ寄っています。館の作品では、瞳は白目のまん中近くにあり、こちらを見ています。"
+      },
+      "hints": [
+        "1887年、パリのころの自画像です。画家は鏡の中の自分を、短い筆の線で描きました。",
+        "顔の中を、大きくして見てみましょう。",
+        "左右の瞳の両わきに、白目がどれだけ見えるかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-c7fe05d0",
+      "artId": "gogh-straw-hat",
+      "asset": "assets/art/c7fe05d0e206.jpg",
+      "sha256": "c7fe05d0e2060d8cc58cecc2ca994766ed3c0d46b50472488fbf5ce1d87237cb",
+      "width": 1929,
+      "height": 2400,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.2229,
+          "y": 0.0,
+          "w": 0.6314,
+          "h": 0.2487
+        }
+      ],
+      "evidence": {
+        "visual": "帽子の山が低く、頂上の上の背景が広い。",
+        "source": "メトロポリタン美術館の作品画像（67.187.70a）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/436532",
+        "altClue": "山の左側にある緑の線の間隔も、館の画像よりつまっています。",
+        "explanation": "この模写では、帽子の山が低くつぶれています。館の作品では、山は画面の上のほうまで高く盛り上がります。"
+      },
+      "hints": [
+        "1887年、パリのころの自画像です。画家は鏡の中の自分を、短い筆の線で描きました。",
+        "画面の上半分、帽子のあたりを見てみましょう。",
+        "帽子の山の頂上と画面の上の端とのすきまを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-ed09eadd",
+      "artId": "gogh-straw-hat",
+      "asset": "assets/art/ed09eadd5789.jpg",
+      "sha256": "ed09eadd5789d8c007eebb742b553dec443b9232097a28cfa7e428b12c421b73",
+      "width": 1929,
+      "height": 2400,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "帽子の山は高く、背景は上に少しだけ残る。瞳は左右とも白目のまん中近くにある。",
+        "source": "メトロポリタン美術館の作品画像（67.187.70a）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/436532",
+        "altClue": "帽子の山の高さを、つばの上から画面の上の端まで目で測ると確かめられます。",
+        "explanation": "帽子の高さも、瞳の位置も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1887年、パリのころの自画像です。画家は鏡の中の自分を、短い筆の線で描きました。",
+        "顔だけでなく、帽子の輪郭も見てみましょう。",
+        "帽子の山の頂上と画面の上の端とのすきま、それから瞳の位置を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-0dc81150",
+      "artId": "hokusai-great-wave",
+      "asset": "assets/art/0dc811508030.jpg",
+      "sha256": "0dc8115080308252809a158a2a3136b6bb26b4cdcf126ee33ea2311ac4570cde",
+      "width": 2400,
+      "height": 1613,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.8571,
+          "y": 0.5195,
+          "w": 0.0383,
+          "h": 0.0626
+        }
+      ],
+      "evidence": {
+        "visual": "右奥の舟の船尾に、斜めに立つ木の枠がない。",
+        "source": "メトロポリタン美術館の作品画像（JP1847）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/45434",
+        "altClue": "人々の頭の右上に、空だけが広がっています。",
+        "explanation": "この模写では、右奥の舟の船尾にある木の枠がありません。館の作品では、人々の後ろに斜めの枠が立っています。"
+      },
+      "hints": [
+        "1830年ごろの木版画です。輪郭の線がはっきりしているので、形を一つずつ比べられます。",
+        "右奥の舟を、大きくして見てみましょう。",
+        "人々のすぐ右上、船尾に立っているものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-8fc71381",
+      "artId": "hokusai-great-wave",
+      "asset": "assets/art/8fc713811550.jpg",
+      "sha256": "8fc713811550f76328d6cc84c0962b0cc4a36608e6c560b7e9d3f0f17f9a6101",
+      "width": 2400,
+      "height": 1613,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0133,
+          "y": 0.062,
+          "w": 0.0308,
+          "h": 0.2635
+        }
+      ],
+      "evidence": {
+        "visual": "左の署名が上に寄り、題の枠の上の端とほぼ同じ高さから始まる。",
+        "source": "メトロポリタン美術館の作品画像（JP1847）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/45434",
+        "altClue": "署名の下の余白が広く、最後の字が題の枠の下の端まで届きません。",
+        "explanation": "この模写では、署名の列が上に寄っています。館の作品では、署名は題の枠の中ほどの高さから始まり、枠の下の端より低いところで終わります。"
+      },
+      "hints": [
+        "1830年ごろの木版画です。輪郭の線がはっきりしているので、形を一つずつ比べられます。",
+        "画面の左上、文字のあるところを見てみましょう。",
+        "署名の書き始めと、となりの題の枠の上の端の高さを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-bc484215",
+      "artId": "hokusai-great-wave",
+      "asset": "assets/art/bc4842153c04.jpg",
+      "sha256": "bc4842153c0407180af99ca8ab3e824ff34f99fe8169155a0a4d565e3b292134",
+      "width": 2400,
+      "height": 1613,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.5771,
+          "y": 0.5828,
+          "w": 0.1267,
+          "h": 0.1544
+        }
+      ],
+      "evidence": {
+        "visual": "富士が高くとがり、斜面が急になっている。",
+        "source": "メトロポリタン美術館の作品画像（JP1847）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/45434",
+        "altClue": "富士の頂上が、散ったしぶきと同じ高さまで届いています。",
+        "explanation": "この模写では、富士が高く急な山になっています。館の作品では、富士は低くなだらかで、波の大きさが引き立ちます。"
+      },
+      "hints": [
+        "1830年ごろの木版画です。輪郭の線がはっきりしているので、形を一つずつ比べられます。",
+        "波のむこう、遠くの景色を見てみましょう。",
+        "富士の高さと斜面のかたむきを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-fd8d3724",
+      "artId": "hokusai-great-wave",
+      "asset": "assets/art/fd8d372426c8.jpg",
+      "sha256": "fd8d372426c8ee574adb79380a288632163882e0042b78017b1104fcd108d9dd",
+      "width": 2400,
+      "height": 1613,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "富士は低くなだらか。奥の舟の船尾には木の枠があり、署名は題の枠より低い位置から始まる。",
+        "source": "メトロポリタン美術館の作品画像（JP1847）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/45434",
+        "altClue": "富士、舟の道具、署名の位置の三つがそろっています。",
+        "explanation": "富士の形も、舟の道具も、署名の位置も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1830年ごろの木版画です。輪郭の線がはっきりしているので、形を一つずつ比べられます。",
+        "波のむこう、遠くの景色を見てみましょう。",
+        "富士の高さと斜面のかたむき、それから奥の舟の船尾を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-1d56773e",
+      "artId": "monet-footbridge",
+      "asset": "assets/art/1d56773ef6cf.jpg",
+      "sha256": "1d56773ef6cfb96603ec2d2ec0c9d076f0cec8e74f1d093a1074eee95ed103ee",
+      "width": 2400,
+      "height": 1934,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7554,
+          "y": 0.1039,
+          "w": 0.0296,
+          "h": 0.1562
+        }
+      ],
+      "evidence": {
+        "visual": "右寄りの太い柱のすぐ左にあるはずの、奥の細い柱がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1992.9.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+        "altClue": "左端と中央の太い柱のそばには、奥の細い柱が見えます。右だけが欠けています。",
+        "explanation": "この模写では、奥の欄干の細い柱が一本足りません。館の作品では、手前の太い柱のそばに細い柱が見えます。"
+      },
+      "hints": [
+        "1899年、モネは自分の庭の橋と池をくり返し描きました。橋をどの高さに置いたかも見どころです。",
+        "橋の右半分を、大きくして見てみましょう。",
+        "右寄りの太い柱のすぐ左に、細い柱があるかどうかを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-629f042d",
+      "artId": "monet-footbridge",
+      "asset": "assets/art/629f042dab1a.jpg",
+      "sha256": "629f042dab1aa2c7262db474215615a45461500f8ace49c3cb1ffc3fb49e75b7",
+      "width": 2400,
+      "height": 1934,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.9329,
+          "y": 0.9602,
+          "w": 0.0392,
+          "h": 0.0398
+        }
+      ],
+      "evidence": {
+        "visual": "右下の署名の下に、年記の「99」がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1992.9.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+        "altClue": "館の記録では、右下に「Claude Monet / 99」とあります。名前と年の両方がそろうか確かめられます。",
+        "explanation": "この模写には名前だけがあり、年記の「99」がありません。館の作品では、名前の下に1899年を示す「99」が入ります。"
+      },
+      "hints": [
+        "1899年、モネは自分の庭の橋と池をくり返し描きました。橋をどの高さに置いたかも見どころです。",
+        "画面の下のすみを、大きくして見てみましょう。",
+        "右下の名前の、すぐ下に書かれているものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-6bc842b8",
+      "artId": "monet-footbridge",
+      "asset": "assets/art/6bc842b846ef.jpg",
+      "sha256": "6bc842b846ef57862ff8e7e96590cfe3ff5fd0ce8eb29eab512f6c030d42d88f",
+      "width": 2400,
+      "height": 1934,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "橋の頂点は画面の上の端のすぐ下。奥の細い柱は三本とも立ち、右下に署名と「99」がある。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1992.9.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+        "altClue": "橋の弧の高さ、柱の数、右下の年記の三つがそろっています。",
+        "explanation": "橋の高さも、柱の数も、署名と年記も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1899年、モネは自分の庭の橋と池をくり返し描きました。橋をどの高さに置いたかも見どころです。",
+        "画面の上のほう、橋のまわりを見てみましょう。",
+        "橋のいちばん高いところと画面の上の端とのすきま、それから柱の数を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-d3c8e608",
+      "artId": "monet-footbridge",
+      "asset": "assets/art/d3c8e60878c8.jpg",
+      "sha256": "d3c8e60878c8f05ba7fe98fb4d08886bdd621e582369fb3896ff1764870bf80f",
+      "width": 2400,
+      "height": 1934,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0717,
+          "y": 0.0,
+          "w": 0.9179,
+          "h": 0.5093
+        }
+      ],
+      "evidence": {
+        "visual": "橋の弧が平らで、頂点が画面の上の端から離れている。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1992.9.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/74796-japanese-footbridge",
+        "altClue": "橋の下に見える奥の岸も、館の画像よりせまくなっています。",
+        "explanation": "この模写では、橋の弧が平らになり、上に緑が広く残っています。館の作品では、頂点は上の端のすぐ下まで届きます。"
+      },
+      "hints": [
+        "1899年、モネは自分の庭の橋と池をくり返し描きました。橋をどの高さに置いたかも見どころです。",
+        "画面の上のほう、橋のまわりを見てみましょう。",
+        "橋のいちばん高いところと画面の上の端とのすきまを、館の画像と比べてみましょう。"
+      ]
+    }
+  ]
+}

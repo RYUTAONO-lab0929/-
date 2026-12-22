@@ -13,8 +13,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const json = async p => { const r = await fetch(p); if (!r.ok) throw new Error(`${p} を読めません (${r.status})`); return r.json(); };
 
 async function start() {
-  const [art, vari, cueFile, island] = await Promise.all(['artworks', 'variants', 'cues', 'island'].map(n => json(`./data/${n}.json`)));
-  const data = {artworks: art.artworks, variants: vari.variants};
+  const [art, vari, cueFile, island, voices] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices'].map(n => json(`./data/${n}.json`)));
+  const data = {artworks: art.artworks, variants: vari.variants, voices};
 
   // --- 時計（devのときだけずらせる） ---
   const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;

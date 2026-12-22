@@ -21,7 +21,7 @@ Artwork {id, museum, accession, titles:{ja,original}, artist:{ja,original,aliase
   medium, technique, support, movement, dimensions:{h,w,d,unit:'cm'}, signature, place,
   hitokoto, highlights:[{title,text,region?:{x,y,w,h}}]x3, detail:{composition,color,iconography,history,provenance,exhibitions,conservation,comparisons,bibliography},
   sources:[{label,url,checkedOn}], rights:{status:'CC0'|'PD'|..., url, credit, modifiable, shippable, checkedOn},
-  image:{path, width, height, sha256, sourceUrl}, tags:[...], palette:['#..'], hue:'青' など, updatedOn}
+  image:{path, width, height, sha256, sourceUrl, sourceSha256?}, tags:[...], palette:['#..'], hue:'青' など, updatedOn}
 ```
 不明は文字列 `"不明"`。ゲーム内価格はここに入れない。
 
@@ -39,7 +39,7 @@ Variant {id, artId, asset, sha256, width, height, truth:'original'|'altered', di
 ## src/core/index.js（Codex-A）
 ```
 makeClock(epochMs, timeZone) -> {epochMs, dayKey:'YYYY-MM-DD', hour, minute, month}
-createGame({seed, clock, data}) -> state          // data = {artworks, variants}
+createGame({seed, clock, data}) -> state          // data = {artworks, variants, voices?}  voices.json は住民の絵ごとの台詞
 dispatch(state, action, {clock, data}) -> {ok, state, events:[{type,...}], error?:{code, message}}   // 入力stateを変更しない。失敗時は同じstate
 publicOffers(state, data) -> [{offerId, artId, asset, referenceAsset, price, status:'forSale'|'sold', guess|null}]   // 真偽を絶対に含めない
 hintsFor(state, data, offerId) -> 開示済みヒント文字列[]

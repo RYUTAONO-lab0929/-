@@ -171,7 +171,7 @@ function other(s,a,data,events,fail) {
     case 'visit.complete':
       if(ex?.state!=='open'||typeof resident!=='string'||!resident) return fail()
       if(ex.visits.some(v=>v.resident===resident&&v.day===day)) return fail('VISITED')
-      visit(s,ex,find(data.artworks,item.artId),resident,day,events)
+      visit(s,ex,find(data.artworks,item.artId),resident,day,events,data.voices?.[resident]?.[item.artId])
       break
     case 'exhibit.close':
       if(ex?.state!=='open'||ex.settled) return fail('NOT_OPEN')
