@@ -1,0 +1,91 @@
+{
+ "schemaVersion": 1,
+ "count": 3321,
+ "shards": [
+  {
+   "path": "data/catalog/works-01.json",
+   "from": 0,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-02.json",
+   "from": 200,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-03.json",
+   "from": 400,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-04.json",
+   "from": 600,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-05.json",
+   "from": 800,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-06.json",
+   "from": 1000,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-07.json",
+   "from": 1200,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-08.json",
+   "from": 1400,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-09.json",
+   "from": 1600,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-10.json",
+   "from": 1800,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-11.json",
+   "from": 2000,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-12.json",
+   "from": 2200,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-13.json",
+   "from": 2400,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-14.json",
+   "from": 2600,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-15.json",
+   "from": 2800,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-16.json",
+   "from": 3000,
+   "count": 200
+  },
+  {
+   "path": "data/catalog/works-17.json",
+   "from": 3200,
+   "count": 121
+  }
+ ]
+}

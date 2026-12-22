@@ -12,7 +12,9 @@ export function createPlay(env) {
   const {core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P, lookAt} = env;
   const S = () => env.state(), spots = world.spots, recent = [], cards = [];
   const present = id => PEOPLE.indexOf(id) < 3 || S().unlocks.includes(id);
-  const home = id => id === 'ryumi' ? env.painting : world.places[id] ?? spots[id];
+  const fair = () => !!S()?.story.counts.festival && !S().story.finished;
+  function fairSpot(id) { const c = world.places.musichall, i = PEOPLE.indexOf(id), a = (i - 2.5) * .5, p = world.collide('outdoor', c.x + Math.sin(a) * 4.6, c.z - .9 + Math.cos(a) * 3.6, .4); return {...p, heading: Math.atan2(c.x - p.x, c.z - .5 - p.z)}; }
+  const home = id => fair() ? fairSpot(id) : id === 'ryumi' ? env.painting : world.places[id] ?? spots[id];
   const nextStep = () => S() ? core.storyView(S(), data).next : null;
   const stepSpec = id => data.story.chapters.flatMap(c => c.steps).find(s => s.id === id);
   const sceneAt = id => { const n = nextStep(), spec = n && stepSpec(n.id); return spec?.scene && spec.spot?.id === id ? spec : null; };
@@ -36,7 +38,7 @@ export function createPlay(env) {
   function syncWorld() {
     const s = S(); if (!s) return; world.setUnlocks(s.unlocks); world.setDecor(s.decor); world.setFound(s.painting.found); world.setFestival(!!s.story.counts.festival);
     const gifts = s.instances.filter(i => i.owner === 'museum').length; world.setMuseumLevel(gifts >= 10 ? 3 : gifts >= 5 ? 2 : gifts ? 1 : 0); syncGathered();
-    for (const id of PEOPLE) if (id !== 'sepio' && id !== 'perne' && id !== 'ryumi' && !actors[id].path && actors[id].area !== 'museum' && actors[id].area !== 'gallery') { place(actors[id], {...home(id), area: present(id) ? 'outdoor' : 'away'}); }
+    for (const id of PEOPLE) if (!actors[id].path && actors[id].area !== 'museum' && actors[id].area !== 'gallery') { place(actors[id], {...home(id), area: present(id) ? 'outdoor' : 'away'}); }
   }
   const syncGathered = () => { const day = getClock().dayKey + ':'; world.setGathered(Object.keys(S().gathered).filter(k => k.startsWith(day)).map(k => k.slice(day.length))); };
 
@@ -169,9 +171,13 @@ export function createPlay(env) {
     if (!Object.keys(s.items).some(k => k.startsWith('decor-')) && !s.decor.length) return ui.toast('飾りは、工房で作るか、お店で買えます');
     let ghost = null; await ui.openDecor({position: {x: P.x, z: P.z + 0, heading: P.heading}, onPreview: p => { ghost = p; world.setDecor(!p ? S().decor : p.removing ? S().decor.filter(d => d.id !== p.id) : [...S().decor, {...p, id: 'preview'}]); }}); world.setDecor(S().decor); return ghost;
   }
+  async function archive() {
+    const c = await narrate('資料庫', ['紙の匂いのする、静かな部屋です。'], [{id: 'mine', label: '作品の来歴を読む'}, {id: 'world', label: '世界の図録をながめる'}, {id: 'no', label: 'あとにする'}]);
+    if (c === 'mine') return ui.openArchive(); if (c === 'world') return ui.openWorldBook();
+  }
   async function sign(it) {
     if (it.id.startsWith('project-')) return ui.openProjects(it.id.slice(8));
-    if (it.id === 'archive-door') return ui.openArchive(); if (it.id === 'festival-stage') return festival();
+    if (it.id === 'archive-door') return archive(); if (it.id === 'festival-stage') return festival();
     if (it.id === 'about') { const n = world.room('painting').notice; return narrate(n.title, n.lines); }
     if (it.id === 'museum-label' && !S().projects.museum) return ui.openProjects('museum');
     const text = it.text ?? data.island.signs?.[it.id]; return narrate('立て札', [text].flat().filter(Boolean).length ? [text].flat() : [it.label ?? '島の道しるべです。']);
@@ -212,7 +218,7 @@ export function createPlay(env) {
       case 'musichall': return musicHall();
       case 'sign': return sign(it);
       case 'find': return find(it);
-      case 'archive': return ui.openArchive();
+      case 'archive': return archive();
       case 'borrow': return ui.openBorrow();
       case 'stage': return ui.caption('小さな舞台です。芸術祭の夜には、ここにも音が届きます');
       case 'reception': { const n = S().instances.filter(i => i.owner === 'museum').length; return narrate('受付', [n ? `島のみんなの収蔵品は、${n}点になりました。` : '寄贈された絵は、島のみんなの収蔵品になります。']); }

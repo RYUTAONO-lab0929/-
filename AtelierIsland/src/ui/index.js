@@ -10,6 +10,7 @@ import {openSettings, DEFAULTS} from './settings.js';
 import {titleScreen} from './title.js';
 import {openChapterCard} from './chapter.js';
 import {openRequests, openProjects, openBorrow, openArchive, openExhibitPicker} from './boards.js';
+import {openWorldBook} from './worldbook.js';
 import {AREA_NAMES, ROOM, exhibitable, progressText, guideView, residentName} from './book.js';
 
 const WEATHER = {clear: '晴れ', rain: '雨', snow: '雪'};
@@ -102,7 +103,7 @@ export function createUI({root, data, getState = () => null, act, sfx = () => {}
     openAppraisal: id => screen(() => openAppraisal(ctx, id)), showVerdict: id => screen(() => showVerdict(ctx, id)), openExhibitPlanner: (id, o) => screen(() => openPlanner(ctx, id, o)),
     openNotebook: tab => screen(() => openNotebook(ctx, tab)), openSettings: () => screen(() => openSettings(ctx)), openMail: id => screen(() => openMail(ctx, id)), titleScreen: o => screen(() => titleScreen(ctx, o)),
     openStudio: make('openPixelStudio'), openFishing: make('openFishing'), openWorkshop: make('openWorkshop'), openShop: make('openShop'), openDecor: make('openDecor'),
-    openChapterCard: (chapter, phase, o) => screen(() => openChapterCard(ctx, chapter, phase, o)), openRequests: () => screen(() => openRequests(ctx)), openProjects: area => screen(() => openProjects(ctx, area)), openBorrow: o => screen(() => openBorrow(ctx, o)), openArchive: id => screen(() => openArchive(ctx, id)),
+    openChapterCard: (chapter, phase, o) => screen(() => openChapterCard(ctx, chapter, phase, o)), openRequests: () => screen(() => openRequests(ctx)), openProjects: area => screen(() => openProjects(ctx, area)), openBorrow: o => screen(() => openBorrow(ctx, o)), openArchive: id => screen(() => openArchive(ctx, id)), openWorldBook: () => screen(() => openWorldBook(ctx)),
     openExhibitPicker: ({room = 'museum', max, min} = {}) => screen(() => openExhibitPicker(ctx, {room, min: min ?? ROOM[room]?.min ?? 1, max: Math.min(max ?? 99, ROOM[room]?.max ?? 1), list: () => exhibitable(getState(), room)})),
     isModal: () => shell.isOpen() || loading > 0, setImmersive(on) { immersive = !!on; veil(); },
     handleInput(action, event) { if (!shell.isOpen()) return false; setInputDevice(event ? 'keys' : 'pad'); return shell.handle(action, {repeat: !!event?.repeat, key: !!event}); },
