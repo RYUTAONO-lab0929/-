@@ -7,15 +7,15 @@
       "stage": "pilot",
       "prompt": "Original instrumental, no vocals, 102 BPM, sunny morning pop with ukulele and clarinet. Island motif: rise one step from the tonic to the second, leap up to the fifth, fall to the third. Leave space for ambient sounds, loop-friendly ending.",
       "title": "07時の朝のポップ（晴れ）",
-      "status": "planned",
-      "providerJobId": null,
-      "model": null,
+      "status": "submitted",
+      "providerJobId": "81fce98d-d264-450e-9e37-9b0aec052029,810ad80a-a62a-44af-8623-13f6548ae901",
+      "model": "v6.1",
       "candidates": [],
       "selected": null,
       "plan": null,
       "rights": null,
       "sha256": null,
-      "updatedAt": null
+      "updatedAt": "2026-12-22T12:13:59.858Z"
     },
     {
       "orderId": "music-hour.17.rain",
@@ -23,15 +23,15 @@
       "stage": "pilot",
       "prompt": "Original instrumental, no vocals, 88 BPM, rainy dusk mellow jazz with saxophone and electric piano, muted treble and no bright percussion. Island motif: rise one step from the tonic to the second, leap up to the fifth, fall to the third. Leave space for ambient sounds, loop-friendly ending.",
       "title": "17時のメロウジャズ（雨）",
-      "status": "planned",
-      "providerJobId": null,
-      "model": null,
+      "status": "submitted",
+      "providerJobId": "a59a5ee4-ef95-4703-950c-c15154edc046,43b20b89-4f05-4482-89fd-f1b1761bd4a9",
+      "model": "v6.1",
       "candidates": [],
       "selected": null,
       "plan": null,
       "rights": null,
       "sha256": null,
-      "updatedAt": null
+      "updatedAt": "2026-12-22T12:14:08.778Z"
     },
     {
       "orderId": "music-impressionism",
@@ -39,15 +39,15 @@
       "stage": "pilot",
       "prompt": "Original instrumental, no vocals, 66 BPM, shimmering impressionist gallery with harp and soft pads. Island motif: rise one step from the tonic to the second, leap up to the fifth, fall to the third. Leave space for ambient sounds, loop-friendly ending.",
       "title": "光の粒",
-      "status": "planned",
-      "providerJobId": null,
-      "model": null,
+      "status": "submitted",
+      "providerJobId": "bbc15f48-28e7-454c-a45e-88b0e7f27b16,0161740e-c99e-4063-8f60-97be5feba440",
+      "model": "v6.1",
       "candidates": [],
       "selected": null,
       "plan": null,
       "rights": null,
       "sha256": null,
-      "updatedAt": null
+      "updatedAt": "2026-12-22T12:14:17.300Z"
     },
     {
       "orderId": "music-hour.00.clear",
