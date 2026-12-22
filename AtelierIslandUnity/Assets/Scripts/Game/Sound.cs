@@ -17,6 +17,7 @@ namespace Atelier.Play
         public async void Play(Json cue)
         {
             var id = cue["id"].S ?? ""; if (id == playing) return; playing = id; int mine = ++ticket; if (id == "") { goal[now] = 0; return; }
+            var takes = new[] {cue}.Concat(cue["alternates"].Rows.Where(a => a["path"].S != null)).ToArray(); cue = takes[DateTime.Now.DayOfYear % takes.Length]; // 録音が二つある場面は日替わり
             var path = Path.Combine(Files.Root, cue["path"].S); using var q = UnityWebRequestMultimedia.GetAudioClip("file://" + Uri.EscapeDataString(path).Replace("%2F", "/"), AudioType.MPEG); ((DownloadHandlerAudioClip)q.downloadHandler).streamAudio = true;
             var op = q.SendWebRequest(); while (!op.isDone) await Awaitable.NextFrameAsync(); if (mine != ticket) return; if (q.result != UnityWebRequest.Result.Success) { Debug.LogWarning("曲を読めない: " + q.error); return; }
             int n = 1 - now; goal[now] = 0; now = n; var old = mouth[n].clip; mouth[n].Stop(); mouth[n].clip = DownloadHandlerAudioClip.GetContent(q); if (old != null) UnityEngine.Object.Destroy(old); mouth[n].volume = 0; mouth[n].loop = true; from[n] = cue["loopStart"].N; to[n] = cue["loopEnd"].N; goal[n] = Mathf.Pow(10, (float)(cue["gain"].IsNumber ? cue["gain"].N : -6) / 20); mouth[n].Play();

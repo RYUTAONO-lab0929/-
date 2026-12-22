@@ -22,12 +22,13 @@ function fixture(t){
 }
 test('dry plan, all candidates and no implicit price',t=>{
   const {call,ids}=fixture(t)
-  assert.equal(new Set(ids).size,29)
+  assert.equal(new Set(ids).size,57)
   assert.equal(call('plan').total.credits,'不明')
   const p=call('plan','--credits-per-request','5','--songs-per-request','2','--downloads-per-month','10')
-  assert.deepEqual(p.total,{orders:29,requests:29,credits:145,candidates:58,downloadMonths:6})
+  assert.deepEqual(p.total,{orders:57,requests:57,credits:285,candidates:114,downloadMonths:12})
   assert.equal(p.pilot.orders,3)
   assert.equal(p.m1.orders,26)
+  assert.equal(p.m2.orders,28)
   assert.equal(call('next'),null)
 })
 test('atomic approval, uncertain jobs and duplicate submissions',t=>{

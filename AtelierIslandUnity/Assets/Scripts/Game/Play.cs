@@ -29,7 +29,7 @@ namespace Atelier.Play
         async Task<bool> Scene(Json spec)
         {
             var sc = spec["scene"]; string who = sc["speaker"].S, name = names.TryGetValue(who ?? "", out var n) ? n : who == "abroad" || who == "host" ? Data["talk"]["abroad"]["name"].S : null; var ch = sc["choices"].Rows.ToList();
-            var r = await Ui.Talk(name, Lines(sc["lines"]), true, ch.Select(x => (x["id"].S, x["label"].S)).ToArray()); if (r.closed) return false;
+            var r = await During(who != null && People.Contains(who) ? $"piece.resident-{who}-1" : null, () => Ui.Talk(name, Lines(sc["lines"]), true, ch.Select(x => (x["id"].S, x["label"].S)).ToArray())); if (r.closed) return false;
             var re = ch.FirstOrDefault(x => x["id"].S == r.answer)?["reply"] ?? Json.Null; if (re.Truthy) { var w = re["speaker"].S; await Ui.Dialogue(names.TryGetValue(w ?? "", out var rn) ? rn : name, Lines(re["lines"])); } Must(Act("story.seen", "stepId", spec["id"])); return true;
         }
         void ResumeCards() { int done = State["story"]["done"].Keys.Count(); var shownCard = State["settings"]["chapterCard"]; if (shownCard.Empty) Act("settings.set", "patch", Json.O("chapterCard", done)); else for (int n = (int)shownCard.N + 1; n <= done; n++) if (!cards.Contains(n)) cards.Enqueue(n); }
@@ -37,7 +37,7 @@ namespace Atelier.Play
         {
             var all = Data["story"]["chapters"]; while (cards.Count > 0)
             {
-                int n = cards.Peek(); Sound.Sfx("bell"); await Ui.Card($"第{n}章　おわり", all[n - 1]["title"].S, Lines(all[n - 1]["outro"]["lines"])); if (n < all.Length) await Ui.Card($"第{n + 1}章", all[n]["title"].S, Lines(all[n]["intro"]["lines"])); else await Narrate("みんなのアトリエじま", new[] {"大芸術祭は、島の新しい一日になりました。", "このあとも、絵を集めたり、飾ったり、好きなように暮らせます。"});
+                int n = cards.Peek(); Sound.Sfx("bell"); await Ui.Card($"第{n}章　おわり", all[n - 1]["title"].S, Lines(all[n - 1]["outro"]["lines"])); if (ChapterCue(n + 1) != null) LiveFor(ChapterCue(n + 1), 100000); if (n < all.Length) await Ui.Card($"第{n + 1}章", all[n]["title"].S, Lines(all[n]["intro"]["lines"])); else await Narrate("みんなのアトリエじま", new[] {"大芸術祭は、島の新しい一日になりました。", "このあとも、絵を集めたり、飾ったり、好きなように暮らせます。"});
                 Act("settings.set", "patch", Json.O("chapterCard", Math.Max(n, State["settings"]["chapterCard"].IsNumber ? State["settings"]["chapterCard"].N : 0))); cards.Dequeue();
             }
         }
@@ -81,7 +81,7 @@ namespace Atelier.Play
         async Task Talk(string id)
         {
             if (id == "sepio") { await TalkSepio(); return; } if (id == "perne") { await TalkPerne(); return; } if (await Greet(id)) return; var shop = id == "mimosa" ? "flower" : id == "grano" ? "stone" : null; var e = new List<(string, string)>(); if (shop != null) e.Add(C("shop", "お店を見る")); if (id == "nocta" && !State["projects"]["musichall"].Empty) e.Add(C("play", "演奏をきく"));
-            var c = await SmallTalk(id, e.ToArray()); if (c == "shop") await Shop(shop); if (c == "play") await Concert();
+            var c = await SmallTalk(id, e.ToArray()); if (c == "shop") await During(ShopCue(shop), () => Shop(shop)); if (c == "play") await Concert();
         }
         IEnumerable<Json> Bag() => State["instances"].Rows.Where(i => i["owner"].S == "player" && i["location"].S == "bag"); bool Known(Json i) => !State["appraisals"][i["id"].S].Empty; string TitleOf(Json i) => Work(i["artId"].S)["titles"]["ja"].S;
         async Task Look(Func<Task> f) { Viewing = true; Refresh(); try { await f(); } finally { Viewing = false; Refresh(); } }
@@ -90,10 +90,10 @@ namespace Atelier.Play
             if (await Greet("sepio")) return; bool sale = State["offers"].Rows.Any(o => o["status"].S == "forSale"), first = !State["guesses"].Keys.Any(); double days = (DateTime.Parse(Clock()["dayKey"].S) - DateTime.Parse(State["shipment"]["day"].S)).TotalDays; string c;
             if (!sale || days >= 3)
             {
-                var e = new List<(string, string)> {C("ship", "つぎの船荷をひらいてもらう")}; if (sale) e.Add(C("look", "いまの額を見る")); c = await SmallTalk("sepio", e.ToArray()); if (c == "ship") { bool unseen = Bag().Any(i => !Known(i)); if (!Must(Act("shipment.next"))) return; Sound.Sfx("frame.open"); await Say("sepio", new[] {"おや、よい風です。新しい額が三つ、届きました。", unseen ? "先の包みも、館長にお見せするのをお忘れなく。" : ""}); } else if (c != "look") return; await Look(Appraisal); return;
+                var e = new List<(string, string)> {C("ship", "つぎの船荷をひらいてもらう")}; if (sale) e.Add(C("look", "いまの額を見る")); c = await SmallTalk("sepio", e.ToArray()); if (c == "ship") { bool unseen = Bag().Any(i => !Known(i)); if (!Must(Act("shipment.next"))) return; Sound.Sfx("frame.open"); await Say("sepio", new[] {"おや、よい風です。新しい額が三つ、届きました。", unseen ? "先の包みも、館長にお見せするのをお忘れなく。" : ""}); } else if (c != "look") return; await During("piece.special-04", () => Look(Appraisal)); return;
             }
             var o = new List<(string, string)> {C("look", "額を見る")}; if (!first) o.Add(C("chat", "おしゃべりをする")); o.Add(C("later", "今日は見送る")); c = await Say("sepio", first ? new[] {"おや、お目が高い。船旅の額が三つ、いま開いたところです。", "ほんものも、模写もまじっています。買う前に、じっと見くらべてくださいな。"} : new[] {"額はまだありますよ。いそがず、どうぞじっくり。"}, "happy", o.ToArray());
-            if (c == "chat") { await SmallTalk("sepio"); return; } if (c != "look") return; Sound.Sfx("frame.open"); await Look(Appraisal); if (Bag().Any(i => !Known(i))) await Say("sepio", new[] {"よい旅を、小さな額。", "館長は展示室の近くにいますよ。包みをひらくのは、館長の前でどうぞ。"});
+            if (c == "chat") { await SmallTalk("sepio"); return; } if (c != "look") return; Sound.Sfx("frame.open"); await During("piece.special-04", () => Look(Appraisal)); if (Bag().Any(i => !Known(i))) await Say("sepio", new[] {"よい旅を、小さな額。", "館長は展示室の近くにいますよ。包みをひらくのは、館長の前でどうぞ。"});
         }
         async Task TalkPerne()
         {
@@ -120,8 +120,14 @@ namespace Atelier.Play
         }
 
         // --- 音楽堂と芸術祭 ---
-        async void LiveFor(string cue, int ms) { Live = cue; Refresh(); await Wait(ms); if (Live == cue) { Live = null; Refresh(); } }
-        async Task Concert() { var n = Actors["nocta"]; n.Body.Motion("work"); LiveFor("romantic", 49000); Sound.Sfx("bell"); Ui.Caption("ノクタの指揮で、音楽堂がゆっくり鳴りはじめます"); await Wait(4000); await Say("nocta", new[] {"耳をすませてごらん。最後の音は、きみの足音に渡しておくよ。"}); n.Body.Motion("idle"); }
+        // themeCue は時間で終わる曲、overCue は画面や場面のあいだの曲。overCue が先
+        string themeCue, overCue; void Tune() { Live = overCue ?? themeCue; Refresh(); }
+        async void LiveFor(string cue, int ms) { themeCue = cue; Tune(); await Wait(ms); if (themeCue == cue) { themeCue = null; Tune(); } }
+        async Task<T> During<T>(string cue, Func<Task<T>> f) { if (cue == null) return await f(); var before = overCue; overCue = cue; Tune(); try { return await f(); } finally { overCue = before; Tune(); } }
+        Task During(string cue, Func<Task> f) => During(cue, async () => { await f(); return true; });
+        static string ShopCue(string shop) => shop switch {"market" => "piece.shop-02", "flower" => "piece.resident-mimosa-1", "stone" => "piece.resident-grano-1", _ => null};
+        static string ChapterCue(int n) => n switch {4 => "piece.story-06", 6 => "piece.story-11", 7 => "piece.story-14", 10 => "piece.story-21", 11 => "piece.story-22", 12 => "piece.story-24", _ => null};
+        async Task Concert() { var n = Actors["nocta"]; n.Body.Motion("work"); LiveFor("piece.special-03", 49000); Sound.Sfx("bell"); Ui.Caption("ノクタの指揮で、音楽堂がゆっくり鳴りはじめます"); await Wait(4000); await Say("nocta", new[] {"耳をすませてごらん。最後の音は、きみの足音に渡しておくよ。"}); n.Body.Motion("idle"); }
         async Task MusicHall()
         {
             var o = new List<(string, string)>(); if (State["story"]["chapter"].N >= 10 && !State["story"]["counts"]["rehearsal"].Truthy) o.Add(C("reh", "通し稽古をする")); o.Add(C("play", "演奏をきく")); o.Add(C("no", "あとにする")); var c = await Narrate("音楽堂", new[] {"舞台に、やわらかい明かりがついています。"}, o.ToArray());
@@ -131,7 +137,7 @@ namespace Atelier.Play
         {
             const string N = "広場の舞台"; if (State["story"]["counts"]["festival"].Truthy) { await Concert(); return; } if (NextStep()["id"].S != "open-festival") { await Narrate(N, new[] {State["story"]["chapter"].N < 11 ? "芸術祭の準備が進むと、ここから始まりを告げられます。" : "まだ、先にすることがあります。手帳の「物語」を見てみましょう。"}); return; }
             if (OpenIn("museum").Empty) { await Narrate(N, new[] {"先に、大展示室で展示をひらきましょう。", "芸術祭は、展示がひらいている間に始められます。"}); return; } var miss = People.FirstOrDefault(id => !State["residents"][id]["met"].B); if (miss != null) { await Narrate(N, new[] {$"まだ、{Name(miss)}に声をかけていません。"}); return; }
-            if (await Narrate(N, new[] {"みんなが、こちらを見ています。", "大芸術祭の始まりを告げますか。"}, C("yes", "始まりを告げる"), C("no", "もう少し待つ")) != "yes" || !Must(Act("festival.open"))) return; World.SetFestival(true); Sound.Sfx("bell"); LiveFor("impressionism", 120000); Input.Rumble(); foreach (var id in People) { Actors[id].Body.Mood("joy"); await Narrate(Name(id), Lines(Res(id)["festival"]).Take(1)); }
+            if (await Narrate(N, new[] {"みんなが、こちらを見ています。", "大芸術祭の始まりを告げますか。"}, C("yes", "始まりを告げる"), C("no", "もう少し待つ")) != "yes" || !Must(Act("festival.open"))) return; World.SetFestival(true); Sound.Sfx("bell"); LiveFor("piece.special-05", 180000); Input.Rumble(); foreach (var id in People) { Actors[id].Body.Mood("joy"); await Narrate(Name(id), Lines(Res(id)["festival"]).Take(1)); }
         }
 
         // --- 展示 ---
@@ -165,12 +171,12 @@ namespace Atelier.Play
         async Task Leave()
         {
             var pl = Data["island"]["places"]; var a = Area; if (a == "gallery") { var d = Data["island"]["spots"]["galleryDoor"]; await Travel("outdoor", d["x"].N, d["z"].N, d["heading"].N); } else if (a == "museum") await Travel("outdoor", pl["museum"]["x"].N, pl["museum"]["z"].N + .6, 0);
-            else if (a == "abroad") { Ui.Caption(Lines(Data["talk"]["abroad"]["leave"])[0]); if (Must(Act("travel.go", "to", "home"))) await Travel("outdoor", pl["ferry"]["x"].N, pl["ferry"]["z"].N, pl["ferry"]["heading"].N, "bell"); } else if (a == "painting" && Must(Act("painting.leave"))) { var p = State["player"]; await Travel(p["area"].S, p["x"].N, p["z"].N, p["heading"].N, "brush"); }
+            else if (a == "abroad") { Ui.Caption(Lines(Data["talk"]["abroad"]["leave"])[0]); if (Must(Act("travel.go", "to", "home"))) { LiveFor("piece.travel-01", 60000); await Travel("outdoor", pl["ferry"]["x"].N, pl["ferry"]["z"].N, pl["ferry"]["heading"].N, "bell"); } } else if (a == "painting" && Must(Act("painting.leave"))) { var p = State["player"]; await Travel(p["area"].S, p["x"].N, p["z"].N, p["heading"].N, "brush"); }
         }
-        async Task Find(Point it) { bool had = Ids(State["painting"]["found"]).Contains(it.Id); if (it.Id == "viewpoint") await Hold(World.Scenic()); if (had) { if (it.Id != "viewpoint") Ui.Caption(FindText[it.Id]); return; } if (!Must(Act("painting.find", "spotId", it.Id))) return; World.SetFound(Ids(State["painting"]["found"])); Sound.Sfx("stamp"); Input.Rumble(); Ui.Caption(FindText[it.Id]); Ui.Toast($"発見 {State["painting"]["found"].Length} / 5　100 P"); }
+        async Task Find(Point it) { bool had = Ids(State["painting"]["found"]).Contains(it.Id); if (it.Id == "viewpoint") await During("piece.special-01", () => Hold(World.Scenic())); if (had) { if (it.Id != "viewpoint") Ui.Caption(FindText[it.Id]); return; } if (!Must(Act("painting.find", "spotId", it.Id))) return; World.SetFound(Ids(State["painting"]["found"])); Sound.Sfx("stamp"); Input.Rumble(); Ui.Caption(FindText[it.Id]); Ui.Toast($"発見 {State["painting"]["found"].Length} / 5　100 P"); }
 
         // --- 屋外 ---
-        async Task Workshop() { var c = await Narrate("工房", new[] {"大きな机に、朝の光が落ちています。", "なにをしますか。"}, C("craft", "顔料や道具を作る"), C("draw", "絵を描く"), C("no", "あとにする")); if (c == "craft") await Craft(); if (c == "draw") await Studio(); }
+        async Task Workshop() { var c = await Narrate("工房", new[] {"大きな机に、朝の光が落ちています。", "なにをしますか。"}, C("craft", "顔料や道具を作る"), C("draw", "絵を描く"), C("no", "あとにする")); if (c == "craft") await During("piece.shop-04", () => Craft()); if (c == "draw") await During("piece.shop-06", () => Studio()); }
         async Task Archive() { var c = await Narrate("資料庫", new[] {"紙の匂いのする、静かな部屋です。"}, C("mine", "作品の来歴を読む"), C("world", "世界の図録をながめる"), C("no", "あとにする")); if (c == "mine") await ArchiveBook(); if (c == "world") await WorldBook(); }
         async Task Sign(Point it) { if (it.Id.StartsWith("project-")) { await Projects(it.Id.Substring(8)); return; } if (it.Id == "archive-door") { await Archive(); return; } if (it.Id == "festival-stage") { await Festival(); return; } if (it.Id == "museum-label" && State["projects"]["museum"].Empty) { await Projects("museum"); return; } var t = it.Raw == null ? Json.Null : it.Raw["text"].Or(it.Raw["lines"]); if (t.Empty) t = Data["island"]["signs"][it.Id]; var l = Lines(t); await Narrate("立て札", l.Count > 0 ? l : new List<string> {it.Label ?? "島の道しるべです。"}); }
         async Task Gather(Point g) { var r = Act("gather", "spotId", g.Id); if (!r.Ok) { Ui.Toast(r.ErrorCode == "GATHERED" ? "ここは、きょうはもうつみました。" : r.ErrorCode == "WRONG_TIME" ? "いまの季節や時間には、とれないようです。" : r.ErrorMessage); return; } P.Body.Motion("work"); Sound.Sfx(g.Id.StartsWith("stone") ? "step.stone" : "step.grass"); Ui.Toast(ItemName(r.Events.First(e => e["type"].S == "gathered")["itemId"].S) + "を手に入れました"); SyncGathered(); await Wait(450); P.Body.Motion("idle"); }
@@ -190,7 +196,7 @@ namespace Atelier.Play
             if (it.Actor != null) { await Talk(it.Actor); return; }
             switch (it.Kind)
             {
-                case "story": await Scene(it.Raw); break; case "gather": await Gather(it); break; case "fishing": await Fishing(it.Id); break; case "exit": await Leave(); break; case "museum-door": await Enter("museum"); break; case "shop": await Shop(it.ShopId ?? "market"); break; case "workshop": await Workshop(); break; case "easel": await Studio(); break;
+                case "story": await Scene(it.Raw); break; case "gather": await Gather(it); break; case "fishing": await During("piece.shop-07", () => Fishing(it.Id)); break; case "exit": await Leave(); break; case "museum-door": await Enter("museum"); break; case "shop": await During(ShopCue(it.ShopId ?? "market"), () => Shop(it.ShopId ?? "market")); break; case "workshop": await Workshop(); break; case "easel": await During("piece.shop-06", () => Studio()); break;
                 case "door": { var g = Data["island"]["spots"]["galleryInside"]; await Travel("gallery", g["x"].N, g["z"].N, g["heading"].N); break; } case "portal": await ToPainting(); break; case "ferry": await ToAbroad(); break; case "musichall": await MusicHall(); break; case "sign": await Sign(it); break; case "find": await Find(it); break; case "archive": await Archive(); break; case "borrow": await Borrow(); break; case "mailbox": await Mailbox(); break;
                 case "stage": Ui.Caption("小さな舞台です。芸術祭の夜には、ここにも音が届きます"); break; case "reception": { int n = State["instances"].Rows.Count(i => i["owner"].S == "museum"); await Narrate("受付", new[] {n > 0 ? $"島のみんなの収蔵品は、{n}点になりました。" : "寄贈された絵は、島のみんなの収蔵品になります。"}); break; }
                 case "host": { var s = Spec(NextStep()); if (s["scene"].Truthy && s["spot"]["area"].S == "abroad") await Scene(s); else await Narrate(Data["talk"]["abroad"]["name"].S, Lines(Pick(Data["talk"]["abroad"]["daily"].Rows.ToList())["lines"])); break; }

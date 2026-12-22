@@ -28,14 +28,14 @@ namespace Atelier.Play
             Input.OnAction = OnAction; Input.OnDevice = p => Ui.Refresh(); Input.OnPad = on => Ui.Toast(on ? "コントローラーがつながりました" : "コントローラーの接続が切れました"); SetArea("outdoor"); ready = true;
             store = new SaveStore(new DiskStorage(SaveDir ?? Path.Combine(Application.persistentDataPath, "save"))); var r = Checked(store.Load()); var saved = r.Ok ? r.State : Json.Null;
             if (!r.Ok && r.ErrorCode != "EMPTY") { if (await Ui.Dialogue("島の記録", new[] {"いちばん新しい記録が読めませんでした。元の記録は、そのまま残してあります。"}, ("restore", "ひとつ前の記録で続ける"), ("title", "タイトルへ")) == "restore") { var b = Checked(store.PeekBackup()); if (b.Ok) b = store.RestoreBackup(); if (b.Ok) saved = b.State; else Ui.Toast("前の記録も見つかりませんでした"); } }
-            for (;;)
+            bool fresh = false; for (;;)
             {
                 var t = await Title(!saved.Empty); if (t.cont) { State = saved; Place(P, State["player"]); break; }
                 if (!store.StartOver(DateTimeOffset.UtcNow.ToUnixTimeMilliseconds().ToString()).Ok) { await Ui.Dialogue("島の記録", new[] {"前の記録をしまう場所が足りないので、新しい島は始めていません。", "前の記録は、そのまま残っています。"}); continue; }
-                State = Game.CreateGame(Seed ?? dice.Next(), Clock(), Data); Act("profile.set", "name", t.name, "islandName", t.island); break;
+                State = Game.CreateGame(Seed ?? dice.Next(), Clock(), Data); Act("profile.set", "name", t.name, "islandName", t.island); fresh = true; break;
             }
             Started = true; ApplySettings(); foreach (var e in State["exhibitions"].Rows.Where(e => e["state"].S == "preview").ToList()) Act("exhibit.back", "id", e["id"]);
-            World.SetUnlocks(Ids(State["unlocks"])); if (!await World.Prepare(P.Area)) Place(P, sp["spawn"]); var q = World.Collide(P.Area, P.X, P.Z, .32); P.X = q.x; P.Z = q.z; SetArea(P.Area); SyncWorld(); ShowExhibit(); Act("tick"); Refresh(); ResumeCards();
+            World.SetUnlocks(Ids(State["unlocks"])); if (!await World.Prepare(P.Area)) Place(P, sp["spawn"]); var q = World.Collide(P.Area, P.X, P.Z, .32); P.X = q.x; P.Z = q.z; SetArea(P.Area); SyncWorld(); ShowExhibit(); Act("tick"); if (fresh) LiveFor("piece.story-01", 100000); Refresh(); ResumeCards();
             if (Game.VisitDue(State, Clock())["first"].B) { Place(P, sp["galleryInside"]); SetArea("gallery"); }
         }
         bool ready; public long? Seed;
@@ -74,7 +74,7 @@ namespace Atelier.Play
         public void Refresh()
         {
             var c = Clock(); Weather = WeatherFor(c); World.SetTime(c["hour"].N + c["minute"].N / 60); World.SetWeather(Weather); int h = (int)c["hour"].N; if (State != null) { var n = NextStep(); var p = n["progress"]; string aim = n.Empty ? null : n["text"].S + (p[1].N > 1 ? $"　{p[0]}/{p[1]}" : ""); Ui.Hud($"{Places[Area]}　{h}:{(int)c["minute"].N:00}　{(Weather == "rain" ? "雨" : Weather == "snow" ? "雪" : "晴れ")}", aim, $"{State["wallet"].N:N0} P"); }
-            var ex = OpenIn(Area == "museum" ? "museum" : "gallery"); Sound.Play(Sound.Select(h, Weather, Area, Viewing, Area is "gallery" or "museum" ? ex["music"].S : Area == "abroad" ? "romantic" : null, !Started ? "title" : Area == "painting" ? "ukiyoe" : null, Live));
+            var ex = OpenIn(Area == "museum" ? "museum" : "gallery"); Sound.Play(Sound.Select(h, Weather, Area, Viewing, (Area is "gallery" or "museum" ? ex["music"].S : null) ?? (Area == "museum" ? "piece.gallery-02" : Area == "abroad" ? "piece.travel-02" : Area == "painting" ? "piece.painting-01" : null), !Started ? "title" : null, Live));
         }
         public static readonly Dictionary<string, string> Places = new Dictionary<string, string> {{"outdoor", "港"}, {"gallery", "展示室"}, {"museum", "大展示室"}, {"painting", "絵の中の岸"}, {"abroad", "海外の工房"}};
         public void SetArea(string a) { Area = a; World.SetArea(a); snap = true; Refresh(); }

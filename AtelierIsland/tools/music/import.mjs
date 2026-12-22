@@ -18,7 +18,9 @@ function probe(file){
   const loudnessLUFS=Number(stats.input_i),peakDbTP=Number(stats.input_tp)
   if(![duration,sampleRate,loudnessLUFS,peakDbTP].every(Number.isFinite))
     throw Error('Invalid or silent audio')
-  return {duration,sampleRate,loudnessLUFS,peakDbTP}
+  // どの曲も -22 LUFS に聞こえるようにする。上げても音が割れない範囲で
+  const gain=Math.min(Math.round((-22-loudnessLUFS)*10)/10,Math.floor(-peakDbTP*10)/10)
+  return {duration,sampleRate,loudnessLUFS,peakDbTP,gain}
 }
 
 const hash=file=>createHash('sha256').update(readFileSync(file)).digest('hex')

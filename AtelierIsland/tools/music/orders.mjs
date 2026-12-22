@@ -32,7 +32,8 @@ function estimate(orders,options){
       downloadMonths:limit===null||songs===null?'不明':Math.ceil(candidates/limit)}
   }
   return {generated:0,basis:'未送信の各枠に1回依頼し、全候補をダウンロード',
-    total:count(orders),pilot:count(orders.filter(x=>x.stage==='pilot')),m1:count(orders.filter(x=>x.stage==='m1'))}
+    total:count(orders),pilot:count(orders.filter(x=>x.stage==='pilot')),m1:count(orders.filter(x=>x.stage==='m1')),
+    m2:count(orders.filter(x=>x.stage==='m2'))}
 }
 
 export function run([cmd,...args],root=rootDir){

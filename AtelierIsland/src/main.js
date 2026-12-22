@@ -112,7 +112,7 @@ async function start() {
     const c = getClock(), weather = weatherFor(c), ex = openExhibit(area === 'museum' ? 'museum' : 'gallery');
     world.setTime({hour: c.hour, minute: c.minute}); world.setWeather(weather);
     if (state) ui.hud({wallet: state.wallet, clock: c, weather, area});
-    const ctx = {hour: c.hour, weather, viewing: !!viewing, exhibitCueId: ['gallery', 'museum'].includes(area) && ex?.music || null, special: null, live: liveCue, holiday: null, ...musicFor(area), ...(started ? {} : {special: 'title'})};
+    const ctx = {hour: c.hour, weather, viewing: !!viewing, exhibitCueId: ['gallery', 'museum'].includes(area) && ex?.music || null, special: null, live: liveCue, holiday: null, ...musicFor(area, ['gallery', 'museum'].includes(area) ? ex?.music : null), ...(started ? {} : {special: 'title'})};
     const key = JSON.stringify(ctx); if (key !== ambienceKey) { ambienceKey = key; audio.setContext(ctx); }
   }
   let viewing = false, liveCue = null, shownDay = null;
@@ -148,14 +148,14 @@ async function start() {
       const c = await play.smallTalk('sepio', [{id: 'ship', label: 'つぎの船荷をひらいてもらう'}, ...(sale.length ? [{id: 'look', label: 'いまの額を見る'}] : [])]);
       if (c === 'ship') { if (!must(act({type: 'shipment.next'}))) return; sfx('frame.open'); await say('sepio', ['おや、よい風です。新しい額が三つ、届きました。', ...(unseen ? ['先の包みも、館長にお見せするのをお忘れなく。'] : [])]); }
       else if (c !== 'look') return;
-      await view(() => ui.openAppraisal()); return;
+      await play.during('piece.special-04', () => view(() => ui.openAppraisal())); return;
     }
     const c = await say('sepio', first
       ? ['おや、お目が高い。船旅の額が三つ、いま開いたところです。', 'ほんものも、模写もまじっています。買う前に、じっと見くらべてくださいな。']
       : ['額はまだありますよ。いそがず、どうぞじっくり。'], [{id: 'look', label: '額を見る'}, ...(first ? [] : [{id: 'chat', label: 'おしゃべりをする'}]), {id: 'later', label: '今日は見送る'}]);
     if (c === 'chat') return play.smallTalk('sepio');
     if (c !== 'look') return;
-    sfx('frame.open'); await view(() => ui.openAppraisal());
+    sfx('frame.open'); await play.during('piece.special-04', () => view(() => ui.openAppraisal()));
     const n = bag().filter(i => !state.appraisals[i.id]).length;
     if (n) await say('sepio', ['よい旅を、小さな額。', '館長は展示室の近くにいますよ。包みをひらくのは、館長の前でどうぞ。']);
   }
@@ -347,7 +347,7 @@ async function start() {
   if (t.mode === 'continue') { place(P, {...state.player}); if (!await world.prepareArea(P.area)) place(P, spots.spawn); world.setUnlocks(state.unlocks); const q = world.collide(P.area, P.x, P.z, 0.32); P.x = q.x; P.z = q.z; }
   setArea(P.area); world.setFurniture(state.furniture); play.syncWorld(); showExhibit(); act({type: 'tick'}); refreshAmbience();
   play.resumeCards();
-  if (t.mode !== 'continue') ui.caption('波の音。船着場で、だれかが額をひらいています');
+  if (t.mode !== 'continue') play.theme('piece.story-01'); if (t.mode !== 'continue') ui.caption('波の音。船着場で、だれかが額をひらいています');
   // 中断で来訪が済んでいない開催中の展示は、再開時に必ず続ける
   if (core.visitDue(state, getClock())?.first) { place(P, spots.galleryInside); setArea('gallery'); run(() => play.visit(play.dueHere())); }
   setInterval(() => { if (!free() || stale || seated || play.hasCards()) return; const due = play.dueHere(); if (due) run(() => play.visit(due)); }, 1500);

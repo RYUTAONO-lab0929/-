@@ -964,13 +964,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 72 BPM. Museum corridor in white light: felt piano leaves room for footsteps, a string quartet enters without vibrato, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) as a question on every wall. Sparse enough to sit under conversation. Keep the ending unresolved and even in volume for looping.",
       "title": "白い回廊",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "3cb137d4-e486-4244-8b64-75cb3efb4454,43509892-93be-4850-b471-4f4c9780bb1c",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/4a8d2b773ea6.mp3"
+      ],
+      "selected": "assets/music/4a8d2b773ea6.mp3",
       "requestKey": "atelier-music-gallery-01-fdedbf22-d688-4737-89ee-3720905ba67f",
-      "updatedAt": "2026-12-22T14:33:18.789Z"
+      "updatedAt": "2026-12-22T14:42:55.574Z",
+      "sha256": "4a8d2b773ea6a256962f41983624d1cdbb7ba18789572d119bd725165e2ee9a9",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 70,
+      "key": "A#m (推定)",
+      "loopStart": 0.119,
+      "loopEnd": 171.548,
+      "duration": 174.16,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.3,
+      "peakDbTP": -3.3,
+      "loopStartSample": 5712,
+      "loopEndSample": 8234304,
+      "plan": "Premier"
     },
     {
       "orderId": "music-gallery-02",
@@ -978,13 +997,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 64 BPM. Grand skylit hall: slow horn quartet, widely spaced piano octaves and airy strings, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) resonating upward like architecture, dignified yet friendly. Uncluttered mix, ambient sounds can breathe through. The tail decays naturally into a matching first beat.",
       "title": "大展示室の高い天井",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "30f98c26-fbae-4e49-b246-a8ee3315dccb,71f89a2b-5482-47fe-9ecb-35c9bde75795",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/8eb362a8f08f.mp3"
+      ],
+      "selected": "assets/music/8eb362a8f08f.mp3",
       "requestKey": "atelier-music-gallery-02-57904c96-cc09-47cc-8bd2-e247f698a108",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:00.899Z",
+      "sha256": "8eb362a8f08f4e5ed1112a300a6322cdb19d40356c8be5f5b9d865e5c6359f84",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 64.5,
+      "key": "A# (推定)",
+      "loopStart": 0.096,
+      "loopEnd": 152.654,
+      "duration": 154.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.74,
+      "peakDbTP": -3.2,
+      "loopStartSample": 4608,
+      "loopEndSample": 7327392,
+      "plan": "Premier"
     },
     {
       "orderId": "music-painting-01",
@@ -992,13 +1030,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 84 BPM. Beneath a towering wave: deep taiko swells like surf, low shakuhachi and bowed bass, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) surfacing between breakers, awe without threat. Uncluttered mix, ambient sounds can breathe through. No fade-out; the closing phrase hands over to the first.",
       "title": "波の裏の浜",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "8af8650a-81ec-41e1-8a68-ed7e58222fe1,0dfdadd0-9d94-4813-86f3-e1e543d66042",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/76fc220e800b.mp3"
+      ],
+      "selected": "assets/music/76fc220e800b.mp3",
       "requestKey": "atelier-music-painting-01-578f551a-ad5e-46e4-91f5-aa1ce1e35360",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:06.680Z",
+      "sha256": "76fc220e800b33536050c32fd666ddcc02052e90e7c62aad38bcb8a4faacd1c5",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 76.9,
+      "key": "C#m (推定)",
+      "loopStart": 0.131,
+      "loopEnd": 153.057,
+      "duration": 155.36,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.83,
+      "peakDbTP": -3.35,
+      "loopStartSample": 6288,
+      "loopEndSample": 7346736,
+      "plan": "Premier"
     },
     {
       "orderId": "music-shop-02",
@@ -1006,13 +1063,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 110 BPM. Reopened shopping street: accordion, glockenspiel, strummed ukulele and hand claps, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) greeted by each shopkeeper in a new instrument. Soft dynamics that never crowd the game sounds. Avoid a big finish; circle quietly to the start.",
       "title": "石だたみの商店街",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "3328460a-d910-483b-ab15-2116a705f4f9,2d8591a6-cfc2-4a0a-94c9-ddc0ba1383f1",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/e77b32d204a4.mp3"
+      ],
+      "selected": "assets/music/e77b32d204a4.mp3",
       "requestKey": "atelier-music-shop-02-3ee241d6-f74c-4a48-9fc5-826584594c59",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:10.462Z",
+      "sha256": "e77b32d204a41c971e59e3c25a779f042d9b67d72c3300fc397ab8ae556bea9a",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 109.7,
+      "key": "A (推定)",
+      "loopStart": 0,
+      "loopEnd": 107.201,
+      "duration": 109.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.18,
+      "peakDbTP": -3.82,
+      "loopStartSample": 0,
+      "loopEndSample": 5145648,
+      "plan": "Premier"
     },
     {
       "orderId": "music-travel-02",
@@ -1020,13 +1096,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 86 BPM. Overseas artisans' workshop: bouzouki, clay percussion, clarinet and sunlit dust, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) learned with a charming foreign accent. Sparse enough to sit under conversation. Close on a held breath, then loop cleanly.",
       "title": "海のむこうの工房",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "4c8f4b0e-6622-4614-8e5b-5c159f17acaf,8c8cf52b-f1c5-497d-ada2-01e05d3769bf",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/0cafef839923.mp3"
+      ],
+      "selected": "assets/music/0cafef839923.mp3",
       "requestKey": "atelier-music-travel-02-823b6149-aa6f-46fa-835a-d6b21b502582",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:15.302Z",
+      "sha256": "0cafef83992345f4ca8fc6fb0d11382193c7c50117196d53410cb1179a0b953c",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 86.6,
+      "key": "F#m (推定)",
+      "loopStart": 0.154,
+      "loopEnd": 144.265,
+      "duration": 147.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.84,
+      "peakDbTP": -2.95,
+      "loopStartSample": 7392,
+      "loopEndSample": 6924720,
+      "plan": "Premier"
     },
     {
       "orderId": "music-special-03",
@@ -1034,13 +1129,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 116 BPM. Opening night concert: compact swing orchestra with violin, vibraphone and velvet brass, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) developing through elegant solos and one full ensemble chorus. Uncluttered mix, ambient sounds can breathe through. No fade-out; the closing phrase hands over to the first.",
       "title": "ノクタの開館演奏会",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "c52716ef-c37b-4b6d-8889-6a092ed1992f,531dcc7d-cf95-4100-aefb-687ee05b5f16",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/b3537466607f.mp3"
+      ],
+      "selected": "assets/music/b3537466607f.mp3",
       "requestKey": "atelier-music-special-03-a360009a-6f56-49d6-8bdb-0f2799c7cbd7",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:18.733Z",
+      "sha256": "b3537466607f157aa40850446950df03ddb20871f11f1f734ec59473e6907ccb",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 115.9,
+      "key": "Bm (推定)",
+      "loopStart": 0.015,
+      "loopEnd": 101.482,
+      "duration": 103.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.72,
+      "peakDbTP": -3.43,
+      "loopStartSample": 720,
+      "loopEndSample": 4871136,
+      "plan": "Premier"
     },
     {
       "orderId": "music-special-04",
@@ -1048,13 +1162,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 96 BPM. Appraisal concentration: alternating muted piano and clockwork pizzicato, bass clarinet, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) compared in two nearly equal versions, neutral outcome. Soft dynamics that never crowd the game sounds. Close on a held breath, then loop cleanly.",
       "title": "真作か、写しか",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "b6dd6205-d8e0-4293-9b75-6a7e2f4c5ae5,f498aaa1-c9fc-4fea-8271-ff741005c122",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/dac78d6bf6b9.mp3"
+      ],
+      "selected": "assets/music/dac78d6bf6b9.mp3",
       "requestKey": "atelier-music-special-04-95cca9ef-a930-47e7-9be6-fc7359190fec",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:22.548Z",
+      "sha256": "dac78d6bf6b9680bcddeeb6061311b5bcf09a560be03507a40e94c68f19bbcd0",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 96,
+      "key": "Bm (推定)",
+      "loopStart": 0.108,
+      "loopEnd": 112.608,
+      "duration": 115.48,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.03,
+      "peakDbTP": -3.27,
+      "loopStartSample": 5184,
+      "loopEndSample": 5405184,
+      "plan": "Premier"
     },
     {
       "orderId": "music-story-01",
@@ -1062,13 +1195,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 80 BPM. Arriving by small ferry: open acoustic guitar, distant horn and creaking wood, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) tentative at first, a faded island waiting for colour. Soft dynamics that never crowd the game sounds. Steady level throughout with a soft, repeatable last bar.",
       "title": "港に着いた朝",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "c3a5a3fe-5e26-48ec-90cc-4c3fb0f4ea1c,b7f0cfdf-2e47-4d1b-90ec-5bf3883fe536",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/1f8c9b0a9fcc.mp3"
+      ],
+      "selected": "assets/music/1f8c9b0a9fcc.mp3",
       "requestKey": "atelier-music-story-01-163962c7-ea14-4050-86e3-ca92a52ab0d8",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:26.164Z",
+      "sha256": "1f8c9b0a9fcc82ab77857336719826cea8ae5aeb43299db4dcd35c243a0df6b5",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 70.4,
+      "key": "F#m (推定)",
+      "loopStart": 0.154,
+      "loopEnd": 105.836,
+      "duration": 109.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.68,
+      "peakDbTP": -2.97,
+      "loopStartSample": 7392,
+      "loopEndSample": 5080128,
+      "plan": "Premier"
     },
     {
       "orderId": "music-story-22",
@@ -1076,13 +1228,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 118 BPM. Grand art festival morning: bright brass, marching snare, mandolins and flags, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) inviting the entire island outdoors. Leave air for birds and footsteps. Return to the opening pattern in the final two bars so it can repeat.",
       "title": "大芸術祭の朝",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "9bf6b306-9a19-40a1-83ac-9562e8f503fe,57c55ae4-d888-4b8c-badd-28bd983adf88",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/7544d8e71d89.mp3"
+      ],
+      "selected": "assets/music/7544d8e71d89.mp3",
       "requestKey": "atelier-music-story-22-88991c19-6442-4966-bace-85fb0dc1d408",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:29.199Z",
+      "sha256": "7544d8e71d89c1d68eb9ec3109ca67fb2ba2a622f67ab303e847e85dde8e5069",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 119.2,
+      "key": "G# (推定)",
+      "loopStart": 0.143,
+      "loopEnd": 88.733,
+      "duration": 89.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.6,
+      "peakDbTP": -2.82,
+      "loopStartSample": 6864,
+      "loopEndSample": 4259184,
+      "plan": "Premier"
     },
     {
       "orderId": "music-resident-perne-1",
@@ -1090,13 +1261,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 78 BPM. Kindly otter museum director: rambling bassoon and cello duet, pocket-watch pizzicato, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) interrupted by affectionate digressions. Soft dynamics that never crowd the game sounds. No fade-out; the closing phrase hands over to the first.",
       "title": "ペルネの長いおはなし",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "3f082f5b-16d7-4e7a-934f-8d70d22c0e8a,6e4d82a1-39e2-4337-b107-5ff9a49763dc",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/2da6d73af7fc.mp3"
+      ],
+      "selected": "assets/music/2da6d73af7fc.mp3",
       "requestKey": "atelier-music-resident-perne-1-0ca859a5-d87e-4851-a993-63f4d478ef3e",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:32.287Z",
+      "sha256": "2da6d73af7fc5d3710628eb1e1ef647129b0dccf9c327c368d34aa12a0a80a74",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 77.6,
+      "key": "Am (推定)",
+      "loopStart": 0.119,
+      "loopEnd": 89.81,
+      "duration": 92,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.11,
+      "peakDbTP": -2.62,
+      "loopStartSample": 5712,
+      "loopEndSample": 4310880,
+      "plan": "Premier"
     },
     {
       "orderId": "music-resident-sepio-1",
@@ -1104,13 +1294,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 108 BPM. Charming chameleon trader: baroque violin over tango-like bass and castanet whispers, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) with one raised eyebrow, never villainous. Sparse enough to sit under conversation. Keep the ending unresolved and even in volume for looping.",
       "title": "お目が高い旅商人",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "be836604-509f-4c42-b08b-8d254b05dc77,39fbdcbc-2b11-4f3f-9fdc-2c6777b81b99",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/fa55614b8ec6.mp3"
+      ],
+      "selected": "assets/music/fa55614b8ec6.mp3",
       "requestKey": "atelier-music-resident-sepio-1-a9fc3771-255b-4465-b753-b411732cecbe",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:35.588Z",
+      "sha256": "fa55614b8ec6f71a088a4785c350d4e4733e7299e4c6d609471a8644a732290e",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 112.1,
+      "key": "Dm (推定)",
+      "loopStart": 0.143,
+      "loopEnd": 98.626,
+      "duration": 99.88,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.69,
+      "peakDbTP": -2.22,
+      "loopStartSample": 6864,
+      "loopEndSample": 4734048,
+      "plan": "Premier"
     },
     {
       "orderId": "music-resident-ryumi-1",
@@ -1118,13 +1327,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 112 BPM. Bright-eyed angora painter: sparkling harp, piccolo and skipping snare brushes, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) splashed in lilac dots, sudden delight. Leave air for birds and footsteps. Last four bars mirror the first four, loop-ready.",
       "title": "リュミのきらりん画帖",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "710a3381-7c00-4959-bf34-7b9b6672da7e,670eaec6-6109-4690-aafb-d14d21bb78d2",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/42b9b5b3b6ed.mp3"
+      ],
+      "selected": "assets/music/42b9b5b3b6ed.mp3",
       "requestKey": "atelier-music-resident-ryumi-1-ef036452-65b0-4f08-b2a0-96422b1b4225",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:38.150Z",
+      "sha256": "42b9b5b3b6ed33e97bc2fd7f138b6cdb8d3a88ff013de0b584916c53b50fbbfb",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 112.7,
+      "key": "G (推定)",
+      "loopStart": 0.34,
+      "loopEnd": 74.874,
+      "duration": 76.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.33,
+      "peakDbTP": -2,
+      "loopStartSample": 16320,
+      "loopEndSample": 3593952,
+      "plan": "Premier"
     },
     {
       "orderId": "music-resident-mimosa-1",
@@ -1132,13 +1360,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 94 BPM. Gentle goat florist: yellow-toned Wurlitzer-like keys, recorder and seed shaker, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) floating on dandelion fluff chords. Uncluttered mix, ambient sounds can breathe through. Finish on an open chord that slides straight back to bar one.",
       "title": "ふわっとね、ミモザ",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "1dfb8658-7ae4-4d6a-b996-5bedc15cfd90,b179ef2b-8393-4e97-9e9f-a5f2c468c0b6",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/e96d4137b644.mp3"
+      ],
+      "selected": "assets/music/e96d4137b644.mp3",
       "requestKey": "atelier-music-resident-mimosa-1-558da32e-5c09-414e-8745-2c5a5eea61f7",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:40.902Z",
+      "sha256": "e96d4137b644fee7743b8a823e449b5aaa0c4d19c7c74fea2c0fcfcb2c884a89",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 92.9,
+      "key": "G#m (推定)",
+      "loopStart": 0.154,
+      "loopEnd": 80.24,
+      "duration": 82.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.18,
+      "peakDbTP": -3.1,
+      "loopStartSample": 7392,
+      "loopEndSample": 3851520,
+      "plan": "Premier"
     },
     {
       "orderId": "music-resident-grano-1",
@@ -1146,13 +1393,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 90 BPM. Sturdy wombat sculptor: chisel-on-stone groove, bass marimba and baritone saxophone, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) in square confident blocks. Leave room for waves and wind. End as it began, same tempo and level, for a seamless repeat.",
       "title": "グラノの石のリズム",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "214c1b7f-9d43-4b5d-8cad-7ae12b2f8bd8,4285daf9-b3f9-4dc6-aa54-7ecc409f7d74",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/4b5ad7b99f32.mp3"
+      ],
+      "selected": "assets/music/4b5ad7b99f32.mp3",
       "requestKey": "atelier-music-resident-grano-1-41d0dfa8-a36c-41a7-9706-ca1382b97a2b",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:43.875Z",
+      "sha256": "4b5ad7b99f32b48f210e3b84959c508b47848b6764d24a0383d1b4c97d499340",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 89.9,
+      "key": "Gm (推定)",
+      "loopStart": 0,
+      "loopEnd": 88.098,
+      "duration": 89.68,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.18,
+      "peakDbTP": -4.13,
+      "loopStartSample": 0,
+      "loopEndSample": 4228704,
+      "plan": "Premier"
     },
     {
       "orderId": "music-resident-nocta-1",
@@ -1160,13 +1426,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 104 BPM. Elegant bat impresario: nocturnal swing ensemble, swooping violins and conductor-like pauses, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) flourished with a tailcoat spin. Soft dynamics that never crowd the game sounds. Return to the opening pattern in the final two bars so it can repeat.",
       "title": "ノクタ、夜はこれから",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "d348e0a8-7610-4d29-b794-24d8a20f619f,9150887b-834d-40df-87f5-7e24bc9653f6",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/0495833c51f2.mp3"
+      ],
+      "selected": "assets/music/0495833c51f2.mp3",
       "requestKey": "atelier-music-resident-nocta-1-cb2b0127-8a23-4de3-8486-68711093712f",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:43:47.028Z",
+      "sha256": "0495833c51f2a6d488aa1e5ab3605794439650802144fc12c65c9207f430fa08",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 105.2,
+      "key": "Bm (推定)",
+      "loopStart": 0.015,
+      "loopEnd": 91.27,
+      "duration": 93.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.98,
+      "peakDbTP": -3.47,
+      "loopStartSample": 720,
+      "loopEndSample": 4380960,
+      "plan": "Premier"
     },
     {
       "orderId": "music-shop-07",
@@ -1174,13 +1459,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 72 BPM. Waiting for a float to dip: banjolele, fretless bass and long breathing rests, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) nibbling but never biting. Soft dynamics that never crowd the game sounds. Loop-friendly ending with no final cadence.",
       "title": "うきが沈むまで",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "b8c0ea50-d147-41f7-b6da-21dc97be0c22,f0a76b05-a29f-439c-b928-b0edca0a2676",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/dea3f6985af3.mp3"
+      ],
+      "selected": "assets/music/dea3f6985af3.mp3",
       "requestKey": "atelier-music-shop-07-c8cf2810-1cd8-450e-9d26-a1dbdd6ead5d",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:12.417Z",
+      "sha256": "dea3f6985af36188f60688ed81e11630eac09e2e7c80ad851e61a76e70553bc1",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 71.5,
+      "key": "C (推定)",
+      "loopStart": 0.166,
+      "loopEnd": 107.578,
+      "duration": 110,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.18,
+      "peakDbTP": -3.33,
+      "loopStartSample": 7968,
+      "loopEndSample": 5163744,
+      "plan": "Premier"
     },
     {
       "orderId": "music-shop-06",
@@ -1188,13 +1492,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 114 BPM. Tiny sixteen-by-sixteen canvas: rounded square-wave synth, real upright bass and brushed snare, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) built pixel by pixel. Uncluttered mix, ambient sounds can breathe through. Finish on an open chord that slides straight back to bar one.",
       "title": "十六かける十六",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "25863819-4aec-4d4e-9627-8af3976d8edf,ae0b0bea-3f6d-487b-936d-366ed5cac09e",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/92c93ed986f1.mp3"
+      ],
+      "selected": "assets/music/92c93ed986f1.mp3",
       "requestKey": "atelier-music-shop-06-0c128fff-e7f7-4ed4-8880-8b11bfa18190",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:15.126Z",
+      "sha256": "92c93ed986f1a7018fa5fb087c90534514df5c8164c58725765474738a7ba8a2",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 113,
+      "key": "A# (推定)",
+      "loopStart": 0.096,
+      "loopEnd": 85.052,
+      "duration": 87.88,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.21,
+      "peakDbTP": -4.21,
+      "loopStartSample": 4608,
+      "loopEndSample": 4082496,
+      "plan": "Premier"
     },
     {
       "orderId": "music-shop-04",
@@ -1202,13 +1525,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 96 BPM. Woodworking waltz: rasping brush, marimba, tuba and bowed saw softly singing the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third), sleeves rolled up. Leave room for waves and wind. Steady level throughout with a soft, repeatable last bar.",
       "title": "木くずのワルツ",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "33a0e700-6f93-4553-82a0-fcf1cbfee10f,e74e0211-0b47-4125-8f59-94d7f3a8927b",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/9ed078254407.mp3"
+      ],
+      "selected": "assets/music/9ed078254407.mp3",
       "requestKey": "atelier-music-shop-04-cad161ed-a71f-4360-870b-1a071448ca62",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:18.240Z",
+      "sha256": "9ed0782544076c2572dd97064b935c38c95720bdf79b56e81a2906a8c508c4f9",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 95.6,
+      "key": "G (推定)",
+      "loopStart": 0.026,
+      "loopEnd": 100.445,
+      "duration": 102.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16,
+      "peakDbTP": -2.94,
+      "loopStartSample": 1248,
+      "loopEndSample": 4821360,
+      "plan": "Premier"
     },
     {
       "orderId": "music-special-01",
@@ -1216,13 +1558,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 76 BPM. Revelation at the exact viewpoint: held breath of strings, taiko from far below and radiant horns, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) aligning into perfect composition. Leave room for waves and wind. Let the last bar thin out to the texture of the opening, ready to loop.",
       "title": "原画とおなじ場所に立つ",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "4f637e9e-8fc8-45c5-b0b0-26f1d66e46a9,98ce35ac-51ed-47fb-ae1d-432ecaaa0294",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/d4f82827e3ce.mp3"
+      ],
+      "selected": "assets/music/d4f82827e3ce.mp3",
       "requestKey": "atelier-music-special-01-9a2c3b6f-12f0-4f2d-998a-64e19551bc72",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:21.870Z",
+      "sha256": "d4f82827e3ce2a61785955f9940e97492ca92a1221d16e9550c4ce9a2fbaf037",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 77.1,
+      "key": "D (推定)",
+      "loopStart": 0.108,
+      "loopEnd": 115.283,
+      "duration": 118.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.08,
+      "peakDbTP": -2.8,
+      "loopStartSample": 5184,
+      "loopEndSample": 5533584,
+      "plan": "Premier"
     },
     {
       "orderId": "music-story-06",
@@ -1230,13 +1591,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 86 BPM. Museum doors reopen: brass chorale, purposeful strings and polished bells, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) illuminating room after room. Soft dynamics that never crowd the game sounds. End as it began, same tempo and level, for a seamless repeat.",
       "title": "とびらに光がもどる",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "22d7d977-a468-49ea-bb14-69603f411bec,b2aa4abe-ca07-4f70-8dc4-c53ea17b48f7",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/d008c5453c26.mp3"
+      ],
+      "selected": "assets/music/d008c5453c26.mp3",
       "requestKey": "atelier-music-story-06-7b73c12f-7b7a-4e7a-ac39-e201e3e89617",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:25.253Z",
+      "sha256": "d008c5453c262152e958aeb99ed338dade9b6cea1f523fef9dd1277edc8683c6",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 86.9,
+      "key": "E (推定)",
+      "loopStart": 0.166,
+      "loopEnd": 105.114,
+      "duration": 109.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.44,
+      "peakDbTP": -3.55,
+      "loopStartSample": 7968,
+      "loopEndSample": 5045472,
+      "plan": "Premier"
     },
     {
       "orderId": "music-story-11",
@@ -1244,13 +1624,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 68 BPM. A picture is missing: lonely alto flute, low pizzicato and unresolved piano, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) with its final note withheld. Soft dynamics that never crowd the game sounds. The tail decays naturally into a matching first beat.",
       "title": "空いた額ぶち",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "3d985af6-0797-43ca-b2fd-438c614c81ce,de5a6bb4-0090-41ee-81fe-02140d563f2b",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/6af7c8a33f1d.mp3"
+      ],
+      "selected": "assets/music/6af7c8a33f1d.mp3",
       "requestKey": "atelier-music-story-11-27722fda-f01b-4408-aaa8-fc08ad501545",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:28.388Z",
+      "sha256": "6af7c8a33f1d86984c73115ae91243727cfdda11bd8df12ac4d0787fdc661563",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 67.5,
+      "key": "Gm (推定)",
+      "loopStart": 0.119,
+      "loopEnd": 96.119,
+      "duration": 101.72,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.25,
+      "peakDbTP": -4.36,
+      "loopStartSample": 5712,
+      "loopEndSample": 4613712,
+      "plan": "Premier"
     },
     {
       "orderId": "music-story-14",
@@ -1258,13 +1657,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 62 BPM. Crossing through a picture frame: reverse piano, widening strings and submerged bell, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) turning inside out as gravity softens. Sparse enough to sit under conversation. Steady level throughout with a soft, repeatable last bar.",
       "title": "額のむこうへ一歩",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "a72764d2-2062-45b3-8b9a-a9eaefce253b,a13e7151-9d1e-4ccd-ba8e-d9fe892cd00a",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/0f7e9d6772d2.mp3"
+      ],
+      "selected": "assets/music/0f7e9d6772d2.mp3",
       "requestKey": "atelier-music-story-14-e8caa53f-7474-4638-8450-48a25a7b4cee",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:32.122Z",
+      "sha256": "0f7e9d6772d22274c85a88975f80ddcaacc49b2a588fdd18bcfb5eb001d955b7",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 61.1,
+      "key": "C (推定)",
+      "loopStart": 0.096,
+      "loopEnd": 110.08,
+      "duration": 117.56,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.1,
+      "peakDbTP": -3.52,
+      "loopStartSample": 4608,
+      "loopEndSample": 5283840,
+      "plan": "Premier"
     },
     {
       "orderId": "music-travel-01",
@@ -1272,13 +1690,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 104 BPM. Ferry departure: rolling six-eight guitars, concertina and rope percussion, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) filled by a steady sea breeze. Leave room for waves and wind. No fade-out; the closing phrase hands over to the first.",
       "title": "白い帆の渡し船",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "68b2eebf-ba7e-4d47-b9b7-0f8d19cdb61f,d01b7680-a896-478a-b35e-02e158cc920c",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/cc30d6457200.mp3"
+      ],
+      "selected": "assets/music/cc30d6457200.mp3",
       "requestKey": "atelier-music-travel-01-34f5bb63-1f37-4875-b7a3-b3b406018c6d",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:35.835Z",
+      "sha256": "cc30d6457200286234bf69bd5425084197d629f04bdbae39ed51e0c355ebc87f",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 105.2,
+      "key": "C#m (推定)",
+      "loopStart": 0.131,
+      "loopEnd": 114.199,
+      "duration": 118,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.56,
+      "peakDbTP": -2.51,
+      "loopStartSample": 6288,
+      "loopEndSample": 5481552,
+      "plan": "Premier"
     },
     {
       "orderId": "music-story-21",
@@ -1286,13 +1723,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 78 BPM. Evening rehearsal: separate instruments practise out of sync until the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) suddenly locks together, warm collective breath. Soft dynamics that never crowd the game sounds. Close on a held breath, then loop cleanly.",
       "title": "音あわせの夕暮れ",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "d8583b44-d324-4a74-b539-56c6d45ced92,1d32f134-ab5d-4bd2-9f79-fb44cef7fe91",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/9bf3983a096d.mp3"
+      ],
+      "selected": "assets/music/9bf3983a096d.mp3",
       "requestKey": "atelier-music-story-21-1d7b36b6-b0e2-43f8-882b-e36a3a4dad7a",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:38.204Z",
+      "sha256": "9bf3983a096d1ac234ece891c17c9544403f024986fc26108e97a3087897f06b",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 77.4,
+      "key": "Dm (推定)",
+      "loopStart": 0.015,
+      "loopEnd": 74.433,
+      "duration": 75.68,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.42,
+      "peakDbTP": -2.8,
+      "loopStartSample": 720,
+      "loopEndSample": 3572784,
+      "plan": "Premier"
     },
     {
       "orderId": "music-special-05",
@@ -1300,13 +1756,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 108 BPM. Festival night: lantern percussion, brass, fiddles and warm synth, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) dancing through the harbour under a thousand lights. Leave air for birds and footsteps. Return to the opening pattern in the final two bars so it can repeat.",
       "title": "大芸術祭　夜の部",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "4dd17dc3-e2d0-4caf-972a-5a77e0c263a6,0bd321ef-8eec-4680-8c42-c9d733f1cc5b",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/dcc0131bbb5e.mp3"
+      ],
+      "selected": "assets/music/dcc0131bbb5e.mp3",
       "requestKey": "atelier-music-special-05-a475c1df-7515-4105-a7be-8e85b85f6907",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:41.171Z",
+      "sha256": "dcc0131bbb5e44368ed652eaa2741e2e6baecae7367f97665a753128f795c62a",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 111.4,
+      "key": "G (推定)",
+      "loopStart": 0.131,
+      "loopEnd": 92.77,
+      "duration": 94.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.44,
+      "peakDbTP": -3.5,
+      "loopStartSample": 6288,
+      "loopEndSample": 4452960,
+      "plan": "Premier"
     },
     {
       "orderId": "music-story-24",
@@ -1314,13 +1789,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 64 BPM. Friends quietly clean up after the festival: solo guitar, distant brass and slow accordion, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) tired, grateful and unhurried. Sparse enough to sit under conversation. The tail decays naturally into a matching first beat.",
       "title": "灯りを消す人たち",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "78263b44-cf3f-4d2b-8558-9f8393c4756b,5701d6e8-4f63-4162-96c8-e8aa01749c69",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/c9a6bc2d7629.mp3"
+      ],
+      "selected": "assets/music/c9a6bc2d7629.mp3",
       "requestKey": "atelier-music-story-24-899ddb89-bdd6-40f4-b7d7-f8fcc27146ed",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:44.713Z",
+      "sha256": "c9a6bc2d76298bbcd4486ec8f0160d62a79d85bd1f931cb86bc1305add3419a7",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 63,
+      "key": "F (推定)",
+      "loopStart": 0.166,
+      "loopEnd": 110.642,
+      "duration": 114.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.96,
+      "peakDbTP": -3.66,
+      "loopStartSample": 7968,
+      "loopEndSample": 5310816,
+      "plan": "Premier"
     },
     {
       "orderId": "music-snow-20",
@@ -1328,13 +1822,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 82 BPM. Late winter smooth jazz, flugelhorn in place of saxophone, piano shell voicings, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) warm and low, soft mallet cymbal only once. Soft dynamics that never crowd the game sounds. Close on a held breath, then loop cleanly.",
       "title": "ミルクティーの湯気",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "3ac90da4-c445-460f-943c-bf4437b86796,adc8fb1a-c8c1-4247-bd06-a2ed3238400c",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/8395ed5b8822.mp3"
+      ],
+      "selected": "assets/music/8395ed5b8822.mp3",
       "requestKey": "atelier-music-snow-20-55a6167b-77e4-4853-b9eb-dac2ad158395",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:49.426Z",
+      "sha256": "8395ed5b8822bdefed504ccbd44edd25cc8eec9e4c1378e9dd75820eccbe303e",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 82,
+      "key": "F# (推定)",
+      "loopStart": 0.154,
+      "loopEnd": 152.349,
+      "duration": 154,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.52,
+      "peakDbTP": -3.29,
+      "loopStartSample": 7392,
+      "loopEndSample": 7312752,
+      "plan": "Premier"
     },
     {
       "orderId": "music-clear-17",
@@ -1342,13 +1855,32 @@
       "stage": "m2",
       "prompt": "Original instrumental, no vocals, 88 BPM. Golden-hour mellow jazz, tenor saxophone unhurried and close, electric piano glowing underneath, the island motif (rise one step from the tonic to the second, leap up to the fifth, fall to the third) leaning into the late sun over brushed cymbals and walking bass. Leave air for birds and footsteps. Finish on an open chord that slides straight back to bar one.",
       "title": "茜さすサックス",
-      "status": "submitted",
-      "providerJobId": null,
+      "status": "imported",
+      "providerJobId": "bf3507de-ee05-4d9f-aae7-baa4aa62a60b,7290096d-242c-42d2-b3d0-3daa366a3973",
       "model": "v6.1",
-      "candidates": [],
-      "selected": null,
+      "candidates": [
+        "assets/music/f26a66433980.mp3"
+      ],
+      "selected": "assets/music/f26a66433980.mp3",
       "requestKey": "atelier-music-clear-17-4a426ee5-8f55-4556-9b5e-59d17161c41f",
-      "updatedAt": "2026-12-22T14:33:18.790Z"
+      "updatedAt": "2026-12-22T14:44:53.660Z",
+      "sha256": "f26a6643398058e1e365113c90135e35ddfbc2b70936255afb944354aedae543",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 86,
+      "key": "B (推定)",
+      "loopStart": 0.154,
+      "loopEnd": 131.317,
+      "duration": 137.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.84,
+      "peakDbTP": -3.46,
+      "loopStartSample": 7392,
+      "loopEndSample": 6303216,
+      "plan": "Premier"
     }
   ]
 }

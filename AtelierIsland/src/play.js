@@ -5,8 +5,12 @@ const FIND_TEXT = {
   viewpoint: 'ここに立つと、波と富士が、絵と同じ場所にそろって見えます', boat: '波をくぐる舟。漕ぎ手たちが、体をふせています', foam: 'つめのような波しぶき。ひとつずつ、形がちがいます',
   fuji: '大きな波の谷間に、小さな富士。遠さが、よくわかります', 'shell-cave': '岩のかげに、潮の音をためた貝がらがあります',
 };
-const MUSIC = {museum: {area: 'gallery'}, abroad: {area: 'gallery', exhibitCueId: 'romantic'}, painting: {area: 'outdoor', special: 'ukiyoe'}};
-export const musicFor = area => MUSIC[area] ?? {area};
+// 場所の曲。展示の曲と、その時だけの曲（live）が、これより先に選ばれる
+const ROOM_CUE = {museum: 'piece.gallery-02', abroad: 'piece.travel-02', painting: 'piece.painting-01'};
+export const musicFor = (area, exhibitCue) => ROOM_CUE[area] ? {area: 'gallery', exhibitCueId: exhibitCue || ROOM_CUE[area]} : {area};
+/** 章の始まりに一度だけ流す曲 */
+const CHAPTER_CUE = {4: 'piece.story-06', 6: 'piece.story-11', 7: 'piece.story-14', 10: 'piece.story-21', 11: 'piece.story-22', 12: 'piece.story-24'};
+const SHOP_CUE = {market: 'piece.shop-02', flower: 'piece.resident-mimosa-1', stone: 'piece.resident-grano-1'};
 const between = (h, [a, b]) => a < b ? h >= a && h < b : h >= a || h < b;
 
 export function createPlay(env) {
@@ -23,9 +27,15 @@ export function createPlay(env) {
   const itemName = id => data.items.items.find(i => i.id === id)?.name ?? id;
   const narrate = (name, lines, choices) => ui.dialogue({speaker: null, name, lines, choices});
 
+  // --- その時だけの曲 ---
+  // base は時間で終わる曲、over は画面や場面のあいだの曲。over が先
+  let base = null, over = null; const sync = () => env.live(over ?? base);
+  function theme(id, ms = 100000) { base = id; sync(); setTimeout(() => { if (base === id) { base = null; sync(); } }, ms); }
+  async function during(id, fn) { if (!id) return fn(); const before = over; over = id; sync(); try { return await fn(); } finally { over = before; sync(); } }
+
   // --- 物語 ---
   async function playScene(spec) {
-    const r = await ui.openScene(spec); if (r.seen) must(act({type: 'story.seen', stepId: spec.id})); return r.seen;
+    const who = spec.scene.speaker, r = await during(PEOPLE.includes(who) ? `piece.resident-${who}-1` : null, () => ui.openScene(spec)); if (r.seen) must(act({type: 'story.seen', stepId: spec.id})); return r.seen;
   }
   /** 章が終わったら、手があいた時に扉絵を出す */
   const onChapter = e => cards.push(e.chapter);
@@ -34,7 +44,7 @@ export function createPlay(env) {
   async function showCards() {
     while (cards.length) {
       const n = cards[0], all = data.story.chapters; sfx('bell');
-      await ui.openChapterCard(n, 'outro'); if (n < all.length) await ui.openChapterCard(n + 1, 'intro');
+      await ui.openChapterCard(n, 'outro'); if (CHAPTER_CUE[n + 1]) theme(CHAPTER_CUE[n + 1]); if (n < all.length) await ui.openChapterCard(n + 1, 'intro');
       else await narrate('みんなのアトリエじま', ['大芸術祭は、島の新しい一日になりました。', 'このあとも、絵を集めたり、飾ったり、好きなように暮らせます。']);
       act({type: 'settings.set', patch: {chapterCard: Math.max(n, S().settings.chapterCard ?? 0)}}); cards.shift();
     }
@@ -94,13 +104,13 @@ export function createPlay(env) {
   async function talk(id) {
     if (await greet(id)) return;
     const shop = SHOP_OF[id], c = await smallTalk(id, [...(shop ? [{id: 'shop', label: 'お店を見る'}] : []), ...(id === 'nocta' && S().projects.musichall ? [{id: 'play', label: '演奏をきく'}] : [])]);
-    if (c === 'shop') return ui.openShop(shop); if (c === 'play') return concert();
+    if (c === 'shop') return during(SHOP_CUE[shop], () => ui.openShop(shop)); if (c === 'play') return concert();
   }
 
   // --- 音楽堂と芸術祭 ---
   async function concert() {
-    actors.nocta.c.setMotion('work'); env.live('romantic'); sfx('bell'); ui.caption('ノクタの指揮で、音楽堂がゆっくり鳴りはじめます'); await wait(4000);
-    await say('nocta', ['耳をすませてごらん。最後の音は、きみの足音に渡しておくよ。']); actors.nocta.c.setMotion('idle'); setTimeout(() => env.live(null), 45000);
+    actors.nocta.c.setMotion('work'); theme('piece.special-03', 49000); sfx('bell'); ui.caption('ノクタの指揮で、音楽堂がゆっくり鳴りはじめます'); await wait(4000);
+    await say('nocta', ['耳をすませてごらん。最後の音は、きみの足音に渡しておくよ。']); actors.nocta.c.setMotion('idle');
   }
   async function musicHall() {
     const s = S(), can = s.story.chapter >= 10 && !s.story.counts.rehearsal;
@@ -114,8 +124,8 @@ export function createPlay(env) {
     if (!openIn('museum')) return narrate('広場の舞台', ['先に、大展示室で展示をひらきましょう。', '芸術祭は、展示がひらいている間に始められます。']);
     const missing = PEOPLE.filter(id => !s.residents[id].met); if (missing.length) return narrate('広場の舞台', [`まだ、${data.talk.residents[missing[0]].name}に声をかけていません。`]);
     if (await narrate('広場の舞台', ['みんなが、こちらを見ています。', '大芸術祭の始まりを告げますか。'], [{id: 'yes', label: '始まりを告げる'}, {id: 'no', label: 'もう少し待つ'}]) !== 'yes') return;
-    if (!must(act({type: 'festival.open'}))) return; world.setFestival(true); sfx('bell'); env.live('impressionism'); env.rumble();
-    for (const id of PEOPLE) { const f = [data.talk.residents[id].festival].flat(); actors[id].c.setMood('joy'); await narrate(data.talk.residents[id].name, [f[0]]); } setTimeout(() => env.live(null), 90000);
+    if (!must(act({type: 'festival.open'}))) return; world.setFestival(true); sfx('bell'); theme('piece.special-05', 180000); env.rumble();
+    for (const id of PEOPLE) { const f = [data.talk.residents[id].festival].flat(); actors[id].c.setMood('joy'); await narrate(data.talk.residents[id].name, [f[0]]); }
   }
 
   // --- 展示 ---
@@ -169,12 +179,12 @@ export function createPlay(env) {
     const a = env.area();
     if (a === 'gallery') return travel(spots.galleryDoor);
     if (a === 'museum') { const m = world.places.museum; return travel({area: 'outdoor', x: m.x, z: m.z + .6, heading: 0}); }
-    if (a === 'abroad') { ui.caption(data.talk.abroad.leave[0]); if (must(act({type: 'travel.go', to: 'home'}))) return travel({area: 'outdoor', ...world.places.ferry}, 'bell'); }
+    if (a === 'abroad') { ui.caption(data.talk.abroad.leave[0]); if (must(act({type: 'travel.go', to: 'home'}))) { theme('piece.travel-01', 60000); return travel({area: 'outdoor', ...world.places.ferry}, 'bell'); } }
     if (a === 'painting') { if (must(act({type: 'painting.leave'}))) return travel({...S().player}, 'brush'); }
   }
   async function find(it) {
-    if (S().painting.found.includes(it.id)) { if (it.id === 'viewpoint') return env.scenic(world.room('painting').viewCamera); return ui.caption(FIND_TEXT[it.id]); }
-    if (it.id === 'viewpoint') await env.scenic(world.room('painting').viewCamera);
+    if (S().painting.found.includes(it.id)) { if (it.id === 'viewpoint') return during('piece.special-01', () => env.scenic(world.room('painting').viewCamera)); return ui.caption(FIND_TEXT[it.id]); }
+    if (it.id === 'viewpoint') await during('piece.special-01', () => env.scenic(world.room('painting').viewCamera));
     if (!must(act({type: 'painting.find', spotId: it.id}))) return; world.setFound(S().painting.found); sfx('stamp'); env.rumble(); ui.caption(FIND_TEXT[it.id]); ui.toast(`発見 ${S().painting.found.length} / 5　100 P`);
   }
 
@@ -182,7 +192,7 @@ export function createPlay(env) {
   async function workshop() {
     const s = S(), decor = Object.keys(s.items).some(k => k.startsWith('decor-')) || s.decor.length;
     const c = await narrate('工房', ['大きな机に、朝の光が落ちています。', 'なにをしますか。'], [{id: 'craft', label: '顔料や道具を作る'}, {id: 'draw', label: '絵を描く'}, ...(decor ? [{id: 'decor', label: '飾りの置きかたを聞く'}] : []), {id: 'no', label: 'あとにする'}]);
-    if (c === 'craft') return ui.openWorkshop(); if (c === 'draw') return ui.openStudio(); if (c === 'decor') return narrate('工房', ['外の好きな場所に立って、「見くらべる」のボタンを押してみましょう。', '持っている飾りを、その場に置けます。']);
+    if (c === 'craft') return during('piece.shop-04', () => ui.openWorkshop()); if (c === 'draw') return during('piece.shop-06', () => ui.openStudio()); if (c === 'decor') return narrate('工房', ['外の好きな場所に立って、「見くらべる」のボタンを押してみましょう。', '持っている飾りを、その場に置けます。']);
   }
   async function decorate() {
     if (env.area() !== 'outdoor') return; const s = S();
@@ -225,12 +235,12 @@ export function createPlay(env) {
     switch (it.kind) {
       case 'story': return playScene(it.spec);
       case 'gather': return gather(it);
-      case 'fishing': return ui.openFishing({spotId: it.id, onCue: e => { if (['bite', 'hit'].includes(e.type)) env.rumble(); }});
+      case 'fishing': return during('piece.shop-07', () => ui.openFishing({spotId: it.id, onCue: e => { if (['bite', 'hit'].includes(e.type)) env.rumble(); }}));
       case 'exit': return leaveRoom();
       case 'museum-door': return enter('museum');
-      case 'shop': return ui.openShop(it.shopId ?? 'market');
+      case 'shop': { const shop = it.shopId ?? 'market'; return during(SHOP_CUE[shop], () => ui.openShop(shop)); }
       case 'workshop': return workshop();
-      case 'easel': return ui.openStudio();
+      case 'easel': return during('piece.shop-06', () => ui.openStudio());
       case 'portal': return toPainting();
       case 'ferry': return toAbroad();
       case 'musichall': return musicHall();
@@ -245,5 +255,5 @@ export function createPlay(env) {
       case 'mailbox': return mailbox();
     }
   }
-  return {present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, resumeCards, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow};
+  return {during, theme, present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, resumeCards, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow};
 }
