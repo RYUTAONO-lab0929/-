@@ -1,4 +1,15 @@
+import {accessible,discardDrafts,deliver,galleryAction} from './gallery.js'
+import {count,find,inside,roll,validDate} from './rules.js'
+import {advance,completedChapter,dailyRequests,initialProgress,storyAction} from './story.js'
+import {economyAction} from './economy.js'
+import {borrow,cargo,nextShipment} from './shipment.js'
+import {socialAction} from './residents.js'
+export {storyView} from './story.js'
+export {shopView} from './economy.js'
+export {visitDue,visitsDue,giftLikes} from './residents.js'
+
 export function makeClock(epochMs,timeZone) {
+  if(!Number.isSafeInteger(epochMs)||typeof timeZone!=='string') throw new RangeError('INVALID_CLOCK')
   const parts = new Intl.DateTimeFormat('en-CA',{
     timeZone,year:'numeric',month:'2-digit',day:'2-digit',
     hour:'2-digit',minute:'2-digit',hourCycle:'h23'
@@ -8,32 +19,15 @@ export function makeClock(epochMs,timeZone) {
 }
 
 export function createGame({seed,clock,data}) {
-  let n=Math.imul(seed,2654435761)>>>0
-  function pick(list) {
-    n=(Math.imul(n,1664525)+1013904223)>>>0
-    return list[Math.floor(n/4294967296*list.length)]
-  }
-  const works=data.artworks.slice(0,3)
-  const choices=works.map(a=>data.variants.filter(v=>v.artId===a.id))
-  const selected=choices.map(pick)
-  if(!selected.some(v=>v.truth==='original')) {
-    const i=pick([0,1,2])
-    selected[i]=choices[i].find(v=>v.truth==='original')
-  }
-  const instances=selected.map(({artId,id},i)=>({
-    id:'i'+(i+1),variantId:id,artId,owner:'sepio',location:'shop',loan:null,transactionId:null
-  }))
   return {
-    schemaVersion:1,seed,clock:{lastEpochMs:clock.epochMs,lastDayKey:clock.dayKey},wallet:1500,
+    schemaVersion:2,seed,clock:{lastEpochMs:clock.epochMs,lastDayKey:clock.dayKey},wallet:1500,
+    ...initialProgress(clock.dayKey),...cargo(data,data.artworks.slice(0,3),seed,1),
     player:{area:'outdoor',x:56,z:88,heading:0,name:'',islandName:''},
-    offers:instances.map(({id,artId},i)=>({id:'o'+(i+1),instanceId:id,artId,price:500,status:'forSale'})),
-    instances,guesses:{},hintsUsed:{},appraisals:{},transactions:{},exhibitions:[],furniture:[],
-    memories:[],mail:[],processedDays:{},unlocks:[],records:[],residents:{ryumi:{firstVisitDone:false}},
-    terrainDiff:[],settings:{}
+    guesses:{},hintsUsed:{},appraisals:{},transactions:{},exhibitions:[],furniture:[],
+    memories:[],mail:[],processedDays:{},unlocks:[],records:[],terrainDiff:[],settings:{}
   }
 }
 
-const find=(list,id)=>list.find(x=>x.id===id)
 const variant=(s,data,o)=>find(data.variants,find(s.instances,o.instanceId).variantId)
 export function publicOffers(s,data) {
   return s.offers.map(o=>{
@@ -54,28 +48,23 @@ export function hintsFor(s,data,id) {
   }
   return v.hints.slice(0,s.hintsUsed[id]??0)
 }
-function roll(text) {
-  let h=2166136261
-  for(const c of text) h=Math.imul(h^c.charCodeAt(0),16777619)
-  h=Math.imul(h^h>>>15,2246822507)
-  return (h^h>>>13)>>>0
+
+const messages={
+  NO_FUNDS:'パレットが足りません。',NO_ITEMS:'持ちものが足りません。',NOT_UNLOCKED:'まだ利用できません。',
+  BLOCKED_EXIT:'出口と展示壁までの通り道を空けてください。',BLOCKED:'そこには置けません。通り道を空けてください。',
+  GATHERED:'きょうはもう採りました。',GIFTED:'きょうはもう贈りました。',WRONG_TIME:'時間や季節を変えてみましょう。',
+  VISITED:'きょうはもう来てくれました。',STILL_FOR_SALE:'売り切れるか、船が来てから三日たつと、次の船を呼べます。',
+  COME_TOMORROW:'次の船は明日です。',DONE:'もう済んでいます。'
 }
-// いまリュミが来るべき展示。初回は必ず、以降は一日一度まで・日付で決まる確率。開幕時も再開時もこれだけで判断する。
-export function visitDue(s,clock) {
-  const ex=s.exhibitions.find(e=>e.state==='open')
-  if(!ex) return null
-  if(!s.residents.ryumi.firstVisitDone) return {exhibitionId:ex.id,resident:'ryumi',first:true}
-  if(visitedSince(s,'ryumi',clock.dayKey)||roll(s.seed+':'+ex.id+':'+clock.dayKey)%100>=60) return null
-  return {exhibitionId:ex.id,resident:'ryumi',first:false}
-}
-const visitedSince=(s,resident,day)=>s.exhibitions.some(e=>e.visits.some(v=>v.resident===resident&&v.day>=day))
 const unit=n=>Number.isFinite(n)&&n>=0&&n<=1
 const trades=['offer.buy','instance.return','instance.sell','instance.donate']
+const requiresTx=new Set([...trades,'item.sell','shop.buy','request.done','project.fund','creation.sell',
+  'gather','craft','creation.save','creation.gift','resident.gift','decor.place','decor.remove','loan.borrow','painting.find'])
 export function dispatch(state,a,{clock,data}) {
   const fail=(code='INVALID',message='この操作はできません。')=>({ok:false,state,events:[],error:{code,message}})
-  const {type,txId}=a
-  const trade=trades.includes(type)
-  if(trade) {
+  if(typeof a?.type!=='string'||!Number.isSafeInteger(clock?.epochMs)||!validDate(clock.dayKey)) return fail()
+  const {type,txId}=a,trade=trades.includes(type)
+  if(txId!==undefined||requiresTx.has(type)||(type==='fish.land'&&a.hit)) {
     if(typeof txId!=='string'||!txId.trim()) return fail('INVALID_TX')
     if(Object.hasOwn(state.transactions,txId)) return {ok:true,state,events:[]}
   }
@@ -84,8 +73,9 @@ export function dispatch(state,a,{clock,data}) {
   const events=[]
   if(type==='player.move') {
     const {area,x,z,heading}=a
-    if(!['gallery','outdoor'].includes(area)||![x,z,heading].every(Number.isFinite)) return fail()
-    return {ok:true,state:{...state,clock:time,player:{...state.player,area,x,z,heading}},events}
+    if(!inside(a)||area==='abroad'&&!state.projects.ferry||area==='painting'&&!state.unlocks.includes('portal')) return fail()
+    // 通常の移動では大きな取引履歴を複製しない。
+    if(!txId&&!completedChapter(state,data)) return {ok:true,state:{...state,clock:time,player:{...state.player,area,x,z,heading}},events}
   }
   const s=structuredClone(state)
   s.clock=time
@@ -126,6 +116,8 @@ export function dispatch(state,a,{clock,data}) {
         p.x>=r.x-.02&&p.x<=r.x+r.w+.02&&p.y>=r.y-.02&&p.y<=r.y+r.h+.02))
       const result={truth,correct:g.verdict===truth,regionHit}
       s.appraisals[item.id]={...result,day}
+      count(s,'appraise')
+      if(result.correct) count(s,'appraise.right')
       events.push({type:'appraised',instanceId:item.id,...result})
       break
     }
@@ -133,8 +125,15 @@ export function dispatch(state,a,{clock,data}) {
       if(s.appraisals[item.id]?.truth!=='altered') return fail('NOT_RETURNABLE')
       amount=o.price
       item.owner='sepio'
-      item.location='shop'
-      o.status='forSale'
+      // 船が入れ替わった後の返却は返金だけ。現在の3点を置き換えない。
+      if(s.offers.indexOf(o)<3) {
+        item.location='shop'
+        o.status='forSale'
+      } else {
+        item.location='returned'
+        s.offers.splice(s.offers.indexOf(o),1)
+        delete s.hintsUsed[o.id]
+      }
       delete s.guesses[o.id]
       delete s.appraisals[item.id]
       break
@@ -149,85 +148,65 @@ export function dispatch(state,a,{clock,data}) {
       item.owner=amount?'sepio':'museum'
       item.location='returned'
       break
-    default: return other(s,a,data,events,fail,clock.dayKey)
+    default: {
+      const code=other(s,a,data,events,clock)
+      if(code) return fail(code,messages[code])
+    }
   }
   if(trade) {
     item.transactionId=txId
-    // 手もとを離れた絵の、ひらいていない下書きは片づける
-    if(type!=='offer.buy') s.exhibitions=s.exhibitions.filter(e=>e.state!=='draft'||e.placements[0].instanceId!==item.id)
+    if(type!=='offer.buy') discardDrafts(s,item.id)
     s.wallet+=amount
-    s.transactions={...s.transactions,[txId]:{type,instanceId:item.id,amount,day}}
+    count(s,{'offer.buy':'buy','instance.return':'return','instance.sell':'sell.art','instance.donate':'donate'}[type])
   }
+  if(txId) {
+    const instanceId=trade?item.id:type==='loan.borrow'?s.instances.at(-1).id:null
+    // 任意の文字列をキーにできるよう、計算されたプロパティ名を使う。
+    s.transactions={...s.transactions,[txId]:{type,instanceId,amount:s.wallet-state.wallet,day}}
+  }
+  advance(s,data,events)
+  // 未精算の入場料も含め、安全に精算できる範囲だけ受け付ける。
+  const balance=s.exhibitions.reduce((n,e)=>e.state==='open'?n+e.earnings:n,s.wallet)
+  if(!Number.isSafeInteger(balance)||s.wallet<0||!Object.values(s.items).every(Number.isSafeInteger)||
+    !Object.values(s.story.counts).every(Number.isSafeInteger)) return fail()
   return {ok:true,state:s,events}
 }
 
-import {accessible,plan,revise,visit,deliver} from './gallery.js'
-
-function other(s,a,data,events,fail,today) {
-  const {type,id,resident}=a
-  const ex=find(s.exhibitions,type==='visit.complete'?a.exhibitionId:id)
-  const item=find(s.instances,type==='exhibit.create'?a.instanceId:ex?.placements[0].instanceId)
-  const available=item?.owner==='player'&&item.location==='bag'&&!item.loan
+function other(s,a,data,events,clock) {
+  const {type,id}=a
   switch(type) {
-    case 'exhibit.create': {
-      if(!available||!s.appraisals[item.id]) return fail('UNAVAILABLE')
-      const draft=plan(s,item)
-      s.exhibitions.push(draft)
-      events.push({type:'exhibit.created',id:draft.id})
+    case 'player.move': {
+      const {area,x,z,heading}=a
+      Object.assign(s.player,{area,x,z,heading})
       break
     }
-    case 'exhibit.update':
-      if(ex?.state!=='draft'||!revise(ex,a.patch)||ex.placements[0].instanceId!==item.id) return fail()
-      break
-    case 'exhibit.preview':
-      if(ex?.state!=='draft'||!available||!s.appraisals[item.id]) return fail()
-      ex.state='preview'
-      item.location='wall'
-      break
-    case 'exhibit.back':
-      if(ex?.state!=='preview') return fail()
-      ex.state='draft'
-      item.location='bag'
-      break
-    case 'exhibit.open':
-      if(ex?.state!=='preview'||s.exhibitions.some(e=>e.state==='open')) return fail()
-      ex.state='open'
-      events.push({type:'exhibit.opened',id})
-      if(!s.residents.ryumi.firstVisitDone) events.push({type:'visit.scheduled',resident:'ryumi',exhibitionId:id})
-      break
-    case 'visit.complete':
-      if(ex?.state!=='open'||typeof resident!=='string'||!resident) return fail()
-      if(visitedSince(s,resident,today)) return fail('VISITED','きょうはもう来てくれました。')
-      visit(s,ex,find(data.artworks,item.artId),resident,today,events,data.voices?.[resident]?.[item.artId])
-      break
-    case 'exhibit.close':
-      if(ex?.state!=='open'||ex.settled) return fail('NOT_OPEN')
-      item.location='bag'
-      item.loan=null
-      ex.state='settled'
-      ex.settled=true
-      s.wallet+=ex.earnings
-      events.push({type:'exhibit.settled',id,earnings:ex.earnings})
-      break
+    case 'shipment.next': return nextShipment(s,data)
+    case 'loan.borrow': return borrow(s,a,data)
+    case 'resident.talk': case 'resident.gift': case 'creation.gift': return socialAction(s,a,data)
+    case 'gather': case 'fish.land': case 'craft': case 'item.sell': case 'shop.buy':
+    case 'creation.save': case 'creation.sell': case 'decor.place': case 'decor.remove':
+      return economyAction(s,a,data,events,clock)
     case 'furniture.place': {
       const {kind,x,z,w,d,rot=0}=a
-      if(![x,z,w,d,rot].every(Number.isFinite)||w<=0||d<=0||typeof kind!=='string') return fail()
+      if(![x,z,w,d,rot].every(Number.isFinite)||w<=0||d<=0||typeof kind!=='string') return 'INVALID'
       let n=1
       while(find(s.furniture,'f'+n)) n++
       s.furniture.push({id:'f'+n,kind,x,z,w,d,rot})
-      if(!accessible(s.furniture)) return fail('BLOCKED_EXIT','出口と展示壁までの通り道を空けてください。')
+      if(!accessible(s.furniture)) return 'BLOCKED_EXIT'
       break
     }
     case 'furniture.remove':
-      if(!find(s.furniture,id)) return fail()
+      if(!find(s.furniture,id)) return 'INVALID'
       s.furniture=s.furniture.filter(f=>f.id!==id)
       break
     case 'tick':
-      deliver(s,data,today,events)
+      deliver(s,data,clock.dayKey,events)
+      dailyRequests(s,data)
       break
     case 'mail.read': {
       const mail=find(s.mail,id)
-      if(!mail) return fail()
+      if(!mail) return 'INVALID'
+      if(!mail.read) count(s,'mail.read')
       mail.read=true
       break
     }
@@ -237,8 +216,8 @@ function other(s,a,data,events,fail,today) {
     case 'profile.set':
       for(const k of ['name','islandName']) if(typeof a[k]==='string') s.player[k]=a[k]
       break
-    default: return fail('UNKNOWN_ACTION')
+    default: return type.startsWith('exhibit.')||type==='visit.complete'?
+      galleryAction(s,a,data,events,clock):storyAction(s,a,data,events)
   }
-  return {ok:true,state:s,events}
 }
 export {validateSave,serialize,parseSave,createSaveStore} from './save.js'

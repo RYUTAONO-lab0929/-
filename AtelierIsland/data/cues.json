@@ -286,13 +286,13 @@
     {
       "id": "hour.03.clear",
       "title": "03時のユーモラスジャズ（晴れ）",
-      "placeholder": true,
+      "placeholder": false,
       "conditions": {
         "hour": 3,
         "weather": "clear"
       },
       "priority": 10,
-      "path": null,
+      "path": "assets/music/b1dba75ea806.mp3",
       "synth": {
         "genre": "ユーモラスジャズ",
         "instruments": "ファゴット・ピチカート",
@@ -305,9 +305,23 @@
         "pattern": "b..a..d.b...c...",
         "beat": "skip"
       },
-      "loopStart": 0,
-      "loopEnd": 25.263157894736842,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "loopStart": 0.119,
+      "loopEnd": 147.713,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "b1dba75ea8061a1a78be80f12f7e86ac5bbb2af3137d0798bfbcb55631ce7680",
+      "bpm": 74.8,
+      "key": "F#m (推定)",
+      "duration": 150,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.45,
+      "peakDbTP": -2.86,
+      "loopStartSample": 5712,
+      "loopEndSample": 7090224,
+      "gain": -6.6
     },
     {
       "id": "hour.03.rain",
