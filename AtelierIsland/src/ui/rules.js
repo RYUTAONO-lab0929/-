@@ -19,7 +19,8 @@ export function buyState(offer, wallet) {
 }
 export const errorText = e => ({
   SOLD: 'この額は、もう旅立ちました。', NO_FUNDS: 'パレットが足りません。推理の記録は残っています。', NO_GUESS: '先に、ほんものか模写かをえらんでください。',
-  IN_USE: 'いま飾っているか、貸し出し中の作品です。', NOT_OWNED: '手元にない作品です。',
+  IN_USE: 'いま飾っているか、貸し出し中の作品です。', NOT_OWNED: '手元にない作品です。', NO_ITEMS: '持ちものが足りません。', NOT_UNLOCKED: 'いまは、まだできません。物語を進めてみましょう。', DONE: 'もう済んでいます。',
+  STILL_FOR_SALE: 'まだ、旅立っていない額があります。', COME_TOMORROW: '次の船荷は、またあした。',
 }[e?.code] ?? e?.message ?? 'うまくいきませんでした。もう一度ためしてください。');
 
 export function verdictWords({truth, correct, regionHit}) {
@@ -78,7 +79,8 @@ export function nextGoal(s) {
 }
 // 手元にある作品の、いまの居場所。判定前は、答えにつながることを言わない。
 export function ownership(s, artId) {
-  const i = (s?.instances ?? []).find(i => i.artId === artId && i.owner !== 'sepio'); if (!i) return null;
-  const study = s.appraisals[i.id]?.truth === 'altered';
+  const rank = i => i.owner === 'museum' ? 0 : i.owner === 'loan' ? 2 : s.appraisals[i.id]?.truth === 'original' ? 1 : !s.appraisals[i.id] ? 3 : 4;
+  const i = (s?.instances ?? []).filter(i => i.artId === artId && i.owner !== 'sepio' && !(i.owner === 'loan' && i.location === 'returned')).sort((a, b) => rank(a) - rank(b))[0]; if (!i) return null;
+  const study = s.appraisals[i.id]?.truth === 'altered'; if (i.owner === 'loan') return i.location === 'wall' ? '借りて展示中' : '借用中';
   return i.owner === 'museum' ? '館に寄贈' : i.location === 'wall' ? (study ? '模写研究を展示中' : '展示中') : !s.appraisals[i.id] ? '判定はこれから' : study ? '模写研究' : '真作';
 }

@@ -4,7 +4,7 @@ const FOCUS = 'button:not([disabled]),input:not([disabled]),a[href],summary,[tab
 const isText = el => el?.matches?.('input[type=text],textarea') ?? false;
 const DIRS = new Set(['up', 'down', 'left', 'right']);
 
-export function createShell({host, flag = host, getKeys, onDevice = () => {}}) {
+export function createShell({host, flag = host, getKeys, onDevice = () => {}, onChange = () => {}}) {
   const layers = []; let capture = null;
   const top = () => layers.at(-1);
   const focusables = el => [...el.querySelectorAll(FOCUS)].filter(e => e.tabIndex >= 0 && e.getClientRects().length && !e.closest('[inert]') && getComputedStyle(e).visibility !== 'hidden');
@@ -78,11 +78,11 @@ export function createShell({host, flag = host, getKeys, onDevice = () => {}}) {
       if (under) under.el.inert = true;
       const layer = {el, onAction, onAxis, onKey: k, back, initial, closed: false, close() {
         if (layer.closed) return; layer.closed = true; capture = null;
-        const i = layers.indexOf(layer), wasTop = i === layers.length - 1; layers.splice(i, 1); onClose?.(); el.remove();
+        const i = layers.indexOf(layer), wasTop = i === layers.length - 1; layers.splice(i, 1); onClose?.(); el.remove(); onChange();
         if (wasTop && top()) { top().el.inert = false; focus(restore?.isConnected && top().el.contains(restore) ? restore : top().initial?.() ?? focusables(top().el)[0]); }
         else if (!layers.length) document.activeElement?.blur?.();
       }};
-      host.append(el); layers.push(layer); focus(initial?.() ?? focusables(el)[0] ?? el); return layer;
+      host.append(el); layers.push(layer); onChange(); focus(initial?.() ?? focusables(el)[0] ?? el); return layer;
     },
     capture(fn) { capture = fn; }, handle, axis, focus, focusables, isOpen: () => layers.length > 0, top, active,
     dispose() { [...layers].reverse().forEach(l => l.close()); removeEventListener('keydown', onKey, true); removeEventListener('pointerdown', onPointer, true); document.removeEventListener('focusin', onFocus); },

@@ -1,9 +1,11 @@
-// セピオのトランク。三枚の額を選び、見くらべ、推理して買う。真偽はこの画面では受け取らず、出しもしない。
+// セピオのトランク。いまの船荷の額を選び、見くらべ、推理して買う。真偽はこの画面では受け取らず、出しもしない。
 import {h, cls, fill, icon, button, corners, emblem, createImages} from './dom.js';
 import {createViewer} from './viewer.js';
 import {catalogue, titleOf, artistOf} from './catalogue.js';
 import {reasonsFor, joinReason, splitReason, normalVerdict, verdictLabel, buyState, errorText} from './rules.js';
-const NUM = ['一', '二', '三', '四', '五', '六'];
+const NUM = ['一', '二', '三', '四', '五', '六'], numOf = i => NUM[i] ?? String(i + 1);
+// 船荷が入れ替わっても、前の船荷の推理が混ざらないようにする
+export const keyOf = o => `${o.offerId}:${o.artId}`;
 
 export function openAppraisal(ctx, firstId) {
   const {shell, data, getState, act, sfx, badge, device, guide, drafts, money} = ctx;
@@ -12,8 +14,8 @@ export function openAppraisal(ctx, firstId) {
     const offers = () => data.publicOffers(), artOf = o => data.artworks.find(a => a.id === o.artId), wealth = () => getState()?.wallet ?? 0;
     const pics = o => { const k = o.offerId + o.asset; if (!cache.has(k)) { const p = Promise.all([images.load(o.asset), images.load(o.referenceAsset)]); p.catch(() => cache.delete(k)); cache.set(k, p); } return cache.get(k); };
     const draftOf = o => {
-      const saved = getState()?.guesses?.[o.offerId], verdict = normalVerdict(saved?.verdict ?? o.guess?.verdict); let d = drafts.get(o.offerId);
-      if (!d) drafts.set(o.offerId, d = {verdict, points: (saved?.points ?? o.guess?.points ?? []).map(p => ({...p})), ...splitReason(saved?.reason, verdict)});
+      const saved = getState()?.guesses?.[o.offerId], verdict = normalVerdict(saved?.verdict ?? o.guess?.verdict); let d = drafts.get(keyOf(o));
+      if (!d) drafts.set(keyOf(o), d = {verdict, points: (saved?.points ?? o.guess?.points ?? []).map(p => ({...p})), ...splitReason(saved?.reason, verdict)});
       return d;
     };
     const setWallet = () => fill(wallet, icon('palette'), h('b', {text: money(wealth())}), h('small', {text: 'P'}));
@@ -24,12 +26,13 @@ export function openAppraisal(ctx, firstId) {
       h('p.trunk-foot', {text: '図録どおりの一枚と、描きかえのある模写がまじっています。少なくとも一枚は、図録どおりです。'}), guide([[['dpad'], 'えらぶ'], [['interact'], 'じっと見る'], [['back'], '見送る']]));
     function showTrunk() {
       const from = current; token++; current = null; setWallet(); trunk.hidden = false; bench.hidden = true; back.hidden = true; fill(tabsEl);
-      fill(row, offers().map((o, i) => {
+      const list = offers(); cls(row, 'many', list.length > 3); if (!list.length) { fill(row, h('div.trunk-none', {}, h('b', {text: 'きょうの額は、ぜんぶ旅立ちました'}), h('p', {text: '次の船荷が届いたら、また見に来てくださいな。'}))); shell.focus(pass); return; }
+      fill(row, list.map((o, i) => {
         const a = artOf(o), sold = o.status === 'sold', img = h('img', {alt: ''}), has = draftOf(o).verdict || draftOf(o).points.length;
         pics(o).then(([p]) => { img.src = p.url; }, () => {});
-        return h('button.offer', {onclick: () => { sfx('frame.open'); inspect(o.offerId); }, 'data-id': o.offerId, 'aria-label': `${NUM[i]}の額、${titleOf(a)}、${sold ? '売れました' : o.price + 'パレット'}`},
+        return h('button.offer', {onclick: () => { sfx('frame.open'); inspect(o.offerId); }, 'data-id': o.offerId, 'aria-label': `${numOf(i)}の額、${titleOf(a)}、${sold ? '売れました' : o.price + 'パレット'}`},
           h('span.frame', {}, h('span.frame-in', {}, img), sold && h('span.sold', {text: '売れました'})),
-          h('span.offer-card', {}, h('i', {text: NUM[i]}), h('b', {text: titleOf(a)}), h('span', {text: artistOf(a)}), h('span.offer-price', {text: sold ? '旅立ちました' : `${money(o.price)} P${has ? '・推理のとちゅう' : ''}`})));
+          h('span.offer-card', {}, h('i', {text: numOf(i)}), h('b', {text: titleOf(a)}), h('span', {text: artistOf(a)}), h('span.offer-price', {text: sold ? '旅立ちました' : `${money(o.price)} P${has ? '・推理のとちゅう' : ''}`})));
       }));
       shell.focus([...row.children].find(b => b.dataset.id === from?.offerId) ?? row.firstChild);
     }
@@ -53,7 +56,7 @@ export function openAppraisal(ctx, firstId) {
     function inspect(id) {
       const o = offers().find(x => x.offerId === id); if (!o) return showTrunk();
       current = o; lastSide = null; trunk.hidden = true; bench.hidden = false; back.hidden = false; viewer.clear(); setWallet();
-      fill(tabsEl, offers().map((x, i) => h('button.offer-tab', {'aria-pressed': String(x.offerId === id), 'aria-label': `${NUM[i]}の額、${titleOf(artOf(x))}`, onclick: () => { if (x.offerId !== current.offerId) { sfx('ui.page'); inspect(x.offerId); } }}, h('i', {text: NUM[i]}), x.offerId === id && h('span', {text: titleOf(artOf(x))}))));
+      fill(tabsEl, offers().map((x, i) => h('button.offer-tab', {'aria-pressed': String(x.offerId === id), 'aria-label': `${numOf(i)}の額、${titleOf(artOf(x))}`, onclick: () => { if (x.offerId !== current.offerId) { sfx('ui.page'); inspect(x.offerId); } }}, h('i', {text: numOf(i)}), x.offerId === id && h('span', {text: titleOf(artOf(x))}))));
       setTab(o.status === 'sold' ? 'cat' : tab); count(); shell.focus(viewer.stage); load(o);
     }
     async function load(o) {
@@ -97,7 +100,7 @@ export function openAppraisal(ctx, firstId) {
         const g = act({type: 'guess.record', offerId: o.offerId, verdict: d.verdict, points: d.points, reason: joinReason(d.picked, d.memo)}); if (!g.ok) return say(errorText(g.error));
         if (!st.can) return say(st.text);
         const r = act({type: 'offer.buy', offerId: o.offerId}); if (!r.ok) return say(errorText(r.error));
-        drafts.delete(o.offerId); result = {action: 'bought', offerId: o.offerId, instanceId: getState()?.offers.find(x => x.id === o.offerId)?.instanceId ?? null}; bought(o);
+        drafts.delete(keyOf(o)); result = {action: 'bought', offerId: o.offerId, instanceId: getState()?.offers.find(x => x.id === o.offerId)?.instanceId ?? null}; bought(o);
       } finally { busy = false; }
     }
     function bought(o) {
@@ -107,7 +110,7 @@ export function openAppraisal(ctx, firstId) {
     }
     function leave() { sfx('ui.page'); layer.close(); }
 
-    const layer = shell.open(el, {label: 'セピオの額', back: () => bare ? setBare(false) : !bench.hidden ? showTrunk() : leave(), initial: () => bench.hidden ? row.firstChild : viewer.stage,
+    const layer = shell.open(el, {label: 'セピオの額', back: () => bare ? setBare(false) : !bench.hidden ? showTrunk() : leave(), initial: () => bench.hidden ? shell.focusables(row)[0] ?? pass : viewer.stage,
       onAction: (a, c) => {
         if (bench.hidden) return false; if (c.active && c.active !== viewer.stage) lastSide = c.active;
         if (a === 'notebook' && !bare) { if (c.active === viewer.stage) toSide(); else shell.focus(viewer.stage); sfx('ui.tap'); return true; }
