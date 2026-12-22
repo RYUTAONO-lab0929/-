@@ -6,6 +6,7 @@ const i=process.argv.indexOf('--port'); const port=i>0?Number(process.argv[i+1])
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.mjs':'text/javascript','.json':'application/json','.css':'text/css','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.svg':'image/svg+xml'};
 const server=http.createServer(async(q,r)=>{
   try{
+    if(q.url==='/favicon.ico'){r.writeHead(204).end();return;}
     let p=decodeURIComponent(new URL(q.url,'http://x').pathname); if(p.endsWith('/'))p+='index.html';
     const f=path.resolve(root,'.'+p); if(f!==root&&!f.startsWith(root+path.sep)){r.writeHead(403).end();return;}
     const b=await readFile(f); r.writeHead(200,{'content-type':types[path.extname(f)]??'application/octet-stream','cache-control':'no-store'}); r.end(b);
