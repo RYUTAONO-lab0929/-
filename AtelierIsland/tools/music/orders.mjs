@@ -37,7 +37,7 @@ function estimate(orders,options){
 
 export function run([cmd,...args],root=rootDir){
   const keys={plan:'credits-per-request songs-per-request downloads-per-month',
-    approve:'',mark:'job model',next:'',
+    approve:'',reserve:'model',mark:'job model',next:'',
     import:'bpm key loop-start loop-end rights-plan rights-url downloaded-on'}
   requireThat(Object.hasOwn(keys,cmd))
   const options=Object.fromEntries(keys[cmd].split(' ').filter(Boolean).map(k=>[k,{type:'string'}]))
@@ -56,9 +56,11 @@ export function run([cmd,...args],root=rootDir){
       checkPending()
       return orders.find(o=>o.status==='approved')??null
     }
-    requireThat(ids.length>0 && (cmd==='approve'||ids.length===2))
+    requireThat(ids.length>0 && (['approve','reserve'].includes(cmd)||ids.length===2))
+    // 同時送信: 件ごとに固有の合言葉(requestKey)を先に保存する。結果不明でも同じ合言葉で照会できる。
+    if(cmd==='reserve') checkPending()
     const changed=[]
-    for(const id of cmd==='approve'?ids:[ids[0]]){
+    for(const id of ['approve','reserve'].includes(cmd)?ids:[ids[0]]){
       const o=orders.find(x=>x.orderId===id)
       requireThat(o,'Unknown order '+id)
       const status=o.status
@@ -66,6 +68,11 @@ export function run([cmd,...args],root=rootDir){
       if(cmd==='approve'){
         valid(status==='planned')
         o.status='approved'
+      }else if(cmd==='reserve'){
+        valid(status==='approved' && values.model)
+        o.status='submitted'
+        o.model=values.model
+        o.requestKey='atelier-'+id+'-'+randomUUID()
       }else if(cmd==='import'){
         valid(status==='downloaded')
         const cuesFile=join(root,'data/cues.json'),data=read(cuesFile)
