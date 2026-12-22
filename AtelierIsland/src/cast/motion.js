@@ -6,6 +6,9 @@ for(const s of 'LR')list.push('f'+s+'x','f'+s+'y','f'+s+'z','f'+s+'p','f'+s+'w')
 for(const s of 'LR')list.push(...six('p'+s),'p'+s+'s');
 list.push('eye','arc','lidL','lidR','gx','gy','browV','browL','browR','brow','mo','mw','mc','blush','oL','oR',
   'earLa','earLc','earRa','earRc','ta','tb','curl','book','breath','skF','skB','skS','hop','wag','lens','sit');
+// 翼（向きa,b,cと畳みf。左右は鏡）と、ぶら下がる小物・ショールの揺れ
+for(const s of 'LR')list.push('w'+s+'a','w'+s+'b','w'+s+'c','w'+s+'f');
+list.push('sa','sb');
 export const CH=Object.freeze(Object.fromEntries(list.map((n,i)=>[n,i])));
 export const NCH=list.length;
 export const MOTIONS=['idle','walk','sit','talk','work'];
@@ -41,7 +44,7 @@ export function createMotion(spec){
   W[0]=1;
   const rnd=()=>{S.seed=(Math.imul(S.seed,1664525)+1013904223)>>>0;return S.seed/4294967296;};
   // ばねで遅れて付いてくる耳・尾・裾
-  const springs=['earLa','earLc','earRa','earRc','ta','tb','skF','skS'].map((n,i)=>({i:C[n],x:0,v:0,k:n[0]==='e'?[95,8]:n[0]==='t'?[42,6]:[70,9],n}));
+  const springs=['earLa','earLc','earRa','earRc','ta','tb','skF','skS','sa','sb'].map((n,i)=>({i:C[n],x:0,v:0,k:n[0]==='e'?[95,8]:n[0]==='t'?[42,6]:n==='sa'||n==='sb'?[50,5]:[70,9],n}));
   const last={hy:0,na:0,nb:0,nc:0,hb:0,init:false};
   const L=spec.walk;
   const K={C,pulse,sm,TAU,clamp};
@@ -111,7 +114,7 @@ export function createMotion(spec){
     last.hy=out[C.hy];last.na=out[C.na];last.nb=out[C.nb]+out[C.cb]+out[C.hb];last.nc=out[C.nc]+out[C.cc]+out[C.hc];
     const drag=W[1]*Math.min(S.speed,3);
     for(let i=0;i<springs.length;i++){const q=springs[i],n=q.n,ear=n[0]==='e';
-      const f=n==='skF'?vy*9:n==='skS'?-vb*6:n==='ta'?vy*14:n==='tb'?-vb*7:n.endsWith('a')?(-va*9+vy*26+drag*4):(-vc*9-vb*3);
+      const f=n==='skF'?vy*9:n==='skS'?-vb*6:n==='sa'?vy*20+drag*3:n==='sb'?-vb*6-vc*4:n==='ta'?vy*14:n==='tb'?-vb*7:n.endsWith('a')?(-va*9+vy*26+drag*4):(-vc*9-vb*3);
       const m=Math.max(1,Math.ceil(dt*60)),h=dt/m;for(let j=0;j<m;j++){q.v+=(f*(ear?spec.earLoose??1:1)-q.x*q.k[0]-q.v*q.k[1])*h;q.x+=q.v*h;}
       q.x=clamp(q.x,-.7,.7);if(!Number.isFinite(q.x)||!Number.isFinite(q.v)){q.x=0;q.v=0;}out[q.i]+=q.x;}
     out[C.mo]=clamp(out[C.mo],0,1.3);out[C.eye]=clamp(out[C.eye],.05,1.3);out[C.arc]=clamp(out[C.arc],0,1);out[C.browV]=clamp(out[C.browV],0,1);out[C.blush]=clamp(out[C.blush],0,1);

@@ -1,7 +1,7 @@
 import test from 'node:test';import assert from 'node:assert/strict';
 import {createMotion,CH,MOTIONS,MOODS,NCH} from '../../src/cast/motion.js';
-const {build:perne}=await import('../../src/cast/chars/perne.js'),{build:sepio}=await import('../../src/cast/chars/sepio.js'),{build:ryumi}=await import('../../src/cast/chars/ryumi.js'),{build:player}=await import('../../src/cast/chars/player.js');
-const specs=[perne,sepio,ryumi,player].map(b=>b().spec),ok=(p)=>{for(let i=0;i<NCH;i++)if(!Number.isFinite(p[i]))return false;return true;};
+const {build:perne}=await import('../../src/cast/chars/perne.js'),{build:sepio}=await import('../../src/cast/chars/sepio.js'),{build:ryumi}=await import('../../src/cast/chars/ryumi.js'),{build:mimosa}=await import('../../src/cast/chars/mimosa.js'),{build:grano}=await import('../../src/cast/chars/grano.js'),{build:nocta}=await import('../../src/cast/chars/nocta.js'),{build:player}=await import('../../src/cast/chars/player.js');
+const specs=[perne,sepio,ryumi,mimosa,grano,nocta,player].map(b=>b().spec),ok=(p)=>{for(let i=0;i<NCH;i++)if(!Number.isFinite(p[i]))return false;return true;};
 const run=(m,s,dt=1/60)=>{for(let t=0;t<s-1e-9;t+=dt)m.update(dt);};
 
 for(const spec of specs){
@@ -37,3 +37,8 @@ for(const spec of specs){
 test('知らない名前は受け付けず、今の状態を保つ',()=>{const m=createMotion(specs[0]);assert.equal(m.setMotion('fly'),false);assert.equal(m.setMood('?'),false);assert.equal(m.state.motion,'idle');assert.equal(m.state.mood,'neutral');});
 test('首は可動域を超えない',()=>{const m=createMotion(specs[1]);m.look(9,9,true);run(m,3);assert.ok(Math.abs(m.pose[CH.nb])<=1.05&&Math.abs(m.pose[CH.na])<=.6);});
 test('セピオの頬の色は気持ちだけで決まり、真贋の情報を受け取る口がない',()=>{const m=createMotion(specs[1]);run(m,2);const a=m.pose[CH.blush];m.setMood('happy');run(m,2);assert.ok(m.pose[CH.blush]>a+.5);assert.ok(!/truth|altered|original/.test(createMotion.toString()));});
+
+test('歩き方だけで見分けられる: テンポ・左右の揺れ・足の高さ・上下動の組が全員違う',()=>{
+  const g=specs.map(spec=>{const m=createMotion(spec);m.setMotion('walk');m.setSpeed(spec.walk.v0);run(m,2);let lo=9,hi=-9,x=0,f=0;for(let i=0;i<120;i++){m.update(1/60);const y=m.pose[CH.hy];lo=Math.min(lo,y);hi=Math.max(hi,y);x=Math.max(x,Math.abs(m.pose[CH.hc]));f=Math.max(f,m.pose[CH.fLy]);}return [m.state.freq/.4,x/.03,f/.03,(hi-lo)/.02];});
+  for(let a=0;a<g.length;a++)for(let b=a+1;b<g.length;b++)assert.ok(Math.hypot(...g[a].map((v,i)=>v-g[b][i]))>.6,`${specs[a].id}と${specs[b].id}の歩きが近い`);});
+test('揺れもの: 振り向くとショールや小物が遅れて動き、やがて止まる',()=>{const m=createMotion(specs.find(s=>s.id==='mimosa'));run(m,2);m.look(1.1,0,true);let far=0;for(let i=0;i<30;i++){m.update(1/60);far=Math.max(far,Math.abs(m.pose[CH.sb]));}assert.ok(far>.02,`揺れ ${far}`);run(m,4);assert.ok(Math.abs(m.pose[CH.sb])<.05);});

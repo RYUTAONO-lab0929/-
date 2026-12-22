@@ -36,6 +36,8 @@ export function createRig(spec,bones){
     h:C['h'+s+'x'],e:C['e'+s+'x'],f:C['f'+s+'x'],p:C['p'+s+'x'],browA:C['brow'+s],lidA:C['lid'+s],ea:C['ear'+s+'a'],ec:C['ear'+s+'c']}));
   const earK=spec.earK||[.55,.35,.3],tailK=spec.tailK||[.5,.35,.3,.25,.2,.2],blade=spec.lidAxis?[v().fromArray(spec.lidAxis),v().set(spec.lidAxis[0],-spec.lidAxis[1],-spec.lidAxis[2])]:null;
   const rq=(o,x,y,z,ord)=>o.quaternion.setFromEuler(E.set(x,y,z,ord||'XYZ'));
+  // 翼: 根元は手首、向きは胸の座標で決める。畳むと指の骨が寄り、少し縮む
+  const wings=sides.filter(o=>has('wing'+o.s+'0')).map(o=>({...o,w:[0,1,2].map(i=>b['wing'+o.s+i]),ch:C['w'+o.s+'a']})),sway=(spec.sway||[]).map(q=>({...q,b:b[q.bone]}));
   return function apply(p){
     const hips=b.hips,chest=b.chest,head=b.head;
     hips.position.copy(rest('hips'));hips.position.x+=p[C.hx];hips.position.y+=p[C.hy];hips.position.z+=p[C.hz];rq(hips,p[C.ha],p[C.hb],p[C.hc]);
@@ -59,6 +61,10 @@ export function createRig(spec,bones){
       if(o.mc){o.mc.position.copy(rest('mc'+o.s));o.mc.position.y+=p[C.mc]*(spec.mcAmp??.017);if(spec.mcIn&&p[C.mc]<0)o.mc.position.x+=o.g*p[C.mc]*spec.mcIn;}
       const e=o.g>0?ears[0]:ears[1];for(let i=0;i<e.length;i++)rq(e[i],p[o.ea]*earK[i],0,p[o.ec]*earK[i]);
     }
+    for(const o of wings){const q=o.ch,g=o.g,f=p[q+3],fl=p[C.sa];Q1.copy(o.arm.quaternion).multiply(o.fore.quaternion).invert();
+      o.w[0].quaternion.copy(Q1).multiply(Q2.setFromEuler(E.set(p[q]+fl*.35,g*p[q+1],g*p[q+2]+g*fl*.3,'XYZ')));o.w[0].scale.setScalar(1-.22*f);
+      rq(o.w[1],fl*.3,g*p[C.sb]*.4,-g*(f*1.15-fl*.5));rq(o.w[2],fl*.2,g*p[C.sb]*.3,-g*(f*.42-fl*.25));}
+    for(const q of sway)rq(q.b,p[C.sa]*(q.a??0),0,p[C.sb]*(q.c??0)+(q.flap??0)*p[C.sa]);
     if(b.mouth){const m=p[C.mo];b.mouth.scale.set(m<.03?.001:(1+p[C.mw])*(.75+.25*Math.min(1,m)),m<.03?.001:m,m<.03?.001:1);}
     for(let i=0;i<tails.length;i++)rq(tails[i],p[C.ta]*tailK[i],p[C.tb]*tailK[i]*(spec.tailSpin??1),(spec.curlSign??0)*p[C.curl]*tailK[i]*.6);
     if(b.bookCover)rq(b.bookCover,0,-p[C.book]*2.55,0);

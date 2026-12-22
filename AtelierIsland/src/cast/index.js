@@ -8,9 +8,12 @@ import {hex} from './build.js';
 import {build as perne} from './chars/perne.js';
 import {build as sepio} from './chars/sepio.js';
 import {build as ryumi} from './chars/ryumi.js';
+import {build as mimosa} from './chars/mimosa.js';
+import {build as grano} from './chars/grano.js';
+import {build as nocta} from './chars/nocta.js';
 import {build as player} from './chars/player.js';
 
-const CAST={perne,sepio,ryumi,player},SHELLS=3,cache=new Map();
+const CAST={perne,sepio,ryumi,mimosa,grano,nocta,player},SHELLS=3,cache=new Map();
 export const CAST_IDS=Object.freeze(Object.keys(CAST));
 export {MOTIONS,MOODS};
 
@@ -43,6 +46,13 @@ function assets(id,opts){
   cache.set(id,a);return a;
 }
 
+// 契約外の補助: 形だけ先に作っておく（読み込み中に1人ずつ呼べば、登場の瞬間に止まらない）。返り値を呼ぶと手放す
+export function preload(id,opts={}){
+  if(!CAST[id])throw new Error('知らないキャスト: '+id);
+  const a=assets(id,opts);let held=true;return ()=>{if(held){held=false;release(a);}};
+}
+function release(a){if(--a.refs<=0){a.geometry.dispose();a.shell.dispose();if(a.own)a.decal.dispose();cache.delete(a.id);}}
+
 export function createCharacter(id,opts={}){
   if(!CAST[id])throw new Error('知らないキャスト: '+id);
   const t0=globalThis.performance?.now?.()??0,a=assets(id,opts),{spec}=a,{bones,skeleton}=buildSkeleton(spec.skeleton),lin=(s)=>new THREE.Color().fromArray(hex(s));
@@ -67,6 +77,6 @@ export function createCharacter(id,opts={}){
     onFootstep:motion.onFootstep,
     // 契約外の補助: 座面の高さに合わせて座る（nullで自然な高さ）
     setSeatHeight:motion.setSeat,seatHeight:spec.sit.seat,update,bones,stats:{...a.stats,create:+((globalThis.performance?.now?.()??0)-t0).toFixed(1)},pose:motion.pose,motionState:motion.state,
-    dispose(){if(dead)return;dead=true;group.removeFromParent();m1.dispose();m2.dispose();skeleton.dispose();motion.state.cb.length=0;if(--a.refs<=0){a.geometry.dispose();a.shell.dispose();if(a.own)a.decal.dispose();cache.delete(id);}}};
+    dispose(){if(dead)return;dead=true;group.removeFromParent();m1.dispose();m2.dispose();skeleton.dispose();motion.state.cb.length=0;release(a);}};
 }
 import {CH} from './motion.js';const blushI=CH.blush;
