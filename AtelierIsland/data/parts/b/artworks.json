@@ -1,0 +1,1332 @@
+{
+  "schemaVersion": 1,
+  "artworks": [
+    {
+      "id": "seurat-lighthouse-honfleur",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1983.1.33",
+      "titles": {
+        "ja": "オンフルールの灯台",
+        "original": "The Lighthouse at Honfleur"
+      },
+      "artist": {
+        "ja": "ジョルジュ・スーラ",
+        "original": "Georges Seurat",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1859,
+        "died": 1891,
+        "country": "フランス"
+      },
+      "date": {
+        "text": "1886年",
+        "from": 1886,
+        "to": 1886,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "混ぜない色の小さな点をならべ、離れて見たときに色が合わさるように描く",
+      "movement": "新印象派",
+      "dimensions": {
+        "h": 66.7,
+        "w": 81.9,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "左下に「Seurat」（館の記録）",
+      "place": "フランス、オンフルール",
+      "hitokoto": "小さな点が集まって、夏の浜べの光になりました。",
+      "highlights": [
+        {
+          "title": "空にのびる白い灯台",
+          "text": "灯台は空の上のほうまで高くのびます。左は青い影、右はクリーム色の光で、点の色だけで丸みを出しています。",
+          "region": {
+            "x": 0.4143,
+            "y": 0.0,
+            "w": 0.0857,
+            "h": 0.4739
+          }
+        },
+        {
+          "title": "沖にうかぶ帆の船",
+          "text": "左の水平線のそばに、小さな帆の船がいます。桟橋の先と、すこし間をあけてうかんでいます。",
+          "region": {
+            "x": 0.0393,
+            "y": 0.3467,
+            "w": 0.0786,
+            "h": 0.1009
+          }
+        },
+        {
+          "title": "木の台と小舟",
+          "text": "黒っぽい木の台のむこうに、小舟が見えます。ななめの木の線が、静かな浜べにリズムを作ります。",
+          "region": {
+            "x": 0.6607,
+            "y": 0.3862,
+            "w": 0.1964,
+            "h": 0.3159
+          }
+        }
+      ],
+      "detail": {
+        "composition": "灯台のまっすぐな線と、水平線の横の線を組み合わせる。浜の大きな曲線が、左の海から右の建物へ目を運ぶ。",
+        "color": "砂の黄やだいだいの中にも、青や緑の点がまじる。館は、光と色の理論をもとにした、混ぜない色の小さな点の描き方だと紹介している。",
+        "iconography": "灯台のほか、右に四階建ての建物、浜に小舟、沖に帆船が見える。館は、灯台と施療院をこの土地の名所として挙げている。",
+        "history": "《グランド・ジャット島の日曜日の午後》を仕上げたあと、1886年の夏を海辺の町オンフルールですごした。館の教材によると、六点のカンヴァスを持ち帰り、これはその一つ。",
+        "provenance": "1887年に画家から詩人エミール・ヴェルハーレンへ渡る。のちにポール・メロン夫妻の収集品となり、1983年の番号で館に収蔵。途中の細かな経緯は館の記録を参照。",
+        "exhibitions": "1887年のパリの独立派の展覧会、1910年から1911年のロンドン「マネとポスト印象派の画家たち」など。2011年には東京の国立新美術館と京都市美術館でも展示。",
+        "conservation": "不明",
+        "comparisons": "同じ年の夏のオンフルールの風景が、ほかにも残る。同じ館には1888年の《ポール＝アン＝ベッサンの海景》（1972.9.21）がある。",
+        "bibliography": "John Oliver Hand, National Gallery of Art: Master Paintings from the Collection, 2004, no. 327。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：オンフルールの夏、点描、灯台と帆船（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/61383-lighthouse-honfleur",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 教材 Picturing France 1830-1900：六点のカンヴァス（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/education/learning-resources/teaching-packets/pdfs/picturing_france.pdf",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Collection of Mr. and Mrs. Paul Mellon"
+      },
+      "image": {
+        "path": "assets/art/300eee4e2936.jpg",
+        "width": 1800,
+        "height": 1465,
+        "sha256": "300eee4e2936bff9b4c6a9ad6b83aac5c464584e8331e5f4e42f8ee37540d290",
+        "sourceUrl": "https://api.nga.gov/iiif/68979753-2414-4f87-9111-8f7566d54077/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "07463b89066199e93fd97be101e77f1fdc951ebeb0606ba931b7fa9a25f2f602"
+      },
+      "tags": [
+        "灯台",
+        "浜べ",
+        "海",
+        "帆船",
+        "小さな点",
+        "木の台",
+        "夏の光"
+      ],
+      "palette": [
+        "#ccd8da",
+        "#969d9c",
+        "#f2e8c8",
+        "#7e7a8a",
+        "#bf7559",
+        "#c0cbaf"
+      ],
+      "hue": "青",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "renoir-madame-monet-son",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1970.17.60",
+      "titles": {
+        "ja": "モネ夫人とその息子",
+        "original": "Madame Monet and Her Son"
+      },
+      "artist": {
+        "ja": "ピエール＝オーギュスト・ルノワール",
+        "original": "Auguste Renoir",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1841,
+        "died": 1919,
+        "country": "フランス"
+      },
+      "date": {
+        "text": "1874年",
+        "from": 1874,
+        "to": 1874,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "やわらかく速い筆づかいで、草と服の光をとらえる",
+      "movement": "印象派",
+      "dimensions": {
+        "h": 50.4,
+        "w": 68.0,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "署名の記録なし（館の記録）",
+      "place": "フランス、アルジャントゥイユ（館の展覧会歴にある別題による）",
+      "hitokoto": "緑の庭で、おかあさんと男の子がひと休み。",
+      "highlights": [
+        {
+          "title": "緑の上の白い服",
+          "text": "白い服には、水色や桃色、灰色の筆の線が重なります。白だけではないところが見どころです。",
+          "region": {
+            "x": 0.0536,
+            "y": 0.2428,
+            "w": 0.6179,
+            "h": 0.7565
+          }
+        },
+        {
+          "title": "色とりどりの扇",
+          "text": "扇の端は赤く、右には青がのぞきます。骨の線は、細い筆でさっと引かれています。",
+          "region": {
+            "x": 0.2036,
+            "y": 0.3642,
+            "w": 0.1714,
+            "h": 0.1505
+          }
+        },
+        {
+          "title": "通りかかったにわとり",
+          "text": "右から、黄色と茶色の大きなにわとりがやってきます。左の草の上にも、小さな鳥たちが点のように描かれます。",
+          "region": {
+            "x": 0.6893,
+            "y": 0.2816,
+            "w": 0.3107,
+            "h": 0.4224
+          }
+        }
+      ],
+      "detail": {
+        "composition": "大きくすわる母と、寄りかかって足をのばす子が、ななめの線を作る。空は描かず、画面のほとんどを草の緑でうめる。",
+        "color": "緑の広い面に、白と水色の服が明るくうかぶ。帽子の花、扇、にわとりの赤が、画面のあちこちで呼び合う。",
+        "iconography": "描かれたのは画家の友人クロード・モネの妻カミーユと息子ジャン。扇の意味についての館の説明は未確認で、不明。",
+        "history": "印象派の画家たちが初めてまとまって展覧会を開いた1874年の作品。館の展覧会歴では「アルジャントゥイユの庭のモネ夫人とその息子」の題でも紹介された。",
+        "provenance": "画家からモネへ渡り、息子ミシェルが受けつぐ。1952年にモリヌー、1955年にアイルサ・メロン・ブルースの手に渡り、1970年に遺贈で収蔵。",
+        "exhibitions": "1913年パリのベルネーム＝ジューヌ画廊、1933年オランジュリー美術館、2000年「アルジャントゥイユの印象派」など。2011年には東京の国立新美術館と京都市美術館でも展示。",
+        "conservation": "不明",
+        "comparisons": "同じ館の、モネ《日傘の女性、モネ夫人と息子》（1983.1.29）にも同じ母と子が描かれている。",
+        "bibliography": "Paul Hayes Tucker, The Impressionists at Argenteuil, 2000, no. 21。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：草の上の母子とにわとり、来歴（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/52204-madame-monet-and-her-son",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Ailsa Mellon Bruce Collection"
+      },
+      "image": {
+        "path": "assets/art/442c93887731.jpg",
+        "width": 1800,
+        "height": 1324,
+        "sha256": "442c93887731191fe43a1958027887914ed3c76d0f654d2d5d6f7e058cd79388",
+        "sourceUrl": "https://api.nga.gov/iiif/b580ff1e-a8d3-4361-b8c1-1bb6726cf2f9/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "22c3100d4ad9e41d10b199ef2aec6d746c3eaa4fb30ec82182e7b86453899fd4"
+      },
+      "tags": [
+        "母と子",
+        "緑の草",
+        "白い服",
+        "扇",
+        "にわとり",
+        "麦わら帽子",
+        "庭"
+      ],
+      "palette": [
+        "#7b8c5a",
+        "#dfddd5",
+        "#e5c757",
+        "#b6a42c",
+        "#98a8a6",
+        "#dd968b"
+      ],
+      "hue": "緑",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "cezanne-milk-jug-fruit",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1972.9.5",
+      "titles": {
+        "ja": "ミルク入れと果物のある静物",
+        "original": "Still Life with Milk Jug and Fruit"
+      },
+      "artist": {
+        "ja": "ポール・セザンヌ",
+        "original": "Paul Cezanne",
+        "aliases": [
+          "Paul Cézanne"
+        ],
+        "born": 1839,
+        "died": 1906,
+        "country": "フランス"
+      },
+      "date": {
+        "text": "1900年ごろ",
+        "from": 1900,
+        "to": 1900,
+        "certainty": "推定（館の表記は c.）"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "短い筆の面をならべ、青い線で輪郭をくり返し確かめながら描く",
+      "movement": "ポスト印象派",
+      "dimensions": {
+        "h": 45.8,
+        "w": 54.9,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "署名の記録なし（館の記録）",
+      "place": "不明",
+      "hitokoto": "ころがりそうで、ころがらない。果物たちのふしぎな机です。",
+      "highlights": [
+        {
+          "title": "背のびしたミルク入れ",
+          "text": "角ばった白いミルク入れに、緑の葉のもようがあります。口は左を向き、上のふちは布のもようの下におさまります。",
+          "region": {
+            "x": 0.1914,
+            "y": 0.1192,
+            "w": 0.2229,
+            "h": 0.3917
+          }
+        },
+        {
+          "title": "お皿の上の果物の山",
+          "text": "かたむいて見えるお皿に、だいだいや赤の果物が五つ積まれます。丸みは、色の面のつなぎ方で表されています。",
+          "region": {
+            "x": 0.3571,
+            "y": 0.3278,
+            "w": 0.4357,
+            "h": 0.3746
+          }
+        },
+        {
+          "title": "引き出しの丸い取っ手",
+          "text": "机の引き出しの左よりに、丸い取っ手が一つ。右へのびる短い影が、果物の丸さとひびき合います。",
+          "region": {
+            "x": 0.1071,
+            "y": 0.8685,
+            "w": 0.1179,
+            "h": 0.0979
+          }
+        }
+      ],
+      "detail": {
+        "composition": "机の面を少し上から見せ、お皿は手前へかたむく。机の右のななめの線と、ミルク入れの縦の線が、果物の丸い形を支える。",
+        "color": "果物のだいだいと、輪郭や影の青が向き合う。館も、机や布や器が青い線でふちどられていると説明している。",
+        "iconography": "九つの果物、ミルク入れ、足つきのグラス、お皿が、花もようの布の前にならぶ。それぞれの物の意味は不明。",
+        "history": "館の紹介では、画家は1880年代の中ごろから1895年の初の個展までに、線をそろえた独自の筆づかいを育てた。これはそのあとの時期の作品。",
+        "provenance": "アントワーヌ・ビベスコ公、クロード・モネ、ポール・ギヨームらを経て、1930年にハリマン夫妻のもとへ。1972年にハリマン財団の寄贈で収蔵。",
+        "exhibitions": "1930年ニューヨークのマリー・ハリマン画廊の開廊展、1977年「セザンヌ 晩年の作品」など。1974年には東京の国立西洋美術館、2012年には国立新美術館でも展示。",
+        "conservation": "不明",
+        "comparisons": "同じ館には《りんごと桃のある静物》（1959.15.1）もある。器や布の置き方をくらべて楽しめる。",
+        "bibliography": "John Rewald, The Paintings of Paul Cézanne: a catalogue raisonné, 1996, no. 849。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：九つの果物と器、青い輪郭、来歴（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/53123-still-life-milk-jug-and-fruit",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作家ページ Paul Cezanne：筆づかいと時期（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artists/1115-paul-cezanne",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Gift of the W. Averell Harriman Foundation in memory of Marie N. Harriman"
+      },
+      "image": {
+        "path": "assets/art/965cb53af344.jpg",
+        "width": 1800,
+        "height": 1510,
+        "sha256": "965cb53af344e1edbe2af6bf00bd57794bc514463104eabafe2ff6b0d2a91320",
+        "sourceUrl": "https://api.nga.gov/iiif/2142234c-6ff3-43c7-a026-91c90a0bb86c/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "cf6ed8ebe450ebc8e97e19e6f7ff88610af6d5cd35d7e80a444cf7bb555eeae9"
+      },
+      "tags": [
+        "果物",
+        "静物",
+        "ミルク入れ",
+        "木の机",
+        "お皿",
+        "青い輪郭",
+        "引き出し"
+      ],
+      "palette": [
+        "#bd5f0c",
+        "#c27212",
+        "#8c8b7f",
+        "#b17e51",
+        "#2f4148",
+        "#e5c19d"
+      ],
+      "hue": "橙",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "degas-dance-class",
+      "museum": "メトロポリタン美術館",
+      "accession": "1987.47.1",
+      "titles": {
+        "ja": "ダンス教室",
+        "original": "The Dance Class"
+      },
+      "artist": {
+        "ja": "エドガー・ドガ",
+        "original": "Edgar Degas",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1834,
+        "died": 1917,
+        "country": "フランス"
+      },
+      "date": {
+        "text": "1874年",
+        "from": 1874,
+        "to": 1874,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "うすい白を重ねて衣装の布をすかし、床の線で奥ゆきを作る",
+      "movement": "印象派",
+      "dimensions": {
+        "h": 83.5,
+        "w": 77.2,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "画像の左下に「Degas」と読める。館による記録は未確認",
+      "place": "不明",
+      "hitokoto": "みんなが見守る中、ひとりの踊り子がポーズを決めます。",
+      "highlights": [
+        {
+          "title": "つえを持つ先生",
+          "text": "白い髪の先生が、長いつえに手をのせて立っています。館は、名高いバレエ教師ジュール・ペローだと説明しています。",
+          "region": {
+            "x": 0.8021,
+            "y": 0.2964,
+            "w": 0.155,
+            "h": 0.4214
+          }
+        },
+        {
+          "title": "ふわりと広がる白い衣装",
+          "text": "手前の踊り子の衣装は、うすい白を重ねて描かれます。むこうがすけて見えそうな軽さです。",
+          "region": {
+            "x": 0.186,
+            "y": 0.325,
+            "w": 0.4224,
+            "h": 0.6357
+          }
+        },
+        {
+          "title": "鏡にうつる窓の外",
+          "text": "壁の大きな鏡には、窓と町の景色がうつっています。せまい部屋に、外の光を運んでいます。",
+          "region": {
+            "x": 0.3487,
+            "y": 0.0714,
+            "w": 0.1937,
+            "h": 0.2357
+          }
+        }
+      ],
+      "detail": {
+        "composition": "手前の踊り子を大きく、奥の人々を小さく置く。ななめに走る床と壁の線の先で、右の先生と中央の踊り子が向かい合う。",
+        "color": "壁の緑と床の茶色の中に、衣装の白がうかぶ。髪かざりや帯の赤と水色が、小さなアクセントになる。",
+        "iconography": "館の説明では、二十四人ほどの踊り子とその母親たちが待つ中、ひとりが試験のポーズ「アティチュード」を見せている。場所は、火事で失われた古いパリ・オペラ座の稽古場とされる。",
+        "history": "オペラ歌手ジャン＝バティスト・フォールが1873年に注文した。館は、オルセー美術館にあるもう一つの絵とならび、画家が踊りを描いた中で最も意欲的な作品だとしている。",
+        "provenance": "注文したフォールのための作品。1986年、ハリー・ペイン・ビンガム夫人の遺贈により収蔵。その間の来歴は未確認。",
+        "exhibitions": "不明",
+        "conservation": "不明",
+        "comparisons": "よく似た場面の絵が、パリのオルセー美術館にもある。どちらも画家自身の作品で、人の並びや向きがそれぞれちがう。",
+        "bibliography": "不明"
+      },
+      "sources": [
+        {
+          "label": "Met Collection API 438817（作品名、年、寸法、館番号、公開区分、画像の所在）",
+          "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/438817",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 作品ページ：注文、先生、試験の場面（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/art/collection/search/438817",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "Met 画像とデータの利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.metmuseum.org/policies/image-resources",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.metmuseum.org/policies/image-resources",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "The Metropolitan Museum of Art, New York. Bequest of Mrs. Harry Payne Bingham, 1986"
+      },
+      "image": {
+        "path": "assets/art/0a92d38f8934.jpg",
+        "width": 1659,
+        "height": 1800,
+        "sha256": "0a92d38f89348cf91cb69069047393efdfce312a797371bec2742c10066c4997",
+        "sourceUrl": "https://images.metmuseum.org/CRDImages/ep/original/DP-20101-001.jpg",
+        "sourceSha256": "10059dd5a1da4ea6bf30e778c0d1a334e1ea104018415a93e4c79525a73bdeaf"
+      },
+      "tags": [
+        "バレエ",
+        "踊り子",
+        "白い衣装",
+        "先生",
+        "鏡",
+        "緑の壁",
+        "楽譜"
+      ],
+      "palette": [
+        "#55654b",
+        "#5c5640",
+        "#64645a",
+        "#4c351e",
+        "#873116",
+        "#849d8e"
+      ],
+      "hue": "緑",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "cassatt-blue-armchair",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1983.1.18",
+      "titles": {
+        "ja": "青いひじかけ椅子の少女",
+        "original": "Little Girl in a Blue Armchair"
+      },
+      "artist": {
+        "ja": "メアリー・カサット",
+        "original": "Mary Cassatt",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1844,
+        "died": 1926,
+        "country": "アメリカ"
+      },
+      "date": {
+        "text": "1878年",
+        "from": 1878,
+        "to": 1878,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "青い布の面に、短く勢いのある筆でもようを散らす",
+      "movement": "印象派",
+      "dimensions": {
+        "h": 89.5,
+        "w": 129.8,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "左下に「Mary Cassatt」（館の記録）",
+      "place": "不明",
+      "hitokoto": "ちょっとたいくつ。女の子も子犬も、椅子でひと休み。",
+      "highlights": [
+        {
+          "title": "のびのびすわる女の子",
+          "text": "片手を頭の後ろに回し、足を投げ出しています。きちんとしたポーズではない、くつろいだ姿です。",
+          "region": {
+            "x": 0.4,
+            "y": 0.0906,
+            "w": 0.4714,
+            "h": 0.9009
+          }
+        },
+        {
+          "title": "となりの椅子でねむる子犬",
+          "text": "左の椅子で、黒と茶色の子犬が丸くなっています。館は、画家が飼っていたバティストという犬だと紹介しています。",
+          "region": {
+            "x": 0.0,
+            "y": 0.3785,
+            "w": 0.2143,
+            "h": 0.1333
+          }
+        },
+        {
+          "title": "部屋いっぱいの青い椅子",
+          "text": "青緑の布に、赤や黄緑の短い線が花のように散ります。椅子がならぶだけで、部屋の広さが伝わります。",
+          "region": {
+            "x": 0.325,
+            "y": 0.0,
+            "w": 0.3464,
+            "h": 0.3785
+          }
+        }
+      ],
+      "detail": {
+        "composition": "椅子を画面のふちで大きく切り、低い所から見たように部屋を広げる。空いた床の形が、女の子と子犬の間をつなぐ。",
+        "color": "部屋をおおう青緑に、白い服と格子もようの布が映える。床の灰色が、青をいっそう明るく見せる。",
+        "iconography": "女の子が椅子でくつろぎ、向かいの椅子では子犬がねむる。館によると、犬は画家のブリュッセル・グリフォンで、見つけるのをドガが手伝った。",
+        "history": "画家は手紙の中で、背景にドガが手を入れたと書いている。館は、洗浄と筆あとの観察、X線と赤外線の画像から、そのあとが確かめられたと発表した。",
+        "provenance": "画家から画商ヴォラールが買い、エクトル・ブラムを経て、1963年にポール・メロン夫妻へ。1983年に寄贈で収蔵。",
+        "exhibitions": "1879年の第4回印象派展に出た可能性がある（館の記録）。2014年「ドガとカサット」など。日本では2011年に東京と京都、2017年に国立西洋美術館で展示。",
+        "conservation": "館が洗浄と、X線・赤外線の調査を行っている（2013年の館の発表）。",
+        "comparisons": "2014年の館の展覧会の冊子は、画家が犬を床に置く案もためし、もとの椅子の上へもどしたと伝えている。",
+        "bibliography": "Kimberly A. Jones, \"Mary Cassatt's Little Girl in a Blue Armchair: Unraveling an Impressionist Puzzle,\" Archives of American Art Journal 53, 2014。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：女の子と子犬、来歴（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 記事 Mary Cassatt Brings Girls and Women into the Museum：犬の名前（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/stories/articles/mary-cassatt-brings-girls-and-women-museum",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 2014年「Degas/Cassatt」冊子：背景の描き直し、犬の位置（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/sites/default/files/2025-06/degas-cassatt-brochure.pdf",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 発表資料 2013年12月16日：洗浄とX線・赤外線の調査（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/research/gallery-archives/pressreleases/2012-2010/2013/14a11_98487_20131216.pdf",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Collection of Mr. and Mrs. Paul Mellon"
+      },
+      "image": {
+        "path": "assets/art/3e8b2c1f8a99.jpg",
+        "width": 1800,
+        "height": 1206,
+        "sha256": "3e8b2c1f8a99059eb3e1f0568c0dbe1f17062244eda1d1ae2e28a066b7392178",
+        "sourceUrl": "https://api.nga.gov/iiif/6dc9ca49-ea8c-4314-985a-ba2cfc3965cd/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "7b501357a87475216d8b28492062da9f600b7fffe49a7ce73c2117eb3e7c082f"
+      },
+      "tags": [
+        "女の子",
+        "子犬",
+        "青い椅子",
+        "格子もよう",
+        "部屋の中",
+        "くつろぐ",
+        "白い服"
+      ],
+      "palette": [
+        "#107178",
+        "#545142",
+        "#b9beba",
+        "#171819",
+        "#0f1e23",
+        "#617e6a"
+      ],
+      "hue": "青",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "turner-mortlake-terrace",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1937.1.109",
+      "titles": {
+        "ja": "モートレイク・テラス",
+        "original": "Mortlake Terrace"
+      },
+      "artist": {
+        "ja": "ジョゼフ・マロード・ウィリアム・ターナー",
+        "original": "Joseph Mallord William Turner",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1775,
+        "died": 1851,
+        "country": "イギリス"
+      },
+      "date": {
+        "text": "1827年",
+        "from": 1827,
+        "to": 1827,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "うすく明るい黄を重ね、空気ごと光らせるように描く",
+      "movement": "ロマン主義",
+      "dimensions": {
+        "h": 92.1,
+        "w": 122.2,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "署名の記録なし（館の記録）",
+      "place": "イギリス（描かれた場所はロンドン西部、テムズ川ぞいのモートレイク）",
+      "hitokoto": "夕日にとける川べりを、黒い犬がのぞいています。",
+      "highlights": [
+        {
+          "title": "塀の上の黒い犬",
+          "text": "低い塀の上に、黒い犬が立っています。その下では、白い小さな犬が塀に前足をかけています。",
+          "region": {
+            "x": 0.5271,
+            "y": 0.737,
+            "w": 0.0621,
+            "h": 0.0951
+          }
+        },
+        {
+          "title": "光る夕日と川",
+          "text": "小さな白い太陽から光が広がり、川と塀のふちまでとかすように照らします。",
+          "region": {
+            "x": 0.4071,
+            "y": 0.4565,
+            "w": 0.15,
+            "h": 0.3423
+          }
+        },
+        {
+          "title": "川をゆく舟と茶色の帆",
+          "text": "右の川には、人を乗せた舟がいくつもいます。大きな茶色の帆が、空を背に立ち上がります。",
+          "region": {
+            "x": 0.7786,
+            "y": 0.5848,
+            "w": 0.2107,
+            "h": 0.2615
+          }
+        }
+      ],
+      "detail": {
+        "composition": "左から奥へつづく並木と、低い塀の曲線が、まん中の夕日へ目をみちびく。右の一本の木が、光の広い空を引きしめる。",
+        "color": "空も川も黄と金色でまとめ、木や塀の茶色と犬の黒でしめる。芝生には木の長い影がのびる。",
+        "iconography": "館の説明では、邸宅から西を向き、しずむ太陽を見た景色。庭の椅子や輪、塀の犬が、人のいた気配を伝える。",
+        "history": "モートレイクの邸宅「ザ・ライムズ」の持ち主ウィリアム・モファットのために描かれた。館によると、画家が描いたこのテラスの二つの景色の一つ。",
+        "provenance": "モファットのために制作。1838年と1843年のロンドンの競売、トマス・アグニュー商会などを経て、アンドリュー・W・メロンの収集品として1937年に収蔵。",
+        "exhibitions": "1827年、ロンドンのロイヤル・アカデミー展300番。1857年マンチェスターの美術名宝博覧会、1974年から1975年の「ターナー」展など。",
+        "conservation": "不明",
+        "comparisons": "このテラスを描いたもう一つの景色も残る。朝と夕方、見る向きのちがいをくらべて楽しまれている。所在の詳細は未確認。",
+        "bibliography": "John Oliver Hand, National Gallery of Art: Master Paintings from the Collection, 2004, no. 277。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：夕日の眺め、塀の犬、二つの景色の一つ（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/collection/art-object-page.116.html",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Andrew W. Mellon Collection"
+      },
+      "image": {
+        "path": "assets/art/5aa230e9f66d.jpg",
+        "width": 1800,
+        "height": 1352,
+        "sha256": "5aa230e9f66d0eadb152e75204b6908fcc43cd43b4beed3c3bc892ac432a738b",
+        "sourceUrl": "https://api.nga.gov/iiif/d90b641f-b6fe-4fc4-a520-69accf46513b/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "ae081321d017f1965566292a8e423ecb0352e8a66c0ca1964825aa95b9a99b14"
+      },
+      "tags": [
+        "夕日",
+        "川",
+        "並木",
+        "黒い犬",
+        "舟",
+        "金色の空",
+        "長い影"
+      ],
+      "palette": [
+        "#e8cc89",
+        "#e5cb90",
+        "#9b7628",
+        "#47340d",
+        "#e9cb86",
+        "#9b6838"
+      ],
+      "hue": "黄",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "homer-breezing-up",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1943.13.1",
+      "titles": {
+        "ja": "そよ風（順風）",
+        "original": "Breezing Up (A Fair Wind)"
+      },
+      "artist": {
+        "ja": "ウィンスロー・ホーマー",
+        "original": "Winslow Homer",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1836,
+        "died": 1910,
+        "country": "アメリカ"
+      },
+      "date": {
+        "text": "1873年から1876年",
+        "from": 1873,
+        "to": 1876,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "波は速く、人と舟はしっかりと、場所ごとに筆を使い分ける",
+      "movement": "写実主義",
+      "dimensions": {
+        "h": 61.5,
+        "w": 97.0,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "右下に「HOMER 1876.」、左下に「HOMER」（館の記録）",
+      "place": "アメリカ合衆国",
+      "hitokoto": "風をつかまえた小舟が、ぐいっとかたむきます。",
+      "highlights": [
+        {
+          "title": "かたむく舟と乗り手たち",
+          "text": "風を受けた舟がかたむき、男の人と少年たちは体を使ってつり合いをとります。船尾には「GLOUCESTER」の文字があります。",
+          "region": {
+            "x": 0.15,
+            "y": 0.3915,
+            "w": 0.5143,
+            "h": 0.4993
+          }
+        },
+        {
+          "title": "水平線の帆船",
+          "text": "右の遠くに、二本の帆柱の船が見えます。手前の小舟との大きさの差が、海の広さを感じさせます。",
+          "region": {
+            "x": 0.8343,
+            "y": 0.4312,
+            "w": 0.1271,
+            "h": 0.2746
+          }
+        },
+        {
+          "title": "雲の前の小さな鳥",
+          "text": "右上の灰色の雲の前を、白い鳥が一羽とんでいます。とても小さいので、近づいてさがしてみましょう。",
+          "region": {
+            "x": 0.75,
+            "y": 0.2406,
+            "w": 0.0329,
+            "h": 0.0545
+          }
+        }
+      ],
+      "detail": {
+        "composition": "左の大きな帆とかたむく舟を、右の遠い帆船が受け止める。舟の線は、画面の外へ進む動きを作る。",
+        "color": "海の深い緑と雲の灰色の中で、赤い服と日に当たる帆があたたかく見える。",
+        "iconography": "船首に見える錨は、下絵にあたる《たわむれ》（1874年）では人のいた所に置かれた、と館は説明している。",
+        "history": "三年ほどかけて仕上げ、アメリカ独立百年の1876年に「順風」の題で発表した。館の赤外線の調査では、とちゅうで何度も描き直したことが分かっている。",
+        "provenance": "1878年までに、チャールズ・スチュアート・スミスが画家から買ったとされる。息子が受けつぎ、1943年に館が収蔵（W・L・メロン夫妻の財団の寄贈）。",
+        "exhibitions": "1876年ニューヨークのナショナル・アカデミー・オブ・デザイン展194番。1995年から1996年の「ウィンスロー・ホーマー」展など。",
+        "conservation": "館の1995年の年次報告に、処置と調査の際の赤外線の画像で多くの構図の変更が分かったとある。",
+        "comparisons": "同じ館の《たわむれ》（2014.18.18）は、この作品の構図を考えるための一枚とされる。乗っている人や船首の様子がちがう。",
+        "bibliography": "Franklin Kelly, \"A Lasting Legacy,\" National Gallery of Art Bulletin 51, 2014。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：舟と乗り手、錨、来歴（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/30228-breezing-fair-wind",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 記事 A New View for America’s Centennial：三年の制作と描き直し（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/stories/articles/new-view-americas-centennial-winslow-homer-breezing-up",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 年次報告 1995年：赤外線の調査（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/sites/default/files/migrate_images/content/dam/ngaweb/About/pdf/annual-reports/annual-reports/annual-report-1995.pdf",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Gift of the W. L. and May T. Mellon Foundation"
+      },
+      "image": {
+        "path": "assets/art/1bbf7d8b9581.jpg",
+        "width": 1800,
+        "height": 1133,
+        "sha256": "1bbf7d8b9581dcef6efc88e94a3b29dd945a837538f25b4d2f559c6650e443b7",
+        "sourceUrl": "https://api.nga.gov/iiif/406b5d56-d196-4bb0-b2e0-5a2f6fd52d0a/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "4690e93c60b77feb878ceb3975c75ba2a1e19b09b3d307273bc6e6a74216a41f"
+      },
+      "tags": [
+        "小舟",
+        "海",
+        "少年たち",
+        "帆",
+        "波",
+        "雲",
+        "風"
+      ],
+      "palette": [
+        "#3a4a3f",
+        "#7c7668",
+        "#73251d",
+        "#d3b08c",
+        "#3a2016",
+        "#757f6f"
+      ],
+      "hue": "緑",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "gogh-farmhouse-provence",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1970.17.34",
+      "titles": {
+        "ja": "プロヴァンスの農家",
+        "original": "Farmhouse in Provence"
+      },
+      "artist": {
+        "ja": "フィンセント・ファン・ゴッホ",
+        "original": "Vincent van Gogh",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1853,
+        "died": 1890,
+        "country": "オランダ"
+      },
+      "date": {
+        "text": "1888年",
+        "from": 1888,
+        "to": 1888,
+        "certainty": "館の記録による"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "絵の具をあつく置き、草は縦の短い線、空はうねる線で描き分ける",
+      "movement": "ポスト印象派",
+      "dimensions": {
+        "h": 46.1,
+        "w": 60.9,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "署名の記録なし（館の記録）",
+      "place": "フランス、アルル",
+      "hitokoto": "夏の草をかきわけて、農家へ帰る人がいます。",
+      "highlights": [
+        {
+          "title": "草の中を歩く人",
+          "text": "青い上着の人が、背中を見せて歩いています。まわりの草は、縦の短い線でびっしりとうめられています。",
+          "region": {
+            "x": 0.1286,
+            "y": 0.519,
+            "w": 0.0929,
+            "h": 0.2333
+          }
+        },
+        {
+          "title": "だいだい色の屋根の農家",
+          "text": "黄色い壁とだいだいの屋根が、水色の空にくっきりとうかびます。右の屋根には、白い煙突がちょこんと立ちます。",
+          "region": {
+            "x": 0.0857,
+            "y": 0.1714,
+            "w": 0.2464,
+            "h": 0.2524
+          }
+        },
+        {
+          "title": "石の門と積みわら",
+          "text": "石の門のむこうに、大きな積みわらがならびます。下には青緑のとびらも見えます。",
+          "region": {
+            "x": 0.5286,
+            "y": 0.2333,
+            "w": 0.3286,
+            "h": 0.2857
+          }
+        }
+      ],
+      "detail": {
+        "composition": "白い道と石の塀が、右手前から門へつづく。左には広い草地をとり、歩く人をぽつんと置く。",
+        "color": "草の赤い花と緑、わらのだいだいと遠くの青のように、向かい合う色をとなりに置く。館は、強い日ざしの暑さを伝えるための組み合わせだと紹介している。",
+        "iconography": "石の門、積みわら、農家、草の中の人が描かれる。人物がだれかは不明。",
+        "history": "南フランスのアルルにいた1888年の夏の作品。館は、日本の版画の平らな色の面にひかれた画家が、アルルを「南の日本」と呼んだと伝えている。",
+        "provenance": "弟の妻ヨハンナ・ファン・ゴッホ＝ボンゲルが1890年に売却。画家マリア・スラヴォナ、モリヌーらを経て、1955年にアイルサ・メロン・ブルースへ。1970年の番号で収蔵。",
+        "exhibitions": "1905年アムステルダム市立美術館、1984年「アルルのファン・ゴッホ」など。日本では1999年に京都と東京、2011年に東京と京都で展示。",
+        "conservation": "不明",
+        "comparisons": "館は、歌川広重の桜の版画などからの影響を動画で紹介している。",
+        "bibliography": "Eliza E. Rathbone ほか, Van Gogh Repetitions, 2013, no. 8。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：夏のアルル、積みわら、日本の版画（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/52178-farmhouse-provence",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 動画 広重と《プロヴァンスの農家》（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/stories/videos/ando-hiroshige-secret-behind-vincent-van-goghs-farmhouse-provence",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Ailsa Mellon Bruce Collection"
+      },
+      "image": {
+        "path": "assets/art/fe39b5cbda3e.jpg",
+        "width": 1800,
+        "height": 1350,
+        "sha256": "fe39b5cbda3e36bde75b55e2ba579503a88388e57998a7ed0d6658728b6e9b15",
+        "sourceUrl": "https://api.nga.gov/iiif/51c369a2-cc20-43f6-8262-25877c4377eb/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "6c49dac0694ef8e1095e2c0bd5ce6e40b814f01069157c90f62381efa189fc25"
+      },
+      "tags": [
+        "農家",
+        "積みわら",
+        "草原",
+        "石の門",
+        "赤い花",
+        "水色の空",
+        "歩く人"
+      ],
+      "palette": [
+        "#a1e7db",
+        "#a79c33",
+        "#c9920d",
+        "#ce8526",
+        "#b3c3bf",
+        "#efebcf"
+      ],
+      "hue": "黄",
+      "updatedOn": "2026-12-22"
+    },
+    {
+      "id": "fragonard-girl-reading",
+      "museum": "ワシントン・ナショナル・ギャラリー",
+      "accession": "1961.16.1",
+      "titles": {
+        "ja": "読書する娘",
+        "original": "Young Girl Reading"
+      },
+      "artist": {
+        "ja": "ジャン＝オノレ・フラゴナール",
+        "original": "Jean Honoré Fragonard",
+        "aliases": [
+          "不明"
+        ],
+        "born": 1732,
+        "died": 1806,
+        "country": "フランス"
+      },
+      "date": {
+        "text": "1769年ごろ",
+        "from": 1769,
+        "to": 1769,
+        "certainty": "推定（館の表記は c.）"
+      },
+      "medium": "油彩",
+      "support": "カンヴァス",
+      "technique": "やわらかくすばやい筆で、布やリボンのつやを一息に描く",
+      "movement": "ロココ",
+      "dimensions": {
+        "h": 81.1,
+        "w": 64.8,
+        "d": "不明",
+        "unit": "cm"
+      },
+      "signature": "署名の記録なし（館の記録）",
+      "place": "不明",
+      "hitokoto": "本の世界に入りこんで、まわりの音も聞こえません。",
+      "highlights": [
+        {
+          "title": "片手で持つ小さな本",
+          "text": "開いた本を、片手で軽くささえています。左右どちらのページにも、文字の行が灰色の線で表されています。",
+          "region": {
+            "x": 0.0269,
+            "y": 0.4357,
+            "w": 0.2738,
+            "h": 0.1821
+          }
+        },
+        {
+          "title": "ふっくらしたクッション",
+          "text": "背中のうしろに、うす紫のクッション。白や水色の長い筆のあとが、つやを作ります。",
+          "region": {
+            "x": 0.6375,
+            "y": 0.3429,
+            "w": 0.3412,
+            "h": 0.4321
+          }
+        },
+        {
+          "title": "黄色い服と白いえり",
+          "text": "明るい黄色の服に、波うつ白いえりが重なります。胸と髪のリボンは、うす紫でそろえられています。",
+          "region": {
+            "x": 0.2514,
+            "y": 0.3536,
+            "w": 0.4938,
+            "h": 0.5464
+          }
+        }
+      ],
+      "detail": {
+        "composition": "横顔の娘を画面いっぱいに置く。うしろの暗い壁と明るい壁の境目が縦に通り、顔と本のまわりを静かに保つ。",
+        "color": "あざやかな黄色の服を、暗い緑茶の壁が引き立てる。クッションとリボンのうす紫が、黄色とやさしく向き合う。",
+        "iconography": "本に見入る若い女性の横顔。描かれた人がだれかは不明。館は、空想の肖像の連作「幻想の人物像」との結びつきを紹介している。",
+        "history": "館の調査によると、はじめは羽根かざりをつけてこちらを見る女性の顔だったが、画家があとで読書する横顔に描きかえた。2012年に見つかった素描にも、この絵にあたる小さな図がある。",
+        "provenance": "1776年からパリの競売の記録がある。いくつもの手を経て、1961年にアイルサ・メロン・ブルースが父アンドリュー・W・メロンをしのんで寄贈。",
+        "exhibitions": "1910年ベルリンの18世紀フランス美術展、1987年から1988年の「フラゴナール」展、2017年「フラゴナール 幻想の人物像」など。1980年には東京の国立西洋美術館と京都市美術館でも展示。",
+        "conservation": "館がX線などの調査を行い、描きかえの前の顔を確かめている。修復の記録は未確認。",
+        "comparisons": "「幻想の人物像」と呼ばれる一連の作品と、筆の速さや大きさをくらべて語られる。",
+        "bibliography": "Richard Rand, \"Fragonard's Fantasy Figures,\" The Burlington Magazine 159, no. 1377, 2017。"
+      },
+      "sources": [
+        {
+          "label": "NGA Open Data objects.csv（作品名、年、寸法、館番号、来歴、署名）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 作品ページ：横顔の娘、本、来歴（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/46303-young-girl-reading",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data objects_text_entries.csv（展覧会歴、文献）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects_text_entries.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA Open Data published_images.csv（openaccess=1、画像の所在）",
+          "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 記事 The Mysterious Fantasy：描きかえの前の顔、幻想の人物像（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/stories/articles/mysterious-fantasy-fragonard-young-girl-reading",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 目録 French Paintings of the Fifteenth through Eighteenth Centuries（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/research/publications/french-paintings-fifteenth-through-eighteenth-centuries/french-paintings-fifteenth-through-eighteenth-centuries-young-girl-reading-c-1769",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "label": "NGA 画像の利用方針：CC0（本文は検索索引に載った館の文で確認）",
+          "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "rights": {
+        "status": "CC0",
+        "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+        "modifiable": true,
+        "shippable": true,
+        "checkedOn": "2026-12-22",
+        "credit": "National Gallery of Art, Washington. Gift of Mrs. Mellon Bruce in memory of her father, Andrew W. Mellon"
+      },
+      "image": {
+        "path": "assets/art/f2014cefff00.jpg",
+        "width": 1432,
+        "height": 1800,
+        "sha256": "f2014cefff004b918ae2d8a27e2560931c3ce68912c489609ae048a6e16cb248",
+        "sourceUrl": "https://api.nga.gov/iiif/2476ae10-777c-43af-b48c-a6bc141aecac/full/!3600,3600/0/default.jpg",
+        "sourceSha256": "472510c46e7cb03d32b44d6739eda698f4ce962b54797aa2d1f952b1d26c09e4"
+      },
+      "tags": [
+        "読書",
+        "本",
+        "黄色い服",
+        "横顔",
+        "クッション",
+        "リボン",
+        "白いえり"
+      ],
+      "palette": [
+        "#caa655",
+        "#4f432f",
+        "#a1a2a5",
+        "#906331",
+        "#d9d2c1",
+        "#664226"
+      ],
+      "hue": "黄",
+      "updatedOn": "2026-12-22"
+    }
+  ]
+}

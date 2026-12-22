@@ -265,7 +265,8 @@ def main():
     if not dry:
         for old in dest.glob('*.jpg'):
             if old.name not in keep:
-                old.unlink()
+                # 別の組（data/parts）の画像も同じ場所にある。勝手に消さず知らせるだけにする
+                print('この道具の画像ではない:', old.name)
     (work / 'made.json').write_text(json.dumps(made, ensure_ascii=False, indent=1))
 
 

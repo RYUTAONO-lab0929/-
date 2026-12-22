@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "variants": [
+    {
+      "id": "v-0269c520",
+      "artId": "cassatt-blue-armchair",
+      "asset": "assets/art/0269c5205a75.jpg",
+      "sha256": "0269c5205a755f427677fe259b92245472e8ae0da79ee969057fa22022a23bf8",
+      "width": 1800,
+      "height": 1206,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "左の椅子で子犬がねむり、左下に画家の署名がある。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.18）",
+        "sourceUrl": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+        "altClue": "女の子の向かいの椅子に、暗い色のかたまりが見えます。",
+        "explanation": "左の椅子の子犬も、左下の署名も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1878年の作品です。画家は、部屋の中の何をどこに置くかを、何度も考え直しました。",
+        "画面の左がわ、手前の椅子を見てみましょう。",
+        "椅子の上にいるものと、下のすみに書かれているものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-222c4bcd",
+      "artId": "cassatt-blue-armchair",
+      "asset": "assets/art/222c4bcded2a.jpg",
+      "sha256": "222c4bcded2af2fc64e31a5e2520023e7e0506ce21629cf140f85cba2aafab70",
+      "width": 1800,
+      "height": 1206,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0,
+          "y": 0.3648,
+          "w": 0.2211,
+          "h": 0.1692
+        }
+      ],
+      "evidence": {
+        "visual": "左の椅子に、子犬がいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.18）",
+        "sourceUrl": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+        "altClue": "左の椅子の座るところまで、青い布のもようだけがつづいています。",
+        "explanation": "この模写では、左の椅子でねむる子犬がいません。館の作品では、黒と茶色の子犬が丸くなり、女の子と向かい合います。"
+      },
+      "hints": [
+        "1878年の作品です。画家は、部屋の中の何をどこに置くかを、何度も考え直しました。",
+        "画面の左がわ、手前の椅子を見てみましょう。",
+        "左の椅子の、ひじかけの下の座るところを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-960e8be4",
+      "artId": "cassatt-blue-armchair",
+      "asset": "assets/art/960e8be4bf8d.jpg",
+      "sha256": "960e8be4bf8d7b3e2b740894a0f06c196f59d6a304fa82c87cd8057c3771b9ff",
+      "width": 1800,
+      "height": 1206,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0017,
+          "y": 0.8922,
+          "w": 0.1428,
+          "h": 0.0854
+        }
+      ],
+      "evidence": {
+        "visual": "左下に、画家の署名がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.18）",
+        "sourceUrl": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+        "altClue": "椅子のすその布に、文字の黒い線が見当たりません。",
+        "explanation": "この模写には、左下の署名がありません。館の記録では、左下に「Mary Cassatt」と書かれています。"
+      },
+      "hints": [
+        "1878年の作品です。画家は、部屋の中の何をどこに置くかを、何度も考え直しました。",
+        "画面の下のほう、左の椅子のすそを見てみましょう。",
+        "左下のすみに書かれているものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-8ccdbe23",
+      "artId": "cezanne-milk-jug-fruit",
+      "asset": "assets/art/8ccdbe23a600.jpg",
+      "sha256": "8ccdbe23a6001b9f37ca22ac2e8c79385e5c37263d7e5b63660b8ea5d4d63da2",
+      "width": 1800,
+      "height": 1510,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.1033,
+          "y": 0.8682,
+          "w": 0.2722,
+          "h": 0.102
+        }
+      ],
+      "evidence": {
+        "visual": "引き出しの丸い取っ手が、右へずれている。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1972.9.5）",
+        "sourceUrl": "https://www.nga.gov/artworks/53123-still-life-milk-jug-and-fruit",
+        "altClue": "取っ手が、上にならぶ左の果物のま下から外れています。",
+        "explanation": "この模写では、取っ手が画面のまん中のほうへ動いています。館の作品では、黄色い果物のほぼま下、左よりに付いています。"
+      },
+      "hints": [
+        "1900年ごろの静物です。画家は、物の高さや置き場所のつり合いを、じっくり考えました。",
+        "画面の下のほう、机の引き出しを見てみましょう。",
+        "丸い取っ手と、引き出しの右の端とのすきまを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-a37d1500",
+      "artId": "cezanne-milk-jug-fruit",
+      "asset": "assets/art/a37d1500bf37.jpg",
+      "sha256": "a37d1500bf370b91019920af6165fd23b55f4f1ddd08bcc145adfeb77e8c687e",
+      "width": 1800,
+      "height": 1510,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.1378,
+          "y": 0.0,
+          "w": 0.3222,
+          "h": 0.3517
+        }
+      ],
+      "evidence": {
+        "visual": "ミルク入れの背が高く、口が画面の上の端に近い。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1972.9.5）",
+        "sourceUrl": "https://www.nga.gov/artworks/53123-still-life-milk-jug-and-fruit",
+        "altClue": "右のグラスのふちより、ミルク入れの口がずっと高い所にあります。",
+        "explanation": "この模写では、ミルク入れの背が高くなっています。館の作品では、口の高さはグラスのふちより少し上にとどまります。"
+      },
+      "hints": [
+        "1900年ごろの静物です。画家は、物の高さや置き場所のつり合いを、じっくり考えました。",
+        "机の上、左がわの器を見てみましょう。",
+        "ミルク入れの口とグラスのふちの高さの差を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-ed1fbc88",
+      "artId": "cezanne-milk-jug-fruit",
+      "asset": "assets/art/ed1fbc884e8a.jpg",
+      "sha256": "ed1fbc884e8af2d1e4f856a629e33289671d31bf6a7db49043be95a70d8b5fb5",
+      "width": 1800,
+      "height": 1510,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "ミルク入れの口は布の葉のもようのそばにあり、引き出しの取っ手は左よりにある。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1972.9.5）",
+        "sourceUrl": "https://www.nga.gov/artworks/53123-still-life-milk-jug-and-fruit",
+        "altClue": "グラスのふちとミルク入れのふちの高さが、近くそろっています。",
+        "explanation": "ミルク入れの高さも、取っ手の場所も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1900年ごろの静物です。画家は、物の高さや置き場所のつり合いを、じっくり考えました。",
+        "机の上と、机の引き出しを見てみましょう。",
+        "ミルク入れとグラスの高さの差、それから取っ手の場所を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-94b27229",
+      "artId": "degas-dance-class",
+      "asset": "assets/art/94b272298085.jpg",
+      "sha256": "94b2722980857fb5b930d2ca8e190e9d9b8d90405e3180b83b171f86b335f123",
+      "width": 1659,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.8047,
+          "y": 0.3878,
+          "w": 0.0374,
+          "h": 0.3111
+        }
+      ],
+      "evidence": {
+        "visual": "先生の手の下に、長いつえがない。",
+        "source": "メトロポリタン美術館の作品画像（1987.47.1）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/438817",
+        "altClue": "先生の前の床が、線にさえぎられずに見えています。",
+        "explanation": "この模写では、先生のつえがありません。館の作品では、長いつえが手から床までまっすぐのび、先生の立ち姿を支えます。"
+      },
+      "hints": [
+        "1874年の作品です。広い稽古場の中で、人や物の置き方が細かく考えられています。",
+        "画面の右がわ、先生のまわりを見てみましょう。",
+        "先生の手の下から床までのあいだを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-ae13bd90",
+      "artId": "degas-dance-class",
+      "asset": "assets/art/ae13bd90165e.jpg",
+      "sha256": "ae13bd90165e15a60dd6aaf650124c83070c6697df13ac80c8a8b3ca62f9a575",
+      "width": 1659,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.5744,
+          "y": 0.2272,
+          "w": 0.0711,
+          "h": 0.08
+        }
+      ],
+      "evidence": {
+        "visual": "奥の緑の壁に、四角い扉の形がない。",
+        "source": "メトロポリタン美術館の作品画像（1987.47.1）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/438817",
+        "altClue": "鏡の右がわの壁が、何もない緑の面になっています。",
+        "explanation": "この模写では、奥の壁にあるはずの四角い形がありません。館の作品では、腕を上げた踊り子のうしろに、暗い線でかこまれた形が見えます。"
+      },
+      "hints": [
+        "1874年の作品です。広い稽古場の中で、人や物の置き方が細かく考えられています。",
+        "画面の奥、鏡の右がわの壁を見てみましょう。",
+        "腕を上げた踊り子の、頭の上にある壁を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-f644b529",
+      "artId": "degas-dance-class",
+      "asset": "assets/art/f644b529f098.jpg",
+      "sha256": "f644b529f09827642a26c2c3e0a2818bb3820bb38c25ed36391837105adae4ce",
+      "width": 1659,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "先生は床までとどく長いつえを持ち、奥の緑の壁に四角い扉の形がある。",
+        "source": "メトロポリタン美術館の作品画像（1987.47.1）",
+        "sourceUrl": "https://www.metmuseum.org/art/collection/search/438817",
+        "altClue": "先生の手の下から床まで、暗い一本の線が通っています。",
+        "explanation": "先生のつえも、奥の壁の扉も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1874年の作品です。広い稽古場の中で、人や物の置き方が細かく考えられています。",
+        "画面の右がわ、先生と奥の壁を見てみましょう。",
+        "先生の手の下と、腕を上げた踊り子のうしろの壁を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-34370a0a",
+      "artId": "fragonard-girl-reading",
+      "asset": "assets/art/34370a0aae76.jpg",
+      "sha256": "34370a0aae76f1c8c8b63b75fb7b270e70acab8ac335ac5a0007bc1a478f5547",
+      "width": 1432,
+      "height": 1800,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "うしろの壁の境目はクッションの角のま上にあり、本の左右のページに文字の線がある。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.16.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/46303-young-girl-reading",
+        "altClue": "暗い壁と明るい壁の境目をたどると、クッションの先に行き着きます。",
+        "explanation": "壁の境目も、本の文字も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1769年ごろの作品です。人物だけでなく、うしろの壁や手もとの小物も、画面のつり合いを作っています。",
+        "うしろの壁と、手もとの本を見てみましょう。",
+        "壁の境目とクッションの角の並び、それから本の右のページを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-56e0dec5",
+      "artId": "fragonard-girl-reading",
+      "asset": "assets/art/56e0dec54141.jpg",
+      "sha256": "56e0dec54141a5fa7d5a11844c90fc2ee6a752c0595aca41c17a9a2ff486cc2a",
+      "width": 1432,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7137,
+          "y": 0.0,
+          "w": 0.2863,
+          "h": 0.5589
+        }
+      ],
+      "evidence": {
+        "visual": "うしろの壁の境目が右へずれ、暗い壁が広い。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.16.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/46303-young-girl-reading",
+        "altClue": "壁の境目をたどると、クッションの角ではなく椅子の背に行き着きます。",
+        "explanation": "この模写では、壁の境目が右へずれ、明るい壁がせまくなっています。館の作品では、境目はクッションの角のま上に通ります。"
+      },
+      "hints": [
+        "1769年ごろの作品です。人物だけでなく、うしろの壁や手もとの小物も、画面のつり合いを作っています。",
+        "人物のうしろ、画面の右上の壁を見てみましょう。",
+        "暗い壁と明るい壁の境目と、クッションの角の並びを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-fe5bfb08",
+      "artId": "fragonard-girl-reading",
+      "asset": "assets/art/fe5bfb0809df.jpg",
+      "sha256": "fe5bfb0809df314e305a1f044e8edda34001939bebed8611cb01ae9e01910f8a",
+      "width": 1432,
+      "height": 1800,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.1173,
+          "y": 0.4483,
+          "w": 0.1306,
+          "h": 0.0878
+        }
+      ],
+      "evidence": {
+        "visual": "本の右のページに、文字の線がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.16.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/46303-young-girl-reading",
+        "altClue": "左のページには灰色の線があるのに、右だけが白いままです。",
+        "explanation": "この模写では、右のページが白い紙のままです。館の作品では、左右どちらのページにも、文字の行が灰色の線で描かれます。"
+      },
+      "hints": [
+        "1769年ごろの作品です。人物だけでなく、うしろの壁や手もとの小物も、画面のつり合いを作っています。",
+        "手もとの、開いた本を見てみましょう。",
+        "本の左のページと右のページを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-4772dbdc",
+      "artId": "gogh-farmhouse-provence",
+      "asset": "assets/art/4772dbdc9c02.jpg",
+      "sha256": "4772dbdc9c020c23c615fb2a6c5f75fede8baf79a895a93d2437e85b43148d65",
+      "width": 1800,
+      "height": 1350,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.1267,
+          "y": 0.517,
+          "w": 0.0972,
+          "h": 0.237
+        }
+      ],
+      "evidence": {
+        "visual": "左の草の中に、歩く人がいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.34）",
+        "sourceUrl": "https://www.nga.gov/artworks/52178-farmhouse-provence",
+        "altClue": "赤い花の左が、縦の草の線だけになっています。",
+        "explanation": "この模写では、草の中の人がいません。館の作品では、青い上着の人が背中を見せて、農家のほうへ歩いています。"
+      },
+      "hints": [
+        "1888年の夏、南フランスでの作品です。広い景色の中に、人や建物の細かな形が見えます。",
+        "画面の左がわ、草の中を見てみましょう。",
+        "赤い花の株の、左上の草地を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-9f0ad528",
+      "artId": "gogh-farmhouse-provence",
+      "asset": "assets/art/9f0ad528645f.jpg",
+      "sha256": "9f0ad528645f79be132978a813593cf058210c4e68719e6903641e011ed271cf",
+      "width": 1800,
+      "height": 1350,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "左の草の中に青い上着の人がいて、農家の右の屋根に白い煙突がある。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.34）",
+        "sourceUrl": "https://www.nga.gov/artworks/52178-farmhouse-provence",
+        "altClue": "草の中の青と、屋根の上の白が、それぞれ小さく目立ちます。",
+        "explanation": "歩く人も、屋根の煙突も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1888年の夏、南フランスでの作品です。広い景色の中に、人や建物の細かな形が見えます。",
+        "画面の左半分、草地と農家を見てみましょう。",
+        "草の中にいるものと、屋根の上に立つものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-c65750ee",
+      "artId": "gogh-farmhouse-provence",
+      "asset": "assets/art/c65750eed77c.jpg",
+      "sha256": "c65750eed77cf720ac6a561648a7839ecfe70aa8debfe4ca1bb0d5d091b4ef10",
+      "width": 1800,
+      "height": 1350,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.2439,
+          "y": 0.2015,
+          "w": 0.035,
+          "h": 0.0496
+        }
+      ],
+      "evidence": {
+        "visual": "農家の右の屋根に、白い煙突がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.34）",
+        "sourceUrl": "https://www.nga.gov/artworks/52178-farmhouse-provence",
+        "altClue": "屋根の上の線が、とぎれずに横へつづいています。",
+        "explanation": "この模写では、屋根の白い煙突がありません。館の作品では、右の屋根のてっぺんに、白く小さな煙突が立ちます。"
+      },
+      "hints": [
+        "1888年の夏、南フランスでの作品です。広い景色の中に、人や建物の細かな形が見えます。",
+        "画面の左上、農家の屋根を見てみましょう。",
+        "右の屋根の、いちばん高いところを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-46c093e2",
+      "artId": "homer-breezing-up",
+      "asset": "assets/art/46c093e2fbbd.jpg",
+      "sha256": "46c093e2fbbd316914d9f0b6854e4f4739bd05c5efa896623ce604c7e65be11f",
+      "width": 1800,
+      "height": 1133,
+      "truth": "altered",
+      "difficulty": 4,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7478,
+          "y": 0.2365,
+          "w": 0.039,
+          "h": 0.0627
+        }
+      ],
+      "evidence": {
+        "visual": "右上の雲の前に、白い鳥がいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1943.13.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/30228-breezing-fair-wind",
+        "altClue": "灰色の雲の広い面に、白い点が一つもありません。",
+        "explanation": "この模写では、雲の前の小さな鳥がいません。館の作品では、白い鳥が一羽、灰色の雲を背にとんでいます。"
+      },
+      "hints": [
+        "1870年代のアメリカの海の絵です。近くのものと遠くのものの組み合わせが、広さを作っています。",
+        "画面の右上、灰色の雲のあたりを見てみましょう。",
+        "青空の切れ間の右がわ、雲の前を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-52e0d1a9",
+      "artId": "homer-breezing-up",
+      "asset": "assets/art/52e0d1a96654.jpg",
+      "sha256": "52e0d1a966544f56a453aae31e307ae7ed717152cad656b00dea0e09228bc289",
+      "width": 1800,
+      "height": 1133,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.8317,
+          "y": 0.4307,
+          "w": 0.1356,
+          "h": 0.2833
+        }
+      ],
+      "evidence": {
+        "visual": "右の水平線に、帆船がいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1943.13.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/30228-breezing-fair-wind",
+        "altClue": "右の空が、横に流れる雲だけになっています。",
+        "explanation": "この模写では、遠くの帆船がいません。館の作品では、二本の帆柱の船が右に見え、左の大きな帆とつり合います。"
+      },
+      "hints": [
+        "1870年代のアメリカの海の絵です。近くのものと遠くのものの組み合わせが、広さを作っています。",
+        "画面の右半分、水平線のあたりを見てみましょう。",
+        "小舟の右、水平線の上を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-7d1c18bb",
+      "artId": "homer-breezing-up",
+      "asset": "assets/art/7d1c18bb83ed.jpg",
+      "sha256": "7d1c18bb83ed5acd90acd126522c8c0aac97af109a5c3900f3b6f0d113673d63",
+      "width": 1800,
+      "height": 1133,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "右の水平線に二本の帆柱の船がいて、右上の雲の前を白い鳥がとぶ。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1943.13.1）",
+        "sourceUrl": "https://www.nga.gov/artworks/30228-breezing-fair-wind",
+        "altClue": "小舟の右がわに、遠くの船と小さな鳥の両方が見えます。",
+        "explanation": "遠くの帆船も、小さな鳥も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1870年代のアメリカの海の絵です。近くのものと遠くのものの組み合わせが、広さを作っています。",
+        "画面の右半分、空と水平線を見てみましょう。",
+        "水平線の上にいるものと、雲の前にいるものを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-9a0bbac2",
+      "artId": "renoir-madame-monet-son",
+      "asset": "assets/art/9a0bbac21b09.jpg",
+      "sha256": "9a0bbac21b094f182d088b22282125ef4de3c82269d44609fae478f4b1196bfc",
+      "width": 1800,
+      "height": 1324,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.6817,
+          "y": 0.3134,
+          "w": 0.1094,
+          "h": 0.1224
+        }
+      ],
+      "evidence": {
+        "visual": "にわとりの左の草の上に、小さな鳥たちがいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.60）",
+        "sourceUrl": "https://www.nga.gov/artworks/52204-madame-monet-and-her-son",
+        "altClue": "木の幹とにわとりの間が、草だけになっています。",
+        "explanation": "この模写では、にわとりの左にいる小さな鳥たちがいません。館の作品では、白と黒の小さな形が草の上に見えます。"
+      },
+      "hints": [
+        "1874年、友人の家族を庭で描いた作品です。人のまわりに何がいるかも見どころです。",
+        "木の幹とにわとりの間の草を見てみましょう。",
+        "にわとりのくちばしの、左がわの草の上を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-b1b3f7f3",
+      "artId": "renoir-madame-monet-son",
+      "asset": "assets/art/b1b3f7f3e627.jpg",
+      "sha256": "b1b3f7f3e627212162515220149b4c2c6a1337d4db60396516d67a5bd634b0c0",
+      "width": 1800,
+      "height": 1324,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "右に大きなにわとりがいて、その左の草の上に小さな鳥たちがいる。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.60）",
+        "sourceUrl": "https://www.nga.gov/artworks/52204-madame-monet-and-her-son",
+        "altClue": "母と子の右がわに、動きのある形がいくつも見えます。",
+        "explanation": "にわとりも、草の上の小さな鳥たちも、館の画像とそろっています。"
+      },
+      "hints": [
+        "1874年、友人の家族を庭で描いた作品です。人のまわりに何がいるかも見どころです。",
+        "画面の右半分、草の上を見てみましょう。",
+        "親子の右がわにいるものの数と場所を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-bcd1e3a7",
+      "artId": "renoir-madame-monet-son",
+      "asset": "assets/art/bcd1e3a76904.jpg",
+      "sha256": "bcd1e3a76904c436ec7784f0b1d1bcfb50419eeb53e09b936e8ecafab64e6bc9",
+      "width": 1800,
+      "height": 1324,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.7983,
+          "y": 0.2727,
+          "w": 0.2017,
+          "h": 0.4524
+        }
+      ],
+      "evidence": {
+        "visual": "右の草の上に、大きなにわとりがいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.60）",
+        "sourceUrl": "https://www.nga.gov/artworks/52204-madame-monet-and-her-son",
+        "altClue": "画面の右がわが広く空き、小さな鳥たちだけが残っています。",
+        "explanation": "この模写では、右の大きなにわとりがいません。館の作品では、にわとりが親子のほうを向いて立ち、画面の右を引きしめます。"
+      },
+      "hints": [
+        "1874年、友人の家族を庭で描いた作品です。人のまわりに何がいるかも見どころです。",
+        "画面の右半分、草の上を見てみましょう。",
+        "親子の右がわ、画面の端に近いところを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-873b470c",
+      "artId": "seurat-lighthouse-honfleur",
+      "asset": "assets/art/873b470cab8e.jpg",
+      "sha256": "873b470cab8e60afb7748972c39edc12bcee9dc2bcda6c251aa1e2bb67d311c1",
+      "width": 1800,
+      "height": 1465,
+      "truth": "altered",
+      "difficulty": 1,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.4144,
+          "y": 0.0,
+          "w": 0.0856,
+          "h": 0.3208
+        }
+      ],
+      "evidence": {
+        "visual": "灯台が低く、てっぺんの上に空が広く残っている。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.33）",
+        "sourceUrl": "https://www.nga.gov/artworks/61383-lighthouse-honfleur",
+        "altClue": "右の建物の屋根とくらべると、灯台の頭があまり高く出ていません。",
+        "explanation": "この模写では、灯台が低くなっています。館の作品では、灯台のてっぺんは画面の上の端のすぐ近くまでのびます。"
+      },
+      "hints": [
+        "1886年の夏、海べの町での作品です。小さな点の集まりで、たてと横の線をていねいに組み立てています。",
+        "画面の上のほう、空のあたりを見てみましょう。",
+        "灯台のてっぺんと画面の上の端とのすきまを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-9bd25292",
+      "artId": "seurat-lighthouse-honfleur",
+      "asset": "assets/art/9bd252927527.jpg",
+      "sha256": "9bd252927527f3ed40e5b1202fb1cebcfa8236f0bbd6fd4bc6937301ee25b27f",
+      "width": 1800,
+      "height": 1465,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.0356,
+          "y": 0.3433,
+          "w": 0.0833,
+          "h": 0.1072
+        }
+      ],
+      "evidence": {
+        "visual": "左の沖に、帆の船がいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.33）",
+        "sourceUrl": "https://www.nga.gov/artworks/61383-lighthouse-honfleur",
+        "altClue": "桟橋の左がわが、水平線と空だけになっています。",
+        "explanation": "この模写では、沖の帆の船がなくなっています。館の作品では、桟橋の左に小さな船がうかび、静かな海のアクセントになります。"
+      },
+      "hints": [
+        "1886年の夏、海べの町での作品です。小さな点の集まりで、たてと横の線をていねいに組み立てています。",
+        "画面の左、水平線のあたりを見てみましょう。",
+        "桟橋の先よりも左の海を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-adc129cb",
+      "artId": "seurat-lighthouse-honfleur",
+      "asset": "assets/art/adc129cb9c02.jpg",
+      "sha256": "adc129cb9c02407094491b6bba30fd6d7cce0195eecf5a6817265a8b9f1cb66a",
+      "width": 1800,
+      "height": 1465,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "灯台は画面の上の端の近くまでのび、左の沖に帆の船がいる。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.33）",
+        "sourceUrl": "https://www.nga.gov/artworks/61383-lighthouse-honfleur",
+        "altClue": "灯台のてっぺんを、右の建物の屋根の高さとくらべても確かめられます。",
+        "explanation": "灯台の高さも、沖の船も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1886年の夏、海べの町での作品です。小さな点の集まりで、たてと横の線をていねいに組み立てています。",
+        "画面の上のほう、空のあたりを見てみましょう。",
+        "灯台のてっぺんと画面の上の端とのすきま、それから左の水平線のあたりを、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-100b24f7",
+      "artId": "turner-mortlake-terrace",
+      "asset": "assets/art/100b24f7da48.jpg",
+      "sha256": "100b24f7da484daa75ae297d6c1db5a4f18c51f2c14b11e48c1d899a120d4af7",
+      "width": 1800,
+      "height": 1352,
+      "truth": "original",
+      "difficulty": 1,
+      "regions": [],
+      "evidence": {
+        "visual": "右の川に大きな茶色の帆が立ち、塀の上に黒い犬がいる。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.109）",
+        "sourceUrl": "https://www.nga.gov/collection/art-object-page.116.html",
+        "altClue": "塀の犬と川の帆の両方が、明るい水と空を背に暗く見えます。",
+        "explanation": "川の帆も、塀の上の犬も、館の画像とそろっています。"
+      },
+      "hints": [
+        "1827年に発表された、夕方の川べりの景色です。光の中に、小さなものがいくつも描かれています。",
+        "画面の右半分、塀と川のあたりを見てみましょう。",
+        "塀の上にいるものと、川に立つ帆の数を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-34e84cda",
+      "artId": "turner-mortlake-terrace",
+      "asset": "assets/art/34e84cdaf135.jpg",
+      "sha256": "34e84cdaf1359751a7e3d98801fe1f769a65df6de7d5a53ea14835ccdb02ffe5",
+      "width": 1800,
+      "height": 1352,
+      "truth": "altered",
+      "difficulty": 3,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.5322,
+          "y": 0.7359,
+          "w": 0.0572,
+          "h": 0.0621
+        }
+      ],
+      "evidence": {
+        "visual": "低い塀の上に、黒い犬がいない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.109）",
+        "sourceUrl": "https://www.nga.gov/collection/art-object-page.116.html",
+        "altClue": "塀に前足をかけた白い小さな犬だけが、残っています。",
+        "explanation": "この模写では、塀の上の黒い犬がいません。館の作品では、光る川を背に黒い犬が立ち、手前と遠くをつなぎます。"
+      },
+      "hints": [
+        "1827年に発表された、夕方の川べりの景色です。光の中に、小さなものがいくつも描かれています。",
+        "画面のまん中より少し右、低い塀の上を見てみましょう。",
+        "白い小さな犬の右上、塀の上を、館の画像と比べてみましょう。"
+      ]
+    },
+    {
+      "id": "v-a1957530",
+      "artId": "turner-mortlake-terrace",
+      "asset": "assets/art/a19575307496.jpg",
+      "sha256": "a195753074960ac9d750278181ec0058071f8d44b260db73f8ab9c6e9055357c",
+      "width": 1800,
+      "height": 1352,
+      "truth": "altered",
+      "difficulty": 2,
+      "regions": [
+        {
+          "id": "r1",
+          "x": 0.8478,
+          "y": 0.5858,
+          "w": 0.0583,
+          "h": 0.1457
+        }
+      ],
+      "evidence": {
+        "visual": "右の川に、いちばん大きな茶色の帆がない。",
+        "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.109）",
+        "sourceUrl": "https://www.nga.gov/collection/art-object-page.116.html",
+        "altClue": "右の空が広く空き、小さな三角の帆だけが目立っています。",
+        "explanation": "この模写では、右の川の大きな帆がありません。館の作品では、小さな三角の帆のすぐ左に、四角い大きな帆が立ちます。"
+      },
+      "hints": [
+        "1827年に発表された、夕方の川べりの景色です。光の中に、小さなものがいくつも描かれています。",
+        "画面の右がわ、川の上を見てみましょう。",
+        "小さな三角の帆の、すぐ左の空を、館の画像と比べてみましょう。"
+      ]
+    }
+  ]
+}
