@@ -1,0 +1,1 @@
+{"name":"atelier-island","version":"0.1.0","private":true,"type":"module","scripts":{"check":"node tools/check.mjs","play":"node tools/play.mjs"}}
