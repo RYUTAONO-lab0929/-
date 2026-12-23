@@ -3,9 +3,11 @@ import {readFileSync, writeFileSync, readdirSync} from 'node:fs';
 const at = p => new URL('../../' + p, import.meta.url), read = p => JSON.parse(readFileSync(at(p), 'utf8'));
 const save = (p, v) => writeFileSync(at(p), JSON.stringify(v, null, 1) + '\n');
 const parts = readdirSync(at('data/parts')).filter(d => !d.startsWith('.')).sort();
+// むずかしい模写（tools/art/hard）は、作品の組とは別の台帳で足す
+const hard = readdirSync(at('data/hard')).filter(f => f.endsWith('.json')).sort().flatMap(f => read('data/hard/' + f).variants);
 const works = read('data/artworks.json'), vars = read('data/variants.json'), base = works.artworks.slice(0, 3), ids = new Set(base.map(a => a.id));
 works.artworks = [...base, ...parts.flatMap(p => read(`data/parts/${p}/artworks.json`).artworks)];
-vars.variants = [...vars.variants.filter(v => ids.has(v.artId)), ...parts.flatMap(p => read(`data/parts/${p}/variants.json`).variants)].sort((a, b) => a.artId + a.sha256 < b.artId + b.sha256 ? -1 : 1);
+vars.variants = [...vars.variants.filter(v => ids.has(v.artId) && !hard.some(x => x.id === v.id)), ...parts.flatMap(p => read(`data/parts/${p}/variants.json`).variants), ...hard].sort((a, b) => a.artId + a.sha256 < b.artId + b.sha256 ? -1 : 1);
 for (const [name, list] of [['作品', works.artworks.map(a => a.id)], ['所蔵番号', works.artworks.map(a => a.museum + '|' + a.accession)], ['問題', vars.variants.map(v => v.id)], ['画像', vars.variants.map(v => v.asset)]]) {
   const twice = list.filter((v, i) => list.indexOf(v) !== i); if (twice.length) throw new Error(`${name}が重なっている: ${twice}`);
 }

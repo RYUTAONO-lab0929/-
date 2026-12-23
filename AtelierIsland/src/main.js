@@ -14,8 +14,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const json = async p => { const r = await fetch(p); if (!r.ok) throw new Error(`${p} を読めません (${r.status})`); return r.json(); };
 
 async function start() {
-  const [art, vari, cueFile, island, voices, story, items, talk, tastes, reactions, soundtrack] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices', 'story', 'items', 'talk', 'tastes', 'reactions', 'soundtrack'].map(n => json(`./data/${n}.json`)));
-  const data = {artworks: art.artworks, variants: vari.variants, voices, story, items, talk, tastes, reactions, soundtrack, island};
+  const [art, vari, cueFile, island, voices, story, items, talk, tastes, reactions, soundtrack, signs] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices', 'story', 'items', 'talk', 'tastes', 'reactions', 'soundtrack', 'signs'].map(n => json(`./data/${n}.json`)));
+  const data = {artworks: art.artworks, variants: vari.variants, voices, story, items, talk, tastes, reactions, soundtrack, signs, island};
 
   // --- 時計（devのときだけずらせる） ---
   const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -64,7 +64,7 @@ async function start() {
   addEventListener('resize', resize); resize();
 
   const audio = createAudio({cues: cueFile.cues});
-  const sfx = n => audio.sfx(n);
+  const sfx = n => { if (state?.settings.effects !== false) audio.sfx(n); };
   const ui = createUI({root: document.getElementById('ui'), getState: () => state, act, sfx, getClock,
     data: {...data, cues: cueFile.cues, storyView: () => state ? core.storyView(state, data) : null, shopView: id => state ? core.shopView(state, data, id) : [], giftLikes: id => core.giftLikes(data, id), reputation: () => state ? core.reputation(state, data) : null, publicOffers: () => state ? core.publicOffers(state, data) : [], hints: id => state ? core.hintsFor(state, data, id) : []}});
   const world = createWorld({renderer, scene, camera, island, seed: 1});
@@ -81,7 +81,7 @@ async function start() {
   place(P, spots.spawn); place(actors.sepio, spots.sepio); place(actors.perne, spots.perne); place(actors.ryumi, painting);
   for (const id of PEOPLE.slice(3)) actors[id].area = 'away';
   actors.sepio.c.setMotion('work'); actors.perne.c.setMotion('idle'); actors.ryumi.c.setMotion('work');
-  P.c.onFootstep(() => sfx('step.' + world.surfaceAt(P.area, P.x, P.z)));
+  P.c.onFootstep(() => { if (state?.settings.footsteps !== false) audio.step(world.surfaceAt(P.area, P.x, P.z)); });
 
   // --- 天候: 日付とseedで固定。初日は晴れ ---
   function weatherFor(clock) {
@@ -112,7 +112,7 @@ async function start() {
     const c = getClock(), weather = weatherFor(c), ex = openExhibit(area === 'museum' ? 'museum' : 'gallery');
     world.setTime({hour: c.hour, minute: c.minute}); world.setWeather(weather);
     if (state) ui.hud({wallet: state.wallet, clock: c, weather, area});
-    const ctx = {hour: c.hour, weather, viewing: !!viewing, special: null, live: liveCue, holiday: null, ...musicFor(area, ['gallery', 'museum'].includes(area) ? ex?.music : null, soundtrack, c, weather, !!viewing), ...(started ? {} : {special: 'title'})};
+    const ctx = {hour: c.hour, weather, viewing: !!viewing, special: null, live: liveCue, holiday: null, ...musicFor(area, ['gallery', 'museum'].includes(area) ? ex?.music : null, soundtrack, c, weather, !!viewing), ...(started ? {} : {special: 'opening'})};
     const key = JSON.stringify(ctx); if (key !== ambienceKey) { ambienceKey = key; audio.setContext(ctx); }
   }
   let viewing = false, liveCue = null, shownDay = null;
@@ -167,7 +167,7 @@ async function start() {
     for (const inst of fresh) {
       await say('perne', ['ほうほう、これはよい包みだねぇ。', 'では、じっくりねぇ。きみの見立ても、いっしょに見せておくれ。'], null, 'think');
       const r = act({type: 'appraise', instanceId: inst.id}); if (!must(r)) return;
-      sfx('stamp'); input.rumble(); actors.perne.c.setMood('joy');
+      sfx('stamp'); input.rumble(); const v = state.appraisals[inst.id]; actors.perne.c.setMood(v.truth === 'altered' && !v.correct ? 'think' : 'joy');
       if (await afterVerdict(await view(() => ui.showVerdict(inst.id)), inst.id)) return;
     }
     const ready = bag().filter(i => i.owner === 'player' && state.appraisals[i.id]), ex = openExhibit();
@@ -179,7 +179,7 @@ async function start() {
       if (c === 'close') { const r = act({type: 'exhibit.close', id: ex.id}); if (must(r)) await say('perne', ['おつかれさま。精算は手帳に書いておいたよ。絵も、きみのかばんへ戻したからねぇ。']); }
       return;
     }
-    if (!ready.length) return say('perne', ['やあ、よく来たねぇ。わたしは館長のペルネ。', '港でセピオが額をひらいているよ。気になる一枚を、じっと見ておいで。', 'まちがえても大丈夫。模写からも、学べることがたくさんあるんだよ。']);
+    if (!ready.length) return say('perne', ['やあ、よく来たねぇ。わたしは館長のペルネ。', '港でセピオが額をひらいているよ。気になる一枚を、じっと見ておいで。', '偽物を本物と思って買うと、島の評判が下がってしまうからねぇ。図録と、よーく見くらべておくれ。']);
     const c = await say('perne', ['どの一枚を飾ろうかねぇ。'], [...(ready.length <= 3 ? ready.map(i => ({id: i.id, label: `『${data.artworks.find(a => a.id === i.artId).titles.ja}』`})) : [{id: 'pick', label: '絵をえらぶ'}]), {id: 'chat', label: 'おしゃべりをする'}, {id: 'no', label: 'またあとで'}]);
     if (c === 'chat') return play.smallTalk('perne');
     const picked = c === 'pick' ? (await ui.openExhibitPicker({room: 'gallery', max: 1}))?.[0] : c, inst = ready.find(i => i.id === picked); if (!inst) return;
@@ -213,8 +213,8 @@ async function start() {
   let scenicCam = null, endLook = null;
   const hold = cam => new Promise(done => { scenicCam = cam; endLook = () => { endLook = null; scenicCam = null; done(); }; });
   const scenic = v => hold({pos: new THREE.Vector3(...v.position), look: new THREE.Vector3(...v.target), fov: v.fov});
-  const lookAt = (r, a) => { const d = Math.max(r.h * 1.35, r.w * 1.35 / camera.aspect) / (2 * Math.tan(16 * Math.PI / 180)); ui.caption(a.hitokoto); return hold({pos: new THREE.Vector3(r.x, r.y, (r.z ?? .1) + d), look: new THREE.Vector3(r.x, r.y, 0), fov: 32}); };
-  const play = createPlay({core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P, painting, lookAt, scenic, readMail, saveMove: () => saveMove(), runPlanner, state: () => state, area: () => area,
+  const approach = r => { scenicCam = null; if (!r) return; const d = Math.max(r.h * 1.3, r.w * 1.3 / camera.aspect) / (2 * Math.tan(16 * Math.PI / 180)); scenicCam = {pos: new THREE.Vector3(r.x, r.y, (r.z ?? .1) + d), look: new THREE.Vector3(r.x, r.y, 0), fov: 32}; };
+  const play = createPlay({core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P, painting, approach, reduced, scenic, readMail, saveMove: () => saveMove(), runPlanner, state: () => state, area: () => area,
     weather: () => weatherFor(getClock()), rumble: () => input.rumble(), live: id => { liveCue = id; refreshAmbience(); }, flash: () => { P.c.setMood('surprise'); setTimeout(() => P.c.setMood('neutral'), 2500); }});
   async function interact(it) {
     if (it.actor) return ({sepio: talkSepio, perne: talkPerne}[it.actor] ?? (() => play.talk(it.actor)))();
@@ -226,7 +226,7 @@ async function start() {
       case 'exit': return travel(spots.galleryDoor);
       case 'bench': seated = it; P.c.setSeatHeight(it.seat ?? 0.46); P.x = it.x; P.z = it.z; P.heading = it.heading ?? (area === 'outdoor' ? 0 : Math.PI); P.c.setMotion('sit'); return;
       case 'artwallslot': {
-        const ex = openExhibit(); if (ex) { ui.caption(`『${ex.title}』 ${ex.kind === 'study' ? '模写研究' : ''}`.trim()); return; }
+        const ex = openExhibit(); if (ex) { await play.gaze(ex, it.instanceId); return; }
         const ready = bag().filter(i => i.owner === 'player' && state.appraisals[i.id]);
         if (!ready.length) return ui.toast('ここに、最初の一枚が飾られるのを待っています');
         return ready.length === 1 ? plan(ready[0].id) : talkPerneFor(ready);

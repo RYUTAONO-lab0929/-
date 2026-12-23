@@ -120,7 +120,7 @@ export function residentRows(state, data) {
 export const FEEL = {love: 'だいすき', like: 'すき', calm: 'おだやか'};
 export const feeling = n => Number.isInteger(n) ? FEEL[n >= 80 ? 'love' : n >= 62 ? 'like' : 'calm'] : '';
 const FAME = {love: ['島じゅうの話題です', '「また行こうね」という声が、あちこちから聞こえます。'], like: ['うれしい評判です', '来た人の足どりが、帰り道もはずんでいます。'], calm: ['おだやかな評判です', '来た人のことばに、つぎの展示のヒントがあります。']};
-export function fame(rep) { return rep ? {title: FAME[rep.band][0], text: FAME[rep.band][1], petals: Math.max(1, Math.min(5, Math.ceil((rep.score - 40) / 11))), visits: rep.visits} : null; }
+export function fame(rep) { return rep?.down ? {title: '偽物のうわさが、立っています', text: `信用が ${rep.down} 下がっています。お客さまも、少し来にくいようです。つぎの鑑定で見立てを当てるか、日がたつと、もどっていきます。`, petals: Math.max(1, Math.min(5, Math.ceil((rep.score - 40) / 11))), visits: rep.visits, down: rep.down} : rep ? {title: FAME[rep.band][0], text: FAME[rep.band][1], petals: Math.max(1, Math.min(5, Math.ceil((rep.score - 40) / 11))), visits: rep.visits} : null; }
 
 // 持ちもの -------------------------------------------------------------
 const KINDS = [['flower', '花'], ['pigment', '顔料'], ['shell', '貝がら'], ['stone', '石'], ['fruit', '果物'], ['fish', '魚'], ['plant', '植物'], ['furniture', '家具'], ['decor', '島の飾り'], ['gift', '贈りもの']];

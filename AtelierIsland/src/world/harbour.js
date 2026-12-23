@@ -130,7 +130,7 @@ export function createHarbour(T, mats, fadeMats, island) {
   // 郵便受け
   k.add(cyl(.05,.06,.85,8),'wood',P.dark,mat4(57.4,Y+.42,76.6)); { const s=new THREE.Shape(); s.moveTo(-.19,0);s.lineTo(-.19,.2);s.absarc(0,.2,.19,Math.PI,0,true);s.lineTo(.19,0); k.add(extrude(s,.5,.02,10),'felt',P.coral,mat4(57.4,Y+.84,76.62)); k.add(rbox(.22,.025,.02,.008),'metal',P.iron,mat4(57.4,Y+1.12,76.88)); k.add(rbox(.02,.2,.09,.008),'metal',P.gold,mat4(57.6,Y+1.12,76.6)); sign(6,.3,.09,mat4(57.4,Y+.99,76.883)); } flowerPot(k,flowers,57.02,Y,76.35,['yellow','cream'],.85); 
   // 道しるべ
-  k.add(cyl(.05,.065,1.9,8),'wood',P.dark,mat4(54.9,Y+.95,79)); k.add(ball(.08,2),'metal',P.gold,mat4(54.9,Y+1.95,79)); for(const [i,y,d] of [[2,1.66,1],[3,1.36,-1],[4,1.06,-1]]) { const w=.82,s=d>0?[[-.36,-.12],[.34,-.12],[.48,0],[.34,.12],[-.36,.12]]:[[.36,-.12],[-.34,-.12],[-.48,0],[-.34,.12],[.36,.12]].reverse(); k.add(extrude(s,.05,.012),'wood','#f0deba',mat4(54.9+d*.2,Y+y,79.07,0,d*-.1)); sign(i,.62,.195,mat4(54.9+d*.17,Y+y,79.1,0,d*-.1)); }
+  k.add(cyl(.05,.065,2.3,8),'wood',P.dark,mat4(54.9,Y+1.15,79)); k.add(ball(.08,2),'metal',P.gold,mat4(54.9,Y+2.35,79)); for(const [i,y,d] of [[2,2.02,1],[3,1.6,-1],[4,1.18,-1]]) { const s=(d>0?[[-.36,-.12],[.34,-.12],[.48,0],[.34,.12],[-.36,.12]]:[[.36,-.12],[-.34,-.12],[-.48,0],[-.34,.12],[.36,.12]].reverse()).map(p=>p.map(v=>v*1.55)); k.add(extrude(s,.05,.012),'wood','#f0deba',mat4(54.9+d*.26,Y+y,79.07,0,d*-.06)); sign(i,.96,.303,mat4(54.9+d*.22,Y+y,79.103,0,d*-.06)); }
   // 街灯
   island.lamps.forEach((l,i)=>lamps.push(lamp(k,l.x,Y,l.z,[0,Math.PI,Math.PI*.8,Math.PI,Math.PI,0,0,.4][i])));
   // 旗のひも

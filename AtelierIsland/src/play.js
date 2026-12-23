@@ -19,7 +19,7 @@ const SHOP_CUE = {market: 'piece.shop-02', flower: 'flower', stone: 'stone'};
 const between = (h, [a, b]) => a < b ? h >= a && h < b : h >= a || h < b;
 
 export function createPlay(env) {
-  const {core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P, lookAt} = env;
+  const {core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P} = env;
   const S = () => env.state(), spots = world.spots, recent = [], cards = [];
   const present = id => !core.arrivals[id] || S().unlocks.includes(core.arrivals[id]);
   const fair = () => !!S()?.story.counts.festival && !S().story.finished;
@@ -72,6 +72,7 @@ export function createPlay(env) {
     return book.get(key);
   }
   async function chat(id) {
+    const words = data.reactions[id]?.rumor; if (words && core.dent(S(), data) && Math.random() < .4) return [words[Math.floor(Math.random() * words.length)]];   // 偽物のうわさ
     const s = S(), c = getClock(), artId = shown(), shards = await Promise.race([linesOf(id, artId), wait(900)]); if (!shards || Math.random() < .3) return daily(id);
     const l = pickLine(shards, {resident: id, recent: said, seed: Math.floor(Math.random() * 2 ** 31), context: {weather: env.weather(), hour: c.hour, month: c.month, friendship: s.residents[id].friendship, unlocks: s.unlocks, chapter: s.story.chapter, area: env.area(), artId}});
     if (!l) return daily(id); said.push(l.id); if (said.length > 300) said.shift(); return l.lines;
@@ -148,11 +149,15 @@ export function createPlay(env) {
     return env.runPlanner(ex);
   }
   async function closeShow(ex) { const r = act({type: 'exhibit.close', id: ex.id}); if (!must(r)) return; sfx('coin'); await narrate('会期のおわり', [`『${ex.title}』は、ぶじに閉幕しました。`, '絵は、かばんと、もとの持ち主のところへ戻りました。']); }
+  /** 飾ってある絵を、画面いっぱいに開いて見る。カメラも、その絵へ寄っていく */
+  async function gaze(ex, instanceId, canClose = false) {
+    const s = S(), rects = world.room(env.area()).artworkRects?.() ?? [], works = ex.placements.map(p => { const inst = s.instances.find(i => i.id === p.instanceId), v = data.variants.find(v => v.id === inst?.variantId); return {id: p.instanceId, art: data.artworks.find(a => a.id === inst?.artId), asset: v?.asset, study: s.appraisals[p.instanceId]?.truth === 'altered'}; }).filter(w => w.art && w.asset);
+    if (!works.length) return null; const move = i => env.approach(rects.find(r => r.instanceId === works[i].id)), index = Math.max(0, works.findIndex(w => w.id === instanceId));
+    try { move(index); await wait(env.reduced() ? 60 : 620); return await view(() => ui.openGaze({works, index, onMove: move, canClose})); } finally { env.approach(null); }
+  }
   async function museumWall(it) {
     const ex = openIn('museum'); if (!ex) return planMuseum();
-    const rect = world.room('museum').artworkRects().find(r => r.instanceId === it.instanceId), inst = S().instances.find(i => i.id === it.instanceId), art = data.artworks.find(a => a.id === inst?.artId);
-    const c = await narrate(art ? `『${art.titles.ja}』` : ex.title, [art ? `${art.artist.ja}　${art.date.text}` : ex.theme], [{id: 'look', label: '近くで見る'}, {id: 'close', label: '会期を閉じる'}, {id: 'no', label: 'そのまま'}]);
-    if (c === 'look' && rect) { await view(() => lookAt(rect, art)); } if (c === 'close') return closeShow(ex);
+    if (await gaze(ex, it.instanceId, true) === 'close') return closeShow(ex);
   }
   /** 来訪。部屋にいる時だけ、一人ずつ */
   const dueHere = () => { const room = env.area(); return !['gallery', 'museum'].includes(room) ? null : core.visitsDue(S(), getClock(), data).find(v => (S().exhibitions.find(e => e.id === v.exhibitionId)?.room ?? 'gallery') === room) ?? null; };
@@ -210,6 +215,7 @@ export function createPlay(env) {
     if (c === 'mine') return ui.openArchive(); if (c === 'world') return ui.openWorldBook();
   }
   async function sign(it) {
+    const has = k => S().unlocks.includes(k); if (it.id.startsWith('sign-') || (it.id === 'museum-label' && S().projects.museum)) return ui.openSignpost(core.signView(data.signs, it.id, has));
     if (it.id.startsWith('project-')) return ui.openProjects(it.id.slice(8));
     if (it.id === 'archive-door') return archive(); if (it.id === 'festival-stage') return festival();
     if (it.id === 'about') { const n = world.room('painting').notice; return narrate(n.title, n.lines); }
@@ -219,7 +225,7 @@ export function createPlay(env) {
   async function gather(g) {
     const r = act({type: 'gather', spotId: g.id});
     if (!r.ok) return ui.toast({GATHERED: 'ここは、きょうはもうつみました。', WRONG_TIME: 'いまの季節や時間には、とれないようです。'}[r.error?.code] ?? r.error?.message);
-    P.c.setMotion('work'); sfx(g.id.startsWith('stone') ? 'step.stone' : 'step.grass'); ui.toast(`${itemName(r.events.find(e => e.type === 'gathered').itemId)}を手に入れました`); syncGathered(); await wait(450); P.c.setMotion('idle');
+    P.c.setMotion('work'); sfx(g.id.startsWith('stone') ? 'step.stone' : 'step.grass'); const got = r.events.find(e => e.type === 'gathered').itemId; ui.toast(`${itemName(got)}を手に入れました`, got); syncGathered(); await wait(450); P.c.setMotion('idle');
   }
   async function mailbox() {
     const s = S(), m = s.mail.findLast(m => !m.read), open = s.requests.some(r => r.state === 'open');
@@ -261,5 +267,5 @@ export function createPlay(env) {
       case 'mailbox': return mailbox();
     }
   }
-  return {during, theme, present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, resumeCards, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow};
+  return {during, theme, present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, resumeCards, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow, gaze};
 }

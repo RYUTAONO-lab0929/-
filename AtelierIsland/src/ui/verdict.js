@@ -31,6 +31,7 @@ export function showVerdict(ctx, instanceId) {
     const side = h('div.side-body.scroll', {},
       h('div.perne-say', {}, emblem('perne'), h('div', {}, h('b', {text: 'ペルネ'}), h('p', {text: words.line}))),
       h('div.result', {}, h('div.seal' + (study ? '.seal-study' : ''), {}, icon(study ? 'compare' : 'check')), h('div', {}, h('h2', {text: words.head}), h('p', {text: words.own}))),
+      study && !result.correct && data.tastes?.trust && h('div.fallen', {}, h('b', {text: '偽物をつかまされました'}), h('ul', {}, h('li', {text: `島の評判　−${data.tastes.trust.hit}`}), h('li', {text: `会ったことのある島民の、なかよし度　−${data.tastes.trust.friend}`}), h('li', {text: '展示に来るお客さまが、しばらくへります'})), h('small', {text: 'つぎの鑑定で見立てを当てるか、日がたつと、もどります。'})),
       h('p.mine', {}, h('span', {text: 'あなたの見立て'}), h('b', {text: mine ? verdictLabel(mine) : '記録なし'}), guess?.reason && h('q', {text: guess.reason})), marks,
       study && h('div.why', {}, h('h3', {text: 'ちがう場所'}), h('p', {text: ev.visual ?? '不明'}), regions[0] && button('近くで見る', () => viewer.lookAt(regions[0]), {kind: 'link'})),
       h('div.why', {}, h('h3', {text: study ? 'なぜ、そう言えるか' : '図録と合うところ'}), !study && ev.visual && h('p', {text: ev.visual}), h('p', {text: ev.explanation ?? '不明'}), ev.altClue && h('p', {}, h('b', {text: 'もうひとつの手がかり　'}), h('span', {text: ev.altClue})), link && h('p.source', {}, h('span', {text: '出典　'}), link)),

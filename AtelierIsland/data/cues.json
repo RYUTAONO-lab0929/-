@@ -2,6 +2,41 @@
   "schemaVersion": 1,
   "cues": [
     {
+      "id": "opening",
+      "title": "みんなのアトリエじま",
+      "placeholder": false,
+      "conditions": {
+        "special": "opening"
+      },
+      "priority": 90,
+      "path": "assets/music/8b30c5d2ede6.mp3",
+      "synth": {
+        "genre": "みんなのアトリエじま",
+        "instruments": "フルート・ハープ",
+        "bpm": 86,
+        "lead": "flute",
+        "back": "harp",
+        "key": 60,
+        "mode": "major",
+        "chords": "1465",
+        "pattern": "b.a.d...c...e.a.",
+        "beat": "soft"
+      },
+      "loopStart": 22.3656,
+      "loopEnd": 44.6912,
+      "rights": "本作用の独自作曲・合成音（src/audio/score.js の楽譜を書き出したもの）",
+      "sha256": "8b30c5d2ede68f72814e95c406a7150dda44a85a087dc486766d82bdd168d87a",
+      "bpm": 86,
+      "key": "C",
+      "duration": 67.47675,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.7,
+      "peakDbTP": -4.6,
+      "loopStartSample": 1073548,
+      "loopEndSample": 2145176,
+      "gain": -7.3
+    },
+    {
       "id": "hour.00.clear",
       "title": "00時のナイトジャズ（晴れ）",
       "placeholder": false,

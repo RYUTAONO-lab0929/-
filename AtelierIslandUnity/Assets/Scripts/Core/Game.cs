@@ -135,6 +135,7 @@ namespace Atelier.Core
                     var result=O("truth",v["truth"],"correct",correct,"regionHit",hit);
                     s["appraisals"][iid]=result;
                     result["day"]=day;
+                    Judge(s,data,result,day);
                     Count(s,"appraise");
                     if (correct) Count(s,"appraise.right");
                     var ev=O("type","appraised","instanceId",iid);

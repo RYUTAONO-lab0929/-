@@ -35,10 +35,23 @@ export function fondness(s,ex,data,resident) {
   return {score,band:score>=T.bands.love?'love':score>=T.bands.like?'like':'calm',themed:got.theme>0,over,gains}
 }
 
+const days=(a,b)=>Math.max(0,Math.round((Date.parse(b)-Date.parse(a))/864e5))
+/** 偽物を本物と信じて買った時の、信用のへこみ。日がたつと少しずつ戻る */
+export const dent=(s,data)=>s.trust&&data?.tastes?Math.max(0,s.trust.dent-days(s.trust.day,s.clock.lastDayKey)*data.tastes.trust.perDay):0
+/** 鑑定の結果を、信用となかよし度に映す。見ぬけなければ下がり、見立てが当たれば戻る */
+export function judge(s,data,{truth,correct},day) {
+  const t=data.tastes?.trust,now=dent(s,data)
+  if(!t) return
+  if(truth==='altered'&&!correct) {
+    s.trust={dent:Math.min(t.max,now+t.hit),day}
+    for(const r of Object.values(s.residents)) if(r.met) r.friendship=Math.max(0,r.friendship-t.friend)
+  } else if(correct&&now) s.trust={dent:Math.max(0,now-t.right),day}
+}
+
 /** 一日に見に来る確率（%）。好きな展示ほど高く、気軽に払える額をこえるほど下がる */
 export function chance(s,ex,data,resident) {
   const {score,over}=fondness(s,ex,data,resident),v=data.tastes.visits
-  return clamp(v.base+Math.floor(score*v.rate/100)-Math.floor(over/v.feeStep),v.least,v.most)
+  return clamp(v.base+Math.floor(score*v.rate/100)-Math.floor(over/v.feeStep)-dent(s,data),v.least,v.most)
 }
 
 const pick=(list,n)=>list[n%list.length]
@@ -59,12 +72,13 @@ export function reaction(s,ex,data,resident,day) {
   return {liking:f.score,reaction:pick(lines,n>>>20),hint}
 }
 
-/** 島の評判。最近20回の来訪を、新しいほど重く平均する。来訪がなければ null */
+/** 島の評判。最近20回の来訪を、新しいほど重く平均する。来訪がなければ null。偽物をつかまされた分は、ここから引く */
 export function reputation(s,data) {
   const all=s.exhibitions.flatMap(e=>e.visits).filter(v=>Number.isInteger(v.liking))
     .map((v,i)=>({...v,i})).sort((a,b)=>a.day<b.day?-1:a.day>b.day?1:a.i-b.i).slice(-20)
-  if(!all.length) return null
-  const total=all.length*(all.length+1)/2,score=Math.floor(all.reduce((n,v,i)=>n+v.liking*(i+1),0)/total)
+  const down=dent(s,data)
+  if(!all.length&&!down) return null
+  const total=all.length*(all.length+1)/2,mean=all.length?Math.floor(all.reduce((n,v,i)=>n+v.liking*(i+1),0)/total):data.tastes.points.base,score=Math.max(0,mean-down)
   const b=data.tastes.bands
-  return {score,visits:all.length,band:score>=b.love?'love':score>=b.like?'like':'calm'}
+  return {score,visits:all.length,down,band:score>=b.love?'love':score>=b.like?'like':'calm'}
 }

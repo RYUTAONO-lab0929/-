@@ -193,6 +193,7 @@ export function validateSave(s) {
     return true
   }
   const items=new Map(s.instances.map(i=>[i.id,i]))
+  if(s.trust!==undefined&&!(map(s.trust)&&Number.isInteger(s.trust.dent)&&s.trust.dent>=0&&s.trust.dent<=100&&day(s.trust.day))) return false
   return inventory(s,items,day)&&progress(s,day)&&exhibitions(s,items,day)&&
     s.memories.every(m=>day(m?.day)&&key(m.resident)&&key(m.event)&&key(m.target))&&
     s.mail.every(m=>day(m.day)&&m.kind==='postcard'&&key(m.from)&&key(m.artId)&&key(m.text)&&typeof m.read==='boolean')&&

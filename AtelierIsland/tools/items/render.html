@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><title>品物の絵を写す</title>
+<script type="importmap">{"imports":{"three":"../../vendor/three/three.module.js","three/addons/":"../../vendor/three/addons/"}}</script></head>
+<body><script type="module">
+// 品物の写真室。島の朝の光（sky.js の時刻表）で、ななめ上から1点ずつ写す。render.mjs から呼ぶ。
+import * as THREE from 'three';
+import {makeTextures, FONT} from '../../src/world/textures.js';
+import {createSky, makeEnv} from '../../src/world/sky.js';
+import {recommendRenderer} from '../../src/world/index.js';
+import {U} from '../../src/world/shading.js';
+import {itemMaterials} from '../../src/items/shape.js';
+import {buildItem, ITEM_IDS} from '../../src/items/models.js';
+const SIZE=256, SS=4, FILL=.87, HOUR=10.2, R=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true}); R.setPixelRatio(1); R.setSize(SIZE*SS,SIZE*SS); recommendRenderer(R); R.setClearColor(0,0);
+const T=makeTextures(), env=makeEnv(R).texture, ctx={mats:itemMaterials(T,env)}, scene=new THREE.Scene(), sky=createSky(new THREE.Scene()); sky.apply(HOUR,0,0); U.uWind.value=0;
+const sun=new THREE.DirectionalLight(sky.sunColor,sky.sunI), hemi=new THREE.HemisphereLight(sky.hemiSky,sky.hemiGround,sky.hemiI*1.3), fill=new THREE.DirectionalLight('#fff6ea',.55); sun.castShadow=true; sun.shadow.mapSize.set(2048,2048); sun.shadow.bias=-.0006; sun.shadow.normalBias=.012; sun.shadow.radius=4; scene.add(sun,sun.target,hemi,fill,fill.target);
+const V=new THREE.Vector3(), M=new THREE.Matrix4(), flat=document.createElement('canvas'), small=document.createElement('canvas'); flat.width=flat.height=256; small.width=small.height=SIZE;
+/** 高さが地面に近いほど濃い、足もとの影。真下からの写真をぼかして作る */
+const depth=new THREE.ShaderMaterial({side:THREE.DoubleSide,uniforms:{uH:{value:1},uG:{value:0}},vertexShader:'varying float vY;void main(){vec4 p=vec4(position,1.);\n#ifdef USE_INSTANCING\np=instanceMatrix*p;\n#endif\np=modelMatrix*p;vY=p.y;gl_Position=projectionMatrix*viewMatrix*p;}',fragmentShader:'varying float vY;uniform float uH,uG;void main(){float a=1.-smoothstep(0.,uH,vY-uG);gl_FragColor=vec4(vec3(1.),1.)*a;}'});
+const mask=new THREE.CanvasTexture(flat), floor=new THREE.Mesh(new THREE.PlaneGeometry(1,1).rotateX(-Math.PI/2),new THREE.MeshBasicMaterial({map:mask,color:'#4a3226',transparent:true,depthWrite:false,toneMapped:false})); floor.renderOrder=-1;
+function contact(group, box, g, soft) { const c=box.getCenter(new THREE.Vector3()), s=Math.max(box.max.x-box.min.x,box.max.z-box.min.z)*1.7, cam=new THREE.OrthographicCamera(-s/2,s/2,s/2,-s/2,.01,50); cam.position.set(c.x,g-1,c.z); cam.up.set(0,0,1); cam.lookAt(c.x,g+5,c.z); depth.uniforms.uG.value=g; depth.uniforms.uH.value=soft; const hid=[]; group.traverse(o=>{ if (/^(crystal|steam|sheen)/.test(o.name)) { hid.push(o); o.visible=false; } }); scene.overrideMaterial=depth; floor.visible=false; R.render(scene,cam); scene.overrideMaterial=null; hid.forEach(o=>o.visible=true);
+  const q=flat.getContext('2d'); q.clearRect(0,0,256,256); q.save(); for (const [b,a] of [[14,.5],[5,.5]]) { q.filter=`blur(${b}px)`; q.globalAlpha=a; q.drawImage(R.domElement,0,0,256,256); } q.restore(); mask.needsUpdate=true; floor.scale.set(s,1,s); floor.position.set(c.x,g,c.z); floor.visible=true; }
+/** 1点を写し、256×256 の RGBA を返す */
+window.shoot=id=>{ const it=buildItem(id,ctx), g=it.group; scene.add(g); g.updateMatrixWorld(true); const box=new THREE.Box3().setFromObject(g,true), c=box.getCenter(new THREE.Vector3()), r=box.getSize(V).length()/2, floorY=box.min.y-it.hover*r; U.uGlow.value=it.glow;
+  sun.position.copy(c).addScaledVector(sky.sunDir,r*4); sun.target.position.copy(c); Object.assign(sun.shadow.camera,{left:-r*1.1,right:r*1.1,top:r*1.1,bottom:-r*1.1,near:r,far:r*7}); sun.shadow.camera.updateProjectionMatrix(); contact(g,box,floorY,r*(it.hover?1.4:.55)); floor.material.opacity=it.hover?.5:.62; scene.add(floor);
+  const cam=new THREE.PerspectiveCamera(16,1,.1,200), d=r*8.2; cam.position.set(c.x+Math.sin(it.yaw)*Math.cos(it.pitch)*d,c.y+Math.sin(it.pitch)*d,c.z+Math.cos(it.yaw)*Math.cos(it.pitch)*d); cam.lookAt(c); fill.position.copy(cam.position).add(V.set(-r*3,r*2,0)); fill.target.position.copy(c); cam.updateMatrixWorld(); cam.updateProjectionMatrix(); M.multiplyMatrices(cam.projectionMatrix,cam.matrixWorldInverse);
+  // 頂点を全部写して、いつも同じ大きさに収める
+  let x0=9,x1=-9,y0=9,y1=-9; const see=v=>{ v.applyMatrix4(M); x0=Math.min(x0,v.x);x1=Math.max(x1,v.x);y0=Math.min(y0,v.y);y1=Math.max(y1,v.y); }, I=new THREE.Matrix4(); g.traverse(o=>{ const p=o.geometry?.attributes.position; if (!p) return; for (let k=0;k<(o.isInstancedMesh?o.count:1);k++) { if (o.isInstancedMesh) { o.getMatrixAt(k,I); I.premultiply(o.matrixWorld); } else I.copy(o.matrixWorld); for (let i=0;i<p.count;i++) see(V.fromBufferAttribute(p,i).applyMatrix4(I)); } });
+  if (it.hover) { const w=(box.max.x-box.min.x)*.3; for (const e of [-1,1]) see(V.set(c.x+e*w,floorY,c.z+.1*r)); }
+  const s=2*FILL/Math.max(x1-x0,y1-y0), fit=new THREE.Matrix4().set(s,0,0,-s*(x0+x1)/2, 0,s,0,-s*(y0+y1)/2+(it.hover?.012:.035), 0,0,1,0, 0,0,0,1); cam.projectionMatrix.premultiply(fit); cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert(); R.setClearColor(0,0); R.render(scene,cam); scene.remove(g,floor); g.traverse(o=>o.geometry?.dispose());
+  const q=small.getContext('2d',{willReadFrequently:true}); q.clearRect(0,0,SIZE,SIZE); q.imageSmoothingQuality='high'; q.drawImage(R.domElement,0,0,SIZE,SIZE); const a=q.getImageData(0,0,SIZE,SIZE).data; for (let i=0;i<SIZE*SIZE;i++) { const x=i%SIZE, y=i/SIZE|0, e=Math.min(x,y,SIZE-1-x,SIZE-1-y)/13; if (e<1) a[i*4+3]*=e*e*(3-2*e); } let b=''; for (let i=0;i<a.length;i+=8192) b+=String.fromCharCode(...a.subarray(i,i+8192)); return btoa(b); };
+/** 見くらべる紙。きなり色の上に、大と小（48）を名前つきでならべる */
+window.sheet=async(list,cols=6)=>{ const W=276,H=334,c=document.createElement('canvas'),g=c.getContext('2d'); c.width=W*cols; c.height=H*Math.ceil(list.length/cols); g.fillStyle='#fbf3e2'; g.fillRect(0,0,c.width,c.height); g.fillStyle='#4a3024'; g.imageSmoothingQuality='high'; await Promise.all(list.map(async([id,name,src],i)=>{ const m=new Image(); m.src=src; await m.decode(); const x=i%cols*W+10,y=Math.floor(i/cols)*H+6; g.drawImage(m,x,y); g.drawImage(m,x,y+262,48,48); g.font=`600 17px ${FONT}`; g.fillText(name,x+58,y+284); g.font=`13px ${FONT}`; g.fillText(id,x+58,y+304); })); return c.toDataURL('image/png').split(',')[1]; };
+window.ids=ITEM_IDS; window.ready=true;
+</script></body></html>

@@ -1,3 +1,4 @@
+import {judge} from './taste.js'
 import {accessible,discardDrafts,deliver,galleryAction} from './gallery.js'
 import {count,find,inside,roll,validDate} from './rules.js'
 import {advance,completedChapter,dailyRequests,initialProgress,storyAction} from './story.js'
@@ -7,7 +8,7 @@ import {socialAction} from './residents.js'
 export {storyView} from './story.js'
 export {shopView} from './economy.js'
 export {visitDue,visitsDue,giftLikes} from './residents.js'
-export {fondness,reputation} from './taste.js'
+export {fondness,reputation,dent} from './taste.js'
 export {arrivals} from './rules.js'
 
 export function makeClock(epochMs,timeZone) {
@@ -118,6 +119,7 @@ export function dispatch(state,a,{clock,data}) {
         p.x>=r.x-.02&&p.x<=r.x+r.w+.02&&p.y>=r.y-.02&&p.y<=r.y+r.h+.02))
       const result={truth,correct:g.verdict===truth,regionHit}
       s.appraisals[item.id]={...result,day}
+      judge(s,data,result,day)
       count(s,'appraise')
       if(result.correct) count(s,'appraise.right')
       events.push({type:'appraised',instanceId:item.id,...result})
@@ -223,3 +225,4 @@ function other(s,a,data,events,clock) {
   }
 }
 export {knownWorks,validateSave,serialize,parseSave,createSaveStore} from './save.js'
+export {signView} from './signs.js'

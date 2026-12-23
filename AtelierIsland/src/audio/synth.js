@@ -110,5 +110,39 @@ export function createSynth(ctx) {
     keys.forEach((midi,i)=>play(buses.sfx,ctx.currentTime+.005+i*.084,
       {voice,midi,duration:voice==='bell' ? 0.72 : .12,gain:.066}))
   }
-  return {buses,music,channel,play,ambience,sfx}
+  // 足音。小さな木の玉がはねるような「ぽこ、ぽこ」。右足と左足で高さを変え、地面でひびきを変える
+  // [高さHz, のび秒, 音の強さ, さらさらの高さHz, さらさらの強さ, 鈴のひびき]
+  const walks={wood:[392,.085,.075,900,.012,0],stone:[523,.06,.06,1800,.01,0],marble:[659,.1,.05,2600,.006,.22],
+    grass:[349,.055,.042,3000,.03,0],sand:[294,.05,.036,2100,.036,0]}
+  let foot=0
+  function step(surface,at=ctx.currentTime+.004) {
+    const [hz,long,loud,airHz,airy,ring]=walks[surface]??walks.stone
+    const turn=[1,1.189,1.06,1.26][foot++%4],end=at+long*3.2
+    const env=gain(ctx,buses.sfx,0)
+    env.gain.setValueAtTime(0,at)
+    env.gain.linearRampToValueAtTime(loud,at+.006)
+    env.gain.exponentialRampToValueAtTime(loud*.02,end-.01)
+    env.gain.linearRampToValueAtTime(0,end)
+    for(const [ratio,level] of [[1,1],[2,.16],...(ring?[[3.01,ring]]:[])]) {
+      const osc=ctx.createOscillator()
+      osc.frequency.setValueAtTime(hz*turn*ratio*.72,at)
+      osc.frequency.exponentialRampToValueAtTime(hz*turn*ratio,at+.028)
+      osc.connect(gain(ctx,env,level))
+      osc.start(at)
+      osc.stop(end+.01)
+    }
+    const source=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),puff=gain(ctx,buses.sfx,0)
+    source.buffer=hiss
+    filter.type='bandpass'
+    filter.frequency.value=airHz
+    filter.Q.value=.8
+    puff.gain.setValueAtTime(0,at)
+    puff.gain.linearRampToValueAtTime(airy,at+.009)
+    puff.gain.exponentialRampToValueAtTime(airy*.02,at+.075)
+    puff.gain.linearRampToValueAtTime(0,at+.085)
+    source.connect(filter).connect(puff)
+    source.start(at,(foot*.37)%3)
+    source.stop(at+.09)
+  }
+  return {buses,music,channel,play,ambience,sfx,step}
 }

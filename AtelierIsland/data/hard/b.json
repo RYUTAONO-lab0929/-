@@ -1,0 +1,935 @@
+{
+ "schemaVersion": 1,
+ "variants": [
+  {
+   "id": "v-0f73a7f1",
+   "artId": "vermeer-water-pitcher",
+   "asset": "assets/art/0f73a7f137fd.jpg",
+   "sha256": "0f73a7f137fd84c0ee11b3e87e39185223df8731904054bd79fe3d81c76169d6",
+   "width": 1583,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9065,
+     "y": 0.7022,
+     "w": 0.0682,
+     "h": 0.0783
+    }
+   ],
+   "evidence": {
+    "visual": "机の右の箱にかかるリボンが、赤い。",
+    "source": "メトロポリタン美術館の作品画像（89.15.21）",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437881",
+    "altClue": "箱の上の細い輪も、たれた先も、赤い色になっています。",
+    "explanation": "この模写では、箱のリボンが赤くなっています。館の作品では、うしろの布とひびき合う青いリボンです。"
+   },
+   "hints": [
+    "1660年代のはじめ、オランダの室内を描いた油絵です。窓の光と、壁や机の上の物の置きかたも見どころです。",
+    "机の右のほう、箱のあたりを見てみましょう。",
+    "箱にかかるリボンの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b0cdc6de",
+   "artId": "vermeer-water-pitcher",
+   "asset": "assets/art/b0cdc6ded4e7.jpg",
+   "sha256": "b0cdc6ded4e74708c7c0dec4b7968b96bf72ae11dd3d80f4d3657bf3d6472b14",
+   "width": 1583,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7378,
+     "y": 0.5639,
+     "w": 0.0575,
+     "h": 0.0656
+    }
+   ],
+   "evidence": {
+    "visual": "水差しの右のいすに、背の上の茶色い飾りがない。",
+    "source": "メトロポリタン美術館の作品画像（89.15.21）",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437881",
+    "altClue": "いすの背の角が平らで、その上はすぐ壁になっています。",
+    "explanation": "この模写では、いすの背の上の飾りがありません。館の作品では、背の左の角に、丸みのある茶色い飾りが立ちます。"
+   },
+   "hints": [
+    "1660年代のはじめ、オランダの室内を描いた油絵です。窓の光と、壁や机の上の物の置きかたも見どころです。",
+    "水差しを持つ手の、右どなりを見てみましょう。",
+    "青い布がかかったいすの、背のいちばん上を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a09c91fb",
+   "artId": "vermeer-water-pitcher",
+   "asset": "assets/art/a09c91fbbe05.jpg",
+   "sha256": "a09c91fbbe05b8068d354086590d4562a8dd18a221bc8c80eddfd5d7747e35ad",
+   "width": 1583,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8667,
+     "y": 0.8728,
+     "w": 0.0417,
+     "h": 0.0389
+    }
+   ],
+   "evidence": {
+    "visual": "机の赤い敷物に、小さな青い花が一つ多い。",
+    "source": "メトロポリタン美術館の作品画像（89.15.21）",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/437881",
+    "altClue": "右の黄色いもようの左に、五まいの花びらの青い花があります。",
+    "explanation": "この模写では、敷物に青い花がもう一つ描かれています。館の作品では、そこは赤い地の色だけです。"
+   },
+   "hints": [
+    "1660年代のはじめ、オランダの室内を描いた油絵です。窓の光と、壁や机の上の物の置きかたも見どころです。",
+    "画面の右下、机の敷物を見てみましょう。",
+    "敷物の右の黄色いもようと、その左の赤い所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-3a7942eb",
+   "artId": "zurbaran-nazareth",
+   "asset": "assets/art/3a7942eb984b.jpg",
+   "sha256": "3a7942eb984ba1aa7b384c2c70bc26bf82de70a96049a1bec2fc7aead4a96cbd",
+   "width": 1800,
+   "height": 1336,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8917,
+     "y": 0.3907,
+     "w": 0.0556,
+     "h": 0.0846
+    }
+   ],
+   "evidence": {
+    "visual": "右の花の、いちばん上に開いた白いユリがない。",
+    "source": "クリーブランド美術館の作品画像（1960.117）",
+    "sourceUrl": "https://clevelandart.org/art/1960.117",
+    "altClue": "桃色の花の右上が、暗い壁だけになっています。",
+    "explanation": "この模写では、上のほうで正面を向く白いユリがありません。館の作品では、六つに開いたユリが、暗い壁の前で明るく目立ちます。"
+   },
+   "hints": [
+    "1640年ごろ、スペインの油絵です。静かな部屋に、いくつもの小物が間をあけて置かれています。",
+    "画面の右の端、花のあたりを見てみましょう。",
+    "左の桃色の花の、すぐ右上を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d432826c",
+   "artId": "zurbaran-nazareth",
+   "asset": "assets/art/d432826cddb6.jpg",
+   "sha256": "d432826cddb6c73a6b7f48bc4c7572602d4398f781199a2690e4b53a6e857e27",
+   "width": 1800,
+   "height": 1336,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4444,
+     "y": 0.2799,
+     "w": 0.0583,
+     "h": 0.0786
+    }
+   ],
+   "evidence": {
+    "visual": "机の上の、ななめに立てかけた本の表紙が緑色。",
+    "source": "クリーブランド美術館の作品画像（1960.117）",
+    "sourceUrl": "https://clevelandart.org/art/1960.117",
+    "altClue": "机の上から、あざやかな赤い色が消えています。",
+    "explanation": "この模写では、立てかけた小さな本が緑色です。館の作品では、表紙はあざやかな赤で、母の服の色とひびき合います。"
+   },
+   "hints": [
+    "1640年ごろ、スペインの油絵です。静かな部屋に、いくつもの小物が間をあけて置かれています。",
+    "机の右のほう、本が重なる所を見てみましょう。",
+    "厚い本に立てかけた、小さな本の表紙の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-93003a2c",
+   "artId": "zurbaran-nazareth",
+   "asset": "assets/art/93003a2c08f8.jpg",
+   "sha256": "93003a2c08f836838a0d6c86da18a9bacd3bc9a9418559f5bab68adc556a4581",
+   "width": 1800,
+   "height": 1336,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8206,
+     "y": 0.8862,
+     "w": 0.0339,
+     "h": 0.0487
+    }
+   ],
+   "evidence": {
+    "visual": "左の白いハトの羽に、黒いもようがある。",
+    "source": "クリーブランド美術館の作品画像（1960.117）",
+    "sourceUrl": "https://clevelandart.org/art/1960.117",
+    "altClue": "二羽のハトの、どちらの羽にも黒い所があります。",
+    "explanation": "この模写では、左のハトの羽に黒いもようが一つついています。館の作品では、左のハトの羽はまっ白です。"
+   },
+   "hints": [
+    "1640年ごろ、スペインの油絵です。静かな部屋に、いくつもの小物が間をあけて置かれています。",
+    "画面の右下、床の鳥を見てみましょう。",
+    "二羽のハトの羽のもようを、一羽ずつ、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c1847355",
+   "artId": "seurat-lighthouse-honfleur",
+   "asset": "assets/art/c18473554ae8.jpg",
+   "sha256": "c18473554ae8f41d1fe7aae15db681b0680d141c2b99982377254a2e9e469d67",
+   "width": 1800,
+   "height": 1465,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8828,
+     "y": 0.3092,
+     "w": 0.1172,
+     "h": 0.0737
+    }
+   ],
+   "evidence": {
+    "visual": "右の小屋の屋根が、青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.33）",
+    "sourceUrl": "https://www.nga.gov/artworks/61383-lighthouse-honfleur",
+    "altClue": "大きな建物の前に、だいだい色の広い面が見当たりません。",
+    "explanation": "この模写では、小屋の屋根が青くなっています。館の作品では、だいだい色の屋根が、青い影の多い建物の前で目を引きます。"
+   },
+   "hints": [
+    "1886年の夏、海べの町での作品です。小さな点の集まりで、たてと横の線をていねいに組み立てています。",
+    "画面の右の端、大きな建物の前を見てみましょう。",
+    "小屋のかたむいた屋根の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-1a3d6d35",
+   "artId": "seurat-lighthouse-honfleur",
+   "asset": "assets/art/1a3d6d358f2a.jpg",
+   "sha256": "1a3d6d358f2a79acaa19cc16ec44e2e967124f1bf9ac2325501688c54109d940",
+   "width": 1800,
+   "height": 1465,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8667,
+     "y": 0.1768,
+     "w": 0.0506,
+     "h": 0.0608
+    }
+   ],
+   "evidence": {
+    "visual": "大きな建物の屋根で、小さな窓が一つ少ない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.33）",
+    "sourceUrl": "https://www.nga.gov/artworks/61383-lighthouse-honfleur",
+    "altClue": "屋根にならぶ青い窓の間が、一か所だけ広くあいています。",
+    "explanation": "この模写では、屋根の窓が一つなくなっています。館の作品では、青い小窓が、同じくらいの間をあけてならびます。"
+   },
+   "hints": [
+    "1886年の夏、海べの町での作品です。小さな点の集まりで、たてと横の線をていねいに組み立てています。",
+    "画面の右上、大きな建物の屋根を見てみましょう。",
+    "屋根にならぶ小さな青い窓の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-5a0431d2",
+   "artId": "seurat-lighthouse-honfleur",
+   "asset": "assets/art/5a0431d2bf3d.jpg",
+   "sha256": "5a0431d2bf3d45f4d4f6e728f8ef15de635e6ec936c76cec26baea547da3ba45",
+   "width": 1800,
+   "height": 1465,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2411,
+     "y": 0.4792,
+     "w": 0.0389,
+     "h": 0.0498
+    }
+   ],
+   "evidence": {
+    "visual": "桟橋の手前の海に、小さな帆の船が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.33）",
+    "sourceUrl": "https://www.nga.gov/artworks/61383-lighthouse-honfleur",
+    "altClue": "桟橋と砂浜の間の水に、三角の帆の暗い形がうかんでいます。",
+    "explanation": "この模写では、桟橋の下の海に、小さな船がもう一ついます。館の作品では、そこには静かな水だけが広がります。"
+   },
+   "hints": [
+    "1886年の夏、海べの町での作品です。小さな点の集まりで、たてと横の線をていねいに組み立てています。",
+    "灯台の左下、海の手前のほうを見てみましょう。",
+    "桟橋と砂浜にはさまれた水の上を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-dc3035ca",
+   "artId": "renoir-madame-monet-son",
+   "asset": "assets/art/dc3035ca6d3f.jpg",
+   "sha256": "dc3035ca6d3f7d76d7c4e13cdcfefd62e3797267fd1d31ae37e37887315d13f8",
+   "width": 1800,
+   "height": 1324,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3672,
+     "y": 0.0476,
+     "w": 0.0656,
+     "h": 0.0997
+    }
+   ],
+   "evidence": {
+    "visual": "女性の帽子の花飾りが、黄色い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.60）",
+    "sourceUrl": "https://www.nga.gov/artworks/52204-madame-monet-and-her-son",
+    "altClue": "帽子の黒い飾りの右に、桃色や赤が見当たりません。",
+    "explanation": "この模写では、帽子の花飾りが黄色です。館の作品では、桃色と赤の花飾りが、白と水色の帽子を明るくします。"
+   },
+   "hints": [
+    "1874年、友人の家族を庭で描いた作品です。人のまわりに何がいるかも見どころです。",
+    "画面の上のほう、女性の頭のあたりを見てみましょう。",
+    "帽子の上の花飾りの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6d8709a5",
+   "artId": "renoir-madame-monet-son",
+   "asset": "assets/art/6d8709a5d1d6.jpg",
+   "sha256": "6d8709a5d1d63605ef1690611032e5571163c75f0a7f54e9f64a13c4597cc651",
+   "width": 1800,
+   "height": 1324,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3056,
+     "y": 0.4018,
+     "w": 0.0733,
+     "h": 0.0733
+    }
+   ],
+   "evidence": {
+    "visual": "扇の右がわの、濃い青の所が、赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.60）",
+    "sourceUrl": "https://www.nga.gov/artworks/52204-madame-monet-and-her-son",
+    "altClue": "扇の左の端にも右にも、赤い色があります。",
+    "explanation": "この模写では、扇の右の青が赤に変わっています。館の作品では、左の端の赤に対して、右には濃い青がのぞきます。"
+   },
+   "hints": [
+    "1874年、友人の家族を庭で描いた作品です。人のまわりに何がいるかも見どころです。",
+    "女性がひざの上に持つ、扇を見てみましょう。",
+    "扇の右がわ、骨の上にある濃い色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-55b7a8b7",
+   "artId": "renoir-madame-monet-son",
+   "asset": "assets/art/55b7a8b7da63.jpg",
+   "sha256": "55b7a8b7da6384c8348c8e494f9654acef10be59d6f6cb0c7e2adca638f58c25",
+   "width": 1800,
+   "height": 1324,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0794,
+     "y": 0.0431,
+     "w": 0.0406,
+     "h": 0.0468
+    }
+   ],
+   "evidence": {
+    "visual": "左上の花だんで、赤い花が一つ少ない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.60）",
+    "sourceUrl": "https://www.nga.gov/artworks/52204-madame-monet-and-her-son",
+    "altClue": "右の赤い花のかたまりの下に、丸い花の形が見当たりません。",
+    "explanation": "この模写では、花だんの赤い花が一つありません。館の作品では、右のかたまりの下に、丸く赤い花がさいています。"
+   },
+   "hints": [
+    "1874年、友人の家族を庭で描いた作品です。人のまわりに何がいるかも見どころです。",
+    "画面の左上、花だんを見てみましょう。",
+    "花だんの右がわにさく赤い花の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4f8b9bae",
+   "artId": "cezanne-milk-jug-fruit",
+   "asset": "assets/art/4f8b9bae228f.jpg",
+   "sha256": "4f8b9bae228fbb491eb7034aa284f795cf2eff8612a8b952a99c8988255df05e",
+   "width": 1800,
+   "height": 1510,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2383,
+     "y": 0.2848,
+     "w": 0.06,
+     "h": 0.1093
+    }
+   ],
+   "evidence": {
+    "visual": "ミルク入れの白い面に、上の緑の葉がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1972.9.5）",
+    "sourceUrl": "https://www.nga.gov/artworks/53123-still-life-milk-jug-and-fruit",
+    "altClue": "赤い線の上が、クリーム色の面だけになっています。",
+    "explanation": "この模写では、ミルク入れの上の葉のもようがありません。館の作品では、赤い線の上に、大きな緑の葉が描かれています。"
+   },
+   "hints": [
+    "1900年ごろの静物です。画家は、物の高さや置き場所のつり合いを、じっくり考えました。",
+    "机の左がわ、ミルク入れの明るい面を見てみましょう。",
+    "明るい面にあるもようの数と場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6f136157",
+   "artId": "cezanne-milk-jug-fruit",
+   "asset": "assets/art/6f13615797f8.jpg",
+   "sha256": "6f13615797f8d7877528becf74b33c56a3da65483c657ac23e850029f3046013",
+   "width": 1800,
+   "height": 1510,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5406,
+     "y": 0.2543,
+     "w": 0.0772,
+     "h": 0.0576
+    }
+   ],
+   "evidence": {
+    "visual": "グラスの中の白い光が、左にずれている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1972.9.5）",
+    "sourceUrl": "https://www.nga.gov/artworks/53123-still-life-milk-jug-and-fruit",
+    "altClue": "白い光が、グラスの右の内がわではなく、まん中にあります。",
+    "explanation": "この模写では、グラスの白い光がまん中へ動いています。館の作品では、光は右のふちの近くにあります。"
+   },
+   "hints": [
+    "1900年ごろの静物です。画家は、物の高さや置き場所のつり合いを、じっくり考えました。",
+    "果物の山の右上、うしろのグラスを見てみましょう。",
+    "グラスの右のふちと白い光とのすきまを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-84b23d12",
+   "artId": "cezanne-milk-jug-fruit",
+   "asset": "assets/art/84b23d12b761.jpg",
+   "sha256": "84b23d12b7614ee3411fb6ed6744acedf0b7d338b55cb62da233f93898abefbf",
+   "width": 1800,
+   "height": 1510,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6994,
+     "y": 0.7642,
+     "w": 0.0339,
+     "h": 0.0351
+    }
+   ],
+   "evidence": {
+    "visual": "机の右の角にある、小さな三角が緑色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1972.9.5）",
+    "sourceUrl": "https://www.nga.gov/artworks/53123-still-life-milk-jug-and-fruit",
+    "altClue": "ななめの青い線の根もとに、赤い色が見当たりません。",
+    "explanation": "この模写では、机の角の小さな三角が緑色です。館の作品では、そこに小さな赤がのぞき、果物の赤とひびき合います。"
+   },
+   "hints": [
+    "1900年ごろの静物です。画家は、物の高さや置き場所のつり合いを、じっくり考えました。",
+    "机の右の手前、角のあたりを見てみましょう。",
+    "ななめの青い線の根もとにある、小さな三角の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-7eccd23c",
+   "artId": "degas-dance-class",
+   "asset": "assets/art/7eccd23c63ce.jpg",
+   "sha256": "7eccd23c63ce27af035decf32dc821d83aa196bddfb062abcdd58b5e95532730",
+   "width": 1659,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8963,
+     "y": 0.2317,
+     "w": 0.0856,
+     "h": 0.0839
+    }
+   ],
+   "evidence": {
+    "visual": "右の奥にすわる女性の服が、青い。",
+    "source": "メトロポリタン美術館の作品画像（1987.47.1）",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/438817",
+    "altClue": "先生の頭の右上に、広い赤の面が見当たりません。",
+    "explanation": "この模写では、奥の女性の服が青くなっています。館の作品では、だいだいがかった赤い服で、人の集まりの中で目を引きます。"
+   },
+   "hints": [
+    "1874年の作品です。広い稽古場の中で、人や物の置き方が細かく考えられています。",
+    "画面の右上、奥に集まる人たちを見てみましょう。",
+    "先生の頭の右上にいる女性の、服の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-97dfda09",
+   "artId": "degas-dance-class",
+   "asset": "assets/art/97dfda09390f.jpg",
+   "sha256": "97dfda09390fb6a27822cfc549c06921d396495d2df1e09b70c3174ced25c833",
+   "width": 1659,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2966,
+     "y": 0.3206,
+     "w": 0.044,
+     "h": 0.0428
+    }
+   ],
+   "evidence": {
+    "visual": "手前の踊り子の髪に、左の桃色の花がない。",
+    "source": "メトロポリタン美術館の作品画像（1987.47.1）",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/438817",
+    "altClue": "黒い髪の飾りが、右の赤い花だけになっています。",
+    "explanation": "この模写では、髪の左の花がありません。館の作品では、右の大きな赤い花のほかに、左にも桃色の小さな花がついています。"
+   },
+   "hints": [
+    "1874年の作品です。広い稽古場の中で、人や物の置き方が細かく考えられています。",
+    "手前でうつむく踊り子の、頭のあたりを見てみましょう。",
+    "黒い髪についた飾りの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-cf93f0b0",
+   "artId": "degas-dance-class",
+   "asset": "assets/art/cf93f0b097d4.jpg",
+   "sha256": "cf93f0b097d4af82b2013fce95b15e0b6dc359b1c1900d7d6cc8d79c369c5cb7",
+   "width": 1659,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7185,
+     "y": 0.5367,
+     "w": 0.038,
+     "h": 0.0256
+    }
+   ],
+   "evidence": {
+    "visual": "床に落ちた白い小さなものが、一つ多い。",
+    "source": "メトロポリタン美術館の作品画像（1987.47.1）",
+    "sourceUrl": "https://www.metmuseum.org/art/collection/search/438817",
+    "altClue": "もとからある白いものの右下に、もう一つ白い形があります。",
+    "explanation": "この模写では、床の白い小さなものが二つあります。館の作品では、踊り子たちの足もとの広い床に、一つだけ落ちています。"
+   },
+   "hints": [
+    "1874年の作品です。広い稽古場の中で、人や物の置き方が細かく考えられています。",
+    "画面のまん中より右、広くあいた床を見てみましょう。",
+    "床に落ちている白い小さなものの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-0e7c46f1",
+   "artId": "cassatt-blue-armchair",
+   "asset": "assets/art/0e7c46f11f3d.jpg",
+   "sha256": "0e7c46f11f3d74237445c2c1dab32e35dad91d9ddd2cd1f2bdc6a6e5b61fee22",
+   "width": 1800,
+   "height": 1206,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1644,
+     "y": 0.84,
+     "w": 0.0378,
+     "h": 0.1012
+    }
+   ],
+   "evidence": {
+    "visual": "左の椅子の下のほうにある、赤いもようが黄色い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.18）",
+    "sourceUrl": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+    "altClue": "署名の右上の、ほのおのような形が、からしに近い黄色です。",
+    "explanation": "この模写では、椅子のすそのもようが黄色です。館の作品では、ほのおのような形の濃い赤が、青緑の布に目立ちます。"
+   },
+   "hints": [
+    "1878年の作品です。画家は、部屋の中の何をどこに置くかを、何度も考え直しました。",
+    "画面の左下、手前の椅子の布を見てみましょう。",
+    "署名の右上にある、たてに長いもようの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-1ad565b2",
+   "artId": "cassatt-blue-armchair",
+   "asset": "assets/art/1ad565b2972c.jpg",
+   "sha256": "1ad565b2972c8fbb946ea1489118d055f6496c07d5240c6fd6294e68b49e7c61",
+   "width": 1800,
+   "height": 1206,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.685,
+     "y": 0.7828,
+     "w": 0.0522,
+     "h": 0.0647
+    }
+   ],
+   "evidence": {
+    "visual": "右の足のくつ下に、上の赤いしまがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.18）",
+    "sourceUrl": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+    "altClue": "くつ下の上のほうが、黒や緑の暗い色だけになっています。",
+    "explanation": "この模写では、画面で右に見える足の、上の赤いしまがありません。館の作品では、赤いしまがくつ下の上と下にあります。"
+   },
+   "hints": [
+    "1878年の作品です。画家は、部屋の中の何をどこに置くかを、何度も考え直しました。",
+    "女の子の足もとを見てみましょう。",
+    "右に見えるくつ下の、赤いしまの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-57d3b37a",
+   "artId": "cassatt-blue-armchair",
+   "asset": "assets/art/57d3b37aba74.jpg",
+   "sha256": "57d3b37aba74d0696412b589e22a3774789e276ad864f4d1d11ff0dbb87cc1f2",
+   "width": 1800,
+   "height": 1206,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5917,
+     "y": 0.7272,
+     "w": 0.03,
+     "h": 0.0489
+    }
+   ],
+   "evidence": {
+    "visual": "座る所の布に、小さな赤いもようが一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.18）",
+    "sourceUrl": "https://www.nga.gov/artworks/61368-little-girl-blue-armchair",
+    "altClue": "女の子の足と足の間の青緑に、赤い点があります。",
+    "explanation": "この模写では、椅子の布に小さな赤いもようがもう一つあります。館の作品では、そこは青緑の筆の線だけです。"
+   },
+   "hints": [
+    "1878年の作品です。画家は、部屋の中の何をどこに置くかを、何度も考え直しました。",
+    "女の子の、二本の足の間を見てみましょう。",
+    "桃色のもようの下にある青緑の布を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-0a56ac15",
+   "artId": "turner-mortlake-terrace",
+   "asset": "assets/art/0a56ac15a6ec.jpg",
+   "sha256": "0a56ac15a6ec0445b66d86430a3f18f964e7d2f00aaf69e39f776794333fee42",
+   "width": 1800,
+   "height": 1352,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3094,
+     "y": 0.6694,
+     "w": 0.0322,
+     "h": 0.0821
+    }
+   ],
+   "evidence": {
+    "visual": "左の木の右に、立っている人がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.109）",
+    "sourceUrl": "https://www.nga.gov/collection/art-object-page.116.html",
+    "altClue": "木の左にすわる人だけが残り、右は明るい川だけです。",
+    "explanation": "この模写では、木のそばに立つ人がいません。館の作品では、太い木をはさんで、左にすわる人、右に立つ人が見えます。"
+   },
+   "hints": [
+    "1827年に発表された、夕方の川べりの景色です。光の中に、小さなものがいくつも描かれています。",
+    "画面の左よりの並木、川べりの塀のあたりを見てみましょう。",
+    "太い木の幹の両がわにいる人を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e05596ab",
+   "artId": "turner-mortlake-terrace",
+   "asset": "assets/art/e05596abd54f.jpg",
+   "sha256": "e05596abd54fccca09f0d4c918e9429919385184cc3efc1445f2b7d0c9db329e",
+   "width": 1800,
+   "height": 1352,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2133,
+     "y": 0.7219,
+     "w": 0.0361,
+     "h": 0.0488
+    }
+   ],
+   "evidence": {
+    "visual": "芝生の上のいすの、赤い背が青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.109）",
+    "sourceUrl": "https://www.nga.gov/collection/art-object-page.116.html",
+    "altClue": "左の机のそばに、赤い色が見当たりません。",
+    "explanation": "この模写では、いすの背が青くなっています。館の作品では、あざやかな赤い背のいすが、緑の芝生の上で目を引きます。"
+   },
+   "hints": [
+    "1827年に発表された、夕方の川べりの景色です。光の中に、小さなものがいくつも描かれています。",
+    "画面の左、芝生の上に置かれた物を見てみましょう。",
+    "布がかかったいすの、背の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c8800254",
+   "artId": "turner-mortlake-terrace",
+   "asset": "assets/art/c88002546103.jpg",
+   "sha256": "c88002546103e308841e6548e50ccf71e71aa48ff2d4d7cf3e3b0c5859f5c2b5",
+   "width": 1800,
+   "height": 1352,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4839,
+     "y": 0.6923,
+     "w": 0.0339,
+     "h": 0.0377
+    }
+   ],
+   "evidence": {
+    "visual": "光る川のまん中に、小さな舟が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.109）",
+    "sourceUrl": "https://www.nga.gov/collection/art-object-page.116.html",
+    "altClue": "夕日のま下より少し右の水に、赤茶色の小さな形があります。",
+    "explanation": "この模写では、川の遠くに小さな舟がもう一ついます。館の作品では、そこは夕日の光をうつす水だけです。"
+   },
+   "hints": [
+    "1827年に発表された、夕方の川べりの景色です。光の中に、小さなものがいくつも描かれています。",
+    "画面のまん中、夕日の下の川を見てみましょう。",
+    "遠くの水にうかぶ小さな舟の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-59002bf4",
+   "artId": "homer-breezing-up",
+   "asset": "assets/art/59002bf440a4.jpg",
+   "sha256": "59002bf440a48e1ef3e300a30b87cda7a95274cc906b6b7d066df6bf2cff634f",
+   "width": 1800,
+   "height": 1133,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.865,
+     "y": 0.286,
+     "w": 0.0689,
+     "h": 0.0741
+    }
+   ],
+   "evidence": {
+    "visual": "右の空に、桃色の小さな雲がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1943.13.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/30228-breezing-fair-wind",
+    "altClue": "帆船の上の空が、灰色の雲だけになっています。",
+    "explanation": "この模写では、右の空の小さな雲がありません。館の作品では、帆船の上のほうに、光のあたった桃色の雲がぽつんとうかびます。"
+   },
+   "hints": [
+    "1870年代のアメリカの海の絵です。近くのものと遠くのものの組み合わせが、広さを作っています。",
+    "画面の右、帆船の上の空を見てみましょう。",
+    "灰色の空の中の、明るく小さな雲を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-eb68db19",
+   "artId": "homer-breezing-up",
+   "asset": "assets/art/eb68db1927cb.jpg",
+   "sha256": "eb68db1927cb9797c566194997ec1f7717ca59355d729fc18c123d10a2c482c6",
+   "width": 1800,
+   "height": 1133,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3833,
+     "y": 0.4219,
+     "w": 0.0583,
+     "h": 0.0627
+    }
+   ],
+   "evidence": {
+    "visual": "まん中で横を向く少年の帽子が、青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1943.13.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/30228-breezing-fair-wind",
+    "altClue": "四人の帽子の中で、一つだけ青い色をしています。",
+    "explanation": "この模写では、まん中の少年の帽子が青くなっています。館の作品では、少年の帽子は茶色で、服の色とよくなじみます。"
+   },
+   "hints": [
+    "1870年代のアメリカの海の絵です。近くのものと遠くのものの組み合わせが、広さを作っています。",
+    "舟の上の人たちの、頭のあたりを見てみましょう。",
+    "四人がかぶる帽子の色を、一つずつ、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a2b120a0",
+   "artId": "homer-breezing-up",
+   "asset": "assets/art/a2b120a08e5d.jpg",
+   "sha256": "a2b120a08e5d05a995640abc2f7b9e56d6b37d53881c26d40b7aee75d96f35b5",
+   "width": 1800,
+   "height": 1133,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7372,
+     "y": 0.6655,
+     "w": 0.03,
+     "h": 0.0432
+    }
+   ],
+   "evidence": {
+    "visual": "水平線に、小さな白い帆が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1943.13.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/30228-breezing-fair-wind",
+    "altClue": "小舟と右の帆船の間に、白い形が二つならびます。",
+    "explanation": "この模写では、水平線の白い帆が二つあります。館の作品では、遠くの白い帆は一つだけです。"
+   },
+   "hints": [
+    "1870年代のアメリカの海の絵です。近くのものと遠くのものの組み合わせが、広さを作っています。",
+    "小舟と右の帆船の間、水平線を見てみましょう。",
+    "水平線にうかぶ白い帆の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-09702b30",
+   "artId": "gogh-farmhouse-provence",
+   "asset": "assets/art/09702b30f5af.jpg",
+   "sha256": "09702b30f5afade8e67c905e4d04d48281bf278738c69a8e7840e56cd23d98d7",
+   "width": 1800,
+   "height": 1350,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7056,
+     "y": 0.4489,
+     "w": 0.1089,
+     "h": 0.0689
+    }
+   ],
+   "evidence": {
+    "visual": "石の門のとびらの、下の板が赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.34）",
+    "sourceUrl": "https://www.nga.gov/artworks/52178-farmhouse-provence",
+    "altClue": "白い道のつきあたりに、青緑の面が見当たりません。",
+    "explanation": "この模写では、とびらの下の板が赤くなっています。館の作品では、青緑の板が、黄色い積みわらの前で落ちついて見えます。"
+   },
+   "hints": [
+    "1888年の夏、南フランスでの作品です。広い景色の中に、人や建物の細かな形が見えます。",
+    "画面の右、石の門のあたりを見てみましょう。",
+    "二本の柱の間にある、とびらの下の板の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-452a4d4a",
+   "artId": "gogh-farmhouse-provence",
+   "asset": "assets/art/452a4d4a65af.jpg",
+   "sha256": "452a4d4a65af89ed2a5ef1fe498fab6fb9551bc754e24b76141633daeebf5252",
+   "width": 1800,
+   "height": 1350,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2389,
+     "y": 0.2637,
+     "w": 0.0311,
+     "h": 0.0496
+    }
+   ],
+   "evidence": {
+    "visual": "農家の右の建物に、小さな窓が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.34）",
+    "sourceUrl": "https://www.nga.gov/artworks/52178-farmhouse-provence",
+    "altClue": "屋根のすぐ下に、水色の窓が二つならんでいます。",
+    "explanation": "この模写では、右の建物の屋根の下に窓が二つあります。館の作品では、そこにある水色の窓は一つだけです。"
+   },
+   "hints": [
+    "1888年の夏、南フランスでの作品です。広い景色の中に、人や建物の細かな形が見えます。",
+    "画面の左、農家の壁を見てみましょう。",
+    "右の高い建物の、屋根のすぐ下にある窓の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-91e5e7c4",
+   "artId": "gogh-farmhouse-provence",
+   "asset": "assets/art/91e5e7c40d08.jpg",
+   "sha256": "91e5e7c40d083f98a2fcb3970817cda99381d912103ee0b687c11b64d5946491",
+   "width": 1800,
+   "height": 1350,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5228,
+     "y": 0.6719,
+     "w": 0.0356,
+     "h": 0.0504
+    }
+   ],
+   "evidence": {
+    "visual": "石の壁の前で、黄緑にかこまれた花が青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.34）",
+    "sourceUrl": "https://www.nga.gov/artworks/52178-farmhouse-provence",
+    "altClue": "まわりの花は赤いのに、一つだけ色がちがいます。",
+    "explanation": "この模写では、黄緑の葉にかこまれた花が青くなっています。館の作品では、この花も、まわりの花と同じ赤です。"
+   },
+   "hints": [
+    "1888年の夏、南フランスでの作品です。広い景色の中に、人や建物の細かな形が見えます。",
+    "画面のまん中より少し下、石の壁の手前の花を見てみましょう。",
+    "明るい黄緑にかこまれた花の色を、館の画像と比べてみましょう。"
+   ]
+  }
+ ]
+}

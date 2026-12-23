@@ -71,13 +71,14 @@ export function openNotebook(ctx, first) {
       r.met ? [h('p.friend', {'aria-label': `なかよし度 ${r.friendship}、${r.label}`}, h('b', {text: r.label}), h('span.pips', {}, [1, 2, 3, 4, 5].map(i => h('i' + (i <= r.level ? '.on' : '')))), h('small', {text: `なかよし度 ${r.friendship}`})), h('p.likes', {}, h('b', {text: 'よろこんだもの'}), h('span', {text: r.likes.length ? r.likes.join('、') : 'まだ分かりません。何か贈ってみましょう。'})), r.last && h('blockquote', {}, h('p', {text: r.last.reaction ?? r.last.comment}), r.last.hint && h('p', {text: r.last.hint}), h('cite', {text: `『${r.last.title}』で　${dayText(r.last.day)}`}))] : h('p.quiet', {text: r.note}))));
   }
 
+  const itemPic = id => { const p = h('img.item-pic', {src: `assets/items/${id}.png`, alt: '', draggable: false}); p.onerror = () => p.replaceWith(h('i.swatch.swatch-tool')); return p; };
   // 持ちもの -----------------------------------------------------------
   function itemsPage() {
     const s = getState(), groups = B.itemGroups(s, data), own = [...(s?.creations ?? [])].reverse(), tools = s?.tools ?? []; if (!groups.length && !own.length && !tools.length) return empty('かばんは、まだ空です', '花や貝がらを見つけたら、拾ってみましょう。');
     const WHERE = {bag: '手もと', given: '贈りました', sold: 'ゆずりました', wall: '飾っています'};
     return h('div.bag', {}, own.length > 0 && h('section', {}, h('h3', {text: `自分でかいた絵（${own.length}）`}), h('div.creations', {}, own.map(c => h('div.creation', {tabindex: '0'}, creation(c), h('b', {text: c.title || '題名なし'}), h('small', {text: c.location === 'given' && c.to ? `${senderName(c.to)}に贈りました` : WHERE[c.location] ?? ''}))))),
-      groups.map(g => h('section', {}, h('h3', {text: g.label}), h('div.items', {}, g.items.map(i => h('div.item', {tabindex: '0', 'aria-label': `${i.name}、${i.n}つ。${i.text ?? ''}`}, h('i.swatch.swatch-' + g.kind, {style: {'--c': /^#[0-9a-f]{3,8}$/i.test(i.color ?? '') ? i.color : '#cdb68d'}}), h('b', {text: i.name}), h('em', {text: `× ${i.n}`}), i.text && h('small', {text: i.text})))))),
-      tools.length > 0 && h('section', {}, h('h3', {text: '道具'}), h('div.items', {}, tools.map(t => h('div.item', {tabindex: '0'}, h('i.swatch.swatch-tool'), h('b', {text: B.itemName(t, data)}))))));
+      groups.map(g => h('section', {}, h('h3', {text: g.label}), h('div.items', {}, g.items.map(i => h('div.item', {tabindex: '0', 'aria-label': `${i.name}、${i.n}つ。${i.text ?? ''}`}, itemPic(i.id), h('b', {text: i.name}), h('em', {text: `× ${i.n}`}), i.text && h('small', {text: i.text})))))),
+      tools.length > 0 && h('section', {}, h('h3', {text: '道具'}), h('div.items', {}, tools.map(t => h('div.item', {tabindex: '0'}, itemPic(t), h('b', {text: B.itemName(t, data)}))))));
   }
 
   // 記録 ---------------------------------------------------------------

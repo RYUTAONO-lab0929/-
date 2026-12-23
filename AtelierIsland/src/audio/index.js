@@ -126,5 +126,5 @@ export function createAudio({cues,makeContext=()=>new AudioContext(),makeMedia=(
     }
   }
   return {resume,setContext,setVolumes,duck,now:()=>closed?null:player?.now()??null,
-    sfx:name=>{if(!closed) synth?.sfx(name)},dispose}
+    sfx:name=>{if(!closed) synth?.sfx(name)},step:surface=>{if(!closed) synth?.step(surface)},dispose}
 }

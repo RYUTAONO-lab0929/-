@@ -2,7 +2,7 @@
 import {h, fill, button} from './dom.js';
 import {ACTIONS, ACTION_LABELS, resolveKeys, rebind, keyLabel, keysToSave, PAD_LABELS} from './input.js';
 import {errorText} from './rules.js';
-export const DEFAULTS = {textScale: 1, captions: true, reducedMotion: false, uiHiddenInViewing: false, volumes: {music: .7, ambience: .7, sfx: .8}};
+export const DEFAULTS = {textScale: 1, captions: true, reducedMotion: false, uiHiddenInViewing: false, footsteps: true, effects: true, volumes: {music: .7, ambience: .7, sfx: .8}};
 const PAD = [['interact', '調べる・決める・しるし'], ['back', 'もどる'], ['compare', '見くらべる'], ['notebook', '手帳／絵とボタンの行き来'], ['tabPrev', '前の項目'], ['tabNext', '次の項目'], ['zoomOut', '離れる'], ['zoomIn', '近づく'], ['reticle', '歩く・照準'], ['pan', '絵を送る'], ['menu', '設定']];
 
 export function openSettings(ctx) {
@@ -23,7 +23,7 @@ export function openSettings(ctx) {
     return [h('h2.side-head', {text: 'Xboxコントローラー'}), h('dl.pad-list', {}, PAD.map(([a, l]) => h('div', {}, h('dt', {}, h(`kbd.key.pad-key`, {text: PAD_LABELS[a]})), h('dd', {text: l})))), h('h2.side-head', {text: 'キーボード'}), note, box, button('はじめのキーに戻す', () => { set({keys: null}); note.textContent = 'はじめのキーに戻しました。'; draw(); }, {kind: 'small', ic: 'undo'})];
   }
   const views = [['見やすさ', () => [slide('文字の大きさ', 1, 1.5, .1, () => settings().textScale, v => set({textScale: v}), pct), toggle('captions', '字幕', '足音や波など、音の様子を文字で出します'), toggle('reducedMotion', '動きをひかえめに', 'カメラと画面の動きを小さくします'), toggle('uiHiddenInViewing', '鑑賞中は表示を消す', '絵を見ているあいだ、道具と時計をかくします')]],
-    ['音', () => [['music', '音楽'], ['ambience', '波や雨'], ['sfx', '足音や道具']].map(([k, l]) => slide(l, 0, 1, .05, () => settings().volumes[k], v => { set({volumes: {...settings().volumes, [k]: v}}); sfx('bell'); }, pct))], ['操作', keysView]];
+    ['音', () => [...[['music', '音楽'], ['ambience', '波や雨'], ['sfx', '効果音']].map(([k, l]) => slide(l, 0, 1, .05, () => settings().volumes[k], v => { set({volumes: {...settings().volumes, [k]: v}}); sfx('bell'); }, pct)), toggle('footsteps', '足音を鳴らす', '歩く時の、ぽこぽこという音です'), toggle('effects', '効果音を鳴らす', 'ボタン、お金、道具などの音です')]], ['操作', keysView]];
   const body = h('div.page.scroll'), btns = views.map(([l], i) => h('button.tab', {role: 'tab', onclick: () => { sfx('ui.page'); go(i); }}, h('span', {text: l})));
   function go(i) { tab = i; shell.capture(null); btns.forEach((b, k) => b.setAttribute('aria-selected', String(k === i))); fill(body, views[i][1]()); body.scrollTop = 0; }
   const close = () => { sfx('ui.page'); l.close(); };

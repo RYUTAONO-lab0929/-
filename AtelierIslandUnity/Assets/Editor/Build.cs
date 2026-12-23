@@ -16,5 +16,5 @@ public static class Build
         Setup(); const string app = "Build/AtelierIsland.app"; var r = BuildPipeline.BuildPlayer(new[] {Scene}, app, BuildTarget.StandaloneOSX, BuildOptions.None); if (r.summary.result != BuildResult.Succeeded) { Debug.LogError("書き出し失敗"); EditorApplication.Exit(1); return; }
         string from = Path.GetFullPath("../AtelierIsland"), to = app + "/Contents/Resources/Data/StreamingAssets/game"; foreach (var d in new[] {"data", "assets"}) Copy(Path.Combine(from, d), Path.Combine(to, d)); Debug.Log("書き出し完了 " + app);
     }
-    static void Copy(string a, string b) { Directory.CreateDirectory(b); foreach (var f in Directory.GetFiles(a)) File.Copy(f, Path.Combine(b, Path.GetFileName(f)), true); foreach (var d in Directory.GetDirectories(a)) if (Path.GetFileName(d) != "parts") Copy(d, Path.Combine(b, Path.GetFileName(d))); }
+    static void Copy(string a, string b) { Directory.CreateDirectory(b); foreach (var f in Directory.GetFiles(a)) File.Copy(f, Path.Combine(b, Path.GetFileName(f)), true); foreach (var d in Directory.GetDirectories(a)) if (Path.GetFileName(d) is not ("parts" or "hard")) Copy(d, Path.Combine(b, Path.GetFileName(d))); }
 }

@@ -65,4 +65,10 @@ const PIECE = {
   'decor-arch': `<path d="M7 44V22a17 17 0 0 1 34 0v22h-8V23a9 9 0 0 0-18 0v21z" ${C} ${S}/>`, 'decor-statue': `<path d="M12 37h24v7H12zM17 37c-2-8 0-13 3-16h8c3 3 5 8 3 16z" ${C} ${S}/><circle cx="24" cy="13" r="7" ${C} ${S}/>`,
   'decor-easel': `<path d="M24 4v8M14 44l8-34M34 44l-8-34M24 32v12" fill="none" stroke="#3a2820" stroke-width="3" stroke-linecap="round"/><path d="M10 12h28v19H10z" ${C} ${S}/><path d="M14 27l6-8 5 5 4-4 5 7z" fill="#fffaf0" ${S}/>`,
 };
-export function itemIcon(item) { const el = art(PIECE[item.id] ?? ITEMS[item.kind] ?? ITEMS.gift, '0 0 48 48', 'mk-item'); el.style.setProperty('--c', /^#[0-9a-f]{3,8}$/i.test(item.color ?? '') ? item.color : '#d9b45e'); return el; }
+export function itemIcon(item) {
+  if (item?.id && !BROKEN.has(item.id)) { const pic = h('img.mk-item', {src: `assets/items/${item.id}.png`, alt: '', draggable: false}); pic.onerror = () => { BROKEN.add(item.id); pic.replaceWith(drawn(item)); }; return pic; }
+  return drawn(item);
+}
+const BROKEN = new Set();
+/** 絵が読めない時だけ使う、線の絵 */
+function drawn(item) { const el = art(PIECE[item.id] ?? ITEMS[item.kind] ?? ITEMS.gift, '0 0 48 48', 'mk-item'); el.style.setProperty('--c', /^#[0-9a-f]{3,8}$/i.test(item.color ?? '') ? item.color : '#d9b45e'); return el; }

@@ -1,7 +1,7 @@
 /* 作る画面。色と大きさの変数は ui.css のものだけを使う。読み込み順に左右されないよう .aj-ui を重ねる */
 .aj-ui.aj-ui{
   .aj-mk-pixels{display:block;width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated}
-  .aj-mk-item{width:100%;height:100%;display:block}
+  .aj-mk-item{width:100%;height:100%;display:block;object-fit:contain}
   .aj-mk-where{display:flex;gap:4px 16px;align-items:baseline;flex-wrap:wrap;font-size:var(--s1);color:#f7e6cd;line-height:1.4}.aj-mk-where b{color:#fff5e2;font-size:var(--s2)}
   .aj-mk-note{padding:3px 18px;border-radius:18px;background:var(--paper);color:var(--ink)!important;font-size:var(--s1)!important}
   .aj-velvet+.aj-bar-top .aj-ghost{white-space:nowrap}

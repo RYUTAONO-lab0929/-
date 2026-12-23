@@ -5,8 +5,16 @@ namespace Atelier.Play
     public sealed class Sound
     {
         readonly AudioSource[] mouth = new AudioSource[2]; readonly AudioSource sfx, rain; readonly Json cues; readonly float[] goal = new float[2]; readonly double[] from = new double[2], to = new double[2]; int now; string playing = ""; int ticket;
-        public float Music = .8f, Effects = .8f, Ambience = .6f; public string Playing => playing; readonly Dictionary<string, AudioClip> made = new Dictionary<string, AudioClip>();
-        public Sound(GameObject host, Json cues) { this.cues = cues; for (int i = 0; i < 2; i++) { mouth[i] = host.AddComponent<AudioSource>(); mouth[i].playOnAwake = false; } sfx = host.AddComponent<AudioSource>(); rain = host.AddComponent<AudioSource>(); rain.loop = true; rain.clip = Noise(); rain.volume = 0; rain.Play(); }
+        public bool EffectsOn = true, StepsOn = true; readonly Dictionary<string, List<AudioClip>> steps = new Dictionary<string, List<AudioClip>>(); int foot; public float Music = .8f, Effects = .8f, Ambience = .6f; public string Playing => playing; readonly Dictionary<string, AudioClip> made = new Dictionary<string, AudioClip>();
+        public Sound(GameObject host, Json cues) { this.cues = cues; for (int i = 0; i < 2; i++) { mouth[i] = host.AddComponent<AudioSource>(); mouth[i].playOnAwake = false; } sfx = host.AddComponent<AudioSource>(); rain = host.AddComponent<AudioSource>(); rain.loop = true; rain.clip = Noise(); rain.volume = 0; rain.Play(); LoadSteps(); }
+        /// 足音は、ブラウザ版の合成音を書き出したもの（assets/sfx）
+        async void LoadSteps()
+        {
+            foreach (var f in Directory.GetFiles(Path.Combine(Files.Root, "assets/sfx"), "step-*.wav").OrderBy(x => x)) { using var q = UnityWebRequestMultimedia.GetAudioClip("file://" + Uri.EscapeDataString(f).Replace("%2F", "/"), AudioType.WAV); var op = q.SendWebRequest(); while (!op.isDone) await Awaitable.NextFrameAsync(); if (q.result != UnityWebRequest.Result.Success) { Debug.LogWarning("足音を読めない: " + q.error); continue; } var k = Path.GetFileName(f).Split('-')[1]; if (!steps.ContainsKey(k)) steps[k] = new List<AudioClip>(); steps[k].Add(DownloadHandlerAudioClip.GetContent(q)); }
+        }
+        public int StepSounds => steps.Values.Sum(l => l.Count);
+        public void Step(string surface) { if (StepsOn) Foot(surface); }
+        void Foot(string surface) { if (steps.TryGetValue(surface, out var l) || steps.TryGetValue("grass", out l)) sfx.PlayOneShot(l[foot++ % l.Count], Effects); }
         Json Can(string id) { if (string.IsNullOrEmpty(id)) return Json.Null; var c = cues.Find(id); return c.Empty ? Json.Null : c["path"].S != null ? c : Can(c["sourceCueId"].S); }
         Json Hourly(int h, string w) { var c = cues.First(x => x["conditions"]["hour"].N == h && x["conditions"]["weather"].S == w); return c.Empty ? Json.Null : Can(c["id"].S); }
         /// 場面ごとの曲の候補から一つ選ぶ。ブラウザ版 src/audio/soundtrack.js と同じ
@@ -30,7 +38,7 @@ namespace Atelier.Play
         static readonly Dictionary<string, (float decay, float noise, int[] keys)> Notes = new Dictionary<string, (float, float, int[])> {{"frame.open", (.35f, 0, new[] {50, 57})}, {"frame.latch", (.12f, .5f, new[] {45})}, {"brush", (.25f, .9f, new[] {72})}, {"ui.tap", (.06f, .2f, new[] {75})}, {"ui.move", (.04f, .1f, new[] {70})}, {"ui.page", (.18f, .9f, new[] {60})}, {"paper", (.2f, .9f, new[] {64})}, {"coin", (.4f, 0, new[] {88, 93})}, {"bell", (1.4f, 0, new[] {76, 83, 88})}, {"stamp", (.15f, .4f, new[] {48, 60})}, {"step.stone", (.05f, .8f, new[] {55})}, {"step.wood", (.06f, .6f, new[] {48})}, {"step.grass", (.07f, 1f, new[] {60})}, {"step.sand", (.08f, 1f, new[] {52})}, {"step.marble", (.05f, .5f, new[] {67})}};
         public void Sfx(string n)
         {
-            if (!Notes.TryGetValue(n, out var v)) return; if (!made.TryGetValue(n, out var c)) { int len = (int)(44100 * (v.decay * 3 + .09f * v.keys.Length)); var d = new float[len]; var r = new System.Random(n.Length); for (int k = 0; k < v.keys.Length; k++) { float f = 440 * Mathf.Pow(2, (v.keys[k] - 69) / 12f), low = 0; for (int i = (int)(k * .084f * 44100); i < len; i++) { float t = i / 44100f - k * .084f, e = Mathf.Exp(-t / v.decay * 2.2f) * Mathf.Min(1, t * 300); low += ((float)r.NextDouble() * 2 - 1 - low) * .35f; d[i] += e * .3f * ((1 - v.noise) * (Mathf.Sin(t * f * 6.283f) + .3f * Mathf.Sin(t * f * 12.566f)) + v.noise * low * 1.6f); } } c = AudioClip.Create(n, len, 1, 44100, false); c.SetData(d, 0); made[n] = c; }
+            if (!EffectsOn) return; if (n.StartsWith("step.")) { Foot(n.Substring(5)); return; } if (!Notes.TryGetValue(n, out var v)) return; if (!made.TryGetValue(n, out var c)) { int len = (int)(44100 * (v.decay * 3 + .09f * v.keys.Length)); var d = new float[len]; var r = new System.Random(n.Length); for (int k = 0; k < v.keys.Length; k++) { float f = 440 * Mathf.Pow(2, (v.keys[k] - 69) / 12f), low = 0; for (int i = (int)(k * .084f * 44100); i < len; i++) { float t = i / 44100f - k * .084f, e = Mathf.Exp(-t / v.decay * 2.2f) * Mathf.Min(1, t * 300); low += ((float)r.NextDouble() * 2 - 1 - low) * .35f; d[i] += e * .3f * ((1 - v.noise) * (Mathf.Sin(t * f * 6.283f) + .3f * Mathf.Sin(t * f * 12.566f)) + v.noise * low * 1.6f); } } c = AudioClip.Create(n, len, 1, 44100, false); c.SetData(d, 0); made[n] = c; }
             sfx.PlayOneShot(c, Effects);
         }
     }

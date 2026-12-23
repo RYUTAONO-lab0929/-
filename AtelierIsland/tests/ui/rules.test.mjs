@@ -11,8 +11,8 @@ test('推理の理由は、保存しても選択とメモに戻る', () => {
   const r = R.joinReason(['形や姿がちがう', '筆づかいがちがう'], ' 帽子が低い '); assert.deepEqual(R.splitReason(r, 'altered'), {picked: ['形や姿がちがう', '筆づかいがちがう'], memo: '帽子が低い'});
   assert.equal(R.normalVerdict('真作'), 'original'); assert.equal(R.normalVerdict('altered'), 'altered'); assert.equal(R.normalVerdict(undefined), null);
 });
-test('判定の言葉は、まちがいでも責めない', () => {
-  for (const truth of ['original', 'altered']) for (const correct of [true, false]) for (const regionHit of [true, false]) { const w = R.verdictWords({truth, correct, regionHit}); assert.ok(w.head && w.line && w.own); assert.doesNotMatch(w.line, /不正解|残念|失敗|偽物/); assert.equal(/模写/.test(w.head), truth === 'altered'); }
+test('判定の言葉は責めない。偽物という言葉は、つかまされた時だけ使う', () => {
+  for (const truth of ['original', 'altered']) for (const correct of [true, false]) for (const regionHit of [true, false]) { const w = R.verdictWords({truth, correct, regionHit}); assert.ok(w.head && w.line && w.own); assert.doesNotMatch(w.line, truth === 'altered' && !correct ? /不正解|残念|失敗/ : /不正解|残念|失敗|偽物/); assert.equal(/模写/.test(w.head), truth === 'altered'); }
 });
 test('模写の札には必ず模写研究と出る', () => {
   assert.deepEqual(R.withNote({kind: 'study'}, ' くらべてみて '), ['模写研究', 'くらべてみて']); assert.equal(R.noteOf({labels: ['模写研究', 'くらべてみて']}), 'くらべてみて'); assert.deepEqual(R.withNote({kind: 'study'}, ''), ['模写研究']);

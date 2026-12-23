@@ -61,7 +61,7 @@ namespace Atelier.Play
             if (type is "exhibit.open" or "exhibit.close") ShowExhibit(); var day = State["clock"]["lastDayKey"].S; if (day != shownDay) { shownDay = day; SyncGathered(); }
             if (type.StartsWith("project") || type.StartsWith("decor") || type.StartsWith("instance") || type.StartsWith("festival") || type == "exhibit.close" || events.Rows.Any(e => e["type"].S == "chapter.done")) SyncWorld(); if (type != "player.move" && type != "tick") Refresh();
         }
-        void ApplySettings() { var s = State["settings"]; var v = s["volumes"]; float V(string k, float d) => v[k].IsNumber ? (float)v[k].N : d; Sound.Music = V("music", .8f); Sound.Effects = V("sfx", .8f); Sound.Ambience = V("ambience", .6f); Ui.Still = s["reducedMotion"].B; Ui.Captions = s["captions"].Empty || s["captions"].B; }
+        void ApplySettings() { var s = State["settings"]; var v = s["volumes"]; float V(string k, float d) => v[k].IsNumber ? (float)v[k].N : d; Sound.Music = V("music", .8f); Sound.Effects = V("sfx", .8f); Sound.Ambience = V("ambience", .6f); Sound.StepsOn = s["footsteps"].Empty || s["footsteps"].B; Sound.EffectsOn = s["effects"].Empty || s["effects"].B; Ui.Still = s["reducedMotion"].B; Ui.Captions = s["captions"].Empty || s["captions"].B; }
         static bool Away(string a) => a == "painting" || a == "abroad";
         public void SaveMove() { if (State == null || P.Area != State["player"]["area"].S && (Away(P.Area) || Away(State["player"]["area"].S))) return; Act("player.move", "area", P.Area, "x", P.X, "z", P.Z, "heading", P.Heading); moved = 0; }
 
@@ -76,7 +76,7 @@ namespace Atelier.Play
             var c = Clock(); Weather = WeatherFor(c); World.SetTime(c["hour"].N + c["minute"].N / 60); World.SetWeather(Weather); int h = (int)c["hour"].N; if (State != null) { var n = NextStep(); var p = n["progress"]; string aim = n.Empty ? null : n["text"].S + (p[1].N > 1 ? $"　{p[0]}/{p[1]}" : ""); Ui.Hud($"{Places[Area]}　{h}:{(int)c["minute"].N:00}　{(Weather == "rain" ? "雨" : Weather == "snow" ? "雪" : "晴れ")}", aim, $"{State["wallet"].N:N0} P"); }
             var ex = OpenIn(Area == "museum" ? "museum" : "gallery"); var track = Data["soundtrack"]; var now = Clock(); int turn = Sound.Turn(track, now["dayKey"].S, h, (int)now["minute"].N);
             var scene = Area switch {"gallery" => "gallery", "museum" => "piece.gallery-02", "abroad" => "piece.travel-02", "painting" => "piece.painting-01", _ => $"hour.{h:00}.{Weather}"}; var chosen = Area is "gallery" or "museum" ? ex["music"].S : null; // 展示に選んだ曲があれば、それを守る
-            Sound.Play(Sound.Select(h, Weather, Area, Viewing, chosen ?? Sound.Pick(track, scene, turn), !Started ? "title" : null, Live ?? (Viewing ? Sound.Pick(track, "viewing", turn) : null)));
+            Sound.Play(Sound.Select(h, Weather, Area, Viewing, chosen ?? Sound.Pick(track, scene, turn), !Started ? "opening" : null, Live ?? (Viewing ? Sound.Pick(track, "viewing", turn) : null)));
         }
         public static readonly Dictionary<string, string> Places = new Dictionary<string, string> {{"outdoor", "港"}, {"gallery", "展示室"}, {"museum", "大展示室"}, {"painting", "絵の中の岸"}, {"abroad", "海外の工房"}};
         public void SetArea(string a) { Area = a; World.SetArea(a); snap = true; Refresh(); }
@@ -106,7 +106,7 @@ namespace Atelier.Play
             var m = Input.Move; if (Free && Seated == null && EndLook == null && m.magnitude > .12f)
             {
                 double sp = 3.6 * Math.Min(1, m.magnitude), ang = Math.Atan2(m.x, m.y); var q = World.Collide(Area, P.X + Math.Sin(ang) * sp * dt, P.Z + Math.Cos(ang) * sp * dt, .32); double real = Math.Sqrt((q.x - P.X) * (q.x - P.X) + (q.z - P.Z) * (q.z - P.Z)) / Math.Max(dt, 1e-4);
-                P.X = q.x; P.Z = q.z; P.Heading = Turn(P.Heading, ang, 1 - Math.Exp(-14 * dt)); if (!walking) P.Body.Motion("walk"); P.Body.Speed(Math.Min(real, sp)); walking = true; moved += (float)real * dt; stepGap += (float)real * dt; if (stepGap > .85f) { stepGap = 0; Sound.Sfx("step." + World.Surface(Area, P.X, P.Z)); } if (moved > 6) SaveMove();
+                P.X = q.x; P.Z = q.z; P.Heading = Turn(P.Heading, ang, 1 - Math.Exp(-14 * dt)); if (!walking) P.Body.Motion("walk"); P.Body.Speed(Math.Min(real, sp)); walking = true; moved += (float)real * dt; stepGap += (float)real * dt; if (stepGap > .85f) { stepGap = 0; Sound.Step(World.Surface(Area, P.X, P.Z)); } if (moved > 6) SaveMove();
             }
             else if (walking) { P.Body.Motion("idle"); P.Body.Speed(0); walking = false; if (Free) SaveMove(); }
             foreach (var a in Actors.Values)

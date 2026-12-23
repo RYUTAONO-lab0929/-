@@ -91,12 +91,19 @@ namespace Atelier.Core
                 n=unchecked(n*1664525u+1013904223u);
                 return (int)(n/4294967296.0*size);
             }
-            var choices=works.Select(a=>data["variants"].Rows.Where(v=>v["artId"].Same(a["id"])).ToArray()).ToArray();
-            var selected=choices.Select(pool=>pool[Pick(pool.Length)]).ToArray();
+            // 船荷が進むほど、ちがいの小さい模写が来る。本物が来る割合は、模写の数が増えても変わらない（三つに一つ、かつ三点に一点は必ず）
+            var (from,to)=shipment<=2 ? (1,2) : shipment<=5 ? (1,3) : shipment<=9 ? (2,4) : (3,5);
+            var all=works.Select(a=>data["variants"].Rows.Where(v=>v["artId"].Same(a["id"])).ToArray()).ToArray();
+            var selected=all.Select(pool=>
+            {
+                var copies=pool.Where(v=>v["truth"].S=="altered").ToArray(); var fit=copies.Where(v=>v["difficulty"].N>=from && v["difficulty"].N<=to).ToArray();
+                bool real=Pick(3)==0; if (fit.Length==0) fit=copies; var copy=fit[Pick(fit.Length)];
+                return real ? pool.First(v=>v["truth"].S=="original") : copy;
+            }).ToArray();
             if (!selected.Any(v=>v["truth"].S=="original"))
             {
                 int i=Pick(3);
-                selected[i]=choices[i].First(v=>v["truth"].S=="original");
+                selected[i]=all[i].First(v=>v["truth"].S=="original");
             }
             var offers=A();
             for (int i=0;i<selected.Length;i++)

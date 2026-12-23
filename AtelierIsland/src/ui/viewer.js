@@ -3,7 +3,7 @@ import {h, cls, button, fill} from './dom.js';
 import * as V from './view.js';
 const PAD = 34, LENS = 220;
 
-export function createViewer({hint: badge, device, labels = {offer: 'この額の絵', reference: '図録の写真'}, onMarks, onMode, canMark = true, sfx = () => {}}) {
+export function createViewer({hint: badge, device, labels = {offer: 'この額の絵', reference: '図録の写真'}, onMarks, onMode, canMark = true, free = false, sfx = () => {}}) {
   let view = {cx: .5, cy: .5, s: 1}, img = null, box = null, mode = 'offer', points = [], regions = [], tool = null, lens = false, lensAt = null, steer = false, anim = 0, ret = null, axes = {lx: 0, ly: 0}, nudge = null, nudgeTimer = 0;
   const limits = {pad: PAD};
   const pane = key => {
@@ -133,7 +133,7 @@ export function createViewer({hint: badge, device, labels = {offer: 'この額�
   stage.addEventListener('pointerleave', () => { if (lens && !steer && !touch.size) { lensAt = null; draw(); } });
   stage.addEventListener('dblclick', e => { if (tool || !img) return; V.isFit(view, img, box, PAD) ? zoom(Math.max(2, 1 / view.s), local(e)) : fit(); });
   stage.addEventListener('wheel', e => { if (!img || !box) return; e.preventDefault(); cancelAnimationFrame(anim); view = V.zoomAt(view, img, box, V.wheelFactor(e), local(e), limits); draw(); }, {passive: false});
-  stage.addEventListener('focus', () => { if (stage.closest('.aj-ui')?.dataset.input === 'keys' && !steer) { device() === 'pad' ? setSteer(true) : say([badge('interact'), h('span', {text: 'で、絵にさわる'})], 4000); } });
+  stage.addEventListener('focus', () => { if (!free && stage.closest('.aj-ui')?.dataset.input === 'keys' && !steer) { device() === 'pad' ? setSteer(true) : say([badge('interact'), h('span', {text: 'で、絵にさわる'})], 4000); } });
   stage.addEventListener('blur', () => setSteer(false));
   const ro = new ResizeObserver(measure); ro.observe(stage);
 
@@ -148,7 +148,7 @@ export function createViewer({hint: badge, device, labels = {offer: 'この額�
     show({offer, reference, alt}) {
       img = {w: offer.w, h: offer.h}; for (const [k, v] of [['offer', offer], ['reference', reference]]) { P[k].pic.src = v.url; P[k].glass.src = v.url; P[k].pic.alt = `${alt}、${labels[k]}`; }
       cls(stage, 'empty', false); say(''); setTool(tool); box = null; measure(); view = V.fitView(img, box ?? {w: 1, h: 1}, PAD); ret = null; overlay();
-      if (steer || (document.activeElement === stage && device() === 'pad')) setSteer(true);
+      if (!free && (steer || (document.activeElement === stage && device() === 'pad'))) setSteer(true);
     },
     fail(retry) { cls(stage, 'empty', true); fill(note, h('span', {text: '絵をひらけませんでした。'}), button('もう一度', retry, {kind: 'small'})); },
     onAction(a, {active}) {
@@ -156,6 +156,7 @@ export function createViewer({hint: badge, device, labels = {offer: 'この額�
       if (a === 'zoomIn' || a === 'zoomOut') { zoom(a === 'zoomIn' ? 1.35 : 1 / 1.35, at); return true; }
       if (a === 'compare') { sfx('ui.tap'); setMode(mode === 'both' ? 'offer' : 'both'); if (steer) say(guide()); return true; }
       if (active !== stage || !img || !box) return false;
+      if (free) { if (!D[a]) return false; if (Math.hypot(axes.lx, axes.ly) < .3) { cancelAnimationFrame(anim); view = V.panBy(view, img, box, D[a][0] * 70, D[a][1] * 70, limits); draw(); } return true; }   // 照準なしで、絵そのものを動かす
       if (!steer) { if (a === 'interact' || (device() === 'pad' && D[a])) { setSteer(true); return true; } return false; }
       if (a === 'back') { if (device() === 'pad') return false; setSteer(false); return true; }
       if (a === 'interact') { if (canMark) markAt(ret); return true; }
@@ -166,6 +167,7 @@ export function createViewer({hint: badge, device, labels = {offer: 'この額�
       axes = a; if (!img || !box) return false; const z = V.triggerFactor(a.lt, a.rt, dt);
       if (Math.abs(z - 1) > 1e-4) { cancelAnimationFrame(anim); view = V.zoomAt(view, img, box, z, steer ? ret : mid(), limits); draw(); }
       if (active !== stage) return false;
+      if (free) { const m = V.stickStep(a.lx + a.rx, a.ly + a.ry, dt, 900); if (m.x || m.y) { cancelAnimationFrame(anim); view = V.panBy(view, img, box, -m.x, -m.y, limits); draw(); } return true; }
       const l = V.stickStep(a.lx, a.ly, dt, 560), r = V.stickStep(a.rx, a.ry, dt, 900); if (!steer && (l.x || l.y || r.x || r.y)) setSteer(true);
       if (r.x || r.y) { cancelAnimationFrame(anim); view = V.panBy(view, img, box, -r.x, -r.y, limits); draw(); }
       if (l.x || l.y) aim(l.x, l.y); flushNudge(); return true;

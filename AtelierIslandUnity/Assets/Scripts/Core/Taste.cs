@@ -43,10 +43,29 @@ namespace Atelier.Core
             return O("score",score,"band",Band(score,T),"themed",got[6].v>0,"over",over,"gains",ArrayOf(gains));
         }
         static string Band(double score,Json T) => score>=T["bands"]["love"].N?"love":score>=T["bands"]["like"].N?"like":"calm";
+        /// 偽物を本物と信じて買った時の、信用のへこみ。日がたつと少しずつ戻る
+        public static double Dent(Json s,Json data)
+        {
+            if (s["trust"].Empty || data["tastes"].Empty) return 0;
+            DateTime Day(Json d) => DateTime.ParseExact(d.S,"yyyy-MM-dd",System.Globalization.CultureInfo.InvariantCulture);
+            double days=Math.Max(0,(Day(s["clock"]["lastDayKey"])-Day(s["trust"]["day"])).TotalDays);
+            return Math.Max(0,s["trust"]["dent"].N-days*data["tastes"]["trust"]["perDay"].N);
+        }
+        /// 鑑定の結果を、信用となかよし度に映す。見ぬけなければ下がり、見立てが当たれば戻る
+        static void Judge(Json s,Json data,Json result,string day)
+        {
+            Json t=data["tastes"]["trust"]; double now=Dent(s,data); if (t.Empty) return;
+            if (result["truth"].S=="altered" && !result["correct"].B)
+            {
+                s["trust"]=O("dent",Math.Min(t["max"].N,now+t["hit"].N),"day",day);
+                foreach (var k in s["residents"].Keys) { var r=s["residents"][k]; if (r["met"].B) r["friendship"]=Math.Max(0,r["friendship"].N-t["friend"].N); }
+            }
+            else if (result["correct"].B && now>0) s["trust"]=O("dent",Math.Max(0,now-t["right"].N),"day",day);
+        }
         static double Chance(Json s,Json ex,Json data,string resident)
         {
             Json f=Fondness(s,ex,data,resident),v=data["tastes"]["visits"];
-            return Clamp(v["base"].N+Math.Floor(f["score"].N*v["rate"].N/100)-Math.Floor(f["over"].N/v["feeStep"].N),v["least"].N,v["most"].N);
+            return Clamp(v["base"].N+Math.Floor(f["score"].N*v["rate"].N/100)-Math.Floor(f["over"].N/v["feeStep"].N)-Dent(s,data),v["least"].N,v["most"].N);
         }
         static Json PickOne(Json list,uint n) => list[(int)(n%list.Length)];
         static Json Reaction(Json s,Json ex,Json data,string resident,string day)
@@ -75,9 +94,9 @@ namespace Atelier.Core
             var all=s["exhibitions"].Rows.SelectMany(e=>e["visits"].Rows).Where(v=>v["liking"].IsNumber)
                 .OrderBy(v=>v["day"].S,StringComparer.Ordinal).ToList();
             all=all.Skip(Math.Max(0,all.Count-20)).ToList();
-            if (all.Count==0) return Null;
-            double score=Math.Floor(all.Select((v,i)=>v["liking"].N*(i+1)).Sum()/(all.Count*(all.Count+1)/2));
-            return O("score",score,"visits",(double)all.Count,"band",Band(score,data["tastes"]));
+            double down=Dent(s,data); if (all.Count==0 && down==0) return Null;
+            double mean=all.Count>0 ? Math.Floor(all.Select((v,i)=>v["liking"].N*(i+1)).Sum()/(all.Count*(all.Count+1)/2)) : data["tastes"]["points"]["base"].N,score=Math.Max(0,mean-down);
+            return O("score",score,"visits",(double)all.Count,"down",down,"band",Band(score,data["tastes"]));
         }
     }
 }

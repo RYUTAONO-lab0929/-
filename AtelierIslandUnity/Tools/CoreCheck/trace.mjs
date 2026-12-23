@@ -49,6 +49,23 @@ function dispatch(s,action,ctx,expect) {
   return result
 }
 
+// 偽物を信じて買う、見立てを当てる、日がたつ、の三つで、信用となかよし度と来館の計算が合うか
+{
+  const day=n=>core.makeClock(Date.UTC(2026,11,1+n,3),'Asia/Tokyo'); let s=begin('fooled',11,day(0),data),n=0,tx=0,fell=0,rose=0
+  const go=(type,f={})=>{const r=dispatch(s,{type,txId:'f'+ ++tx,...f},{clock:day(n),data}); if(r.ok) s=r.state; return r}
+  go('talk',{resident:'perne'}); go('talk',{resident:'mimosa'})
+  for (let ship=0;ship<14;ship++) {
+    for (const o of s.offers.filter(o=>o.status==='forSale').slice(0,3)) {
+      go('guess.record',{offerId:o.id,verdict:ship%5===4?core.dent(s,data)?data.variants.find(v=>v.id===s.instances.find(i=>i.id===o.instanceId).variantId).truth:'altered':'original',points:[],reason:''}); go('offer.buy',{offerId:o.id})
+      const before=core.dent(s,data); go('appraise',{instanceId:o.instanceId}); if(core.dent(s,data)>before) fell++; if(core.dent(s,data)<before) rose++
+      if (s.appraisals[o.instanceId]?.truth==='altered') go('instance.return',{instanceId:o.instanceId}); else if (s.residents.ryumi.firstVisitDone) go('instance.sell',{instanceId:o.instanceId}); else if (!s.exhibitions.length) { go('exhibit.create',{instanceId:o.instanceId}); go('exhibit.preview',{id:'e1'}); go('exhibit.open',{id:'e1'}) }
+    }
+    for (const v of core.visitsDue(s,day(n),data)) go('visit.complete',v)
+    n+=ship%3?1:4; go('tick'); go('shipment.next')
+  }
+  assert.ok(fell>=3&&rose>=1,`信用が動いていない ${fell} ${rose}`)
+}
+
 // Re-bind only the dependencies of the exported driver, keeping its loops and failed attempts intact.
 const driver=Function('core','data','"use strict"; return ('+runStory.toString()+')')({
   ...core,createGame:({seed,clock,data})=>begin('story-'+seed,seed,clock,data),dispatch

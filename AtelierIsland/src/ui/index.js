@@ -11,6 +11,8 @@ import {titleScreen} from './title.js';
 import {openChapterCard} from './chapter.js';
 import {openRequests, openProjects, openBorrow, openArchive, openExhibitPicker} from './boards.js';
 import {openWorldBook} from './worldbook.js';
+import {openGaze} from './gaze.js';
+import {openSignpost} from './signpost.js';
 import {AREA_NAMES, ROOM, exhibitable, progressText, guideView, residentName} from './book.js';
 
 const WEATHER = {clear: '晴れ', rain: '雨', snow: '雪'};
@@ -44,7 +46,7 @@ export function createUI({root, data, getState = () => null, act, sfx = () => {}
   const shell = createShell({host: layers, flag: host, getKeys: () => keys, onDevice: setInputDevice, onChange: () => veil()});
   const beep = n => { try { sfx(n); } catch (e) { console.warn('効果音', e); } };
 
-  function toast(text) { if (!text) return; toastEl.textContent = text; toastEl.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { toastEl.hidden = true; }, 2600 + text.length * 70); }
+  function toast(text, item) { if (!text) return; toastEl.textContent = text; if (item) { const p = h('img', {src: `assets/items/${item}.png`, alt: ''}); p.onerror = () => p.remove(); toastEl.prepend(p); } toastEl.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { toastEl.hidden = true; }, 2600 + text.length * 70); }
   function caption(text) { clearTimeout(captionTimer); if (!text || settings().captions === false) { captionEl.hidden = true; return; } captionEl.textContent = `［${text}］`; captionEl.hidden = false; captionTimer = setTimeout(() => { captionEl.hidden = true; }, 3400 + text.length * 80); }
   function prompt(text) { sync(); promptEl.hidden = !text; if (text) fill(promptEl, badge('interact'), h('span', {text})); }
   function hud(next) {
@@ -102,6 +104,7 @@ export function createUI({root, data, getState = () => null, act, sfx = () => {}
     dialogue, openScene, hud, prompt, toast, caption, setInputDevice,
     openAppraisal: id => screen(() => openAppraisal(ctx, id)), showVerdict: id => screen(() => showVerdict(ctx, id)), openExhibitPlanner: (id, o) => screen(() => openPlanner(ctx, id, o)),
     openNotebook: tab => screen(() => openNotebook(ctx, tab)), openSettings: () => screen(() => openSettings(ctx)), openMail: id => screen(() => openMail(ctx, id)), titleScreen: o => screen(() => titleScreen(ctx, o)),
+    openGaze: o => screen(() => openGaze(ctx, o)), openSignpost: s => screen(() => openSignpost(ctx, s)),
     openStudio: make('openPixelStudio'), openFishing: make('openFishing'), openWorkshop: make('openWorkshop'), openShop: make('openShop'), openDecor: make('openDecor'),
     openChapterCard: (chapter, phase, o) => screen(() => openChapterCard(ctx, chapter, phase, o)), openRequests: () => screen(() => openRequests(ctx)), openProjects: area => screen(() => openProjects(ctx, area)), openBorrow: o => screen(() => openBorrow(ctx, o)), openArchive: id => screen(() => openArchive(ctx, id)), openWorldBook: () => screen(() => openWorldBook(ctx)),
     openExhibitPicker: ({room = 'museum', max, min} = {}) => screen(() => openExhibitPicker(ctx, {room, min: min ?? ROOM[room]?.min ?? 1, max: Math.min(max ?? 99, ROOM[room]?.max ?? 1), list: () => exhibitable(getState(), room)})),

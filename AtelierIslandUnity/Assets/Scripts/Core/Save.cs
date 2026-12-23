@@ -219,6 +219,7 @@ namespace Atelier.Core
             bool ValidDay(Json d) => dates.Contains(d.S) || Date(d.S) && string.CompareOrdinal(d.S,Today(s))<=0 && dates.Add(d.S);
             var items=O();
             foreach (var i in s["instances"].Rows) items[i["id"].S]=i;
+            if (s["trust"]!=Missing && !(s["trust"].IsObject && Safe(s["trust"]["dent"].N) && s["trust"]["dent"].N>=0 && s["trust"]["dent"].N<=100 && ValidDay(s["trust"]["day"]))) return false;
             return Inventory(s,items,ValidDay) && SaveProgress(s,ValidDay) && Exhibitions(s,items,ValidDay) &&
                 s["memories"].Rows.All(m=>ValidDay(m["day"]) && Key(m["resident"].S) && Key(m["event"].S) && Key(m["target"].S)) &&
                 s["mail"].Rows.All(m=>ValidDay(m["day"]) && m["kind"].S=="postcard" && Key(m["from"].S) && Key(m["artId"].S) && Key(m["text"].S) && m["read"].IsBool) &&

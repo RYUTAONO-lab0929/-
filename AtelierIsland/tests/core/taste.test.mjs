@@ -13,7 +13,7 @@ const show=(ids,over={})=>{
 }
 test('好みの台帳は、住民・作品・色・壁・曲・言葉がすべてそろう',()=>{
   assert.deepEqual(Object.keys(T.residents).sort(),[...people].sort()); assert.deepEqual(Object.keys(T.works).sort(),data.artworks.map(a=>a.id).sort())
-  const hues=new Set(data.artworks.map(a=>a.hue)), cues=new Set(j('cues').cues.filter(c=>!/^(hour\.|title$)/.test(c.id)).slice(0,6).map(c=>c.id))
+  const hues=new Set(data.artworks.map(a=>a.hue)), cues=new Set(j('cues').cues.filter(c=>!/^(hour\.|title$|opening$)/.test(c.id)).slice(0,6).map(c=>c.id))
   for(const m of Object.values(T.works).flat()) assert.ok(T.motifs[m],m)
   for(const [id,t] of Object.entries(T.residents)) {
     assert.ok(t.hues.every(h=>hues.has(h))&&t.motifs.every(m=>T.motifs[m])&&t.walls.every(w=>T.walls[w])&&T.lights[t.light]&&T.floors[t.floor]&&T.songs[t.music]&&cues.has(t.music),id)
@@ -58,4 +58,22 @@ test('住民が6人だった記録も、そのまま続けられる',()=>{
   const s=createGame({seed:3,clock:clock(),data}),old=structuredClone(s); for(const id of people.slice(6)) delete old.residents[id]
   assert.deepEqual(parseSave(JSON.stringify(old)),s); assert.equal(founders.length,6); assert.deepEqual(JSON.parse(serialize(s)),s)
   delete old.residents.nocta; assert.throws(()=>parseSave(JSON.stringify(old)))
+})
+test('偽物を本物と信じて買うと、評判・なかよし度・来る確率が下がる。当てるか、日がたつと戻る',async()=>{
+  const {dent}=await import('../../src/core/index.js'),{judge}=await import('../../src/core/taste.js'),{s,ex}=show(['gogh-straw-hat']),day=s.clock.lastDayKey,t=T.trust
+  s.residents.perne.met=true; s.residents.perne.friendship=5; s.residents.coco.met=true; s.residents.coco.friendship=1
+  const before=chance(s,ex,data,'perne'); judge(s,data,{truth:'altered',correct:true},day); assert.equal(dent(s,data),0); judge(s,data,{truth:'original',correct:false},day); assert.equal(dent(s,data),0)
+  judge(s,data,{truth:'altered',correct:false},day); assert.equal(dent(s,data),t.hit); assert.equal(s.residents.perne.friendship,5-t.friend); assert.equal(s.residents.coco.friendship,0)
+  assert.ok(chance(s,ex,data,'perne')<before); assert.equal(reputation(s,data).down,t.hit); const g=createGame({seed:3,clock:clock(),data}); g.trust={dent:12,day:g.clock.lastDayKey}; assert.doesNotThrow(()=>parseSave(serialize(g))); g.trust.dent=-1; assert.throws(()=>parseSave(serialize(g)))
+  for(let i=0;i<9;i++) judge(s,data,{truth:'altered',correct:false},day); assert.equal(dent(s,data),t.max); assert.ok(chance(s,ex,data,'perne')>=T.visits.least)
+  judge(s,data,{truth:'original',correct:true},day); assert.equal(dent(s,data),t.max-t.right)
+  s.clock.lastDayKey=new Date(Date.parse(day)+3*864e5).toISOString().slice(0,10); assert.equal(dent(s,data),t.max-t.right-3*t.perDay)
+  s.clock.lastDayKey=new Date(Date.parse(day)+60*864e5).toISOString().slice(0,10); assert.equal(dent(s,data),0)
+})
+test('船荷は進むほどむずかしく、本物の割合は変わらない',async()=>{
+  const {cargo}=await import('../../src/core/shipment.js'),level=[]
+  for(const n of [1,4,8,12]) { let real=0,all=0,hard=0,copies=0
+    for(let seed=0;seed<400;seed++) for(const i of cargo(data,[0,1,2].map(k=>data.artworks[(seed*7+k)%data.artworks.length]),seed*7919+n,n).instances) { const v=data.variants.find(v=>v.id===i.variantId); all++; if(v.truth==='original') real++; else { copies++; hard+=v.difficulty } }
+    assert.ok(real/all>.38&&real/all<.52,`${n}便 ${real/all}`); level.push(hard/copies) }
+  assert.deepEqual(level,[...level].sort((a,b)=>a-b)); assert.ok(level.at(-1)>=3)
 })

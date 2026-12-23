@@ -17,6 +17,7 @@
   "love": 80,
   "like": 62
  },
+ "trust":{"hit":12,"max":36,"right":6,"perDay":2,"friend":2},
  "visits": {
   "perDay": 3,
   "least": 8,
