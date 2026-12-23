@@ -1,6 +1,5 @@
 import {recordings} from './stream.js'
 import {selectCue} from './select.js'
-import {score} from './score.js'
 import {createSynth} from './synth.js'
 export {selectCue}
 
@@ -22,11 +21,8 @@ export function transport(synth,record) {
       current=pending
       pending=null
       if(!tracks.has(current.id)) {
-        const channel=synth.channel(current.conditions.weather)
-        const stream=record?.(current,channel)
-        tracks.set(current.id,{...channel,stream,input:stream?.backup??channel.input,
-          start:t+.015,notes:score(current),period:1920/current.synth.bpm,index:0,
-          from:0,to:0,at:t})
+        const channel=synth.channel()
+        tracks.set(current.id,{...channel,cue:current,stream:record?.(current,channel),retry:t+2,from:0,to:0,at:t})
       }
       for(const [id,tr] of tracks) {
         tr.from+=(tr.to-tr.from)*Math.min(1,(t-tr.at)/fade)
@@ -45,28 +41,12 @@ export function transport(synth,record) {
         tracks.delete(id)
         continue
       }
-      if(tr.stream?.tick(t)) {
-        tr.streaming=true
-        continue
-      }
-      if(tr.streaming) {
-        tr.streaming=false
-        tr.start=t+.015
-        tr.index=0
-      }
-      // Skip whole missed cycles, then discard stale notes in this cycle.
-      if(t>=tr.start+tr.period) {
-        tr.start+=Math.floor((t-tr.start)/tr.period)*tr.period
-        tr.index=0
-      }
-      while(true) {
-        const note=tr.notes[tr.index], time=tr.start+note.time
-        if(time>t+.16) break
-        if(time>=t) synth.play(tr.input,time,note)
-        if(++tr.index===tr.notes.length) {
-          tr.index=0
-          tr.start+=tr.period
-        }
+      if(tr.stream?.tick(t) || !tr.to) continue
+      // 読めなかった時は、ほかの録音を試す。何もなければ静かなまま、二秒ごとに試しなおす
+      if(tr.stream || t>=tr.retry) {
+        tr.stream?.close()
+        tr.stream=record?.(tr.cue,tr)
+        tr.retry=t+2
       }
     }
   }

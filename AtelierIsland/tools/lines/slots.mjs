@@ -131,7 +131,7 @@ export function artValue(w) {
 const HOUR=h=>h===0?'真夜中':h===12?'正午':h<4?`夜中の${h}時`:h<11?`朝の${h}時`:h===11?'午前11時':h<18?`午後${h-12}時`:`夜の${h-12}時`
 function songs(root) {
   const seen=new Set()
-  return (read(root,'data/cues.json')?.cues??[]).flatMap(c=>{ const m=c.title?.match(/^(\d\d)時の(.+)（晴れ）$/), i=c.synth?.instruments?.replace('Rhodes','エレピ').replaceAll('・','と')
+  return (read(root,'data/cues.json')?.cues??[]).flatMap(c=>{ const m=c.title?.match(/^(\d\d)時の(.+)（晴れ）$/), i=c.style?.instruments?.replace('Rhodes','エレピ').replaceAll('・','と')
     if(!m||!i||seen.has(m[1])||c.conditions?.hour!==+m[1]) return []; seen.add(m[1])
     return [{id:'h'+m[1],n:HOUR(+m[1]),g:m[2].replace(/^朝の/,''),i,when:{hours:[+m[1],(+m[1]+1)%24]}}] })
 }

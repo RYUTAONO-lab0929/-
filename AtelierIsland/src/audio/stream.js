@@ -2,32 +2,34 @@ import {gain} from './synth.js'
 
 const incoming=Float32Array.from({length:65},(_,i)=>Math.sin(i*Math.PI/128))
 const outgoing=incoming.slice().reverse()
+const LOAD=20, STALL=8, REST=30 // 秒。読みこみを待つ長さ、止まったとみなす長さ、読めなかった録音を休ませる長さ
 
-// Two preloaded decks. Media time locates the seam, AudioContext time drives gains.
 // 同じ場面に複数の録音(alternates)があれば day で日替わりに選ぶ。読めなかった録音は飛ばす。
 export function pickTake(file,day,failed=new Set()) {
   const pool=[file,...(file?.alternates??[])].filter(f=>typeof f?.path==='string'&&f.path&&!failed.has(f.path))
   return pool[((day%pool.length)+pool.length)%pool.length]
 }
+// 曲は Suno の録音だけ。読めない時は題名の録音を借り、それも読めなければ静かに待つ。曲を合成して代わりにはしない。
+// Two preloaded decks. Media time locates the seam, AudioContext time drives gains.
 export function recordings(ctx,cues,makeMedia,day=()=>0) {
-  const failed=new Set()
+  const failed=new Map()
   return (cue,channel)=>{
+    for(const [path,until] of failed) if(ctx.currentTime>=until) failed.delete(path)
     const file=pickTake(cue.path ? cue : cues.find(c=>c.id===cue.sourceCueId),day(),failed)
+      ??pickTake(cues.find(c=>c.id==='title'),day(),failed)
     if(!file) return
     const {path,loopStart:start,loopEnd:end}=file
     const width=Math.min(.14,(end-start)/4)
     const decks=[]
-    const backup=gain(ctx,channel.input)
-    const output=gain(ctx,channel.input,10**((cue.gain??file.gain??0)/20))
+    const output=gain(ctx,channel.input,10**((file.gain??0)/20))
     let current,previous,until,closed=false,playing=false
-    const grace=ctx.currentTime+.08
     let position,lastProgress
-    let deadline=ctx.currentTime+6
+    let deadline=ctx.currentTime+LOAD
     function close(){
       if(closed) return
       closed=true
       for(const {media,source,level} of decks){
-        media.onerror=media.onwaiting=media.onended=null
+        media.onerror=media.onended=null
         media.pause()
         media.removeAttribute('src')
         media.load()
@@ -38,23 +40,30 @@ export function recordings(ctx,cues,makeMedia,day=()=>0) {
     }
     function fail(){
       if(closed) return
-      failed.add(path)
+      failed.set(path,ctx.currentTime+REST)
       close()
-      backup.gain.setTargetAtTime(1,ctx.currentTime,.008)
+    }
+    // 別のタブを見ている間などに、つなぎ目を通りすぎた時は、くり返しの頭へ戻る
+    function rewind(){
+      const media=current.media
+      media.currentTime=start
+      position=start
+      lastProgress=ctx.currentTime
+      media.play().catch(fail)
     }
     function play(deck){
       deck.media.play().then(()=>{
         if(closed || current!==deck) return
         const t=ctx.currentTime
-        if(previous){
-          const duration=Math.min(width,end-previous.media.currentTime)
-          if(duration<=0) return fail()
+        const duration=previous?Math.min(width,end-previous.media.currentTime):0
+        if(previous && duration>0){
           previous.level.gain.setValueCurveAtTime(outgoing,t,duration)
           deck.level.gain.setValueCurveAtTime(incoming,t,duration)
           until=t+duration
         }else{
-          backup.gain.setTargetAtTime(0,t,.025)
+          previous?.level.gain.setTargetAtTime(0,t,.025)
           deck.level.gain.setTargetAtTime(1,t,.025)
+          until=t+width
         }
         position=deck.media.currentTime
         lastProgress=t
@@ -69,9 +78,7 @@ export function recordings(ctx,cues,makeMedia,day=()=>0) {
         decks.push({media,source,level})
         source.connect(level)
         media.onerror=fail
-        media.onwaiting=media.onended=()=>{
-          if(current?.media===media && playing) fail()
-        }
+        media.onended=()=>{if(current?.media===media && playing) rewind()}
         media.preload='auto'
         media.src=new URL('../../'+path,import.meta.url).href
         if(i) media.currentTime=start
@@ -79,11 +86,12 @@ export function recordings(ctx,cues,makeMedia,day=()=>0) {
       current=decks[0]
       play(current)
     }catch{fail()}
+    /** 鳴っているか、読みこみを待っている間は true */
     function tick(t){
       if(closed) return false
       if(!playing){
         if(t>=deadline) fail()
-        return (!!previous || t<grace) && !closed
+        return !closed
       }
       try{
         if(previous && t>=until){
@@ -94,19 +102,20 @@ export function recordings(ctx,cues,makeMedia,day=()=>0) {
         if(current.media.currentTime!==position){
           position=current.media.currentTime
           lastProgress=t
-        }else if(t-lastProgress>.5) return fail()
+        }else if(t-lastProgress>STALL) fail()
+        if(closed) return false
         const remaining=end-position
-        if(!previous && remaining<=width){
-          if(remaining<=0) return fail()
+        if(!previous && remaining<=0) rewind()
+        else if(!previous && remaining<=width){
           previous=current
           current=decks.find(d=>d!==previous)
           playing=false
-          deadline=t+remaining
+          deadline=t+LOAD
           play(current)
         }
       }catch{fail()}
       return !closed
     }
-    return {tick,close,backup}
+    return {tick,close}
   }
 }

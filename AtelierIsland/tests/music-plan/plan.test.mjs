@@ -7,7 +7,7 @@ import {sync,summarize,run} from '../../tools/music/plan500.mjs'
 const root=new URL('../../',import.meta.url)
 const json=name=>JSON.parse(readFileSync(new URL('data/'+name,root),'utf8'))
 const plan=json('music-plan.json'),cues=json('cues.json').cues.filter(c=>c.id!=='opening'),{orders}=json('music-orders.json')
-// opening は本作の楽譜から書き出した曲。Suno の計画表には入らない
+// opening は title と同じ録音を使うので、計画表の枠には数えない
 const {slots}=plan
 const count=(list,key)=>list.reduce((o,x)=>(o[x[key]]=(o[x[key]]??0)+1,o),{})
 const unique=(list,what)=>assert.equal(new Set(list).size,list.length,what+' が重複')

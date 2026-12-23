@@ -1,15 +1,8 @@
+// 効果音と足音、波や雨の音、それに音の出口。曲はここでは作らない（曲は Suno の録音だけ。stream.js）
 // Attack, decay time constant, upper partials. Inharmonic overtones for bells.
 const tones = {
-  rhodes:[.023,.41,.24,.09], bell:[.014,.54,.17,.055], pad:[.23,1,.25,.12],
-  felt:[.017,.34,.32,.06], piano:[.012,.38,.38,.18,.06], bassoon:[.055,.52,.12,.45,.08],
-  pizz:[.012,.14,.46,.18], clean:[.021,.4,.42,.13,.09], harp:[.012,.47,.28,.13],
-  flute:[.072,.65,.09,.035], guitar:[.016,.3,.42,.21], uke:[.011,.18,.53,.24,.13],
-  clarinet:[.045,.56,.04,.41], nylon:[.022,.32,.32,.15], bass:[.033,.46,.26,.09],
-  banjo:[.009,.16,.46,.32,.17,.11], marimba:[.012,.21,.09,.21], pan:[.016,.3,.52,.13],
-  clav:[.01,.13,.24,.42,.22], sax:[.061,.56,.52,.29,.11], strings:[.16,.95,.44,.26,.12],
-  accordion:[.04,.67,.35,.36,.19], cello:[.12,.84,.57,.36,.18,.1],
-  shamisen:[.009,.17,.63,.42,.26,.14], drum:[.009,.061,.14], brush:[.025,.045],
-  tick:[.007,.038,.24], paper:[.035,.054]
+  bell:[.014,.54,.17,.055], pizz:[.012,.14,.46,.18], drum:[.009,.061,.14],
+  brush:[.025,.045], tick:[.007,.038,.24], paper:[.035,.054]
 }
 export function gain(ctx,output,value=1) {
   const node=ctx.createGain()
@@ -17,11 +10,11 @@ export function gain(ctx,output,value=1) {
   node.connect(output)
   return node
 }
-function noise(ctx,seconds,decay=false) {
+function noise(ctx,seconds) {
   const buffer=ctx.createBuffer(1,Math.ceil(ctx.sampleRate*seconds),ctx.sampleRate)
   const data=buffer.getChannelData(0)
   for(let i=0;i<data.length;i++)
-    data[i]=(Math.random()*2-1)*(decay?(1-i/data.length)**3:1)
+    data[i]=Math.random()*2-1
   return buffer
 }
 export function createSynth(ctx) {
@@ -31,17 +24,10 @@ export function createSynth(ctx) {
   master.connect(ctx.destination)
   const buses={music:gain(ctx,master),ambience:gain(ctx,master),sfx:gain(ctx,master)}
   const music=gain(ctx,buses.music)
-  const room=ctx.createConvolver()
-  room.buffer=noise(ctx,1.65,true)
-  room.connect(music)
-  function channel(weather) {
-    const input=ctx.createBiquadFilter()
-    input.frequency.value=weather==='rain'?1450:weather==='snow'?2300:6200
+  // 録音は、音色を変えずにそのまま流す
+  function channel() {
     const level=gain(ctx,music,0)
-    input.connect(level)
-    const send=gain(ctx,room,weather==='snow' ? 0.045 : .21)
-    level.connect(send)
-    return {input,level,close(){input.disconnect();level.disconnect();send.disconnect()}}
+    return {input:level,level,close(){level.disconnect()}}
   }
   function play(target,time,{voice,midi,duration,gain:volume}) {
     const [attack,decay,...partials]=tones[voice]
@@ -63,7 +49,7 @@ export function createSynth(ctx) {
       source.stop(end)
       return
     }
-    const ratios={bell:[1,2.71,4.12],marimba:[1,3,4],pan:[1,2.01,3]}
+    const ratios={bell:[1,2.71,4.12]}
     ;[1,...partials].forEach((weight,i)=>{
       const osc=ctx.createOscillator()
       const hz=frequency*(ratios[voice]?.[i]??i+1)
@@ -144,5 +130,5 @@ export function createSynth(ctx) {
     source.start(at,(foot*.37)%3)
     source.stop(at+.09)
   }
-  return {buses,music,channel,play,ambience,sfx,step}
+  return {buses,music,channel,ambience,sfx,step}
 }

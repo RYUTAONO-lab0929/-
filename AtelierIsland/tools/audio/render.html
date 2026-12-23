@@ -1,9 +1,7 @@
 <!doctype html><meta charset="utf-8"><script type="module">
-import {createSynth} from '../../src/audio/synth.js'; import {score} from '../../src/audio/score.js';
+import {createSynth} from '../../src/audio/synth.js';
 const cut = (b, from, len) => { const o = []; for (let c = 0; c < b.numberOfChannels; c++) o.push(b.getChannelData(c).slice(from, from + len)); return o; };
 function wav(ch, rate) { const n = ch[0].length, C = ch.length, v = new DataView(new ArrayBuffer(44 + n * C * 2)), s = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0))); s(0, 'RIFF'); v.setUint32(4, 36 + n * C * 2, true); s(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, C, true); v.setUint32(24, rate, true); v.setUint32(28, rate * C * 2, true); v.setUint16(32, C * 2, true); v.setUint16(34, 16, true); s(36, 'data'); v.setUint32(40, n * C * 2, true); for (let i = 0; i < n; i++) for (let c = 0; c < C; c++) v.setInt16(44 + (i * C + c) * 2, Math.max(-1, Math.min(1, ch[c][i])) * 32767, true); let t = ''; const u = new Uint8Array(v.buffer); for (let i = 0; i < u.length; i += 32768) t += String.fromCharCode(...u.subarray(i, i + 32768)); return btoa(t); }
-/** 楽譜を合成音で鳴らし、二周目を切り出す。残響が一周目から続くので、つなぎ目が切れない */
-window.song = async (cue, laps = 3) => { const period = 1920 / cue.synth.bpm, ctx = new OfflineAudioContext(2, Math.ceil((period * laps + .5) * 48000), 48000), y = createSynth(ctx), ch = y.channel('clear'); ch.level.gain.setValueAtTime(1, 0); for (let k = 0; k < laps; k++) for (const n of score(cue)) y.play(ch.input, .015 + k * period + n.time, n); const b = await ctx.startRendering(); return {wav: wav(cut(b, 0, b.length), 48000), period}; };
 window.step = async surface => { const ctx = new OfflineAudioContext(1, 44100 * 2, 44100), y = createSynth(ctx); for (let k = 0; k < 4; k++) y.step(surface, .01 + k * .5); const b = await ctx.startRendering(); return [0, 1, 2, 3].map(k => wav(cut(b, Math.round((.005 + k * .5) * 44100), 15000), 44100)); };
 document.title = 'ready';
 </script>

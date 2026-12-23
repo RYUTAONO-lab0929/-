@@ -9,18 +9,6 @@
         "special": "opening"
       },
       "priority": 90,
-      "synth": {
-        "genre": "みんなのアトリエじま",
-        "instruments": "フルート・ハープ",
-        "bpm": 86,
-        "lead": "flute",
-        "back": "harp",
-        "key": 60,
-        "mode": "major",
-        "chords": "1465",
-        "pattern": "b.a.d...c...e.a.",
-        "beat": "soft"
-      },
       "path": "assets/music/c4f71c5f49ce.mp3",
       "loopStart": 0.166,
       "loopEnd": 110.892,
@@ -38,7 +26,12 @@
       "peakDbTP": -3.05,
       "loopStartSample": 7968,
       "loopEndSample": 5322816,
-      "gain": -7.1
+      "gain": -7.1,
+      "style": {
+        "genre": "みんなのアトリエじま",
+        "instruments": "フルート・ハープ",
+        "bpm": 86
+      }
     },
     {
       "id": "hour.00.clear",
@@ -50,18 +43,6 @@
       },
       "priority": 10,
       "path": "assets/music/f0f94d8a136e.mp3",
-      "synth": {
-        "genre": "ナイトジャズ",
-        "instruments": "エレピ・ベース",
-        "bpm": 72,
-        "lead": "rhodes",
-        "back": "bass",
-        "key": 60,
-        "mode": "jazz",
-        "chords": "1642",
-        "pattern": "b...c..b..c.....",
-        "beat": "soft"
-      },
       "loopStart": 0.119,
       "loopEnd": 145.882,
       "rights": {
@@ -78,7 +59,12 @@
       "peakDbTP": -2.91,
       "loopStartSample": 5712,
       "loopEndSample": 7002336,
-      "gain": -5.5
+      "gain": -5.5,
+      "style": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72
+      }
     },
     {
       "id": "hour.00.rain",
@@ -91,21 +77,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ナイトジャズ",
-        "instruments": "エレピ・ベース",
-        "bpm": 72,
-        "lead": "rhodes",
-        "back": "bass",
-        "key": 60,
-        "mode": "jazz",
-        "chords": "1642",
-        "pattern": "b...c..b..c.....",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 26.666666666666668,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72
+      }
     },
     {
       "id": "hour.00.snow",
@@ -118,21 +97,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ナイトジャズ",
-        "instruments": "エレピ・ベース",
-        "bpm": 72,
-        "lead": "rhodes",
-        "back": "bass",
-        "key": 60,
-        "mode": "jazz",
-        "chords": "1642",
-        "pattern": "b...c..b..c.....",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 26.666666666666668,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72
+      }
     },
     {
       "id": "hour.01.clear",
@@ -144,18 +116,6 @@
       },
       "priority": 10,
       "path": "assets/music/57a05c3cdbcd.mp3",
-      "synth": {
-        "genre": "アンビエント",
-        "instruments": "パッド・ベル",
-        "bpm": 60,
-        "lead": "bell",
-        "back": "pad",
-        "key": 62,
-        "mode": "major",
-        "chords": "1451",
-        "pattern": "c.........a.....",
-        "beat": "none"
-      },
       "loopStart": 0.096,
       "loopEnd": 120.096,
       "rights": {
@@ -172,7 +132,12 @@
       "peakDbTP": -3.66,
       "loopStartSample": 4608,
       "loopEndSample": 5764608,
-      "gain": -6.7
+      "gain": -6.7,
+      "style": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60
+      }
     },
     {
       "id": "hour.01.rain",
@@ -185,21 +150,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "アンビエント",
-        "instruments": "パッド・ベル",
-        "bpm": 60,
-        "lead": "bell",
-        "back": "pad",
-        "key": 62,
-        "mode": "major",
-        "chords": "1451",
-        "pattern": "c.........a.....",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 32,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60
+      }
     },
     {
       "id": "hour.01.snow",
@@ -212,21 +170,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "アンビエント",
-        "instruments": "パッド・ベル",
-        "bpm": 60,
-        "lead": "bell",
-        "back": "pad",
-        "key": 62,
-        "mode": "major",
-        "chords": "1451",
-        "pattern": "c.........a.....",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 32,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60
+      }
     },
     {
       "id": "hour.02.clear",
@@ -238,18 +189,6 @@
       },
       "priority": 10,
       "path": "assets/music/616d6175eceb.mp3",
-      "synth": {
-        "genre": "バラード",
-        "instruments": "フェルトピアノ",
-        "bpm": 58,
-        "lead": "felt",
-        "back": "felt",
-        "key": 57,
-        "mode": "minor",
-        "chords": "1634",
-        "pattern": "b...a...d...a...",
-        "beat": "none"
-      },
       "loopStart": 0.119,
       "loopEnd": 135.968,
       "rights": {
@@ -266,7 +205,12 @@
       "peakDbTP": -2.96,
       "loopStartSample": 5712,
       "loopEndSample": 6526464,
-      "gain": -6.6
+      "gain": -6.6,
+      "style": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58
+      }
     },
     {
       "id": "hour.02.rain",
@@ -279,21 +223,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "バラード",
-        "instruments": "フェルトピアノ",
-        "bpm": 58,
-        "lead": "felt",
-        "back": "felt",
-        "key": 57,
-        "mode": "minor",
-        "chords": "1634",
-        "pattern": "b...a...d...a...",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 33.10344827586207,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58
+      }
     },
     {
       "id": "hour.02.snow",
@@ -306,21 +243,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "バラード",
-        "instruments": "フェルトピアノ",
-        "bpm": 58,
-        "lead": "felt",
-        "back": "felt",
-        "key": 57,
-        "mode": "minor",
-        "chords": "1634",
-        "pattern": "b...a...d...a...",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 33.10344827586207,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58
+      }
     },
     {
       "id": "hour.03.clear",
@@ -332,18 +262,6 @@
       },
       "priority": 10,
       "path": "assets/music/5a46e83ff57e.mp3",
-      "synth": {
-        "genre": "ユーモラスジャズ",
-        "instruments": "ファゴット・ピチカート",
-        "bpm": 76,
-        "lead": "bassoon",
-        "back": "pizz",
-        "key": 55,
-        "mode": "dorian",
-        "chords": "1425",
-        "pattern": "b..a..d.b...c...",
-        "beat": "skip"
-      },
       "loopStart": 0.119,
       "loopEnd": 147.713,
       "rights": {
@@ -360,7 +278,12 @@
       "peakDbTP": -2.86,
       "loopStartSample": 5712,
       "loopEndSample": 7090224,
-      "gain": -6.6
+      "gain": -6.6,
+      "style": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76
+      }
     },
     {
       "id": "hour.03.rain",
@@ -373,21 +296,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ユーモラスジャズ",
-        "instruments": "ファゴット・ピチカート",
-        "bpm": 76,
-        "lead": "bassoon",
-        "back": "pizz",
-        "key": 55,
-        "mode": "dorian",
-        "chords": "1425",
-        "pattern": "b..a..d.b...c...",
-        "beat": "skip"
-      },
       "loopStart": 0,
       "loopEnd": 25.263157894736842,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76
+      }
     },
     {
       "id": "hour.03.snow",
@@ -400,21 +316,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ユーモラスジャズ",
-        "instruments": "ファゴット・ピチカート",
-        "bpm": 76,
-        "lead": "bassoon",
-        "back": "pizz",
-        "key": 55,
-        "mode": "dorian",
-        "chords": "1425",
-        "pattern": "b..a..d.b...c...",
-        "beat": "skip"
-      },
       "loopStart": 0,
       "loopEnd": 25.263157894736842,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76
+      }
     },
     {
       "id": "hour.04.clear",
@@ -426,18 +335,6 @@
       },
       "priority": 10,
       "path": "assets/music/be8388f24985.mp3",
-      "synth": {
-        "genre": "ドリームポップ",
-        "instruments": "パッド・ギター",
-        "bpm": 64,
-        "lead": "pad",
-        "back": "clean",
-        "key": 59,
-        "mode": "major",
-        "chords": "4165",
-        "pattern": "a..d...a..e...d.",
-        "beat": "none"
-      },
       "loopStart": 0.131,
       "loopEnd": 134.71,
       "rights": {
@@ -454,7 +351,12 @@
       "peakDbTP": -3.8,
       "loopStartSample": 6288,
       "loopEndSample": 6466080,
-      "gain": -6.5
+      "gain": -6.5,
+      "style": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64
+      }
     },
     {
       "id": "hour.04.rain",
@@ -467,21 +369,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ドリームポップ",
-        "instruments": "パッド・ギター",
-        "bpm": 64,
-        "lead": "pad",
-        "back": "clean",
-        "key": 59,
-        "mode": "major",
-        "chords": "4165",
-        "pattern": "a..d...a..e...d.",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 30,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64
+      }
     },
     {
       "id": "hour.04.snow",
@@ -494,21 +389,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ドリームポップ",
-        "instruments": "パッド・ギター",
-        "bpm": 64,
-        "lead": "pad",
-        "back": "clean",
-        "key": 59,
-        "mode": "major",
-        "chords": "4165",
-        "pattern": "a..d...a..e...d.",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 30,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64
+      }
     },
     {
       "id": "hour.05.clear",
@@ -520,18 +408,6 @@
       },
       "priority": 10,
       "path": "assets/music/8f5b6d3ae9a0.mp3",
-      "synth": {
-        "genre": "印象主義",
-        "instruments": "ピアノ・ハープ",
-        "bpm": 68,
-        "lead": "piano",
-        "back": "harp",
-        "key": 65,
-        "mode": "lydian",
-        "chords": "1241",
-        "pattern": "b.a.d.e...d.a...",
-        "beat": "none"
-      },
       "loopStart": 0.108,
       "loopEnd": 134.423,
       "rights": {
@@ -548,7 +424,12 @@
       "peakDbTP": -2.91,
       "loopStartSample": 5184,
       "loopEndSample": 6452304,
-      "gain": -7.4
+      "gain": -7.4,
+      "style": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68
+      }
     },
     {
       "id": "hour.05.rain",
@@ -561,21 +442,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "印象主義",
-        "instruments": "ピアノ・ハープ",
-        "bpm": 68,
-        "lead": "piano",
-        "back": "harp",
-        "key": 65,
-        "mode": "lydian",
-        "chords": "1241",
-        "pattern": "b.a.d.e...d.a...",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 28.235294117647058,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68
+      }
     },
     {
       "id": "hour.05.snow",
@@ -588,21 +462,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "印象主義",
-        "instruments": "ピアノ・ハープ",
-        "bpm": 68,
-        "lead": "piano",
-        "back": "harp",
-        "key": 65,
-        "mode": "lydian",
-        "chords": "1241",
-        "pattern": "b.a.d.e...d.a...",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 28.235294117647058,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68
+      }
     },
     {
       "id": "hour.06.clear",
@@ -614,18 +481,6 @@
       },
       "priority": 10,
       "path": "assets/music/605f03d5da47.mp3",
-      "synth": {
-        "genre": "アコースティック",
-        "instruments": "ギター・フルート",
-        "bpm": 82,
-        "lead": "flute",
-        "back": "guitar",
-        "key": 62,
-        "mode": "major",
-        "chords": "1564",
-        "pattern": "b...c...a.d.c...",
-        "beat": "soft"
-      },
       "loopStart": 0.177,
       "loopEnd": 137.237,
       "rights": {
@@ -642,7 +497,12 @@
       "peakDbTP": -3.57,
       "loopStartSample": 8496,
       "loopEndSample": 6587376,
-      "gain": -6.6
+      "gain": -6.6,
+      "style": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82
+      }
     },
     {
       "id": "hour.06.rain",
@@ -655,21 +515,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "アコースティック",
-        "instruments": "ギター・フルート",
-        "bpm": 82,
-        "lead": "flute",
-        "back": "guitar",
-        "key": 62,
-        "mode": "major",
-        "chords": "1564",
-        "pattern": "b...c...a.d.c...",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 23.414634146341463,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82
+      }
     },
     {
       "id": "hour.06.snow",
@@ -682,21 +535,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "アコースティック",
-        "instruments": "ギター・フルート",
-        "bpm": 82,
-        "lead": "flute",
-        "back": "guitar",
-        "key": 62,
-        "mode": "major",
-        "chords": "1564",
-        "pattern": "b...c...a.d.c...",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 23.414634146341463,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82
+      }
     },
     {
       "id": "hour.07.clear",
@@ -708,18 +554,6 @@
       },
       "priority": 10,
       "path": "assets/music/1d445a380c13.mp3",
-      "synth": {
-        "genre": "朝のポップ",
-        "instruments": "ウクレレ・クラリネット",
-        "bpm": 102,
-        "lead": "clarinet",
-        "back": "uke",
-        "key": 60,
-        "mode": "major",
-        "chords": "1465",
-        "pattern": "b.c...c.b.c...c.",
-        "beat": "pop"
-      },
       "loopStart": 0.108,
       "loopEnd": 136.262,
       "rights": {
@@ -758,7 +592,12 @@
           "gain": -7.6
         }
       ],
-      "gain": -7.9
+      "gain": -7.9,
+      "style": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102
+      }
     },
     {
       "id": "hour.07.rain",
@@ -771,21 +610,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "朝のポップ",
-        "instruments": "ウクレレ・クラリネット",
-        "bpm": 102,
-        "lead": "clarinet",
-        "back": "uke",
-        "key": 60,
-        "mode": "major",
-        "chords": "1465",
-        "pattern": "b.c...c.b.c...c.",
-        "beat": "pop"
-      },
       "loopStart": 0,
       "loopEnd": 18.823529411764707,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102
+      }
     },
     {
       "id": "hour.07.snow",
@@ -798,21 +630,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "朝のポップ",
-        "instruments": "ウクレレ・クラリネット",
-        "bpm": 102,
-        "lead": "clarinet",
-        "back": "uke",
-        "key": 60,
-        "mode": "major",
-        "chords": "1465",
-        "pattern": "b.c...c.b.c...c.",
-        "beat": "pop"
-      },
       "loopStart": 0,
       "loopEnd": 18.823529411764707,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102
+      }
     },
     {
       "id": "hour.08.clear",
@@ -824,18 +649,6 @@
       },
       "priority": 10,
       "path": "assets/music/5e6fe9a9e508.mp3",
-      "synth": {
-        "genre": "ボサノバ",
-        "instruments": "ナイロンギター",
-        "bpm": 108,
-        "lead": "nylon",
-        "back": "nylon",
-        "key": 65,
-        "mode": "jazz",
-        "chords": "1625",
-        "pattern": "b..c..c.b...c.c.",
-        "beat": "latin"
-      },
       "loopStart": 0.119,
       "loopEnd": 145.371,
       "rights": {
@@ -852,7 +665,12 @@
       "peakDbTP": -4.36,
       "loopStartSample": 5712,
       "loopEndSample": 6977808,
-      "gain": -6.7
+      "gain": -6.7,
+      "style": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108
+      }
     },
     {
       "id": "hour.08.rain",
@@ -865,21 +683,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ボサノバ",
-        "instruments": "ナイロンギター",
-        "bpm": 108,
-        "lead": "nylon",
-        "back": "nylon",
-        "key": 65,
-        "mode": "jazz",
-        "chords": "1625",
-        "pattern": "b..c..c.b...c.c.",
-        "beat": "latin"
-      },
       "loopStart": 0,
       "loopEnd": 17.77777777777778,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108
+      }
     },
     {
       "id": "hour.08.snow",
@@ -892,21 +703,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ボサノバ",
-        "instruments": "ナイロンギター",
-        "bpm": 108,
-        "lead": "nylon",
-        "back": "nylon",
-        "key": 65,
-        "mode": "jazz",
-        "chords": "1625",
-        "pattern": "b..c..c.b...c.c.",
-        "beat": "latin"
-      },
       "loopStart": 0,
       "loopEnd": 17.77777777777778,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108
+      }
     },
     {
       "id": "hour.09.clear",
@@ -918,18 +722,6 @@
       },
       "priority": 10,
       "path": "assets/music/7e79f053e9e6.mp3",
-      "synth": {
-        "genre": "スウィング",
-        "instruments": "ピアノ・ウッドベース",
-        "bpm": 116,
-        "lead": "piano",
-        "back": "bass",
-        "key": 63,
-        "mode": "jazz",
-        "chords": "3625",
-        "pattern": "b..c.a..d..c.a..",
-        "beat": "swing"
-      },
       "loopStart": 0.119,
       "loopEnd": 143.869,
       "rights": {
@@ -946,7 +738,12 @@
       "peakDbTP": -3.86,
       "loopStartSample": 5712,
       "loopEndSample": 6905712,
-      "gain": -7.2
+      "gain": -7.2,
+      "style": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116
+      }
     },
     {
       "id": "hour.09.rain",
@@ -959,21 +756,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "スウィング",
-        "instruments": "ピアノ・ウッドベース",
-        "bpm": 116,
-        "lead": "piano",
-        "back": "bass",
-        "key": 63,
-        "mode": "jazz",
-        "chords": "3625",
-        "pattern": "b..c.a..d..c.a..",
-        "beat": "swing"
-      },
       "loopStart": 0,
       "loopEnd": 16.551724137931036,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116
+      }
     },
     {
       "id": "hour.09.snow",
@@ -986,21 +776,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "スウィング",
-        "instruments": "ピアノ・ウッドベース",
-        "bpm": 116,
-        "lead": "piano",
-        "back": "bass",
-        "key": 63,
-        "mode": "jazz",
-        "chords": "3625",
-        "pattern": "b..c.a..d..c.a..",
-        "beat": "swing"
-      },
       "loopStart": 0,
       "loopEnd": 16.551724137931036,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116
+      }
     },
     {
       "id": "hour.10.clear",
@@ -1012,18 +795,6 @@
       },
       "priority": 10,
       "path": "assets/music/21567be5ac70.mp3",
-      "synth": {
-        "genre": "カントリー",
-        "instruments": "バンジョー・ギター",
-        "bpm": 112,
-        "lead": "banjo",
-        "back": "guitar",
-        "key": 62,
-        "mode": "major",
-        "chords": "1415",
-        "pattern": "b.c.a.c.b.c.d.c.",
-        "beat": "skip"
-      },
       "loopStart": 0.119,
       "loopEnd": 137.14,
       "rights": {
@@ -1040,7 +811,12 @@
       "peakDbTP": -4.24,
       "loopStartSample": 5712,
       "loopEndSample": 6582720,
-      "gain": -6.5
+      "gain": -6.5,
+      "style": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112
+      }
     },
     {
       "id": "hour.10.rain",
@@ -1053,21 +829,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "カントリー",
-        "instruments": "バンジョー・ギター",
-        "bpm": 112,
-        "lead": "banjo",
-        "back": "guitar",
-        "key": 62,
-        "mode": "major",
-        "chords": "1415",
-        "pattern": "b.c.a.c.b.c.d.c.",
-        "beat": "skip"
-      },
       "loopStart": 0,
       "loopEnd": 17.142857142857142,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112
+      }
     },
     {
       "id": "hour.10.snow",
@@ -1080,21 +849,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "カントリー",
-        "instruments": "バンジョー・ギター",
-        "bpm": 112,
-        "lead": "banjo",
-        "back": "guitar",
-        "key": 62,
-        "mode": "major",
-        "chords": "1415",
-        "pattern": "b.c.a.c.b.c.d.c.",
-        "beat": "skip"
-      },
       "loopStart": 0,
       "loopEnd": 17.142857142857142,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112
+      }
     },
     {
       "id": "hour.11.clear",
@@ -1106,18 +868,6 @@
       },
       "priority": 10,
       "path": "assets/music/950ac8ac3733.mp3",
-      "synth": {
-        "genre": "アコースティックポップ",
-        "instruments": "ギター・マリンバ",
-        "bpm": 105,
-        "lead": "marimba",
-        "back": "guitar",
-        "key": 59,
-        "mode": "major",
-        "chords": "6415",
-        "pattern": "b...c..a..c.d...",
-        "beat": "pop"
-      },
       "loopStart": 0.096,
       "loopEnd": 118.055,
       "rights": {
@@ -1134,7 +884,12 @@
       "peakDbTP": -3.9,
       "loopStartSample": 4608,
       "loopEndSample": 5666640,
-      "gain": -6.3
+      "gain": -6.3,
+      "style": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105
+      }
     },
     {
       "id": "hour.11.rain",
@@ -1147,21 +902,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "アコースティックポップ",
-        "instruments": "ギター・マリンバ",
-        "bpm": 105,
-        "lead": "marimba",
-        "back": "guitar",
-        "key": 59,
-        "mode": "major",
-        "chords": "6415",
-        "pattern": "b...c..a..c.d...",
-        "beat": "pop"
-      },
       "loopStart": 0,
       "loopEnd": 18.285714285714285,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105
+      }
     },
     {
       "id": "hour.11.snow",
@@ -1174,21 +922,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "アコースティックポップ",
-        "instruments": "ギター・マリンバ",
-        "bpm": 105,
-        "lead": "marimba",
-        "back": "guitar",
-        "key": 59,
-        "mode": "major",
-        "chords": "6415",
-        "pattern": "b...c..a..c.d...",
-        "beat": "pop"
-      },
       "loopStart": 0,
       "loopEnd": 18.285714285714285,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105
+      }
     },
     {
       "id": "hour.12.clear",
@@ -1200,18 +941,6 @@
       },
       "priority": 10,
       "path": "assets/music/b99adee27957.mp3",
-      "synth": {
-        "genre": "ラテンジャズ",
-        "instruments": "コンガ・ピアノ",
-        "bpm": 118,
-        "lead": "piano",
-        "back": "piano",
-        "key": 60,
-        "mode": "dorian",
-        "chords": "1414",
-        "pattern": "b..c..a...c..d..",
-        "beat": "conga"
-      },
       "loopStart": 0.119,
       "loopEnd": 138.659,
       "rights": {
@@ -1228,7 +957,12 @@
       "peakDbTP": -4.25,
       "loopStartSample": 5712,
       "loopEndSample": 6655632,
-      "gain": -6.2
+      "gain": -6.2,
+      "style": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118
+      }
     },
     {
       "id": "hour.12.rain",
@@ -1241,21 +975,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ラテンジャズ",
-        "instruments": "コンガ・ピアノ",
-        "bpm": 118,
-        "lead": "piano",
-        "back": "piano",
-        "key": 60,
-        "mode": "dorian",
-        "chords": "1414",
-        "pattern": "b..c..a...c..d..",
-        "beat": "conga"
-      },
       "loopStart": 0,
       "loopEnd": 16.271186440677965,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118
+      }
     },
     {
       "id": "hour.12.snow",
@@ -1268,21 +995,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ラテンジャズ",
-        "instruments": "コンガ・ピアノ",
-        "bpm": 118,
-        "lead": "piano",
-        "back": "piano",
-        "key": 60,
-        "mode": "dorian",
-        "chords": "1414",
-        "pattern": "b..c..a...c..d..",
-        "beat": "conga"
-      },
       "loopStart": 0,
       "loopEnd": 16.271186440677965,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118
+      }
     },
     {
       "id": "hour.13.clear",
@@ -1294,18 +1014,6 @@
       },
       "priority": 10,
       "path": "assets/music/8eb59d933cde.mp3",
-      "synth": {
-        "genre": "トロピカル",
-        "instruments": "スティールパン",
-        "bpm": 106,
-        "lead": "pan",
-        "back": "uke",
-        "key": 64,
-        "mode": "major",
-        "chords": "1545",
-        "pattern": "b.c..a..b..c..d.",
-        "beat": "latin"
-      },
       "loopStart": 0.108,
       "loopEnd": 85.822,
       "rights": {
@@ -1322,7 +1030,12 @@
       "peakDbTP": -4.1,
       "loopStartSample": 5184,
       "loopEndSample": 4119456,
-      "gain": -6.6
+      "gain": -6.6,
+      "style": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106
+      }
     },
     {
       "id": "hour.13.rain",
@@ -1335,21 +1048,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "トロピカル",
-        "instruments": "スティールパン",
-        "bpm": 106,
-        "lead": "pan",
-        "back": "uke",
-        "key": 64,
-        "mode": "major",
-        "chords": "1545",
-        "pattern": "b.c..a..b..c..d.",
-        "beat": "latin"
-      },
       "loopStart": 0,
       "loopEnd": 18.11320754716981,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106
+      }
     },
     {
       "id": "hour.13.snow",
@@ -1362,21 +1068,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "トロピカル",
-        "instruments": "スティールパン",
-        "bpm": 106,
-        "lead": "pan",
-        "back": "uke",
-        "key": 64,
-        "mode": "major",
-        "chords": "1545",
-        "pattern": "b.c..a..b..c..d.",
-        "beat": "latin"
-      },
       "loopStart": 0,
       "loopEnd": 18.11320754716981,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106
+      }
     },
     {
       "id": "hour.14.clear",
@@ -1388,18 +1087,6 @@
       },
       "priority": 10,
       "path": "assets/music/a540904300ca.mp3",
-      "synth": {
-        "genre": "ファンク",
-        "instruments": "クラビネット・ベース",
-        "bpm": 104,
-        "lead": "clav",
-        "back": "bass",
-        "key": 57,
-        "mode": "dorian",
-        "chords": "1474",
-        "pattern": "b..a.c.b..d..c.a",
-        "beat": "funk"
-      },
       "loopStart": 0,
       "loopEnd": 119.77,
       "rights": {
@@ -1416,7 +1103,12 @@
       "peakDbTP": -3.8,
       "loopStartSample": 0,
       "loopEndSample": 5748960,
-      "gain": -7.2
+      "gain": -7.2,
+      "style": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104
+      }
     },
     {
       "id": "hour.14.rain",
@@ -1429,21 +1121,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ファンク",
-        "instruments": "クラビネット・ベース",
-        "bpm": 104,
-        "lead": "clav",
-        "back": "bass",
-        "key": 57,
-        "mode": "dorian",
-        "chords": "1474",
-        "pattern": "b..a.c.b..d..c.a",
-        "beat": "funk"
-      },
       "loopStart": 0,
       "loopEnd": 18.46153846153846,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104
+      }
     },
     {
       "id": "hour.14.snow",
@@ -1456,21 +1141,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ファンク",
-        "instruments": "クラビネット・ベース",
-        "bpm": 104,
-        "lead": "clav",
-        "back": "bass",
-        "key": 57,
-        "mode": "dorian",
-        "chords": "1474",
-        "pattern": "b..a.c.b..d..c.a",
-        "beat": "funk"
-      },
       "loopStart": 0,
       "loopEnd": 18.46153846153846,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104
+      }
     },
     {
       "id": "hour.15.clear",
@@ -1482,18 +1160,6 @@
       },
       "priority": 10,
       "path": "assets/music/018a05a80ebd.mp3",
-      "synth": {
-        "genre": "フュージョン",
-        "instruments": "エレピ・ギター",
-        "bpm": 100,
-        "lead": "rhodes",
-        "back": "clean",
-        "key": 62,
-        "mode": "lydian",
-        "chords": "2145",
-        "pattern": "b.a...c..d..c..a",
-        "beat": "funk"
-      },
       "loopStart": 0.096,
       "loopEnd": 122.619,
       "rights": {
@@ -1510,7 +1176,12 @@
       "peakDbTP": -4.41,
       "loopStartSample": 4608,
       "loopEndSample": 5885712,
-      "gain": -7.1
+      "gain": -7.1,
+      "style": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100
+      }
     },
     {
       "id": "hour.15.rain",
@@ -1523,21 +1194,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "フュージョン",
-        "instruments": "エレピ・ギター",
-        "bpm": 100,
-        "lead": "rhodes",
-        "back": "clean",
-        "key": 62,
-        "mode": "lydian",
-        "chords": "2145",
-        "pattern": "b.a...c..d..c..a",
-        "beat": "funk"
-      },
       "loopStart": 0,
       "loopEnd": 19.2,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100
+      }
     },
     {
       "id": "hour.15.snow",
@@ -1550,21 +1214,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "フュージョン",
-        "instruments": "エレピ・ギター",
-        "bpm": 100,
-        "lead": "rhodes",
-        "back": "clean",
-        "key": 62,
-        "mode": "lydian",
-        "chords": "2145",
-        "pattern": "b.a...c..d..c..a",
-        "beat": "funk"
-      },
       "loopStart": 0,
       "loopEnd": 19.2,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100
+      }
     },
     {
       "id": "hour.16.clear",
@@ -1576,18 +1233,6 @@
       },
       "priority": 10,
       "path": "assets/music/1aad8128049d.mp3",
-      "synth": {
-        "genre": "ソフトロック",
-        "instruments": "クリーンギター",
-        "bpm": 96,
-        "lead": "clean",
-        "back": "guitar",
-        "key": 55,
-        "mode": "major",
-        "chords": "1564",
-        "pattern": "b...a.c.b.d...c.",
-        "beat": "pop"
-      },
       "loopStart": 0.119,
       "loopEnd": 112.619,
       "rights": {
@@ -1604,7 +1249,12 @@
       "peakDbTP": -4.6,
       "loopStartSample": 5712,
       "loopEndSample": 5405712,
-      "gain": -6.9
+      "gain": -6.9,
+      "style": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96
+      }
     },
     {
       "id": "hour.16.rain",
@@ -1617,21 +1267,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ソフトロック",
-        "instruments": "クリーンギター",
-        "bpm": 96,
-        "lead": "clean",
-        "back": "guitar",
-        "key": 55,
-        "mode": "major",
-        "chords": "1564",
-        "pattern": "b...a.c.b.d...c.",
-        "beat": "pop"
-      },
       "loopStart": 0,
       "loopEnd": 20,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96
+      }
     },
     {
       "id": "hour.16.snow",
@@ -1644,21 +1287,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ソフトロック",
-        "instruments": "クリーンギター",
-        "bpm": 96,
-        "lead": "clean",
-        "back": "guitar",
-        "key": 55,
-        "mode": "major",
-        "chords": "1564",
-        "pattern": "b...a.c.b.d...c.",
-        "beat": "pop"
-      },
       "loopStart": 0,
       "loopEnd": 20,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96
+      }
     },
     {
       "id": "hour.17.clear",
@@ -1670,18 +1306,6 @@
       },
       "priority": 10,
       "path": "assets/music/7e05ead41c5e.mp3",
-      "synth": {
-        "genre": "メロウジャズ",
-        "instruments": "サックス・エレピ",
-        "bpm": 88,
-        "lead": "sax",
-        "back": "rhodes",
-        "key": 58,
-        "mode": "jazz",
-        "chords": "1625",
-        "pattern": "b....c....a.c...",
-        "beat": "swing"
-      },
       "loopStart": 0.154,
       "loopEnd": 131.317,
       "rights": {
@@ -1699,7 +1323,12 @@
       "peakDbTP": -3.46,
       "loopStartSample": 7392,
       "loopEndSample": 6303216,
-      "gain": -6.2
+      "gain": -6.2,
+      "style": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88
+      }
     },
     {
       "id": "hour.17.rain",
@@ -1712,18 +1341,6 @@
       },
       "priority": 20,
       "path": "assets/music/abb8d75256b9.mp3",
-      "synth": {
-        "genre": "メロウジャズ",
-        "instruments": "サックス・エレピ",
-        "bpm": 88,
-        "lead": "sax",
-        "back": "rhodes",
-        "key": 58,
-        "mode": "jazz",
-        "chords": "1625",
-        "pattern": "b....c....a.c...",
-        "beat": "swing"
-      },
       "loopStart": 0.166,
       "loopEnd": 129.97,
       "rights": {
@@ -1762,7 +1379,12 @@
           "gain": -5.9
         }
       ],
-      "gain": -6.4
+      "gain": -6.4,
+      "style": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88
+      }
     },
     {
       "id": "hour.17.snow",
@@ -1775,21 +1397,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "メロウジャズ",
-        "instruments": "サックス・エレピ",
-        "bpm": 88,
-        "lead": "sax",
-        "back": "rhodes",
-        "key": 58,
-        "mode": "jazz",
-        "chords": "1625",
-        "pattern": "b....c....a.c...",
-        "beat": "swing"
-      },
       "loopStart": 0,
       "loopEnd": 21.818181818181817,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88
+      }
     },
     {
       "id": "hour.18.clear",
@@ -1801,18 +1416,6 @@
       },
       "priority": 10,
       "path": "assets/music/5982ca9268d8.mp3",
-      "synth": {
-        "genre": "フォーク",
-        "instruments": "ギター・弦",
-        "bpm": 80,
-        "lead": "guitar",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1451",
-        "pattern": "b...d...c.....a.",
-        "beat": "none"
-      },
       "loopStart": 0.166,
       "loopEnd": 133.837,
       "rights": {
@@ -1829,7 +1432,12 @@
       "peakDbTP": -2.43,
       "loopStartSample": 7968,
       "loopEndSample": 6424176,
-      "gain": -7.3
+      "gain": -7.3,
+      "style": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80
+      }
     },
     {
       "id": "hour.18.rain",
@@ -1842,21 +1450,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "フォーク",
-        "instruments": "ギター・弦",
-        "bpm": 80,
-        "lead": "guitar",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1451",
-        "pattern": "b...d...c.....a.",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 24,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80
+      }
     },
     {
       "id": "hour.18.snow",
@@ -1869,21 +1470,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "フォーク",
-        "instruments": "ギター・弦",
-        "bpm": 80,
-        "lead": "guitar",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1451",
-        "pattern": "b...d...c.....a.",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 24,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80
+      }
     },
     {
       "id": "hour.19.clear",
@@ -1895,18 +1489,6 @@
       },
       "priority": 10,
       "path": "assets/music/4d4a515afdf1.mp3",
-      "synth": {
-        "genre": "シャンソン",
-        "instruments": "アコーディオン",
-        "bpm": 84,
-        "lead": "accordion",
-        "back": "pizz",
-        "key": 60,
-        "mode": "minor",
-        "chords": "1451",
-        "pattern": "b...c.c.b...c.c.",
-        "beat": "soft"
-      },
       "loopStart": 0.143,
       "loopEnd": 144.312,
       "rights": {
@@ -1923,7 +1505,12 @@
       "peakDbTP": -3.14,
       "loopStartSample": 6864,
       "loopEndSample": 6926976,
-      "gain": -7.6
+      "gain": -7.6,
+      "style": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84
+      }
     },
     {
       "id": "hour.19.rain",
@@ -1936,21 +1523,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "シャンソン",
-        "instruments": "アコーディオン",
-        "bpm": 84,
-        "lead": "accordion",
-        "back": "pizz",
-        "key": 60,
-        "mode": "minor",
-        "chords": "1451",
-        "pattern": "b...c.c.b...c.c.",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 22.857142857142858,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84
+      }
     },
     {
       "id": "hour.19.snow",
@@ -1963,21 +1543,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "シャンソン",
-        "instruments": "アコーディオン",
-        "bpm": 84,
-        "lead": "accordion",
-        "back": "pizz",
-        "key": 60,
-        "mode": "minor",
-        "chords": "1451",
-        "pattern": "b...c.c.b...c.c.",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 22.857142857142858,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84
+      }
     },
     {
       "id": "hour.20.clear",
@@ -1989,18 +1562,6 @@
       },
       "priority": 10,
       "path": "assets/music/2fcff1562e4b.mp3",
-      "synth": {
-        "genre": "スムースジャズ",
-        "instruments": "サックス・ピアノ",
-        "bpm": 82,
-        "lead": "sax",
-        "back": "piano",
-        "key": 63,
-        "mode": "jazz",
-        "chords": "2516",
-        "pattern": "b..a..c....d..c.",
-        "beat": "soft"
-      },
       "loopStart": 0.177,
       "loopEnd": 136.245,
       "rights": {
@@ -2017,7 +1578,12 @@
       "peakDbTP": -3.6,
       "loopStartSample": 8496,
       "loopEndSample": 6539760,
-      "gain": -6.2
+      "gain": -6.2,
+      "style": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82
+      }
     },
     {
       "id": "hour.20.rain",
@@ -2030,21 +1596,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "スムースジャズ",
-        "instruments": "サックス・ピアノ",
-        "bpm": 82,
-        "lead": "sax",
-        "back": "piano",
-        "key": 63,
-        "mode": "jazz",
-        "chords": "2516",
-        "pattern": "b..a..c....d..c.",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 23.414634146341463,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82
+      }
     },
     {
       "id": "hour.20.snow",
@@ -2057,18 +1616,6 @@
       },
       "priority": 20,
       "path": "assets/music/84f35cadbbdb.mp3",
-      "synth": {
-        "genre": "スムースジャズ",
-        "instruments": "サックス・ピアノ",
-        "bpm": 82,
-        "lead": "sax",
-        "back": "piano",
-        "key": 63,
-        "mode": "jazz",
-        "chords": "2516",
-        "pattern": "b..a..c....d..c.",
-        "beat": "soft"
-      },
       "loopStart": 0.154,
       "loopEnd": 152.349,
       "rights": {
@@ -2085,7 +1632,12 @@
       "peakDbTP": -3.29,
       "loopStartSample": 7392,
       "loopEndSample": 7312752,
-      "gain": -6.5
+      "gain": -6.5,
+      "style": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82
+      }
     },
     {
       "id": "hour.21.clear",
@@ -2097,18 +1649,6 @@
       },
       "priority": 10,
       "path": "assets/music/6f450a51492f.mp3",
-      "synth": {
-        "genre": "ラウンジ",
-        "instruments": "Rhodes・ベース",
-        "bpm": 78,
-        "lead": "rhodes",
-        "back": "bass",
-        "key": 61,
-        "mode": "jazz",
-        "chords": "4261",
-        "pattern": "b.....c.b..a..d.",
-        "beat": "swing"
-      },
       "loopStart": 0.119,
       "loopEnd": 136.553,
       "rights": {
@@ -2125,7 +1665,12 @@
       "peakDbTP": -3.79,
       "loopStartSample": 5712,
       "loopEndSample": 6554544,
-      "gain": -6.7
+      "gain": -6.7,
+      "style": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78
+      }
     },
     {
       "id": "hour.21.rain",
@@ -2138,21 +1683,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ラウンジ",
-        "instruments": "Rhodes・ベース",
-        "bpm": 78,
-        "lead": "rhodes",
-        "back": "bass",
-        "key": 61,
-        "mode": "jazz",
-        "chords": "4261",
-        "pattern": "b.....c.b..a..d.",
-        "beat": "swing"
-      },
       "loopStart": 0,
       "loopEnd": 24.615384615384617,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78
+      }
     },
     {
       "id": "hour.21.snow",
@@ -2165,21 +1703,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "ラウンジ",
-        "instruments": "Rhodes・ベース",
-        "bpm": 78,
-        "lead": "rhodes",
-        "back": "bass",
-        "key": 61,
-        "mode": "jazz",
-        "chords": "4261",
-        "pattern": "b.....c.b..a..d.",
-        "beat": "swing"
-      },
       "loopStart": 0,
       "loopEnd": 24.615384615384617,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78
+      }
     },
     {
       "id": "hour.22.clear",
@@ -2191,18 +1722,6 @@
       },
       "priority": 10,
       "path": "assets/music/79288f475670.mp3",
-      "synth": {
-        "genre": "チルアウト",
-        "instruments": "シンセ・ギター",
-        "bpm": 74,
-        "lead": "pad",
-        "back": "clean",
-        "key": 57,
-        "mode": "dorian",
-        "chords": "1741",
-        "pattern": "b..d....a....e..",
-        "beat": "soft"
-      },
       "loopStart": 0.154,
       "loopEnd": 127.156,
       "rights": {
@@ -2219,7 +1738,12 @@
       "peakDbTP": -3.78,
       "loopStartSample": 7392,
       "loopEndSample": 6103488,
-      "gain": -7.6
+      "gain": -7.6,
+      "style": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74
+      }
     },
     {
       "id": "hour.22.rain",
@@ -2232,21 +1756,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "チルアウト",
-        "instruments": "シンセ・ギター",
-        "bpm": 74,
-        "lead": "pad",
-        "back": "clean",
-        "key": 57,
-        "mode": "dorian",
-        "chords": "1741",
-        "pattern": "b..d....a....e..",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 25.945945945945947,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74
+      }
     },
     {
       "id": "hour.22.snow",
@@ -2259,21 +1776,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "チルアウト",
-        "instruments": "シンセ・ギター",
-        "bpm": 74,
-        "lead": "pad",
-        "back": "clean",
-        "key": 57,
-        "mode": "dorian",
-        "chords": "1741",
-        "pattern": "b..d....a....e..",
-        "beat": "soft"
-      },
       "loopStart": 0,
       "loopEnd": 25.945945945945947,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74
+      }
     },
     {
       "id": "hour.23.clear",
@@ -2285,18 +1795,6 @@
       },
       "priority": 10,
       "path": "assets/music/33ea4385092d.mp3",
-      "synth": {
-        "genre": "深夜ジャズ",
-        "instruments": "コントラバス・ブラシ",
-        "bpm": 68,
-        "lead": "bass",
-        "back": "rhodes",
-        "key": 58,
-        "mode": "jazz",
-        "chords": "6251",
-        "pattern": "c......d..c.....",
-        "beat": "brush"
-      },
       "loopStart": 0.201,
       "loopEnd": 143.058,
       "rights": {
@@ -2313,7 +1811,12 @@
       "peakDbTP": -3.08,
       "loopStartSample": 9648,
       "loopEndSample": 6866784,
-      "gain": -5.4
+      "gain": -5.4,
+      "style": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68
+      }
     },
     {
       "id": "hour.23.rain",
@@ -2326,21 +1829,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "深夜ジャズ",
-        "instruments": "コントラバス・ブラシ",
-        "bpm": 68,
-        "lead": "bass",
-        "back": "rhodes",
-        "key": 58,
-        "mode": "jazz",
-        "chords": "6251",
-        "pattern": "c......d..c.....",
-        "beat": "brush"
-      },
       "loopStart": 0,
       "loopEnd": 28.235294117647058,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68
+      }
     },
     {
       "id": "hour.23.snow",
@@ -2353,21 +1849,14 @@
       },
       "priority": 20,
       "path": null,
-      "synth": {
-        "genre": "深夜ジャズ",
-        "instruments": "コントラバス・ブラシ",
-        "bpm": 68,
-        "lead": "bass",
-        "back": "rhodes",
-        "key": 58,
-        "mode": "jazz",
-        "chords": "6251",
-        "pattern": "c......d..c.....",
-        "beat": "brush"
-      },
       "loopStart": 0,
       "loopEnd": 28.235294117647058,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68
+      }
     },
     {
       "id": "gallery",
@@ -2378,18 +1867,6 @@
       },
       "priority": 50,
       "path": "assets/music/18df19cb6803.mp3",
-      "synth": {
-        "genre": "白い回廊",
-        "instruments": "フェルトピアノ・弦",
-        "bpm": 72,
-        "lead": "felt",
-        "back": "strings",
-        "key": 60,
-        "mode": "major",
-        "chords": "1425",
-        "pattern": "b.......c.......",
-        "beat": "none"
-      },
       "loopStart": 0.119,
       "loopEnd": 171.548,
       "rights": {
@@ -2407,7 +1884,12 @@
       "peakDbTP": -3.3,
       "loopStartSample": 5712,
       "loopEndSample": 8234304,
-      "gain": -6.7
+      "gain": -6.7,
+      "style": {
+        "genre": "白い回廊",
+        "instruments": "フェルトピアノ・弦",
+        "bpm": 72
+      }
     },
     {
       "id": "impressionism",
@@ -2418,18 +1900,6 @@
       },
       "priority": 60,
       "path": "assets/music/9bbe98ab0850.mp3",
-      "synth": {
-        "genre": "光の粒",
-        "instruments": "ハープ・パッド",
-        "bpm": 66,
-        "lead": "harp",
-        "back": "pad",
-        "key": 65,
-        "mode": "lydian",
-        "chords": "1214",
-        "pattern": "b...d..e...a....",
-        "beat": "none"
-      },
       "loopStart": 0.108,
       "loopEnd": 94.653,
       "rights": {
@@ -2468,7 +1938,12 @@
           "gain": -6.8
         }
       ],
-      "gain": -6.8
+      "gain": -6.8,
+      "style": {
+        "genre": "光の粒",
+        "instruments": "ハープ・パッド",
+        "bpm": 66
+      }
     },
     {
       "id": "romantic",
@@ -2479,18 +1954,6 @@
       },
       "priority": 60,
       "path": "assets/music/fb60232c6f05.mp3",
-      "synth": {
-        "genre": "宵の手紙",
-        "instruments": "チェロ・ピアノ",
-        "bpm": 62,
-        "lead": "cello",
-        "back": "felt",
-        "key": 57,
-        "mode": "minor",
-        "chords": "1645",
-        "pattern": "b..a..d...e.d...",
-        "beat": "none"
-      },
       "loopStart": 0.119,
       "loopEnd": 133.453,
       "rights": {
@@ -2507,7 +1970,12 @@
       "peakDbTP": -3.18,
       "loopStartSample": 5712,
       "loopEndSample": 6405744,
-      "gain": -6.9
+      "gain": -6.9,
+      "style": {
+        "genre": "宵の手紙",
+        "instruments": "チェロ・ピアノ",
+        "bpm": 62
+      }
     },
     {
       "id": "ukiyoe",
@@ -2518,18 +1986,6 @@
       },
       "priority": 60,
       "path": "assets/music/9e0c10e02ee1.mp3",
-      "synth": {
-        "genre": "橋のたもと",
-        "instruments": "三味線・笛",
-        "bpm": 82,
-        "lead": "shamisen",
-        "back": "flute",
-        "key": 62,
-        "mode": "pent",
-        "chords": "1415",
-        "pattern": "b.....a.....d...",
-        "beat": "none"
-      },
       "loopStart": 0.34,
       "loopEnd": 133.512,
       "rights": {
@@ -2546,7 +2002,12 @@
       "peakDbTP": -3.21,
       "loopStartSample": 16320,
       "loopEndSample": 6408576,
-      "gain": -7.2
+      "gain": -7.2,
+      "style": {
+        "genre": "橋のたもと",
+        "instruments": "三味線・笛",
+        "bpm": 82
+      }
     },
     {
       "id": "viewing",
@@ -2557,18 +2018,6 @@
       },
       "priority": 70,
       "path": "assets/music/b2352a1a5fce.mp3",
-      "synth": {
-        "genre": "額の向こう",
-        "instruments": "ピアノ・弦",
-        "bpm": 56,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
       "loopStart": 0.084,
       "loopEnd": 126.4,
       "rights": {
@@ -2585,7 +2034,12 @@
       "peakDbTP": -3.18,
       "loopStartSample": 4032,
       "loopEndSample": 6067200,
-      "gain": -6.2
+      "gain": -6.2,
+      "style": {
+        "genre": "額の向こう",
+        "instruments": "ピアノ・弦",
+        "bpm": 56
+      }
     },
     {
       "id": "water-lilies",
@@ -2596,21 +2050,15 @@
       },
       "priority": 70,
       "path": null,
-      "synth": {
-        "genre": "睡蓮の水面",
-        "instruments": "ハープ・ベル",
-        "bpm": 58,
-        "lead": "harp",
-        "back": "bell",
-        "key": 60,
-        "mode": "whole",
-        "chords": "1321",
-        "pattern": "a.....d...e.....",
-        "beat": "none"
-      },
       "loopStart": 0,
       "loopEnd": 33.10344827586207,
-      "rights": "本作用の独自作曲・合成音（仮音源）"
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "睡蓮の水面",
+        "instruments": "ハープ・ベル",
+        "bpm": 58
+      },
+      "sourceCueId": "viewing"
     },
     {
       "id": "title",
@@ -2621,18 +2069,6 @@
       },
       "priority": 90,
       "path": "assets/music/c4f71c5f49ce.mp3",
-      "synth": {
-        "genre": "みんなのアトリエじま",
-        "instruments": "フルート・ハープ",
-        "bpm": 86,
-        "lead": "flute",
-        "back": "harp",
-        "key": 60,
-        "mode": "major",
-        "chords": "1465",
-        "pattern": "b.a.d...c...e.a.",
-        "beat": "soft"
-      },
       "loopStart": 0.166,
       "loopEnd": 110.892,
       "rights": {
@@ -2649,7 +2085,12 @@
       "peakDbTP": -3.05,
       "loopStartSample": 7968,
       "loopEndSample": 5322816,
-      "gain": -7.1
+      "gain": -7.1,
+      "style": {
+        "genre": "みんなのアトリエじま",
+        "instruments": "フルート・ハープ",
+        "bpm": 86
+      }
     },
     {
       "id": "piece.gallery-02",
@@ -2675,19 +2116,12 @@
       "peakDbTP": -3.2,
       "loopStartSample": 4608,
       "loopEndSample": 7327392,
-      "synth": {
+      "gain": -7.3,
+      "style": {
         "genre": "大展示室の高い天井",
         "instruments": "ピアノ・弦",
-        "bpm": 65,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -7.3
+        "bpm": 65
+      }
     },
     {
       "id": "piece.painting-01",
@@ -2713,19 +2147,12 @@
       "peakDbTP": -3.35,
       "loopStartSample": 6288,
       "loopEndSample": 7346736,
-      "synth": {
+      "gain": -7.2,
+      "style": {
         "genre": "波の裏の浜",
         "instruments": "ピアノ・弦",
-        "bpm": 77,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -7.2
+        "bpm": 77
+      }
     },
     {
       "id": "piece.shop-02",
@@ -2751,19 +2178,12 @@
       "peakDbTP": -3.82,
       "loopStartSample": 0,
       "loopEndSample": 5145648,
-      "synth": {
+      "gain": -6.8,
+      "style": {
         "genre": "石だたみの商店街",
         "instruments": "ピアノ・弦",
-        "bpm": 110,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.8
+        "bpm": 110
+      }
     },
     {
       "id": "piece.travel-02",
@@ -2789,19 +2209,12 @@
       "peakDbTP": -2.95,
       "loopStartSample": 7392,
       "loopEndSample": 6924720,
-      "synth": {
+      "gain": -7.2,
+      "style": {
         "genre": "海のむこうの工房",
         "instruments": "ピアノ・弦",
-        "bpm": 87,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -7.2
+        "bpm": 87
+      }
     },
     {
       "id": "piece.special-03",
@@ -2827,19 +2240,12 @@
       "peakDbTP": -3.43,
       "loopStartSample": 720,
       "loopEndSample": 4871136,
-      "synth": {
+      "gain": -6.3,
+      "style": {
         "genre": "ノクタの開館演奏会",
         "instruments": "ピアノ・弦",
-        "bpm": 116,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.3
+        "bpm": 116
+      }
     },
     {
       "id": "piece.special-04",
@@ -2865,19 +2271,12 @@
       "peakDbTP": -3.27,
       "loopStartSample": 5184,
       "loopEndSample": 5405184,
-      "synth": {
+      "gain": -6.0,
+      "style": {
         "genre": "真作か、写しか",
         "instruments": "ピアノ・弦",
-        "bpm": 96,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.0
+        "bpm": 96
+      }
     },
     {
       "id": "piece.story-01",
@@ -2903,19 +2302,12 @@
       "peakDbTP": -2.97,
       "loopStartSample": 7392,
       "loopEndSample": 5080128,
-      "synth": {
+      "gain": -6.3,
+      "style": {
         "genre": "港に着いた朝",
         "instruments": "ピアノ・弦",
-        "bpm": 70,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.3
+        "bpm": 70
+      }
     },
     {
       "id": "piece.story-22",
@@ -2941,19 +2333,12 @@
       "peakDbTP": -2.82,
       "loopStartSample": 6864,
       "loopEndSample": 4259184,
-      "synth": {
+      "gain": -7.4,
+      "style": {
         "genre": "大芸術祭の朝",
         "instruments": "ピアノ・弦",
-        "bpm": 119,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -7.4
+        "bpm": 119
+      }
     },
     {
       "id": "piece.resident-perne-1",
@@ -2979,19 +2364,12 @@
       "peakDbTP": -2.62,
       "loopStartSample": 5712,
       "loopEndSample": 4310880,
-      "synth": {
+      "gain": -5.9,
+      "style": {
         "genre": "ペルネの長いおはなし",
         "instruments": "ピアノ・弦",
-        "bpm": 78,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -5.9
+        "bpm": 78
+      }
     },
     {
       "id": "piece.resident-sepio-1",
@@ -3017,19 +2395,12 @@
       "peakDbTP": -2.22,
       "loopStartSample": 6864,
       "loopEndSample": 4734048,
-      "synth": {
+      "gain": -6.3,
+      "style": {
         "genre": "お目が高い旅商人",
         "instruments": "ピアノ・弦",
-        "bpm": 112,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.3
+        "bpm": 112
+      }
     },
     {
       "id": "piece.resident-ryumi-1",
@@ -3055,19 +2426,12 @@
       "peakDbTP": -2,
       "loopStartSample": 16320,
       "loopEndSample": 3593952,
-      "synth": {
+      "gain": -6.7,
+      "style": {
         "genre": "リュミのきらりん画帖",
         "instruments": "ピアノ・弦",
-        "bpm": 113,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.7
+        "bpm": 113
+      }
     },
     {
       "id": "piece.resident-mimosa-1",
@@ -3093,19 +2457,12 @@
       "peakDbTP": -3.1,
       "loopStartSample": 7392,
       "loopEndSample": 3851520,
-      "synth": {
+      "gain": -5.8,
+      "style": {
         "genre": "ふわっとね、ミモザ",
         "instruments": "ピアノ・弦",
-        "bpm": 93,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -5.8
+        "bpm": 93
+      }
     },
     {
       "id": "piece.resident-grano-1",
@@ -3131,19 +2488,12 @@
       "peakDbTP": -4.13,
       "loopStartSample": 0,
       "loopEndSample": 4228704,
-      "synth": {
+      "gain": -6.8,
+      "style": {
         "genre": "グラノの石のリズム",
         "instruments": "ピアノ・弦",
-        "bpm": 90,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.8
+        "bpm": 90
+      }
     },
     {
       "id": "piece.resident-nocta-1",
@@ -3169,19 +2519,12 @@
       "peakDbTP": -3.47,
       "loopStartSample": 720,
       "loopEndSample": 4380960,
-      "synth": {
+      "gain": -7.0,
+      "style": {
         "genre": "ノクタ、夜はこれから",
         "instruments": "ピアノ・弦",
-        "bpm": 105,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -7.0
+        "bpm": 105
+      }
     },
     {
       "id": "piece.shop-07",
@@ -3207,19 +2550,12 @@
       "peakDbTP": -3.33,
       "loopStartSample": 7968,
       "loopEndSample": 5163744,
-      "synth": {
+      "gain": -5.8,
+      "style": {
         "genre": "うきが沈むまで",
         "instruments": "ピアノ・弦",
-        "bpm": 72,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -5.8
+        "bpm": 72
+      }
     },
     {
       "id": "piece.shop-06",
@@ -3245,19 +2581,12 @@
       "peakDbTP": -4.21,
       "loopStartSample": 4608,
       "loopEndSample": 4082496,
-      "synth": {
+      "gain": -6.8,
+      "style": {
         "genre": "十六かける十六",
         "instruments": "ピアノ・弦",
-        "bpm": 113,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.8
+        "bpm": 113
+      }
     },
     {
       "id": "piece.shop-04",
@@ -3283,19 +2612,12 @@
       "peakDbTP": -2.94,
       "loopStartSample": 1248,
       "loopEndSample": 4821360,
-      "synth": {
+      "gain": -6.0,
+      "style": {
         "genre": "木くずのワルツ",
         "instruments": "ピアノ・弦",
-        "bpm": 96,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.0
+        "bpm": 96
+      }
     },
     {
       "id": "piece.special-01",
@@ -3321,19 +2643,12 @@
       "peakDbTP": -2.8,
       "loopStartSample": 5184,
       "loopEndSample": 5533584,
-      "synth": {
+      "gain": -5.9,
+      "style": {
         "genre": "原画とおなじ場所に立つ",
         "instruments": "ピアノ・弦",
-        "bpm": 77,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -5.9
+        "bpm": 77
+      }
     },
     {
       "id": "piece.story-06",
@@ -3359,19 +2674,12 @@
       "peakDbTP": -3.55,
       "loopStartSample": 7968,
       "loopEndSample": 5045472,
-      "synth": {
+      "gain": -6.6,
+      "style": {
         "genre": "とびらに光がもどる",
         "instruments": "ピアノ・弦",
-        "bpm": 87,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.6
+        "bpm": 87
+      }
     },
     {
       "id": "piece.story-11",
@@ -3397,19 +2705,12 @@
       "peakDbTP": -4.36,
       "loopStartSample": 5712,
       "loopEndSample": 4613712,
-      "synth": {
+      "gain": -6.8,
+      "style": {
         "genre": "空いた額ぶち",
         "instruments": "ピアノ・弦",
-        "bpm": 68,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.8
+        "bpm": 68
+      }
     },
     {
       "id": "piece.story-14",
@@ -3435,19 +2736,12 @@
       "peakDbTP": -3.52,
       "loopStartSample": 4608,
       "loopEndSample": 5283840,
-      "synth": {
+      "gain": -5.9,
+      "style": {
         "genre": "額のむこうへ一歩",
         "instruments": "ピアノ・弦",
-        "bpm": 61,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -5.9
+        "bpm": 61
+      }
     },
     {
       "id": "piece.travel-01",
@@ -3473,19 +2767,12 @@
       "peakDbTP": -2.51,
       "loopStartSample": 6288,
       "loopEndSample": 5481552,
-      "synth": {
+      "gain": -7.4,
+      "style": {
         "genre": "白い帆の渡し船",
         "instruments": "ピアノ・弦",
-        "bpm": 105,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -7.4
+        "bpm": 105
+      }
     },
     {
       "id": "piece.story-21",
@@ -3511,19 +2798,12 @@
       "peakDbTP": -2.8,
       "loopStartSample": 720,
       "loopEndSample": 3572784,
-      "synth": {
+      "gain": -5.6,
+      "style": {
         "genre": "音あわせの夕暮れ",
         "instruments": "ピアノ・弦",
-        "bpm": 77,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -5.6
+        "bpm": 77
+      }
     },
     {
       "id": "piece.special-05",
@@ -3549,19 +2829,12 @@
       "peakDbTP": -3.5,
       "loopStartSample": 6288,
       "loopEndSample": 4452960,
-      "synth": {
+      "gain": -6.6,
+      "style": {
         "genre": "大芸術祭　夜の部",
         "instruments": "ピアノ・弦",
-        "bpm": 111,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.6
+        "bpm": 111
+      }
     },
     {
       "id": "piece.story-24",
@@ -3587,19 +2860,12 @@
       "peakDbTP": -3.66,
       "loopStartSample": 7968,
       "loopEndSample": 5310816,
-      "synth": {
+      "gain": -6.0,
+      "style": {
         "genre": "灯りを消す人たち",
         "instruments": "ピアノ・弦",
-        "bpm": 63,
-        "lead": "felt",
-        "back": "strings",
-        "key": 62,
-        "mode": "major",
-        "chords": "1641",
-        "pattern": "c...........a...",
-        "beat": "none"
-      },
-      "gain": -6.0
+        "bpm": 63
+      }
     }
   ]
 }

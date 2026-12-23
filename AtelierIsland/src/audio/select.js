@@ -1,5 +1,5 @@
 // 特別枠は有効な時間帯だけ呼び出し側から曲IDを渡す。
-export function selectCue(ctx, cues, isAvailable = cue => !!cue.synth) {
+export function selectCue(ctx, cues, isAvailable = cue => !!(cue.path || cue.sourceCueId)) {
   const {hour=12, weather='clear', area, viewing, artId, exhibitCueId} = ctx
   const list = cues.cues ?? cues
   const byId = id => id && list.find(c => c.id === id && isAvailable(c))
