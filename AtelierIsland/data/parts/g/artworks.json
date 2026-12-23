@@ -1,0 +1,866 @@
+{
+ "schemaVersion": 1,
+ "artworks": [
+  {
+   "id": "avercamp-scene-on-ice",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1967.3.1",
+   "titles": {
+    "ja": "氷の上の情景",
+    "original": "A Scene on the Ice"
+   },
+   "artist": {
+    "ja": "ヘンドリック・アーフェルカンプ",
+    "original": "Hendrick Avercamp",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1585,
+    "died": 1634,
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1625年ごろ",
+    "from": 1625,
+    "to": 1625,
+    "certainty": "館の記録による推定"
+   },
+   "medium": "油彩",
+   "technique": "手前の人は服のひだまで細かく、遠くの人はうすい色で小さく描く",
+   "support": "板",
+   "movement": "オランダの冬の風景画",
+   "dimensions": {
+    "h": 39.2,
+    "w": 77.0,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左下に組み文字の「HA」",
+   "place": "不明",
+   "hitokoto": "見わたすかぎり、みんなのスケート場。あなたなら、だれとすべりますか。",
+   "highlights": [
+    {
+     "title": "そりを引く馬",
+     "text": "頭に羽かざりをつけた馬が、人を乗せたそりを引いています。横顔の大きさが目を引きます。",
+     "region": {
+      "x": 0.4667,
+      "y": 0.7166,
+      "w": 0.1444,
+      "h": 0.2352
+     }
+    },
+    {
+     "title": "手をつなぐ二人",
+     "text": "赤い帽子の人と、長い棒を持つ人が、手をつないですべっています。",
+     "region": {
+      "x": 0.65,
+      "y": 0.6291,
+      "w": 0.0889,
+      "h": 0.2243
+     }
+    },
+    {
+     "title": "氷の上の球あそび",
+     "text": "腰をかがめた人が、先の曲がった棒を小さな球に当てています。右の人も棒を持っています。",
+     "region": {
+      "x": 0.875,
+      "y": 0.8151,
+      "w": 0.1194,
+      "h": 0.1751
+     }
+    }
+   ],
+   "detail": {
+    "composition": "低い地平線の上に、広い空をとる。手前の人は大きく、奥の人は小さく描き、氷の広さを見せる。",
+    "color": "空も氷も、うすい灰色と茶色。その中に、赤いスカートや赤い上着が点々と光る。",
+    "iconography": "スケート、そり、球あそびをする人、氷の上を歩く人がいる。左には、岸に寄せた船と家が見える。",
+    "history": "館は1625年ごろの作品としている。左下に、画家の名の頭文字を組み合わせた「HA」がある。",
+    "provenance": "1930年代にはオランダの画商と個人が所蔵。1967年に、ハーグの画商を通して館に入った。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 50721（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/50721",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Ailsa Mellon Bruce Fund"
+   },
+   "image": {
+    "path": "assets/art/58503ce7a3f7.jpg",
+    "width": 1800,
+    "height": 914,
+    "sha256": "58503ce7a3f7d2fd30e7cff635b30d5bf7dee12ec48d42b66e285e5e5e76c855",
+    "sourceUrl": "https://api.nga.gov/iiif/af3e7276-2f9f-47ab-92dd-4a79b4aa9178/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "fd2f83286504d84bfdab8a16cad52213ed7d1dae6747c2626f874d142dc97679"
+   },
+   "tags": [
+    "冬",
+    "氷",
+    "スケート",
+    "そり",
+    "馬",
+    "犬",
+    "教会の塔"
+   ],
+   "palette": [
+    "#c7bfac",
+    "#b2aa93",
+    "#dfcdb6",
+    "#9f9278",
+    "#816e53",
+    "#4e402f"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "canaletto-grand-canal-entrance",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1945.15.4",
+   "titles": {
+    "ja": "モーロから見た大運河の入口、ヴェネツィア",
+    "original": "Entrance to the Grand Canal from the Molo, Venice"
+   },
+   "artist": {
+    "ja": "カナレット",
+    "original": "Canaletto",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1697,
+    "died": 1768,
+    "country": "イタリア"
+   },
+   "date": {
+    "text": "1742年から1744年",
+    "from": 1742,
+    "to": 1744,
+    "certainty": "館の記録による"
+   },
+   "medium": "油彩",
+   "technique": "建物の線はまっすぐ細く、水の波は小さな白い線で描く",
+   "support": "カンヴァス",
+   "movement": "ヴェネツィアの都市の風景画",
+   "dimensions": {
+    "h": 114.5,
+    "w": 153.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左寄りの石の壁の札に「A.C.F.」",
+   "place": "不明",
+   "hitokoto": "船と、丸屋根と、岸の魚。水の町のにぎわいが聞こえてきそうです。",
+   "highlights": [
+    {
+     "title": "大きな丸屋根",
+     "text": "運河の入口に立つ、丸い屋根の建物。光の当たる側と、かげの側がはっきり分かれています。",
+     "region": {
+      "x": 0.6111,
+      "y": 0.4328,
+      "w": 0.1833,
+      "h": 0.2463
+     }
+    },
+    {
+     "title": "旗をかかげた帆船",
+     "text": "三本の帆柱を持つ船です。うしろには大きな旗がたれています。",
+     "region": {
+      "x": 0.05,
+      "y": 0.4328,
+      "w": 0.2167,
+      "h": 0.2575
+     }
+    },
+    {
+     "title": "壁の三つの文字",
+     "text": "石の壁の札にA、C、Fの文字。館は「アントニオ・カナルが作った」という意味だと記しています。",
+     "region": {
+      "x": 0.3722,
+      "y": 0.7164,
+      "w": 0.05,
+      "h": 0.0448
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左に水、右に広場と建物を置く。ななめにのびる岸の線が、目を奥の丸屋根へ連れていく。",
+    "color": "空と水の青に、石の黄色と茶色を合わせる。人の赤や青の服が、小さく目立つ。",
+    "iconography": "帆船やゴンドラ、丸屋根の建物、岸で魚をあつかう人が見える。左の柱には、旗がついている。",
+    "history": "館の記録では1742年から1744年の作品。壁の札の「A.C.F.」は、画家の名を示す文字とされる。",
+    "provenance": "イギリスのカーライル伯爵家にあったと考えられている。1938年に売られ、1945年に館へ寄贈された。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "J. G. Links, \"Canaletto\", Oxford, 1982, pp. 83-84。館の来歴の注からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 32589（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/32589",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of Mrs. Barbara Hutton"
+   },
+   "image": {
+    "path": "assets/art/091269ec1383.jpg",
+    "width": 1800,
+    "height": 1340,
+    "sha256": "091269ec1383a2e1e20c11e344b396b83be280a7699af3ff280300dea4d4c079",
+    "sourceUrl": "https://api.nga.gov/iiif/619045a2-672b-4e41-bf0d-f87633686d3b/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "37e7065c602ed631318ca16c856ae71819a47972e8db2a59d68a57b843320be8"
+   },
+   "tags": [
+    "ヴェネツィア",
+    "運河",
+    "帆船",
+    "ゴンドラ",
+    "丸屋根",
+    "魚",
+    "白い犬",
+    "旗"
+   ],
+   "palette": [
+    "#7d92a3",
+    "#a8adb5",
+    "#6e644e",
+    "#b1c3d6",
+    "#978b6f",
+    "#43351f"
+   ],
+   "hue": "青",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "monet-woman-parasol",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1983.1.29",
+   "titles": {
+    "ja": "日傘の女性、モネ夫人と息子",
+    "original": "Woman with a Parasol - Madame Monet and Her Son"
+   },
+   "artist": {
+    "ja": "クロード・モネ",
+    "original": "Claude Monet",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1840,
+    "died": 1926,
+    "country": "フランス"
+   },
+   "date": {
+    "text": "1875年",
+    "from": 1875,
+    "to": 1875,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "短く速い筆の跡を重ね、風と光の動きを出す",
+   "support": "カンヴァス",
+   "movement": "印象派",
+   "dimensions": {
+    "h": 100.0,
+    "w": 81.0,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に「Claude Monet 75」",
+   "place": "不明",
+   "hitokoto": "風がふいた、その一瞬。スカートも草も雲も、いっしょにゆれています。",
+   "highlights": [
+    {
+     "title": "緑の日傘",
+     "text": "日傘の内がわは、かげになって深い緑。上のふちだけが、日の光で白く光っています。",
+     "region": {
+      "x": 0.2548,
+      "y": 0.0,
+      "w": 0.3994,
+      "h": 0.2139
+     }
+    },
+    {
+     "title": "風にゆれるベール",
+     "text": "顔の前のうすい布が、風でうしろへ流れています。白い筆の跡が、空の雲とつながって見えます。",
+     "region": {
+      "x": 0.5441,
+      "y": 0.1278,
+      "w": 0.1722,
+      "h": 0.1111
+     }
+    },
+    {
+     "title": "草の向こうの男の子",
+     "text": "帽子をかぶった子が、丘の向こうからこちらを見ています。腰から下は草でかくれています。",
+     "region": {
+      "x": 0.2101,
+      "y": 0.5222,
+      "w": 0.1309,
+      "h": 0.1778
+     }
+    }
+   ],
+   "detail": {
+    "composition": "下から見上げるように描き、女の人を空の前に大きく立たせる。小さく見える子が、丘の奥行きを伝える。",
+    "color": "空の青、雲の白、日傘と草の緑。白い服のかげにも、青やうす紫を使っている。",
+    "iconography": "題によると、女の人は画家の妻、子どもは二人の息子。手前の草には、黄色い花が咲いている。",
+    "history": "画面と館の記録によると1875年の作品。翌年には、医師のジョルジュ・ド・ベリオの手にわたった。",
+    "provenance": "1876年に画家からド・ベリオへ。1965年にパリで競売に出てポール・メロンのものとなり、1983年に館へ寄贈された。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "Remus Niculescu, \"Georges de Bellio, l'Ami des Impressionistes (I)\", Paragone 247 (1970)。館の来歴の注からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 61379（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/61379",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Collection of Mr. and Mrs. Paul Mellon"
+   },
+   "image": {
+    "path": "assets/art/287bec6625aa.jpg",
+    "width": 1452,
+    "height": 1800,
+    "sha256": "287bec6625aac8b11bc399da6dec9347e5e2c065cd91fe972db16b9388e1aaad",
+    "sourceUrl": "https://api.nga.gov/iiif/99758d9d-c10b-4d02-a198-7e49afb1f3a6/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "52349dcc582366babf4daaa965e67cf027b289b33f7e91646ac20e4e86cff0c5"
+   },
+   "tags": [
+    "日傘",
+    "風",
+    "青空",
+    "雲",
+    "草原",
+    "黄色い花",
+    "親子"
+   ],
+   "palette": [
+    "#bac3c4",
+    "#3e5943",
+    "#727b53",
+    "#91adc6",
+    "#8c9895",
+    "#61829e"
+   ],
+   "hue": "青",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "renoir-pont-neuf",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1970.17.58",
+   "titles": {
+    "ja": "ポン・ヌフ、パリ",
+    "original": "Pont Neuf, Paris"
+   },
+   "artist": {
+    "ja": "オーギュスト・ルノワール",
+    "original": "Auguste Renoir",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1841,
+    "died": 1919,
+    "country": "フランス"
+   },
+   "date": {
+    "text": "1872年",
+    "from": 1872,
+    "to": 1872,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "小さな筆の跡で、人の姿を細部まで描かずに動きを伝える",
+   "support": "カンヴァス",
+   "movement": "印象派",
+   "dimensions": {
+    "h": 75.3,
+    "w": 93.7,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左下に「A. Renoir. 72.」",
+   "place": "不明",
+   "hitokoto": "晴れた日の橋の上。みんな、どこへ出かけるところでしょう。",
+   "highlights": [
+    {
+     "title": "青いかげ",
+     "text": "人の足もとのかげは、黒ではなく青。左下へのびるかげが、明るい日ざしを伝えます。",
+     "region": {
+      "x": 0.1417,
+      "y": 0.788,
+      "w": 0.0806,
+      "h": 0.1674
+     }
+    },
+    {
+     "title": "橋を行く馬車",
+     "text": "白い馬と黒い馬の引く馬車が、橋の奥へつづいています。まわりを歩く人もたくさんいます。",
+     "region": {
+      "x": 0.2194,
+      "y": 0.5335,
+      "w": 0.2556,
+      "h": 0.1464
+     }
+    },
+    {
+     "title": "川の上の旗",
+     "text": "右の岸に、青、白、赤の旗が見えます。こい緑と青の前で、赤い色が目を引きます。",
+     "region": {
+      "x": 0.925,
+      "y": 0.4637,
+      "w": 0.0583,
+      "h": 0.1569
+     }
+    }
+   ],
+   "detail": {
+    "composition": "高い所から橋を見おろす。橋は右の手前から奥へのび、上の半分近くを空にしている。",
+    "color": "橋の道は明るい黄色。空と川の青、そして人のかげの青が、画面をつないでいる。",
+    "iconography": "橋を歩く人、馬車、荷車、犬が見える。右には川が流れ、川の向こうに馬に乗った人の像がある。",
+    "history": "画面と館の記録によると1872年の作品。1875年に画家がパリで開いた競売に出された。",
+    "provenance": "1875年に画商デュラン＝リュエルが買い、フランスとアメリカの所蔵家をへて、1970年に館へ遺贈された。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 52202（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/52202",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Ailsa Mellon Bruce Collection"
+   },
+   "image": {
+    "path": "assets/art/7f5291c324ba.jpg",
+    "width": 1800,
+    "height": 1434,
+    "sha256": "7f5291c324bae8de31e688957f2decf1ba2e192d6a1453b0c3aa013214c0030a",
+    "sourceUrl": "https://api.nga.gov/iiif/56303f18-6101-4d5d-9b03-20b58d657afa/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "92a9ca8d0c86f7b9942ee20ce863bd12b6838d1d38184936ca920c23329a9d60"
+   },
+   "tags": [
+    "橋",
+    "パリ",
+    "川",
+    "馬車",
+    "青空",
+    "旗",
+    "日傘",
+    "犬"
+   ],
+   "palette": [
+    "#6d9cc6",
+    "#a2b7be",
+    "#5d6f6a",
+    "#d7d2b1",
+    "#394f55",
+    "#868f82"
+   ],
+   "hue": "青",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "manet-railway",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1956.10.1",
+   "titles": {
+    "ja": "鉄道",
+    "original": "The Railway"
+   },
+   "artist": {
+    "ja": "エドゥアール・マネ",
+    "original": "Edouard Manet",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1832,
+    "died": 1883,
+    "country": "フランス"
+   },
+   "date": {
+    "text": "1873年",
+    "from": 1873,
+    "to": 1873,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "広い筆で色の面をおき、服のしわや犬の毛を手早く描く",
+   "support": "カンヴァス",
+   "movement": "フランスの近代絵画",
+   "dimensions": {
+    "h": 93.3,
+    "w": 111.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に「Manet 1873」",
+   "place": "不明",
+   "hitokoto": "題は「鉄道」。でも汽車は見えません。白いけむりの向こうを、想像してみて。",
+   "highlights": [
+    {
+     "title": "ひざの上の子犬",
+     "text": "本を持つ女の人のうでに、茶色と白の子犬がねむっています。毛の向きまで筆の跡で分かります。",
+     "region": {
+      "x": 0.0972,
+      "y": 0.5921,
+      "w": 0.1833,
+      "h": 0.1232
+     }
+    },
+    {
+     "title": "さくの向こうの白いけむり",
+     "text": "黒いさくのうしろに、白いけむりが広がります。題の「鉄道」を思わせるのは、このけむりです。",
+     "region": {
+      "x": 0.3556,
+      "y": 0.0411,
+      "w": 0.2333,
+      "h": 0.4244
+     }
+    },
+    {
+     "title": "大きな青いリボン",
+     "text": "白い服の子の、うしろにむすんだ青い帯。こい青とうすい青を重ねています。",
+     "region": {
+      "x": 0.5528,
+      "y": 0.397,
+      "w": 0.2139,
+      "h": 0.4038
+     }
+    }
+   ],
+   "detail": {
+    "composition": "二人を手前に大きく置き、一人はこちらを、一人はうしろを向く。黒いさくの縦の線が、画面を区切る。",
+    "color": "こい青の服と、白い服に青い帯。二人の色が、入れかわるように組み合わされている。",
+    "iconography": "女の人のひざには子犬と本ととじた扇。右のすみの石の上には、ぶどうがある。",
+    "history": "画面と館の記録によると1873年の作品。画家から、ジャン＝バティスト・フォールの手にわたった。",
+    "provenance": "フォール、画商デュラン＝リュエルをへて、1898年にアメリカのハブマイヤー家へ。1956年に館へ遺贈された。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 43624（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/43624",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of Horace Havemeyer in memory of his mother, Louisine W. Havemeyer"
+   },
+   "image": {
+    "path": "assets/art/dd16ac8cf56f.jpg",
+    "width": 1800,
+    "height": 1461,
+    "sha256": "dd16ac8cf56fd657a7becb2fb8a2d9e1a136aef8db7fb8aea01644e1408649e3",
+    "sourceUrl": "https://api.nga.gov/iiif/57b84473-f6f3-4bab-ad88-344bb4d56fb7/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "34941b082b2d807e337df77d8d5b80d9b25dd820556fa88315ca61c542a574aa"
+   },
+   "tags": [
+    "鉄道",
+    "白いけむり",
+    "黒いさく",
+    "子犬",
+    "本",
+    "青いリボン",
+    "ぶどう",
+    "帽子"
+   ],
+   "palette": [
+    "#19242c",
+    "#84837b",
+    "#a2a09a",
+    "#3c4343",
+    "#656256",
+    "#c3c2bd"
+   ],
+   "hue": "青",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "leyster-self-portrait",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1949.6.1",
+   "titles": {
+    "ja": "自画像",
+    "original": "Self-Portrait"
+   },
+   "artist": {
+    "ja": "ユーディト・レイステル",
+    "original": "Judith Leyster",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1609,
+    "died": 1660,
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1630年ごろ",
+    "from": 1630,
+    "to": 1630,
+    "certainty": "館の記録による推定"
+   },
+   "medium": "油彩",
+   "technique": "えりのレースや絵の具のかたまりを、軽く速い筆で描く",
+   "support": "カンヴァス",
+   "movement": "オランダの肖像画",
+   "dimensions": {
+    "h": 74.6,
+    "w": 65.1,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "不明",
+   "place": "不明",
+   "hitokoto": "ふり向いた画家が、にっこり。「いま、いいところなの」と話しかけてきそうです。",
+   "highlights": [
+    {
+     "title": "ふり向いた顔",
+     "text": "口を少しあけて、こちらを見ています。絵をかく手を止めて、話しかけるようです。",
+     "region": {
+      "x": 0.2093,
+      "y": 0.2056,
+      "w": 0.2283,
+      "h": 0.2722
+     }
+    },
+    {
+     "title": "絵の中の絵",
+     "text": "画架の上には、笑いながらバイオリンをひく人の絵。青い帽子と青い服を着ています。",
+     "region": {
+      "x": 0.6975,
+      "y": 0.2667,
+      "w": 0.3025,
+      "h": 0.4
+     }
+    },
+    {
+     "title": "パレットとたくさんの筆",
+     "text": "左手にはパレットと布と、筆の束。白、赤、黄色の絵の具が、小さくのっています。",
+     "region": {
+      "x": 0.6088,
+      "y": 0.7778,
+      "w": 0.3912,
+      "h": 0.2111
+     }
+    }
+   ],
+   "detail": {
+    "composition": "体を右に向け、顔だけをこちらへ向ける。右手の筆が、画架の絵へ目をみちびく。",
+    "color": "茶色と灰色の部屋に、白いえりが大きく光る。そでとスカートの赤、絵の中の帽子の青が目立つ。",
+    "iconography": "筆とパレットを持ち、画架の前にすわる。画架の絵には、バイオリンをひく人がいる。",
+    "history": "館は1630年ごろの作品としている。19世紀のはじめに、フランス・ハルスの作とされて売りに出た絵と同じかもしれないという。",
+    "provenance": "1926年にロンドンのクリスティーズに出品。1929年にブリス夫妻が買い、1949年に館へ寄贈した。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "Wilhelm R. Valentiner, \"Rediscovered Paintings by Frans Hals\", Art in America 16 (1928), p. 239。館の来歴の注からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 37003（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/37003",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of Mr. and Mrs. Robert Woods Bliss"
+   },
+   "image": {
+    "path": "assets/art/f185352f605c.jpg",
+    "width": 1577,
+    "height": 1800,
+    "sha256": "f185352f605c4c44f94dec3df9e6df410cadfffaf3fa7fdfb88506070d7e8815",
+    "sourceUrl": "https://api.nga.gov/iiif/440fe0d2-b4ca-4afc-a33e-2d4683ece38f/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "6fe8ba481c6710ca3edc925eb340cc288f48a95a023cd1a8f65cbd46743bf906"
+   },
+   "tags": [
+    "自画像",
+    "画家",
+    "筆",
+    "パレット",
+    "バイオリン",
+    "白いえり",
+    "画架"
+   ],
+   "palette": [
+    "#574634",
+    "#695843",
+    "#25201a",
+    "#423020",
+    "#b1947d",
+    "#876f5b"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  }
+ ]
+}

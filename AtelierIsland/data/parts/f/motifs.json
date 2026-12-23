@@ -1,0 +1,29 @@
+{
+ "chardin-house-of-cards": [
+  "child",
+  "people"
+ ],
+ "dehooch-dutch-courtyard": [
+  "garden",
+  "stone",
+  "people",
+  "child"
+ ],
+ "vermeer-lady-writing": [
+  "people",
+  "light"
+ ],
+ "deheem-vase-of-flowers": [
+  "flower",
+  "animal",
+  "food"
+ ],
+ "heda-banquet-mince-pie": [
+  "food"
+ ],
+ "jan-brueghel-river-landscape": [
+  "garden",
+  "animal",
+  "people"
+ ]
+}

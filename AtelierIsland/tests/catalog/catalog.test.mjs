@@ -57,7 +57,7 @@ test('番号、館の番号、画像に重なりがない', () => {
 });
 
 test('鑑定に使う作品と重ならない', () => {
-  const main = ['data/artworks.json', ...['a', 'b', 'c'].map((p) => `data/parts/${p}/artworks.json`)]
+  const main = ['data/artworks.json', ...[...'abcdefgh'].map((p) => `data/parts/${p}/artworks.json`)]
     .filter((path) => existsSync(join(ROOT, path)))
     .flatMap((path) => load(path).artworks);
   const used = new Set(main.map((w) => `${w.museum}/${w.accession}`));

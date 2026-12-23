@@ -1,0 +1,805 @@
+{
+ "schemaVersion": 1,
+ "artworks": [
+  {
+   "id": "shiraz-royal-reception",
+   "museum": "クリーブランド美術館",
+   "accession": "1956.10.a",
+   "titles": {
+    "ja": "野山での王の宴（「王書」の口絵の左半分）",
+    "original": "Royal Reception in a Landscape, left folio from the double frontispiece of a Shahnama (Book of Kings) of Firdausi"
+   },
+   "artist": {
+    "ja": "作者不明（シーラーズの画家）",
+    "original": "Unidentified artist, Shiraz, Timurid period",
+    "aliases": [
+     "不明"
+    ],
+    "born": "不明",
+    "died": "不明",
+    "country": "イラン"
+   },
+   "date": {
+    "text": "1444年",
+    "from": 1444,
+    "to": 1444,
+    "certainty": "館の記録による"
+   },
+   "medium": "不透明水彩、墨、金、銀",
+   "technique": "人物の服の模様や花を細い筆で描き分け、空には金をぬる",
+   "support": "紙",
+   "movement": "ティムール朝の写本絵画",
+   "dimensions": {
+    "h": 26.1,
+    "w": 20.7,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "不明",
+   "place": "シーラーズ（イラン）",
+   "hitokoto": "金色の空の下、お茶わんを運ぶ人、馬、ヒョウのような動物。宴の庭は大にぎわいです。",
+   "highlights": [
+    {
+     "title": "黒い帽子の三人",
+     "text": "館は、黒い帽子から、この三人を中国の役人と見ています。ひざをそろえて、草の上にすわっています。",
+     "region": {
+      "x": 0.4909,
+      "y": 0.0778,
+      "w": 0.2384,
+      "h": 0.2083
+     }
+    },
+    {
+     "title": "運ばれる青い器",
+     "text": "金色の台に、青と白の器がのっています。中国の磁器らしいものもあると、館は紹介しています。",
+     "region": {
+      "x": 0.3927,
+      "y": 0.75,
+      "w": 0.582,
+      "h": 0.1833
+     }
+    },
+    {
+     "title": "狩りのなかま",
+     "text": "左上には、はん点のある狩りのチーターや、手に鳥をのせた人がいます。",
+     "region": {
+      "x": 0.007,
+      "y": 0.025,
+      "w": 0.3015,
+      "h": 0.2667
+     }
+    }
+   ],
+   "detail": {
+    "composition": "緑の野原に、人の小さなまとまりを上から下までちりばめる。遠くの人も近くの人も、ほぼ同じ大きさで描く。",
+    "color": "緑の地面と金色の空。その上に、赤、青、黄色の服が散らばる。",
+    "iconography": "鷹使い、馬、狩りのチーター、食べものを運ぶ人がいる。下の左では、番人に庭から追われる人たちも描かれていると、館は説明している。",
+    "history": "フィルドゥシーの「王書」の写本の、はじめを飾る二枚つづきの絵の左半分。いまは写本からはなれている。",
+    "provenance": "1914年までにライプツィヒのフィリップ・ワルター・シュルツが所蔵。ニューヨークの画商をへて、1956年に館が購入。",
+    "exhibitions": "1977年、エディンバラの「Persian Miniature Manuscripts」展など。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "The Cleveland Museum of Art Handbook（1958年）。館の文献の一覧からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1956.10.a（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1956.10.a",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1956.10.a",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, John L. Severance Fund"
+   },
+   "image": {
+    "path": "assets/art/ac19052e1fac.jpg",
+    "width": 1426,
+    "height": 1800,
+    "sha256": "ac19052e1fac6a5403e1086613014f693440aa0e58f79f11a5db48f29fb6d7a2",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1956.10.a/1956.10.a_print.jpg",
+    "sourceSha256": "0f46c70c6ae69793d8775c0f10f4a6a778405020895130b4c86e73c9ce755196"
+   },
+   "tags": [
+    "イラン",
+    "ペルシャ",
+    "写本",
+    "宴",
+    "王書",
+    "馬",
+    "金色の空",
+    "15世紀"
+   ],
+   "palette": [
+    "#888068",
+    "#b38f69",
+    "#645f52",
+    "#935a4a",
+    "#bbaa97",
+    "#366187"
+   ],
+   "hue": "緑",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "tutinama-parrot-khujasta",
+   "museum": "クリーブランド美術館",
+   "accession": "1962.279.43.a",
+   "titles": {
+    "ja": "七日目の夜のはじめ、フジャスタに話しかけるオウム（「オウムの物語」より）",
+    "original": "The Parrot Addresses Khujasta at the Beginning of the Seventh Night, from a Tuti-nama (Tales of a Parrot)"
+   },
+   "artist": {
+    "ja": "作者不明（ムガル朝の宮廷の画家）",
+    "original": "Unidentified artist, Mughal India, court of Akbar",
+    "aliases": [
+     "不明"
+    ],
+    "born": "不明",
+    "died": "不明",
+    "country": "インド"
+   },
+   "date": {
+    "text": "1560年ごろ",
+    "from": 1555,
+    "to": 1565,
+    "certainty": "館の記録による"
+   },
+   "medium": "ゴムテンペラ、墨、金",
+   "technique": "平らな色の面に、細い線と金で飾りを重ねる",
+   "support": "紙",
+   "movement": "ムガル朝の写本絵画",
+   "dimensions": {
+    "h": 9.0,
+    "w": 10.0,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "不明",
+   "place": "インド（ムガル朝の宮廷）",
+   "hitokoto": "出かけようとするたびに、オウムのお話が始まります。気になって、今夜も出かけられません。",
+   "highlights": [
+    {
+     "title": "かごのオウム",
+     "text": "赤いかごの中の、緑のオウム。長いしっぽが、かごの外までのびています。",
+     "region": {
+      "x": 0.1444,
+      "y": 0.3756,
+      "w": 0.25,
+      "h": 0.2463
+     }
+    },
+    {
+     "title": "フジャスタ",
+     "text": "オウムに手を向けて話を聞く人。すける布に、白い点の模様があります。",
+     "region": {
+      "x": 0.3444,
+      "y": 0.4187,
+      "w": 0.3556,
+      "h": 0.5788
+     }
+    },
+    {
+     "title": "飾りのある赤い部屋",
+     "text": "黒いふさ、まくら、金の器。小さな部屋に、飾りがぎっしりならびます。",
+     "region": {
+      "x": 0.6667,
+      "y": 0.3325,
+      "w": 0.3222,
+      "h": 0.6527
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左の桃色の部屋と右の赤い部屋のあいだに、フジャスタが立つ。かごのオウムと向かい合う。",
+    "color": "暗い外の色の中で、赤い部屋、だいだい色の上着、金の柱が明るくうかぶ。",
+    "iconography": "夜ごとにオウムが物語を聞かせ、フジャスタが恋人に会いに行くのを引きとめる。話が終わるころには朝になると、館は説明している。",
+    "history": "アクバル帝の宮廷で作られた「オウムの物語」の写本の一枚。館は、この画家にはムガル朝より前の描きかたが強く残ると見ている。ここでは、文字のページの中の絵だけを切り出している。",
+    "provenance": "1959年までブレッキンリッジ・ロングの遺産。画商をへて、1962年に館へ。",
+    "exhibitions": "2003年からの館のインド細密画の展示など。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "Pramod Chandra, Daniel J. Ehnbom, The Cleveland Tuti-Nama Manuscript and the Origins of Mughal Painting（1976年）"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1962.279.43.a（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1962.279.43.a",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1962.279.43.a",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Gift of Mrs. A. Dean Perry"
+   },
+   "image": {
+    "path": "assets/art/dd5ba775223b.jpg",
+    "width": 1800,
+    "height": 1624,
+    "sha256": "dd5ba775223ba36a326a376f8dde1867388d8a264ea92a042d551394d0bdc9e7",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1962.279.43.a/1962.279.43.a_print.jpg",
+    "sourceSha256": "4d42be59551009a775f901b2818122951e70fabee8f2bc231d72378d514639d5"
+   },
+   "tags": [
+    "インド",
+    "ムガル",
+    "写本",
+    "オウム",
+    "物語",
+    "鳥かご",
+    "16世紀"
+   ],
+   "palette": [
+    "#b38572",
+    "#45474b",
+    "#6b7e9f",
+    "#c5aa9e",
+    "#776868",
+    "#b34d47"
+   ],
+   "hue": "赤",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "rousseau-tiger-buffalo",
+   "museum": "クリーブランド美術館",
+   "accession": "1949.186",
+   "titles": {
+    "ja": "虎と水牛の戦い",
+    "original": "Fight Between a Tiger and a Buffalo"
+   },
+   "artist": {
+    "ja": "アンリ・ルソー",
+    "original": "Henri Rousseau",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1844,
+    "died": 1910,
+    "country": "フランス"
+   },
+   "date": {
+    "text": "1908年",
+    "from": 1908,
+    "to": 1908,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "葉を一枚ずつ、はっきりした輪郭でぬり重ねる",
+   "support": "布",
+   "movement": "素朴派",
+   "dimensions": {
+    "h": 170.0,
+    "w": 189.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に「Henri Rousseau / 1908」",
+   "place": "不明",
+   "hitokoto": "大きな葉のかげで、虎と水牛がにらみ合い。バナナは、なぜか上向きに実っています。",
+   "highlights": [
+    {
+     "title": "虎と水牛",
+     "text": "下のまん中で、虎が水牛にとびかかっています。まわりの葉の方が、動物より大きく見えます。",
+     "region": {
+      "x": 0.1833,
+      "y": 0.5332,
+      "w": 0.3889,
+      "h": 0.3596
+     }
+    },
+    {
+     "title": "さかさのバナナ",
+     "text": "バナナの房が、実際とはさかさの向きに実ると、館は紹介しています。",
+     "region": {
+      "x": 0.3278,
+      "y": 0.372,
+      "w": 0.2889,
+      "h": 0.2976
+     }
+    },
+    {
+     "title": "草の中の丸い実",
+     "text": "手前の草の中に、だいだい色の実が三つ落ちています。",
+     "region": {
+      "x": 0.4778,
+      "y": 0.9051,
+      "w": 0.2556,
+      "h": 0.0806
+     }
+    }
+   ],
+   "detail": {
+    "composition": "画面いっぱいに葉と幹を重ね、戦う動物を下のまん中に小さく置く。空は上の方に少しだけ見える。",
+    "color": "何種類もの緑の中に、だいだい色の実、虎の毛、桃色の花が目立つ。",
+    "iconography": "植物の正しさより、空想のジャングルのふしぎさが前に出ている。温室の植物が、こわいほど大きく描かれていると、館は見ている。",
+    "history": "ルソーはフランスを出たことがなく、旅の本とパリの植物園から想像して描いた。1908年3月、アンデパンダン展に出した。",
+    "provenance": "1909年に画商ヴォラールが画家から購入。ジョン・クインなどの所蔵をへて、1949年に館が購入。",
+    "exhibitions": "1908年、アンデパンダン展。1963年、ニューヨークの「Henri Rousseau」展など。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "Henry Francis, \"The Jungle by Henri-Julien Rousseau\", The Bulletin of the Cleveland Museum of Art 36, no. 9 (1949), pp. 170-178"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1949.186（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1949.186",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1949.186",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Gift of the Hanna Fund"
+   },
+   "image": {
+    "path": "assets/art/58f8e1bfaff1.jpg",
+    "width": 1800,
+    "height": 1613,
+    "sha256": "58f8e1bfaff10318cc3f2b80e5c914adf7c21375fc881b4cd465d262565042bc",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1949.186/1949.186_print.jpg",
+    "sourceSha256": "5b0b0c1bc1f09e53683b0f625fe859902156f159ab3d93bcfa28ea2b1ae3eb35"
+   },
+   "tags": [
+    "ルソー",
+    "虎",
+    "水牛",
+    "ジャングル",
+    "バナナ",
+    "フランス",
+    "葉"
+   ],
+   "palette": [
+    "#2e3921",
+    "#404629",
+    "#23281a",
+    "#555738",
+    "#7a724b",
+    "#798a82"
+   ],
+   "hue": "緑",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "deheem-crayfish-oysters",
+   "museum": "クリーブランド美術館",
+   "accession": "2008.290",
+   "titles": {
+    "ja": "ザリガニとカキと果物の静物",
+    "original": "Still-Life with Crayfish, Oysters, and Fruit"
+   },
+   "artist": {
+    "ja": "コルネリス・デ・ヘーム",
+    "original": "Cornelis de Heem",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1631,
+    "died": 1695,
+    "country": "フランドル"
+   },
+   "date": {
+    "text": "1600年代の終わりから1700年代のはじめ",
+    "from": 1675,
+    "to": 1725,
+    "certainty": "館の記録による"
+   },
+   "medium": "油彩",
+   "technique": "ぶどうのつやや、レモンの皮のつぶつぶまで細かく描き分ける",
+   "support": "カンヴァス",
+   "movement": "フランドルの静物画",
+   "dimensions": {
+    "h": 43.5,
+    "w": 56.7,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "不明",
+   "place": "不明",
+   "hitokoto": "真っ赤なザリガニ、つやつやのぶどう。よく見ると、台のはしからさくらんぼも顔を出します。",
+   "highlights": [
+    {
+     "title": "赤いザリガニ",
+     "text": "はさみの一つが、台のはしから下へたれています。長いひげも見えます。",
+     "region": {
+      "x": 0.2167,
+      "y": 0.7362,
+      "w": 0.3278,
+      "h": 0.2638
+     }
+    },
+    {
+     "title": "青いもようの鉢",
+     "text": "館は、この磁器の鉢を中国から来たものと考えています。そのころは、金の器におとらず大切な品でした。",
+     "region": {
+      "x": 0.1667,
+      "y": 0.4932,
+      "w": 0.3556,
+      "h": 0.2716
+     }
+    },
+    {
+     "title": "金の台とガラスの杯",
+     "text": "飾りのある金の台の上に、大きなガラスの杯がのっています。",
+     "region": {
+      "x": 0.7056,
+      "y": 0.1358,
+      "w": 0.1778,
+      "h": 0.5004
+     }
+    }
+   ],
+   "detail": {
+    "composition": "台の上に、レモン、鉢、ザリガニ、ぶどう、カキ、みかんのような実をならべる。右の高い杯が、横に長い列をひきしめる。",
+    "color": "暗い茶色の背景に、赤いザリガニと黄色いレモン、だいだい色の実が明るく見える。",
+    "iconography": "磁器、金の器、貝、果物がいっしょに置かれている。そのほかの意味は不明。",
+    "history": "館によると、1640年代までに中国の混乱で磁器の輸入がほとんど止まり、このような鉢はとても貴重だった。",
+    "provenance": "ミュリエル・バトキンの遺贈で館へ。",
+    "exhibitions": "2010年から2012年、コロンバス美術館の「The Historical Progression of Still-Life Painting」展。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 2008.290（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/2008.290",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/2008.290",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Bequest of Muriel Butkin"
+   },
+   "image": {
+    "path": "assets/art/bf16845a2ee6.jpg",
+    "width": 1800,
+    "height": 1399,
+    "sha256": "bf16845a2ee61719991156629dee9f7a9e6f51bc44c751c7a2f191ee5822476b",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/2008.290/2008.290_print.jpg",
+    "sourceSha256": "b4aa648e40be533196cf92dc4de28ecce38dd2feb127899c9c9d5de2b8e0bf09"
+   },
+   "tags": [
+    "静物",
+    "ザリガニ",
+    "カキ",
+    "ぶどう",
+    "レモン",
+    "さくらんぼ",
+    "磁器"
+   ],
+   "palette": [
+    "#393228",
+    "#4b3f2f",
+    "#26231f",
+    "#65533c",
+    "#807453",
+    "#9d9471"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "ruisdael-windmill-1646",
+   "museum": "クリーブランド美術館",
+   "accession": "1967.19",
+   "titles": {
+    "ja": "風車のある風景",
+    "original": "Landscape with a Windmill"
+   },
+   "artist": {
+    "ja": "ヤーコプ・ファン・ロイスダール",
+    "original": "Jacob van Ruisdael",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1628,
+    "died": 1682,
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1646年",
+    "from": 1646,
+    "to": 1646,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "暗い木立の葉を細かな筆で重ね、遠くの野原は明るくうすくぬる",
+   "support": "木の板",
+   "movement": "オランダの風景画",
+   "dimensions": {
+    "h": 49.5,
+    "w": 68.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に組み文字の「JvR」と1646の年記",
+   "place": "オランダ",
+   "hitokoto": "まだ十代の画家が描いた風車です。左の野原では、白い布を日にさらしています。",
+   "highlights": [
+    {
+     "title": "黒くそびえる風車",
+     "text": "雲の空を背に、暗い風車が立っています。上の羽根が、空へ長くのびています。",
+     "region": {
+      "x": 0.6667,
+      "y": 0.1079,
+      "w": 0.1667,
+      "h": 0.4314
+     }
+    },
+    {
+     "title": "道を行く二人",
+     "text": "野原の明るさを背に、二人の人が小さく歩いています。",
+     "region": {
+      "x": 0.2167,
+      "y": 0.6972,
+      "w": 0.05,
+      "h": 0.0924
+     }
+    },
+    {
+     "title": "白い布の野原",
+     "text": "館によると、野原の白い所は、日にさらして白くしている亜麻布です。何か月もかかる仕事でした。",
+     "region": {
+      "x": 0.1056,
+      "y": 0.7165,
+      "w": 0.2333,
+      "h": 0.0578
+     }
+    }
+   ],
+   "detail": {
+    "composition": "右に風車と木立を高く集め、左を低く遠くまで開ける。右の重さと左の広さがつり合う。",
+    "color": "手前と右は黒に近い茶色。左の野原と空は、明るい灰色と黄緑。",
+    "iconography": "風車、農家、道を行く人という身近なものを、大きく堂々と見せている。",
+    "history": "画家は1628年か1629年の生まれ。館は、まだ十代だったころの作品と紹介している。",
+    "provenance": "イギリスのクック家の所蔵。1966年にロンドンのクリスティーズに出品され、画商をへて1967年に館が購入。",
+    "exhibitions": "2005年から2006年、ロサンゼルス・カウンティ美術館とロンドンのロイヤル・アカデミーの展覧会など。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "Jakob Rosenberg, Jacob van Ruisdael（1928年）。館の文献の一覧からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1967.19（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1967.19",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1967.19",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund"
+   },
+   "image": {
+    "path": "assets/art/5acbf8f00c7e.jpg",
+    "width": 1800,
+    "height": 1298,
+    "sha256": "5acbf8f00c7e0cd899d77f9e892336c1a76d625508fbf5e621dc6dd4d4ae39ff",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1967.19/1967.19_print.jpg",
+    "sourceSha256": "ccf2725328ff89d83f7e649d23a4e98e91f335251f21db482e5b384da72eb30b"
+   },
+   "tags": [
+    "風車",
+    "オランダ",
+    "風景",
+    "雲",
+    "農家",
+    "木立",
+    "17世紀"
+   ],
+   "palette": [
+    "#2b271d",
+    "#a5a9a2",
+    "#bdbfb4",
+    "#87887c",
+    "#6d6c5d",
+    "#4b4531"
+   ],
+   "hue": "黒",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "church-twilight-wilderness",
+   "museum": "クリーブランド美術館",
+   "accession": "1965.233",
+   "titles": {
+    "ja": "荒野の黄昏",
+    "original": "Twilight in the Wilderness"
+   },
+   "artist": {
+    "ja": "フレデリック・エドウィン・チャーチ",
+    "original": "Frederic Edwin Church",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1826,
+    "died": 1900,
+    "country": "アメリカ"
+   },
+   "date": {
+    "text": "1860年",
+    "from": 1860,
+    "to": 1860,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "雲の色を少しずつ変えながら重ね、木の枝や葉は細い筆で描く",
+   "support": "カンヴァス",
+   "movement": "アメリカの風景画",
+   "dimensions": {
+    "h": 101.6,
+    "w": 162.6,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に「F. E. CHURCH / -60-」",
+   "place": "ニューヨークの画家のアトリエ",
+   "hitokoto": "空いっぱいに燃える夕焼け。左の枯れ木のてっぺんで、小さな鳥も見ています。",
+   "highlights": [
+    {
+     "title": "燃える雲",
+     "text": "赤い雲が、ななめに空をおおいます。地平線の近くは、明るい黄色です。",
+     "region": {
+      "x": 0.1833,
+      "y": 0.0,
+      "w": 0.4444,
+      "h": 0.5027
+     }
+    },
+    {
+     "title": "木の上の鳥",
+     "text": "左の枯れ木のてっぺんに、小さな鳥が一羽とまっています。",
+     "region": {
+      "x": 0.0111,
+      "y": 0.4713,
+      "w": 0.0611,
+      "h": 0.0987
+     }
+    },
+    {
+     "title": "静かな水面",
+     "text": "水に夕焼けの色がうつり、小さな島のかげがのびています。",
+     "region": {
+      "x": 0.3111,
+      "y": 0.7899,
+      "w": 0.2333,
+      "h": 0.1706
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左右の暗い木で画面をはさみ、まん中の水と山の先に、明るい空を大きく開ける。",
+    "color": "赤い雲と黄色い空、青緑のすきま。地面は黒に近い茶色と緑。",
+    "iconography": "南北戦争の直前の作品で、近づく戦いを思わせるとも読めると、館は紹介している。",
+    "history": "メイン州のカタディン山の近くで二年ほど前にスケッチした景色をもとに、ニューヨークのアトリエで描いた。一点だけで公開し、七週間で数百人が見に来た。",
+    "provenance": "最初の持ち主はボルティモアのウィリアム・ウォルターズ。いくつかの所蔵をへて、1965年に館へ。",
+    "exhibitions": "1966年、スミソニアン協会などの「Frederic Edwin Church」展など。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "New York Herald（1860年6月8日）, p. 10。館の文献の一覧からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1965.233（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1965.233",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1965.233",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund"
+   },
+   "image": {
+    "path": "assets/art/7341a25b7d4a.jpg",
+    "width": 1800,
+    "height": 1114,
+    "sha256": "7341a25b7d4a70f136032b5b3916646dfad7f8b5543e4697eefd0b432209d4ff",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1965.233/1965.233_print.jpg",
+    "sourceSha256": "6f8de26b3dbe8823fb70dc4d01d680607b11cf5ca628d951448429d0f5a78dbc"
+   },
+   "tags": [
+    "夕焼け",
+    "アメリカ",
+    "荒野",
+    "雲",
+    "湖",
+    "山",
+    "枯れ木",
+    "鳥"
+   ],
+   "palette": [
+    "#392b23",
+    "#1f1b13",
+    "#5a3427",
+    "#454a4c",
+    "#896141",
+    "#bdb061"
+   ],
+   "hue": "赤",
+   "updatedOn": "2026-12-23"
+  }
+ ]
+}

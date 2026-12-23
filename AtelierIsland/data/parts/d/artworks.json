@@ -1,0 +1,803 @@
+{
+ "schemaVersion": 1,
+ "artworks": [
+  {
+   "id": "hokusai-red-fuji",
+   "museum": "クリーブランド美術館",
+   "accession": "1930.189",
+   "titles": {
+    "ja": "冨嶽三十六景 凱風快晴",
+    "original": "South Wind, Clear Sky, from Thirty-Six Views of Mount Fuji"
+   },
+   "artist": {
+    "ja": "葛飾北斎",
+    "original": "Katsushika Hokusai",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1760,
+    "died": 1849,
+    "country": "日本"
+   },
+   "date": {
+    "text": "1830年代の初め",
+    "from": 1830,
+    "to": 1835,
+    "certainty": "館の記録による"
+   },
+   "medium": "多色摺木版画",
+   "technique": "色ごとの版を重ねて摺る木版。空の上の青は、ぼかして摺る",
+   "support": "紙",
+   "movement": "浮世絵",
+   "dimensions": {
+    "h": 25.6,
+    "w": 37.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左上に「北斎改為一筆」。版元は西村屋与八",
+   "place": "日本",
+   "hitokoto": "夏の終わりから秋のはじめ。富士山が赤くそまりました。",
+   "highlights": [
+    {
+     "title": "頂上の雪",
+     "text": "白い雪のすじが、木の枝のように分かれて下りてきます。",
+     "region": {
+      "x": 0.5778,
+      "y": 0.165,
+      "w": 0.2889,
+      "h": 0.3795
+     }
+    },
+    {
+     "title": "空いっぱいの雲",
+     "text": "細長い白い雲が、いくつも横にならびます。上へいくほど空の青がこくなります。",
+     "region": {
+      "x": 0.1667,
+      "y": 0.1073,
+      "w": 0.3889,
+      "h": 0.396
+     }
+    },
+    {
+     "title": "ふもとの森",
+     "text": "小さな三角の印をたくさんならべて、広い森を見せています。",
+     "region": {
+      "x": 0.0,
+      "y": 0.6271,
+      "w": 0.5556,
+      "h": 0.363
+     }
+    }
+   ],
+   "detail": {
+    "composition": "富士山を右に大きく寄せて、左に長いすそ野と空を広く見せる。",
+    "color": "赤い山と青い空の二つの色が向かいあう。山は、頂上のこげ茶色から赤、ふもとの青緑へと変わっていく。",
+    "iconography": "館は、夏の終わりから秋のはじめに、山が赤く見える時の景色だと説明している。",
+    "history": "富士山をいろいろな所からえがいた続きものの一枚。「赤富士」の名でも知られる。",
+    "provenance": "山中商会からエドワード・L・ウィットモアが買い、1930年にその遺贈でクリーブランド美術館へ。",
+    "exhibitions": "1934年「館の日本版画」展、1973年「浮世絵」展など（クリーブランド美術館）。",
+    "conservation": "不明",
+    "comparisons": "同じ続きものに「神奈川沖浪裏」がある。",
+    "bibliography": "Howard Conley Hollis, The Bulletin of the Cleveland Museum of Art 17, no. 4 (April 1930), pp. 64–66。館の文献の抜粋。"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1930.189（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1930.189",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1930.189",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Bequest of Edward L. Whittemore"
+   },
+   "image": {
+    "path": "assets/art/a0ae34d6490f.jpg",
+    "width": 1800,
+    "height": 1212,
+    "sha256": "a0ae34d6490fc5f4f492b0c026193879e1711778b141d1f7cdb8dbbd26c3c6d7",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1930.189/1930.189_print.jpg",
+    "sourceSha256": "cfcc5c5b94307bf8d97ba0a9dfe0374e0fb541b49f2939b6cd16b33b4e0aaaf2"
+   },
+   "tags": [
+    "富士山",
+    "赤い山",
+    "雲",
+    "青い空",
+    "森",
+    "雪",
+    "木版画"
+   ],
+   "palette": [
+    "#be9784",
+    "#3a495e",
+    "#84969b",
+    "#c9c6b8",
+    "#a8aea9",
+    "#657078"
+   ],
+   "hue": "赤",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "hiroshige-ryogoku-fireworks",
+   "museum": "クリーブランド美術館",
+   "accession": "1940.986",
+   "titles": {
+    "ja": "名所江戸百景 両国花火",
+    "original": "Fireworks at Ryōgoku, from the series One Hundred Views of Famous Places in Edo"
+   },
+   "artist": {
+    "ja": "歌川広重",
+    "original": "Utagawa Hiroshige",
+    "aliases": [
+     "安藤広重"
+    ],
+    "born": 1797,
+    "died": 1858,
+    "country": "日本"
+   },
+   "date": {
+    "text": "1858年",
+    "from": 1858,
+    "to": 1858,
+    "certainty": "館の記録による"
+   },
+   "medium": "多色摺木版画",
+   "technique": "色ごとの版を重ねて摺る木版。川の手前の青は、ぼかして摺る",
+   "support": "紙",
+   "movement": "浮世絵",
+   "dimensions": {
+    "h": 33.7,
+    "w": 22,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左の赤い札に「廣重画」。版元は魚屋栄吉（館によると、その印は切り落とされている）",
+   "place": "日本、江戸の両国をえがく",
+   "hitokoto": "どーん。夜空に花火、川には船。橋の上も人でいっぱいです。",
+   "highlights": [
+    {
+     "title": "星のような火花",
+     "text": "右上に、先のとがった小さな火花がたくさん散っています。",
+     "region": {
+      "x": 0.5013,
+      "y": 0.0,
+      "w": 0.4928,
+      "h": 0.3833
+     }
+    },
+    {
+     "title": "上がって落ちる光",
+     "text": "細い光が高く上がり、てっぺんで曲がって落ちていきます。",
+     "region": {
+      "x": 0.2804,
+      "y": 0.1167,
+      "w": 0.2549,
+      "h": 0.5778
+     }
+    },
+    {
+     "title": "川の船",
+     "text": "屋根のある船、旗を立てた船。大きさのちがう船が川にうかびます。",
+     "region": {
+      "x": 0.2124,
+      "y": 0.8,
+      "w": 0.7222,
+      "h": 0.15
+     }
+    }
+   ],
+   "detail": {
+    "composition": "上の半分より広い所を夜空にし、下に橋と川を置く。橋が左から右へ下がりながら、画面を横切る。",
+    "color": "黒に近い夜空と、青い川。題名と署名の赤い札が目立つ。",
+    "iconography": "隅田川にかかる両国橋と花火の夜。橋の上には、見物の人がならぶ。",
+    "history": "1850年代、川ぞいの料理屋などがお金を出して、よく花火を上げたと館は説明している。",
+    "provenance": "ジェームズ・パーマリーの遺贈で、1940年にクリーブランド美術館へ。",
+    "exhibitions": "1980年「日本の木版画」展、1981年から1982年「散歩、行列、巡礼」展など（クリーブランド美術館）。",
+    "conservation": "不明",
+    "comparisons": "同じ続きものに「大はしあたけの夕立」がある。",
+    "bibliography": "The Bulletin of the Cleveland Museum of Art 28, no. 2 (1941), p. 19。館の文献の抜粋。"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1940.986（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1940.986",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1940.986",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Bequest of James Parmelee"
+   },
+   "image": {
+    "path": "assets/art/9eebb4291f7c.jpg",
+    "width": 1177,
+    "height": 1800,
+    "sha256": "9eebb4291f7ca6c71e62a8fd986a911288d45fbf87fc16a378356b5e62accd54",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1940.986/1940.986_print.jpg",
+    "sourceSha256": "614bee86f3590ddb56ce78b5d4ee11be79202ff6901b9f2166ede862b57220bf"
+   },
+   "tags": [
+    "花火",
+    "夜空",
+    "橋",
+    "船",
+    "川",
+    "江戸",
+    "木版画"
+   ],
+   "palette": [
+    "#233135",
+    "#2b3a40",
+    "#6c8787",
+    "#484c48",
+    "#586a6a",
+    "#aa715b"
+   ],
+   "hue": "黒",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "hiroshige-shono",
+   "museum": "クリーブランド美術館",
+   "accession": "1948.306",
+   "titles": {
+    "ja": "東海道五十三次之内 庄野 白雨",
+    "original": "Driving Rain at Shōno, from Fifty-Three Stations of the Tokaidō"
+   },
+   "artist": {
+    "ja": "歌川広重",
+    "original": "Utagawa Hiroshige",
+    "aliases": [
+     "安藤広重"
+    ],
+    "born": 1797,
+    "died": 1858,
+    "country": "日本"
+   },
+   "date": {
+    "text": "1833年",
+    "from": 1833,
+    "to": 1833,
+    "certainty": "館の記録による"
+   },
+   "medium": "多色摺木版画",
+   "technique": "色ごとの版を重ねて摺る木版。遠くの竹やぶの三つの灰色に、三つの版を使う",
+   "support": "紙",
+   "movement": "浮世絵",
+   "dimensions": {
+    "h": 25.4,
+    "w": 38,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左下に「廣重画」。版元は竹内孫八（保永堂）。「極」の印",
+   "place": "日本、東海道の庄野をえがく",
+   "hitokoto": "急な雨です。坂を上る人も下る人も、体をまるめて急ぎます。",
+   "highlights": [
+    {
+     "title": "文字のあるかさ",
+     "text": "かさには、版元の竹内の名前と、続きものの題名の一部が書かれています。",
+     "region": {
+      "x": 0.6611,
+      "y": 0.593,
+      "w": 0.1139,
+      "h": 0.2048
+     }
+    },
+    {
+     "title": "ゆれる竹やぶ",
+     "text": "灰色のこさを変えて、近い竹と遠い竹を分けています。",
+     "region": {
+      "x": 0.3333,
+      "y": 0.0853,
+      "w": 0.5556,
+      "h": 0.2986
+     }
+    },
+    {
+     "title": "坂を上る人たち",
+     "text": "黄色いおおいをかけた駕籠を、二人の男がかついで上ります。",
+     "region": {
+      "x": 0.1444,
+      "y": 0.4181,
+      "w": 0.3333,
+      "h": 0.4522
+     }
+    }
+   ],
+   "detail": {
+    "composition": "ななめの坂道と、反対向きにかたむく竹やぶと雨が、画面の中で交わる。人は上る組と下る組に分かれる。",
+    "color": "灰色の空と竹やぶの中で、道の青、みのやかさの黄色、人の肌の色が目立つ。",
+    "iconography": "急な雨の中を行く、二組の旅の人。「白雨」は、にわか雨のこと。",
+    "history": "京都と江戸を結ぶ東海道をえがいた続きものの一枚。館は、庄野を小さな宿場だと説明している。",
+    "provenance": "T・ウィンゲート・トッド夫人が、1948年にクリーブランド美術館へおくった。",
+    "exhibitions": "1980年「日本の木版画」展、1981年から1982年「散歩、行列、巡礼」展など（クリーブランド美術館）。",
+    "conservation": "不明",
+    "comparisons": "広重は、東海道の続きものをいくつも作ったと、館は説明している。",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1948.306（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1948.306",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1948.306",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Gift of Mrs. T. Wingate Todd from the Collection of Dr. T. Wingate Todd"
+   },
+   "image": {
+    "path": "assets/art/d2be8551e4ff.jpg",
+    "width": 1800,
+    "height": 1172,
+    "sha256": "d2be8551e4ff6a99112869a9dd2f5be6b72c9eb74a0702a24cb919fc05b329f1",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1948.306/1948.306_print.jpg",
+    "sourceSha256": "c00590f0e73a01bdcd4c48973f03b994649193a5b30c2f7cfe0b8cb51623715d"
+   },
+   "tags": [
+    "雨",
+    "坂道",
+    "駕籠",
+    "かさ",
+    "竹やぶ",
+    "旅",
+    "木版画"
+   ],
+   "palette": [
+    "#bcab91",
+    "#786f63",
+    "#a79881",
+    "#8b8070",
+    "#5b5954",
+    "#3f3d3c"
+   ],
+   "hue": "青",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "shunman-making-dolls",
+   "museum": "クリーブランド美術館",
+   "accession": "1922.175",
+   "titles": {
+    "ja": "人形を作る宮中の女性たち",
+    "original": "Court Ladies Making Dolls"
+   },
+   "artist": {
+    "ja": "窪俊満（伝）",
+    "original": "Attributed to Kubo Shunman",
+    "aliases": [
+     "窪俊満"
+    ],
+    "born": 1757,
+    "died": 1820,
+    "country": "日本"
+   },
+   "date": {
+    "text": "1790年代",
+    "from": 1790,
+    "to": 1799,
+    "certainty": "館の記録による"
+   },
+   "medium": "多色摺木版画",
+   "technique": "細い線の版と、色の版を重ねて摺る木版",
+   "support": "紙",
+   "movement": "浮世絵",
+   "dimensions": {
+    "h": 20,
+    "w": 18,
+    "d": "不明",
+    "unit": "cm（館の記録になく、飾るときの目安）"
+   },
+   "signature": "館の記録に記載がない",
+   "place": "日本",
+   "hitokoto": "床にならぶ小さな人形たち。だれの手から生まれたのでしょう。",
+   "highlights": [
+    {
+     "title": "作りかけの人形",
+     "text": "女性たちの間に、小さな人形や、白い台のようなものがならびます。",
+     "region": {
+      "x": 0.2898,
+      "y": 0.5472,
+      "w": 0.148,
+      "h": 0.0778
+     }
+    },
+    {
+     "title": "床にとどく長い髪",
+     "text": "三人の女性の黒い髪が、着物の上を長く流れます。",
+     "region": {
+      "x": 0.1726,
+      "y": 0.3667,
+      "w": 0.5919,
+      "h": 0.3611
+     }
+    },
+    {
+     "title": "松の模様の衣",
+     "text": "背を向けた人の衣に、こい緑の松のような模様が散らばります。",
+     "region": {
+      "x": 0.5857,
+      "y": 0.7444,
+      "w": 0.1973,
+      "h": 0.2056
+     }
+    }
+   ],
+   "detail": {
+    "composition": "ななめの線で部屋を区切り、上に女性たち、下に黒い帽子の二人を置く。上の広い空きが、部屋を明るく見せる。",
+    "color": "紙の色を広く残し、緑、だいだい、赤をひかえめに置く。髪と帽子の黒が引きしめる。",
+    "iconography": "宮中の女性たちが人形を作る場面。館は、三月三日のひな祭りでは、昔の宮中の衣を着た人形をかざると説明している。",
+    "history": "館によると、詩と絵を組みあわせた特別な版画「摺物」の一部か、画帖の一枚。",
+    "provenance": "マータ・レオノーラ・ジョーンズが、1922年にクリーブランド美術館へおくった。",
+    "exhibitions": "1934年「館の日本版画」展（クリーブランド美術館）。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1922.175（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1922.175",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1922.175",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Gift of Myrta Leonora Jones"
+   },
+   "image": {
+    "path": "assets/art/95411061bebb.jpg",
+    "width": 1622,
+    "height": 1800,
+    "sha256": "95411061bebb3e02433a8ef000ae7829a5edc10b7bfa26770df3b8d857c95c0b",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1922.175/1922.175_print.jpg",
+    "sourceSha256": "b8981abce4f67e768a1185c04fbec6454d5ba16c66d523fe1dbe39e493f0f5cf"
+   },
+   "tags": [
+    "人形",
+    "宮中",
+    "長い髪",
+    "着物",
+    "ふすま",
+    "すだれ",
+    "木版画"
+   ],
+   "palette": [
+    "#b2a189",
+    "#a39278",
+    "#958367",
+    "#817159",
+    "#645a44",
+    "#453c2d"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "mitsuyoshi-peacocks-bamboo",
+   "museum": "クリーブランド美術館",
+   "accession": "1986.2.2",
+   "titles": {
+    "ja": "孔雀鳳凰図屏風（孔雀と竹）",
+    "original": "Peacocks and Bamboo"
+   },
+   "artist": {
+    "ja": "土佐光吉（伝）",
+    "original": "Attributed to Tosa Mitsuyoshi",
+    "aliases": [
+     "土佐光吉"
+    ],
+    "born": 1539,
+    "died": 1613,
+    "country": "日本"
+   },
+   "date": {
+    "text": "16世紀の終わり",
+    "from": 1580,
+    "to": 1599,
+    "certainty": "館の記録による"
+   },
+   "medium": "墨、絵の具、金",
+   "technique": "金の地に、墨と絵の具と金でえがく",
+   "support": "金をはった紙（六曲の屏風、一対のうちの一つ）",
+   "movement": "土佐派",
+   "dimensions": {
+    "h": 160.5,
+    "w": 362,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "なし（館の解説による）",
+   "place": "日本",
+   "hitokoto": "金色の庭で、クジャクが大きく羽を広げました。",
+   "highlights": [
+    {
+     "title": "羽を広げたクジャク",
+     "text": "左右に広げた羽の一枚一枚が、細かくかき分けられています。",
+     "region": {
+      "x": 0.2611,
+      "y": 0.2841,
+      "w": 0.3167,
+      "h": 0.6187
+     }
+    },
+    {
+     "title": "竹のかげのもう一羽",
+     "text": "太い竹のうしろから、もう一羽が顔を出しています。",
+     "region": {
+      "x": 0.0444,
+      "y": 0.4987,
+      "w": 0.1111,
+      "h": 0.2652
+     }
+    },
+    {
+     "title": "枝の小鳥",
+     "text": "竹の枝に、二羽の小鳥がよりそっています。",
+     "region": {
+      "x": 0.3611,
+      "y": 0.0758,
+      "w": 0.0417,
+      "h": 0.0884
+     }
+    }
+   ],
+   "detail": {
+    "composition": "六枚の面をつないだ横長の画面。左に太い竹、まん中に羽を広げたクジャク、右に桐の葉と竹を置く。",
+    "color": "金の地に、竹と葉の緑、岩の青、クジャクのだいだいと青がはえる。",
+    "iconography": "クジャク、竹、桐、岩、草花。館は、対になる屏風の鳳凰が、クジャクの二羽のほうを見ていると説明している。",
+    "history": "桃山時代の、金を広く使った力強い飾りの好みがあらわれた屏風。作者は言い伝えによるもので、館は、確かめられる署名や印がないとしている。",
+    "provenance": "ニューヨークの美術商レイトン・R・ロンギから、1986年にクリーブランド美術館が購入。",
+    "exhibitions": "1991年「日本の様式の勝利」展、2001年「日本の屏風」展など（クリーブランド美術館）。",
+    "conservation": "不明",
+    "comparisons": "対になるもう一つの屏風（1986.2.1）がある。",
+    "bibliography": "Michael R. Cunningham, The Triumph of Japanese Style: 16th-Century Art in Japan (1991), pp. 30–31。館の文献の抜粋。"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1986.2.2（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1986.2.2",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1986.2.2",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund"
+   },
+   "image": {
+    "path": "assets/art/2ef49609aa0f.jpg",
+    "width": 1800,
+    "height": 792,
+    "sha256": "2ef49609aa0f8b4cf95633f92d9d6983c486f9091f3918d9dc8e9392046b3ac1",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1986.2.2/1986.2.2_print.jpg",
+    "sourceSha256": "06c2bf7fd9253ec2fba132fc0ad8124ed8d02e356cacaafa6c8ba8e9db24d434"
+   },
+   "tags": [
+    "クジャク",
+    "竹",
+    "屏風",
+    "金色",
+    "桐の葉",
+    "小鳥",
+    "岩"
+   ],
+   "palette": [
+    "#4b503c",
+    "#d3ab5e",
+    "#b79354",
+    "#e8c16a",
+    "#6c6446",
+    "#937d4e"
+   ],
+   "hue": "金",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "pahari-krishna-cows",
+   "museum": "クリーブランド美術館",
+   "accession": "1989.339",
+   "titles": {
+    "ja": "牛たちを呼ぶクリシュナ",
+    "original": "Krishna summoning the cows"
+   },
+   "artist": {
+    "ja": "不明",
+    "original": "Northern India, Pahari kingdoms",
+    "aliases": [
+     "不明"
+    ],
+    "born": "不明",
+    "died": "不明",
+    "country": "インド"
+   },
+   "date": {
+    "text": "1780年から1790年ごろ",
+    "from": 1775,
+    "to": 1795,
+    "certainty": "推定（館の表記は c. 1780–90）"
+   },
+   "medium": "ガム・テンペラ、墨、金",
+   "technique": "紙に、ガムでといた絵の具と墨と金で、細かくえがく",
+   "support": "紙（寸法は、まわりの縁をふくむ大きさ）",
+   "movement": "パハーリー絵画",
+   "dimensions": {
+    "h": 25.1,
+    "w": 30.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "館の記録に記載がない",
+   "place": "インド北部、パハーリー地方の王国",
+   "hitokoto": "笛の音が聞こえると、牛たちがいっせいに顔を上げます。",
+   "highlights": [
+    {
+     "title": "笛をふくクリシュナ",
+     "text": "青い肌のクリシュナが、横笛をふいています。",
+     "region": {
+      "x": 0.4667,
+      "y": 0.3211,
+      "w": 0.1444,
+      "h": 0.4351
+     }
+    },
+    {
+     "title": "顔を上げる牛たち",
+     "text": "川の中の牛も、岸の牛も、クリシュナのほうを向いています。",
+     "region": {
+      "x": 0.5833,
+      "y": 0.442,
+      "w": 0.4111,
+      "h": 0.2555
+     }
+    },
+    {
+     "title": "黒い雲といなずま",
+     "text": "暗い雲の中を、金色のいなずまが走ります。",
+     "region": {
+      "x": 0.5444,
+      "y": 0.0,
+      "w": 0.45,
+      "h": 0.3108
+     }
+    }
+   ],
+   "detail": {
+    "composition": "クリシュナを木の幹のそばに大きく立たせ、左右から牛たちの顔が集まるように置く。",
+    "color": "黄緑の丘に、白、桃色、茶、黒の牛がならぶ。黒い雲の上で、いなずまの金色が光る。",
+    "iconography": "ヒンドゥー教で敬われるクリシュナが、笛の音で牛を集める場面。館は、白い肌で黒いおおいを頭にかけ、赤い棒を持つ人を、兄のバララーマと説明している。",
+    "history": "館によると、クリシュナは牛を飼う人びとの中で育った。手前を流れるのはヤムナー川。",
+    "provenance": "インドのビラースプルの王アーナンド・チャンドの旧蔵。1967年にミリキン夫妻が買い、1989年にクリーブランド美術館へ。",
+    "exhibitions": "1990年「ミリキン夫妻のコレクション」展、1996年「神々の踊り」展など（クリーブランド美術館）。",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "Mohindar Singh Randhawa, Kangra Valley Painting (1954), pl. 32。館の文献の抜粋。"
+   },
+   "sources": [
+    {
+     "label": "Cleveland Museum of Art Open Access API 1989.339（作品名、年代、技法、寸法、署名、解説、来歴、展覧会、CC0の表示）",
+     "url": "https://openaccess-api.clevelandart.org/api/artworks/1989.339",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art 作品ページ",
+     "url": "https://clevelandart.org/art/1989.339",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "Cleveland Museum of Art Open Access：CC0の画像は許可なしで利用と改変ができる",
+     "url": "https://www.clevelandart.org/open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.clevelandart.org/open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "The Cleveland Museum of Art, Bequest of Mrs. Severance A. Millikin"
+   },
+   "image": {
+    "path": "assets/art/798eb14c763c.jpg",
+    "width": 1800,
+    "height": 1448,
+    "sha256": "798eb14c763c9cc159967488967450534c66a688d78a1940f5fa52c0fbd4894e",
+    "sourceUrl": "https://openaccess-cdn.clevelandart.org/1989.339/1989.339_print.jpg",
+    "sourceSha256": "1a253b1dc8b47442b9f90e8b3f8a5cce013a2654a6dd801deaebdc08bb00df25"
+   },
+   "tags": [
+    "クリシュナ",
+    "牛",
+    "笛",
+    "いなずま",
+    "川",
+    "丘",
+    "インドの細密画"
+   ],
+   "palette": [
+    "#7b705e",
+    "#5f5b4d",
+    "#9a8a62",
+    "#403f39",
+    "#b69a7b",
+    "#d1b69e"
+   ],
+   "hue": "緑",
+   "updatedOn": "2026-12-23"
+  }
+ ]
+}

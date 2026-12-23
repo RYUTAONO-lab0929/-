@@ -180,6 +180,184 @@
    ]
   },
   {
+   "id": "v-2bcf4669",
+   "artId": "avercamp-scene-on-ice",
+   "asset": "assets/art/2bcf466927a3.jpg",
+   "sha256": "2bcf466927a308cc2c1359607ee7e515df7f91a8bb6068a1fce4312f58cffc88",
+   "width": 1800,
+   "height": 914,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "手前の左に赤いスカートの人がいて、右では腰をかがめた人が、右へ棒をのばしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1967.3.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/50721",
+    "altClue": "馬のそりの右を、犬が走っています。",
+    "explanation": "人の服の色も、犬も、右の塔の屋根も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1625年ごろの、冬の氷の上を描いた絵です。人も動物も、小さなところまで細かく描かれています。",
+    "手前の人たちと、右の奥の塔を見てみましょう。",
+    "服の色や、棒の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-351a1983",
+   "artId": "avercamp-scene-on-ice",
+   "asset": "assets/art/351a198336bb.jpg",
+   "sha256": "351a198336bba61fd489897eeac9efacecbfb48b4179a4910ea90b98d581136f",
+   "width": 1800,
+   "height": 914,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8706,
+     "y": 0.8096,
+     "w": 0.0872,
+     "h": 0.1685
+    }
+   ],
+   "evidence": {
+    "visual": "右下で腰をかがめる人が、右ではなく左を向いて、棒を左へのばしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1967.3.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/50721",
+    "altClue": "球と棒の先が、右の人から遠いほうにあります。",
+    "explanation": "この模写では、球あそびの人が左を向いています。館の作品では、右を向き、棒の先は右の人の近くにあります。"
+   },
+   "hints": [
+    "1625年ごろの、冬の氷の上を描いた絵です。人も動物も、小さなところまで細かく描かれています。",
+    "右下の、球あそびをする人たちを見てみましょう。",
+    "腰をかがめた人の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-78b15eed",
+   "artId": "avercamp-scene-on-ice",
+   "asset": "assets/art/78b15eedad03.jpg",
+   "sha256": "78b15eedad03ce4c81a34b03a85b4d49b018b4810c223df1da44cca092699cb8",
+   "width": 1800,
+   "height": 914,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9244,
+     "y": 0.3742,
+     "w": 0.0344,
+     "h": 0.0744
+    }
+   ],
+   "evidence": {
+    "visual": "右の奥の塔で、とがった屋根が青緑ではなく赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1967.3.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/50721",
+    "altClue": "塔のまわりの家と比べて、屋根だけが赤く目立ちます。",
+    "explanation": "この模写では、塔の屋根が赤い色です。館の作品では、塔のとがった屋根は青緑色です。"
+   },
+   "hints": [
+    "1625年ごろの、冬の氷の上を描いた絵です。人も動物も、小さなところまで細かく描かれています。",
+    "右の奥、家がならぶ岸を見てみましょう。",
+    "塔の屋根の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a1403de6",
+   "artId": "avercamp-scene-on-ice",
+   "asset": "assets/art/a1403de6c0c1.jpg",
+   "sha256": "a1403de6c0c1fdc6ddf81f56601120740ef0efedcfb36647e7d753288061762e",
+   "width": 1800,
+   "height": 914,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4472,
+     "y": 0.0897,
+     "w": 0.0439,
+     "h": 0.0525
+    }
+   ],
+   "evidence": {
+    "visual": "空の上のほう、まん中の少し左に、鳥が一羽多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1967.3.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/50721",
+    "altClue": "左上の鳥と、右の二羽の鳥の間に、もう一羽います。",
+    "explanation": "この模写では、空のまん中あたりに鳥が一羽ふえています。館の作品では、そこには鳥がおらず、灰色の空だけです。"
+   },
+   "hints": [
+    "1625年ごろの、冬の氷の上を描いた絵です。人も動物も、小さなところまで細かく描かれています。",
+    "空の上のほうを見てみましょう。",
+    "飛んでいる鳥の数と場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-ae1baf56",
+   "artId": "avercamp-scene-on-ice",
+   "asset": "assets/art/ae1baf561494.jpg",
+   "sha256": "ae1baf5614940b0a6692826f889eb8e820563e34fc1d49bc9ce65567d8469825",
+   "width": 1800,
+   "height": 914,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6233,
+     "y": 0.8698,
+     "w": 0.065,
+     "h": 0.0974
+    }
+   ],
+   "evidence": {
+    "visual": "馬のそりの右に、走る犬がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1967.3.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/50721",
+    "altClue": "手をつなぐ二人の下が、広い氷だけになっています。",
+    "explanation": "この模写では、走る犬がいなくなっています。館の作品では、手をつなぐ二人の下を、灰色と白の犬が左へ走っています。"
+   },
+   "hints": [
+    "1625年ごろの、冬の氷の上を描いた絵です。人も動物も、小さなところまで細かく描かれています。",
+    "手をつなぐ二人の、足もとより下のあたりを見てみましょう。",
+    "氷の上にいる動物を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c6ed7257",
+   "artId": "avercamp-scene-on-ice",
+   "asset": "assets/art/c6ed72570cfc.jpg",
+   "sha256": "c6ed72570cfc4eaf07303236662adf9e3540e84463e8f3f6070aac7dd96bf9b1",
+   "width": 1800,
+   "height": 914,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.31,
+     "y": 0.8184,
+     "w": 0.0539,
+     "h": 0.1816
+    }
+   ],
+   "evidence": {
+    "visual": "手前の左にいる、横を向いた女の人のスカートが、赤ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1967.3.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/50721",
+    "altClue": "足もとの氷にうつる色も、赤ではなく青です。",
+    "explanation": "この模写では、手前の女の人のスカートが青です。館の作品では、スカートは明るい赤で、氷にも赤くうつっています。"
+   },
+   "hints": [
+    "1625年ごろの、冬の氷の上を描いた絵です。人も動物も、小さなところまで細かく描かれています。",
+    "手前の、まん中より少し左を見てみましょう。",
+    "立っている女の人の服の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-481faa87",
    "artId": "bosschaert-bouquet",
    "asset": "assets/art/481faa870cc1.jpg",
@@ -892,6 +1070,184 @@
    ]
   },
   {
+   "id": "v-3cce3852",
+   "artId": "canaletto-grand-canal-entrance",
+   "asset": "assets/art/3cce38522548.jpg",
+   "sha256": "3cce38522548f1f5f64e3886c6c8fbbe7a137f6b65333ff35320ddf4424456e5",
+   "width": 1800,
+   "height": 1340,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9122,
+     "y": 0.8246,
+     "w": 0.0572,
+     "h": 0.1164
+    }
+   ],
+   "evidence": {
+    "visual": "右下で、魚の台の前に立つ人のマントが、赤ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1945.15.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/32589",
+    "altClue": "左にいる青い服の人と、色が近くなっています。",
+    "explanation": "この模写では、台の前の人のマントが青です。館の作品では、遠くからも目立つ赤いマントです。"
+   },
+   "hints": [
+    "1740年代の、水の町ヴェネツィアの絵です。船も建物も広場の人も、とても細かく描かれています。",
+    "右下の、魚の台のまわりを見てみましょう。",
+    "台の前に立つ人の服の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-7b0c88fc",
+   "artId": "canaletto-grand-canal-entrance",
+   "asset": "assets/art/7b0c88fc88c6.jpg",
+   "sha256": "7b0c88fc88c6aef468fb5b7f63a0cf5d005eb4a71a371165ed85887957b1cf40",
+   "width": 1800,
+   "height": 1340,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4744,
+     "y": 0.5097,
+     "w": 0.0283,
+     "h": 0.056
+    }
+   ],
+   "evidence": {
+    "visual": "まん中の奥の四角い塔のてっぺんに、丸い玉と小さな像がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1945.15.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/32589",
+    "altClue": "塔の屋根が、平らなところで終わっています。",
+    "explanation": "この模写では、塔の上の玉と像がなくなっています。館の作品では、屋根の上に丸い玉があり、その上に小さな像が立っています。"
+   },
+   "hints": [
+    "1740年代の、水の町ヴェネツィアの絵です。船も建物も広場の人も、とても細かく描かれています。",
+    "画面のまん中の奥、水ぎわの四角い塔を見てみましょう。",
+    "塔のてっぺんの形を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-914c514e",
+   "artId": "canaletto-grand-canal-entrance",
+   "asset": "assets/art/914c514e89f4.jpg",
+   "sha256": "914c514e89f4079717321dbd3fa21ecca684ab3f759f30bc43568f3a8da6dc82",
+   "width": 1800,
+   "height": 1340,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0178,
+     "y": 0.6836,
+     "w": 0.0517,
+     "h": 0.0493
+    }
+   ],
+   "evidence": {
+    "visual": "左の赤い柱の上で、黄色い旗が、右ではなく左へなびいている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1945.15.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/32589",
+    "altClue": "少し右の奥にある柱の旗と、向きがそろっていません。",
+    "explanation": "この模写では、黄色い旗が左を向いています。館の作品では、旗は棒の右がわにあります。"
+   },
+   "hints": [
+    "1740年代の、水の町ヴェネツィアの絵です。船も建物も広場の人も、とても細かく描かれています。",
+    "左の水の上に立つ、赤い柱を見てみましょう。",
+    "柱の上の旗の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a0c3271f",
+   "artId": "canaletto-grand-canal-entrance",
+   "asset": "assets/art/a0c3271f2e1c.jpg",
+   "sha256": "a0c3271f2e1c7d30fddf6430c06c1b494c6de2c8c4794380d31c94c319234770",
+   "width": 1800,
+   "height": 1340,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "右下に赤いマントの人がいて、左の岸のふちに白と黒の犬が立っている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1945.15.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/32589",
+    "altClue": "四角い塔のてっぺんに、丸い玉と小さな像がのっています。",
+    "explanation": "人も犬も旗も、塔の上の玉も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1740年代の、水の町ヴェネツィアの絵です。船も建物も広場の人も、とても細かく描かれています。",
+    "広場の人たちと、水の上の旗を見てみましょう。",
+    "人の数や、旗の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e7d8ef87",
+   "artId": "canaletto-grand-canal-entrance",
+   "asset": "assets/art/e7d8ef874a59.jpg",
+   "sha256": "e7d8ef874a59ac222f22887a8a57b398f1d08a0d003369775d91af5571170fd0",
+   "width": 1800,
+   "height": 1340,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.45,
+     "y": 0.8231,
+     "w": 0.1256,
+     "h": 0.1687
+    }
+   ],
+   "evidence": {
+    "visual": "広場のまん中に、寄りそって立つ二人が多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1945.15.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/32589",
+    "altClue": "左にいる二人と、立ちかたがそっくりです。",
+    "explanation": "この模写では、広場のまん中に二人の人がふえています。館の作品では、そこは人のいない石の地面です。"
+   },
+   "hints": [
+    "1740年代の、水の町ヴェネツィアの絵です。船も建物も広場の人も、とても細かく描かれています。",
+    "広場の、まん中あたりを見てみましょう。",
+    "立っている人の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f3fc1e40",
+   "artId": "canaletto-grand-canal-entrance",
+   "asset": "assets/art/f3fc1e40c5af.jpg",
+   "sha256": "f3fc1e40c5af30b6f0f9d1b011fd2efd1174f40af225ec23815e130736f29ef4",
+   "width": 1800,
+   "height": 1340,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1672,
+     "y": 0.8963,
+     "w": 0.11,
+     "h": 0.0828
+    }
+   ],
+   "evidence": {
+    "visual": "岸のふちに立つ犬が、館の作品より左の下にいる。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1945.15.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/32589",
+    "altClue": "犬のうしろの岸が長くあき、左のゴンドラの先に近づいています。",
+    "explanation": "この模写では、犬が岸にそって左の下へずれています。館の作品では、犬はもっと右の上、二人づれの近くに立っています。"
+   },
+   "hints": [
+    "1740年代の、水の町ヴェネツィアの絵です。船も建物も広場の人も、とても細かく描かれています。",
+    "左下の、水と岸のさかい目を見てみましょう。",
+    "犬が立っている場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-0269c520",
    "artId": "cassatt-blue-armchair",
    "asset": "assets/art/0269c5205a75.jpg",
@@ -1067,6 +1423,184 @@
     "1878年の作品です。画家は、部屋の中の何をどこに置くかを、何度も考え直しました。",
     "画面の下のほう、左の椅子のすそを見てみましょう。",
     "左下のすみに書かれているものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2c3043a0",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/2c3043a0dca4.jpg",
+   "sha256": "2c3043a0dca46ed75f39b5cb778738820e9d1ed11ab5f2b033038ee487a73c54",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5256,
+     "y": 0.4316,
+     "w": 0.0661,
+     "h": 0.0777
+    }
+   ],
+   "evidence": {
+    "visual": "お皿の果物の山で、いちばん上の黄色い実がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "山のてっぺんが、赤い実になっています。",
+    "explanation": "この模写では、山のてっぺんの、黄色い実が消えています。館の作品では、赤い実の上に、黄色い実が一つのっています。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "お皿に積まれた果物の、上のほうを見てみましょう。",
+    "山になった果物の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4ad23788",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/4ad23788154e.jpg",
+   "sha256": "4ad23788154e5bc690c21cf414fc08681f83c1b61495b0cad05b65fe65687196",
+   "width": 1800,
+   "height": 1441,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "果物の後ろに青白い鉢があり、山のいちばん上に黄色い実がのっている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "お皿の手前の机には、何も置かれていません。",
+    "explanation": "果物の数も、鉢と水差しのようすも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "果物の山と、二つの器を見てみましょう。",
+    "果物の数と色、器のもようを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8371fc94",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/8371fc942fba.jpg",
+   "sha256": "8371fc942fbac9b5df20005a82b4bc02885588541881eb9eecc6d2954d5aa09f",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6256,
+     "y": 0.372,
+     "w": 0.2344,
+     "h": 0.1756
+    }
+   ],
+   "evidence": {
+    "visual": "右の果物の後ろに、青白い鉢がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "果物の上が、暗い赤茶色の壁だけになっています。",
+    "explanation": "この模写では、右の奥の鉢が消えています。館の作品では、果物の後ろに、ふちが波の形をした、青と白の鉢があります。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "右の果物の、すぐ後ろを見てみましょう。",
+    "机にならぶ器の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c9bf18a3",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/c9bf18a35c42.jpg",
+   "sha256": "c9bf18a35c42b4e4ed4a415f7f4deb53bac357efc9bb03b716c0e99e230720b4",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5756,
+     "y": 0.6849,
+     "w": 0.065,
+     "h": 0.0881
+    }
+   ],
+   "evidence": {
+    "visual": "お皿の手前の机に、黄色い果物が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "お皿の白いふちの下に、丸い影が重なっています。",
+    "explanation": "この模写では、お皿の手前に、果物が一つふえています。館の作品では、お皿の手前には、机の板だけが見えています。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "お皿の手前、机のふちの近くを見てみましょう。",
+    "机にころがる果物の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f9d9cb05",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/f9d9cb051eba.jpg",
+   "sha256": "f9d9cb051eba7d4e2c50e05f51663831563236dbff2a58df1a25219aa74192d9",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2889,
+     "y": 0.4858,
+     "w": 0.0406,
+     "h": 0.0562
+    }
+   ],
+   "evidence": {
+    "visual": "水差しの右下の丸いもようが、青黒い色ではなく赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "茶色の花びらのようなもようの中に、赤い丸があります。",
+    "explanation": "この模写では、水差しの丸いもようが赤くなっています。館の作品では、水差しの丸いもようは、黒に近い青緑です。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "水差しの、下のほうを見てみましょう。",
+    "右下にある丸いもようの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fac4e697",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/fac4e697b1be.jpg",
+   "sha256": "fac4e697b1be05b11210ae80e9d4096977df480fcfeedde5a414aba2f416f8af",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2867,
+     "y": 0.5767,
+     "w": 0.0861,
+     "h": 0.1069
+    }
+   ],
+   "evidence": {
+    "visual": "白い布の左上にある丸い果物が、赤ではなく黄緑色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "水差しの下で、一つだけ若い実のような色をしています。",
+    "explanation": "この模写では、布のかげの果物が黄緑色です。館の作品では、布のかげの果物は、赤い色です。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "水差しの下、白い布のきわを見てみましょう。",
+    "布に半分かくれた果物の色を、館の画像と比べてみましょう。"
    ]
   },
   {
@@ -1248,6 +1782,184 @@
    ]
   },
   {
+   "id": "v-00dd38e3",
+   "artId": "chardin-house-of-cards",
+   "asset": "assets/art/00dd38e3502b.jpg",
+   "sha256": "00dd38e3502bfcf25b6359935e8782aaf00d9d499119c652f8fe3ae2f74e6aec",
+   "width": 1439,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3655,
+     "y": 0.7822,
+     "w": 0.0848,
+     "h": 0.0267
+    }
+   ],
+   "evidence": {
+    "visual": "机の布の上で、重なったまるいものが、二組ある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.90）",
+    "sourceUrl": "https://www.nga.gov/artworks/97",
+    "altClue": "少年の手の下にも、右のものとよく似た一組があります。",
+    "explanation": "この模写では、まるく平たいものの重なりが、一組多くあります。館の作品では、重なっているのは右の一組だけです。"
+   },
+   "hints": [
+    "1737年ごろの、カードで遊ぶ少年の絵です。机の上にも引き出しにも、小さなものがあります。",
+    "少年の手より下、青緑の布の上を見てみましょう。",
+    "まるく平たいものの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-141e4c98",
+   "artId": "chardin-house-of-cards",
+   "asset": "assets/art/141e4c98352e.jpg",
+   "sha256": "141e4c98352ed71022cd8c5de7c88344d2334ebfb47e0e5b8ec1fc2f65b1b836",
+   "width": 1439,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0306,
+     "y": 0.7178,
+     "w": 0.0306,
+     "h": 0.0317
+    }
+   ],
+   "evidence": {
+    "visual": "立てたカードの赤いひし形のうち、上から三つめが黒い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.90）",
+    "sourceUrl": "https://www.nga.gov/artworks/97",
+    "altClue": "赤いしるしの列の中で、一つだけ色がそろっていません。",
+    "explanation": "この模写では、三つめのひし形が黒です。館の作品では、四つとも赤です。"
+   },
+   "hints": [
+    "1737年ごろの、カードで遊ぶ少年の絵です。机の上にも引き出しにも、小さなものがあります。",
+    "左の、立てて並べたカードを見てみましょう。",
+    "カードのしるしの色を、上から順に、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-71f382e6",
+   "artId": "chardin-house-of-cards",
+   "asset": "assets/art/71f382e6a3cb.jpg",
+   "sha256": "71f382e6a3cb2e8f76f9971b4e0b6be55153bd2827947383dfaf38751986f733",
+   "width": 1439,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2773,
+     "y": 0.9044,
+     "w": 0.0994,
+     "h": 0.0511
+    }
+   ],
+   "evidence": {
+    "visual": "引き出しの丸いつまみが、右へずれている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.90）",
+    "sourceUrl": "https://www.nga.gov/artworks/97",
+    "altClue": "つまみが、白いカードの右はしより、はっきり右にあります。",
+    "explanation": "この模写では、つまみが右に寄っています。館の作品では、つまみは白いカードの右はしの、すぐ下にあります。"
+   },
+   "hints": [
+    "1737年ごろの、カードで遊ぶ少年の絵です。机の上にも引き出しにも、小さなものがあります。",
+    "引き出しの前の板を見てみましょう。",
+    "丸いつまみの位置を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8d9fecea",
+   "artId": "chardin-house-of-cards",
+   "asset": "assets/art/8d9fecea837e.jpg",
+   "sha256": "8d9fecea837e645387838531356c13a7a55ea74a8150497fa32d300862d1d728",
+   "width": 1439,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2043,
+     "y": 0.8261,
+     "w": 0.1383,
+     "h": 0.075
+    }
+   ],
+   "evidence": {
+    "visual": "引き出しの中に、白いカードがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.90）",
+    "sourceUrl": "https://www.nga.gov/artworks/97",
+    "altClue": "絵のあるカードの右で、机のわくが、とぎれずに続いて見えます。",
+    "explanation": "この模写では、引き出しのカードは一枚だけです。館の作品では、絵のあるカードの右に、白いカードが立っています。"
+   },
+   "hints": [
+    "1737年ごろの、カードで遊ぶ少年の絵です。机の上にも引き出しにも、小さなものがあります。",
+    "手前の、あいた引き出しを見てみましょう。",
+    "引き出しから出ているカードの枚数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-9c37c613",
+   "artId": "chardin-house-of-cards",
+   "asset": "assets/art/9c37c613acd4.jpg",
+   "sha256": "9c37c613acd4206742799bb94381c831919fe40d6636268441489d4f5240b9bb",
+   "width": 1439,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6845,
+     "y": 0.2139,
+     "w": 0.1647,
+     "h": 0.1267
+    }
+   ],
+   "evidence": {
+    "visual": "少年の髪のリボンが、あざやかな赤い色をしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.90）",
+    "sourceUrl": "https://www.nga.gov/artworks/97",
+    "altClue": "茶色と灰色の静かな画面で、頭のうしろだけが強く目立ちます。",
+    "explanation": "この模写では、髪のリボンが赤です。館の作品では、背景にとけこむような暗い青です。"
+   },
+   "hints": [
+    "1737年ごろの、カードで遊ぶ少年の絵です。机の上にも引き出しにも、小さなものがあります。",
+    "少年の頭のうしろを見てみましょう。",
+    "髪をむすぶリボンの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a7cf6552",
+   "artId": "chardin-house-of-cards",
+   "asset": "assets/art/a7cf65524ec3.jpg",
+   "sha256": "a7cf65524ec3aec2e7e8bd73a25957535cca9db2c32db2631b6ec1ad8be0965d",
+   "width": 1439,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "髪のリボンは暗い青。引き出しには、絵のあるカードと白いカードが並ぶ。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.90）",
+    "sourceUrl": "https://www.nga.gov/artworks/97",
+    "altClue": "机の布の上には、まるく平たいものが、重なって一組、手前のはしに一つあります。",
+    "explanation": "リボンの色も、カードの数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1737年ごろの、カードで遊ぶ少年の絵です。机の上にも引き出しにも、小さなものがあります。",
+    "少年の髪と、手前の引き出しを見てみましょう。",
+    "リボンの色と、カードの並びを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-1dd96678",
    "artId": "christus-goldsmith",
    "asset": "assets/art/1dd966784637.jpg",
@@ -1426,6 +2138,184 @@
    ]
   },
   {
+   "id": "v-16c010ed",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/16c010ed3163.jpg",
+   "sha256": "16c010ed31632627e1665f17462357a5a05d0dac3b13fdc5978adab2d306c25f",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4756,
+     "y": 0.5171,
+     "w": 0.0561,
+     "h": 0.0332
+    }
+   ],
+   "evidence": {
+    "visual": "まん中の空に、青緑の細い雲のすきまが一つ多い。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "遠くの紫の山の上に、横に細く光る所があります。",
+    "explanation": "この模写では、紫の山の左上に、青緑の細いすきまが増えています。館の作品では、そこは赤茶色の雲だけです。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "遠くの紫の山の、上の空を見てみましょう。",
+    "雲の中の、横に細く明るい所の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4778c04f",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/4778c04f0277.jpg",
+   "sha256": "4778c04f02772d6c37a3ecbc9c470dc3cdeeda5156cf569b70864ff6c8f10acd",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.02,
+     "y": 0.4785,
+     "w": 0.035,
+     "h": 0.0619
+    }
+   ],
+   "evidence": {
+    "visual": "左の枯れ木のてっぺんに、鳥のとまる細い枝がない。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "枯れ木の先が短く切れ、上は空だけです。",
+    "explanation": "この模写では、鳥と、鳥のとまる枝がなくなっています。館の作品では、曲がった細い枝の先に、小さな鳥が一羽とまっています。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面の左のはし、枯れ木を見てみましょう。",
+    "枯れ木のいちばん上の枝を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4cfd3853",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/4cfd38532b10.jpg",
+   "sha256": "4cfd38532b1074085e1e57817edd5ab71f6e9012632e45a2f0fe219e28583a82",
+   "width": 1800,
+   "height": 1114,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "遠くの紫の山はなだらかで、手前の水ぎわに折れた切り株が立っている。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "左の枯れ木のてっぺんに、小さな鳥が一羽とまっている。",
+    "explanation": "山の形も、切り株も、木の上の鳥も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "遠くの山、手前の水ぎわ、左の枯れ木を順に見てみましょう。",
+    "山の高さと、水ぎわや木の上にあるものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-5cbdd610",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/5cbdd610d484.jpg",
+   "sha256": "5cbdd610d484acaf2d7b74d9cde3252b11bfc11d218f81e633f17ba58621270f",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3967,
+     "y": 0.5889,
+     "w": 0.335,
+     "h": 0.114
+    }
+   ],
+   "evidence": {
+    "visual": "遠くの紫の山が、とがって高くそびえている。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "山の頂が、黄色い空の上の方まで来ています。",
+    "explanation": "この模写では、まん中の遠い山が高くとがっています。館の作品では、山はなだらかで低く、黄色い空が広く見えます。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面のまん中、地平線を見てみましょう。",
+    "遠くの山の高さと形を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-613ccf42",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/613ccf4245af.jpg",
+   "sha256": "613ccf4245af0014a0b79ddc6c6cecf5fc2acf323416d9b0ddfdb6c0d8c9565b",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.24,
+     "y": 0.8698,
+     "w": 0.0817,
+     "h": 0.1302
+    }
+   ],
+   "evidence": {
+    "visual": "手前の水ぎわに、折れた切り株が立っていない。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "左右の低いしげみのあいだに、水面が広く見えます。",
+    "explanation": "この模写では、切り株がなくなり、低い根だけが残っています。館の作品では、折れて先のさけた太い切り株が、水を背に黒く立っています。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面の下、左よりの水ぎわを見てみましょう。",
+    "水の手前に立つものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-95c49df2",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/95c49df27bbb.jpg",
+   "sha256": "95c49df27bbbb12f5986c13179a97581cfc62193e296f0472a61ae5f110b977d",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3728,
+     "y": 0.8725,
+     "w": 0.0511,
+     "h": 0.0646
+    }
+   ],
+   "evidence": {
+    "visual": "水の上に、木の生えた小さな島が二つある。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "まん中の島の左下に、同じ形の島とそのかげがあります。",
+    "explanation": "この模写では、小さな島が一つ増えています。館の作品では、水の上の小さな島は、岸の先の一つだけです。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面の下、まん中の水面を見てみましょう。",
+    "水にうかぶ小さな島の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-7eccd23c",
    "artId": "degas-dance-class",
    "asset": "assets/art/7eccd23c63ce.jpg",
@@ -1601,6 +2491,540 @@
     "1874年の作品です。広い稽古場の中で、人や物の置き方が細かく考えられています。",
     "画面の右がわ、先生と奥の壁を見てみましょう。",
     "先生の手の下と、腕を上げた踊り子のうしろの壁を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-095e0562",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/095e0562ee6a.jpg",
+   "sha256": "095e0562ee6aa77d3cd935d59477d63a86078fbf801dc4247875b68cdbc2a073",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8117,
+     "y": 0.4382,
+     "w": 0.0317,
+     "h": 0.0779
+    }
+   ],
+   "evidence": {
+    "visual": "金の台にさがる、白い玉の飾りが四つある。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "まん中の飾りのすぐ右に、同じ飾りがもう一つあります。",
+    "explanation": "この模写では、玉の飾りが一つ多くなっています。館の作品では、左、まん中、右の三つです。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "ガラスの杯の下、金の台を見てみましょう。",
+    "台のまわりにさがる玉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-1eac407c",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/1eac407ce6d6.jpg",
+   "sha256": "1eac407ce6d6e298a63019da5acd57162400a660e8fe1fefa76f3ae6ed527b26",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3856,
+     "y": 0.5418,
+     "w": 0.0856,
+     "h": 0.0915
+    }
+   ],
+   "evidence": {
+    "visual": "鉢の中の、右の大きなすももが黄色い。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "二つならんだ大きな実の、色がそろっていません。",
+    "explanation": "この模写では、右のすももが黄緑がかった黄色です。館の作品では、左の実と同じ、暗い赤色です。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "青いもようの鉢の中を見てみましょう。",
+    "二つならんだ大きな丸い実の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-339549ac",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/339549acb192.jpg",
+   "sha256": "339549acb192c2d22df9b532a56dac706477aec096c0b33a910196b0c46e94da",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2267,
+     "y": 0.732,
+     "w": 0.3206,
+     "h": 0.268
+    }
+   ],
+   "evidence": {
+    "visual": "台の上のザリガニが青い。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "細いひげだけが、赤いまま残っています。",
+    "explanation": "この模写では、ザリガニの体とはさみが青です。館の作品では、体もはさみも、あざやかな赤です。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "画面の下、台のはしを見てみましょう。",
+    "ザリガニの体の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-7c0ed655",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/7c0ed65570de.jpg",
+   "sha256": "7c0ed65570de2027f984e5d0b10856a829e0333620cc6a69b24dd8857a604590",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4944,
+     "y": 0.6369,
+     "w": 0.0411,
+     "h": 0.0536
+    }
+   ],
+   "evidence": {
+    "visual": "鉢とぶどうのあいだで、小さな赤い実が一つない。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "緑の細い柄の先に、茶色い面だけが見えます。",
+    "explanation": "この模写では、上の赤い実がなくなっています。館の作品では、ぶどうの左に、小さないちごのような実が上と下に一つずつ見えます。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "画面のまん中、ぶどうの左わきを見てみましょう。",
+    "細い柄の先にさがる小さな実を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8742c357",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/8742c357b3ce.jpg",
+   "sha256": "8742c357b3ce25b67279cc9f42fe7bead0ec9aeaf4abd82be9ce37d8795c5b39",
+   "width": 1800,
+   "height": 1399,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "赤いザリガニが台のはしにいて、右下にさくらんぼが三つたれさがる。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "鉢の中の二つのすももは、どちらも暗い赤色をしている。",
+    "explanation": "ザリガニの色も、さくらんぼの数も、鉢の中の実も、館の画像とそろっています。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "台の上を、左から右へ順に見てみましょう。",
+    "生きものの色と、小さな実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a41d8025",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/a41d8025f011.jpg",
+   "sha256": "a41d8025f011d46936523d6719a281d887ad608df8173ea43b5300fb766a0d8e",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8939,
+     "y": 0.8385,
+     "w": 0.0856,
+     "h": 0.1615
+    }
+   ],
+   "evidence": {
+    "visual": "右下で、台のはしからたれるさくらんぼがない。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "台の下の右の方が、暗い布だけになっています。",
+    "explanation": "この模写では、たれさがる三つのさくらんぼがなくなっています。館の作品では、細い柄の先に、赤い実が三つさがっています。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "画面の右下、台より下の暗い所を見てみましょう。",
+    "台のはしからさがるものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-19c20874",
+   "artId": "deheem-vase-of-flowers",
+   "asset": "assets/art/19c20874fac2.jpg",
+   "sha256": "19c20874fac2aa4b2fa650a9b64317622c5a6f2d4d8c0a7d3edc02eb8328c4fb",
+   "width": 1462,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "右下にたれた大きな花は赤く、うす黄色のチョウは、右に一ぴきだけいる。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46097",
+    "altClue": "台のかたつむりは、からのうずまきを左に向けています。",
+    "explanation": "花の色も、チョウの数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1660年ごろの、大きな花束の絵です。花のあいだに、虫や小さな生きものがたくさんいます。",
+    "花だけでなく、まわりの暗い所と台の上も見てみましょう。",
+    "大きな花の色と、チョウの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-3efa67f8",
+   "artId": "deheem-vase-of-flowers",
+   "asset": "assets/art/3efa67f87e2d.jpg",
+   "sha256": "3efa67f87e2de1cbe281a9bd20cd45086f43aaeb42d8bf9d554da678d060e315",
+   "width": 1462,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6094,
+     "y": 0.7483,
+     "w": 0.2674,
+     "h": 0.1783
+    }
+   ],
+   "evidence": {
+    "visual": "右下にたれた大きな花が、むらさき色をしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46097",
+    "altClue": "台の近くに、強い赤の大きな花が見あたりません。",
+    "explanation": "この模写では、右下の花がむらさきです。館の作品では、もえるような赤です。"
+   },
+   "hints": [
+    "1660年ごろの、大きな花束の絵です。花のあいだに、虫や小さな生きものがたくさんいます。",
+    "画面の右下、台の上にたれた花を見てみましょう。",
+    "いちばん下にある大きな花の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-57fe048c",
+   "artId": "deheem-vase-of-flowers",
+   "asset": "assets/art/57fe048cc139.jpg",
+   "sha256": "57fe048cc1396f7bf938f2106fd9c800d4f26c73338a9fce1cf3dd09f688d108",
+   "width": 1462,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7907,
+     "y": 0.0972,
+     "w": 0.0698,
+     "h": 0.0583
+    }
+   ],
+   "evidence": {
+    "visual": "白い大きな花の右の、暗い所に、うす黄色のチョウがいる。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46097",
+    "altClue": "うす黄色のチョウが、右の上と下に、あわせて二ひきいます。",
+    "explanation": "この模写では、右上にチョウが一ぴき多くいます。館の作品では、うす黄色のチョウは、右のしまもようの花の下に一ぴきだけです。"
+   },
+   "hints": [
+    "1660年ごろの、大きな花束の絵です。花のあいだに、虫や小さな生きものがたくさんいます。",
+    "花束の右がわ、暗い背景を見てみましょう。",
+    "うす黄色のチョウの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-acfe1d6d",
+   "artId": "deheem-vase-of-flowers",
+   "asset": "assets/art/acfe1d6d34a8.jpg",
+   "sha256": "acfe1d6d34a8455057f67fb96690f88614a94c703b5ef081faa3e73be13b9e7a",
+   "width": 1462,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3352,
+     "y": 0.0217,
+     "w": 0.1224,
+     "h": 0.1006
+    }
+   ],
+   "evidence": {
+    "visual": "上の茶色いチョウが、とても大きい。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46097",
+    "altClue": "羽の上のはしが、となりの白い花より高い所まで出ています。",
+    "explanation": "この模写では、上のチョウが大きくなっています。館の作品では、羽の上のはしは、白い花のてっぺんと同じくらいの高さです。"
+   },
+   "hints": [
+    "1660年ごろの、大きな花束の絵です。花のあいだに、虫や小さな生きものがたくさんいます。",
+    "花束のいちばん上、白い花の左を見てみましょう。",
+    "チョウの大きさを、となりの花といっしょに、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b0989b1c",
+   "artId": "deheem-vase-of-flowers",
+   "asset": "assets/art/b0989b1c882c.jpg",
+   "sha256": "b0989b1c882cbd57cbf5d3b1a537916a85d99c65e2e9b9ea8fd445791e1729ad",
+   "width": 1462,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0698,
+     "y": 0.8517,
+     "w": 0.0561,
+     "h": 0.0378
+    }
+   ],
+   "evidence": {
+    "visual": "かたつむりの、からのうずまきが右にある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46097",
+    "altClue": "うずのまん中が、頭に近いほうに来ています。",
+    "explanation": "この模写では、からの向きが左右反対です。館の作品では、うずのまん中は左、頭から遠いほうにあります。"
+   },
+   "hints": [
+    "1660年ごろの、大きな花束の絵です。花のあいだに、虫や小さな生きものがたくさんいます。",
+    "台の左のはしにいる、小さな生きものを見てみましょう。",
+    "かたつむりの、からの向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-be1ca7a0",
+   "artId": "deheem-vase-of-flowers",
+   "asset": "assets/art/be1ca7a0894c.jpg",
+   "sha256": "be1ca7a0894c77f6e566fe632b21f0254567919caa9ec793df4ffbc80444c804",
+   "width": 1462,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.143,
+     "y": 0.7011,
+     "w": 0.0274,
+     "h": 0.03
+    }
+   ],
+   "evidence": {
+    "visual": "左下にさがるつぼみの先が、黄色い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1961.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46097",
+    "altClue": "緑のがくから、黄色い花びらがのぞいています。",
+    "explanation": "この模写では、つぼみの先が黄色です。館の作品では、赤い花びらがのぞいています。"
+   },
+   "hints": [
+    "1660年ごろの、大きな花束の絵です。花のあいだに、虫や小さな生きものがたくさんいます。",
+    "桃色のばらの、少し下を見てみましょう。",
+    "下を向いたつぼみの、先の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-11f4bd1d",
+   "artId": "dehooch-dutch-courtyard",
+   "asset": "assets/art/11f4bd1dfc6d.jpg",
+   "sha256": "11f4bd1dfc6d78b43390bb39450333c2834f093ecdff492cf6987e8875a861c7",
+   "width": 1554,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0425,
+     "y": 0.4189,
+     "w": 0.0766,
+     "h": 0.1189
+    }
+   ],
+   "evidence": {
+    "visual": "左の板べいの向こうに、塔がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.56）",
+    "sourceUrl": "https://www.nga.gov/artworks/63",
+    "altClue": "へいの上は、木のしげみのところまで、ずっと空です。",
+    "explanation": "この模写では、遠くの塔がなくなっています。館の作品では、左の空に、細長い窓のある塔が立っています。"
+   },
+   "hints": [
+    "1658年から1660年ごろの、オランダの中庭の絵です。人だけでなく、壁や空にも見どころがあります。",
+    "左の板べいの上を見てみましょう。",
+    "遠くの景色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-23c0864d",
+   "artId": "dehooch-dutch-courtyard",
+   "asset": "assets/art/23c0864de2fb.jpg",
+   "sha256": "23c0864de2fb2e223d2effd948f6518a4128279b733ae630a177cd935742093b",
+   "width": 1554,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7033,
+     "y": 0.6067,
+     "w": 0.036,
+     "h": 0.04
+    }
+   ],
+   "evidence": {
+    "visual": "れんがの壁に、小さな白いはがれが、上下に二つある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.56）",
+    "sourceUrl": "https://www.nga.gov/artworks/63",
+    "altClue": "戸口の右で、よく似た形の白いところがくり返されています。",
+    "explanation": "この模写では、小さな白いところが一つ多くあります。館の作品では、戸口の右の小さな白いところは、上の一つだけです。"
+   },
+   "hints": [
+    "1658年から1660年ごろの、オランダの中庭の絵です。人だけでなく、壁や空にも見どころがあります。",
+    "戸口のすぐ右の、れんがの壁を見てみましょう。",
+    "壁の小さな白いところの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-3745a419",
+   "artId": "dehooch-dutch-courtyard",
+   "asset": "assets/art/3745a41925f0.jpg",
+   "sha256": "3745a41925f0bb940428e2a57164dc4ba177c499be11c8794aa7c150eb2b6942",
+   "width": 1554,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8063,
+     "y": 0.4,
+     "w": 0.0869,
+     "h": 0.2367
+    }
+   ],
+   "evidence": {
+    "visual": "右の窓の、開いた板戸が緑色をしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.56）",
+    "sourceUrl": "https://www.nga.gov/artworks/63",
+    "altClue": "赤いスカートと同じ仲間の色が、右の壁に見あたりません。",
+    "explanation": "この模写では、板戸が緑です。館の作品では、れんがよりも明るい赤です。"
+   },
+   "hints": [
+    "1658年から1660年ごろの、オランダの中庭の絵です。人だけでなく、壁や空にも見どころがあります。",
+    "画面の右、窓のあたりを見てみましょう。",
+    "開いた板戸の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4dcbc807",
+   "artId": "dehooch-dutch-courtyard",
+   "asset": "assets/art/4dcbc8074cef.jpg",
+   "sha256": "4dcbc8074cefd7461ce90da11d41a52a58be609cce7328ef3eaa8868a0331ad6",
+   "width": 1554,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "左の遠くに塔があり、右の窓の板戸は赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.56）",
+    "sourceUrl": "https://www.nga.gov/artworks/63",
+    "altClue": "左にすわる人は、細く白いパイプを口にくわえています。",
+    "explanation": "塔も、板戸の色も、パイプも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1658年から1660年ごろの、オランダの中庭の絵です。人だけでなく、壁や空にも見どころがあります。",
+    "人のまわりと、へいの向こうを見てみましょう。",
+    "板戸の色と、遠くの建物を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a2758475",
+   "artId": "dehooch-dutch-courtyard",
+   "asset": "assets/art/a2758475d0f2.jpg",
+   "sha256": "a2758475d0f2424f1a8f7714461a8b6303505e986419a1b27f57e4ce163e500b",
+   "width": 1554,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7658,
+     "y": 0.4867,
+     "w": 0.0347,
+     "h": 0.0556
+    }
+   ],
+   "evidence": {
+    "visual": "れんがの壁の四角い穴が、上へずれている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.56）",
+    "sourceUrl": "https://www.nga.gov/artworks/63",
+    "altClue": "穴の下のはしが、白いしっくいから、はなれています。",
+    "explanation": "この模写では、黒い四角い穴が高いところにあります。館の作品では、白いしっくいの、すぐ上にあります。"
+   },
+   "hints": [
+    "1658年から1660年ごろの、オランダの中庭の絵です。人だけでなく、壁や空にも見どころがあります。",
+    "開いた板戸のすぐ左の壁を見てみましょう。",
+    "黒い四角い穴の高さを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e3588e4e",
+   "artId": "dehooch-dutch-courtyard",
+   "asset": "assets/art/e3588e4e56a9.jpg",
+   "sha256": "e3588e4e56a9dcf3719f95989397bc0785dd8ca13a534c2f1cbb64001dd1b7d3",
+   "width": 1554,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1963,
+     "y": 0.6361,
+     "w": 0.0824,
+     "h": 0.0311
+    }
+   ],
+   "evidence": {
+    "visual": "左にすわる人が、白いパイプを持っていない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1937.1.56）",
+    "sourceUrl": "https://www.nga.gov/artworks/63",
+    "altClue": "上げた手と口のあいだに、板べいだけが見えています。",
+    "explanation": "この模写では、細いパイプがなくなっています。館の作品では、口から手の先まで、白いパイプがのびています。"
+   },
+   "hints": [
+    "1658年から1660年ごろの、オランダの中庭の絵です。人だけでなく、壁や空にも見どころがあります。",
+    "左で横を向いてすわる、黒いぼうしの人を見てみましょう。",
+    "口と手のあいだを、館の画像と比べてみましょう。"
    ]
   },
   {
@@ -1957,6 +3381,184 @@
     "1888年の夏、南フランスでの作品です。広い景色の中に、人や建物の細かな形が見えます。",
     "画面の左上、農家の屋根を見てみましょう。",
     "右の屋根の、いちばん高いところを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4758641b",
+   "artId": "gogh-roses",
+   "asset": "assets/art/4758641bf32c.jpg",
+   "sha256": "4758641bf32c5a20b14d65f14aa5899d2e56903beda785435e85786717f95cce",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.87,
+     "y": 0.4301,
+     "w": 0.0672,
+     "h": 0.0783
+    }
+   ],
+   "evidence": {
+    "visual": "花束の右はしの葉が、緑ではなく赤茶色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "ほかの葉の仲間の中で、一枚だけ秋の葉のような色です。",
+    "explanation": "この模写では、右はしの葉が赤茶色になっています。館の作品では、右はしの葉は、こい緑色です。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の右はし、いちばん外側を見てみましょう。",
+    "とがった葉の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4bee1e4b",
+   "artId": "gogh-roses",
+   "asset": "assets/art/4bee1e4b50e0.jpg",
+   "sha256": "4bee1e4b50e04a129967b169136d803058c0a6658483884979b4b90427f77f14",
+   "width": 1800,
+   "height": 1430,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "黄土色のつぼに白いばらがあふれ、右の机の上には何も置かれていない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "葉はどれも緑の仲間の色で、赤い葉はありません。",
+    "explanation": "つぼの色も、花と葉のならびも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束と、つぼと、机の上を見てみましょう。",
+    "つぼの色と、花や葉の場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-89f6f66f",
+   "artId": "gogh-roses",
+   "asset": "assets/art/89f6f66f8080.jpg",
+   "sha256": "89f6f66f808027202f502ed6d2e55cf2b1e27dc135e019fb92373a7364f0e67a",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8389,
+     "y": 0.8762,
+     "w": 0.0961,
+     "h": 0.0902
+    }
+   ],
+   "evidence": {
+    "visual": "右下の机の上に、白いばらが一つ落ちている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "広くあいた緑の机のまん中に、白いかたまりがあります。",
+    "explanation": "この模写では、右の机の上に、ばらが一つふえています。館の作品では、右の机の上には、緑の筆のあとだけがあります。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "右下の、緑の机の上を見てみましょう。",
+    "机に置かれた花の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8c1ef2a2",
+   "artId": "gogh-roses",
+   "asset": "assets/art/8c1ef2a24e64.jpg",
+   "sha256": "8c1ef2a24e649a8091e095c4a7b8a751300a8ba195bf42c168fbc4981b3d4fa0",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2133,
+     "y": 0.3783,
+     "w": 0.065,
+     "h": 0.0531
+    }
+   ],
+   "evidence": {
+    "visual": "左のほうで、こい緑の葉の下に、赤茶色のつぼみがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "左の白い花と、こい緑の葉のあいだが、薄緑の壁だけになっています。",
+    "explanation": "この模写では、左の小さなつぼみが消えています。館の作品では、こい緑の葉の下から、赤茶色のつぼみが左へのびています。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の左、はなれて咲く白い花の右どなりを見てみましょう。",
+    "葉の下にのびる小さな物を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b3322092",
+   "artId": "gogh-roses",
+   "asset": "assets/art/b3322092522e.jpg",
+   "sha256": "b3322092522e999b9c52f0ea3066e8253bf9f8fdd1d6b1a3366b42fe285a5b34",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6411,
+     "y": 0.2007,
+     "w": 0.0933,
+     "h": 0.1133
+    }
+   ],
+   "evidence": {
+    "visual": "花束の上のほうで、葉脈の見える大きな緑の葉が一枚ない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "上の白いばらの右に、薄緑の壁が広く見えています。",
+    "explanation": "この模写では、上の白いばらの右の、大きな葉が消えています。館の作品では、黒い線で葉脈を描いた葉が、右へつき出しています。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の上のほう、高くのびた花の右下を見てみましょう。",
+    "壁の前につき出す葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fcffcb67",
+   "artId": "gogh-roses",
+   "asset": "assets/art/fcffcb67d8fb.jpg",
+   "sha256": "fcffcb67d8fb988be85fa806e7b36972cedc5948cfe933a53027957289d17dd7",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3689,
+     "y": 0.6797,
+     "w": 0.2533,
+     "h": 0.2965
+    }
+   ],
+   "evidence": {
+    "visual": "ばらをいけたつぼが、黄土色ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "葉の下に見えるつぼの丸い胴が、青むらさきです。",
+    "explanation": "この模写では、つぼが青くなっています。館の作品では、つぼは、土のような黄土色です。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の下を見てみましょう。",
+    "つぼの色を、館の画像と比べてみましょう。"
    ]
   },
   {
@@ -2501,6 +4103,540 @@
    ]
   },
   {
+   "id": "v-1fd4d90f",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/1fd4d90ffb38.jpg",
+   "sha256": "1fd4d90ffb38fee53b0bfd629e9a7ca89c92bffa32334901730b845973eebac3",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3144,
+     "y": 0.2034,
+     "w": 0.1022,
+     "h": 0.1968
+    }
+   ],
+   "evidence": {
+    "visual": "ランの花で、右上へのびる細長い花びらがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "花の上に、灰色の空がくさびの形に入りこんでいます。",
+    "explanation": "この模写では、上へのびる花びらが消えています。館の作品では、花のまん中から右上へ、細長い花びらが一枚のびています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "大きなランの花の、上のほうを見てみましょう。",
+    "花びらの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-783bbe1a",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/783bbe1ae704.jpg",
+   "sha256": "783bbe1ae7042e46ae0f52624bfd11ba21189d7c5eea1d1bf7e92c9f741d9497",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5917,
+     "y": 0.4653,
+     "w": 0.0622,
+     "h": 0.0571
+    }
+   ],
+   "evidence": {
+    "visual": "枝にとまる鳥ののどが、桃色ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "緑の頭のすぐ下が、宝石のような青です。",
+    "explanation": "この模写では、枝の鳥ののどが青くなっています。館の作品では、枝の鳥ののどは、あざやかな桃色です。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "花と巣のあいだの枝にとまる鳥を見てみましょう。",
+    "頭のすぐ下の羽の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8313b283",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/8313b2831bd7.jpg",
+   "sha256": "8313b2831bd7b0d14cee01ac675b73aa33f40eddd06d0c1e7a76f70bbb122b65",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1328,
+     "y": 0.1127,
+     "w": 0.0361,
+     "h": 0.0805
+    }
+   ],
+   "evidence": {
+    "visual": "左上のかれ枝で、上へのびる小枝が一本ない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "左の長い小枝と、右の折れまがった小枝のあいだが、広くあいています。",
+    "explanation": "この模写では、かれ枝のまん中の小枝が消えています。館の作品では、二つの小枝のあいだから、もう一本が上へのびています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "左上の、かれた枝を見てみましょう。",
+    "空へのびる小枝の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b946f36e",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/b946f36e3283.jpg",
+   "sha256": "b946f36e32830058a4f78d187ffcd217d81b9d98a5b2a7971517bbbdcb1af2c4",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7178,
+     "y": 0.6342,
+     "w": 0.0306,
+     "h": 0.0329
+    }
+   ],
+   "evidence": {
+    "visual": "巣の中の卵が、二つではなく三つある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "二つの卵の上に、もう一つ小さな白い丸がのっています。",
+    "explanation": "この模写では、巣の卵が一つふえて、三つになっています。館の作品では、巣の中の卵は二つです。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "赤茶色の巣の中を見てみましょう。",
+    "白い卵の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d36e86c8",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/d36e86c864dd.jpg",
+   "sha256": "d36e86c864ddb5ca252c1fc1fb759a1b635bf983960d0c2cd6640ce9300d4bab",
+   "width": 1800,
+   "height": 1367,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "ランの花びらの一枚が上へまっすぐのび、巣には白い卵が二つある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "枝にとまる鳥ののどは桃色で、羽を広げた鳥のくちばしは右下を向いています。",
+    "explanation": "花の形も、鳥の色と向きも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "大きな花と、三羽の鳥のまわりを見てみましょう。",
+    "花びらの数、鳥の色と向き、巣の中を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-eecef252",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/eecef2524f71.jpg",
+   "sha256": "eecef2524f71704044c64721d464af930429b9602b5c26e4613eea6f72087034",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6556,
+     "y": 0.3307,
+     "w": 0.1161,
+     "h": 0.1346
+    }
+   ],
+   "evidence": {
+    "visual": "羽を広げた鳥が、右ではなく左を向いている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "細いくちばしの先が、左下をさしています。",
+    "explanation": "この模写では、羽を広げた鳥が、左右逆を向いています。館の作品では、羽を広げた鳥は、頭とくちばしを右下へ向けています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "巣の上のほう、羽を広げた鳥を見てみましょう。",
+    "くちばしの向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-01c30efb",
+   "artId": "heda-banquet-mince-pie",
+   "asset": "assets/art/01c30efb8b64.jpg",
+   "sha256": "01c30efb8b64c5f7ddb00d6b6ffaa9609f4152a281cc67dd8089c4d8c792d42c",
+   "width": 1800,
+   "height": 1739,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7233,
+     "y": 0.391,
+     "w": 0.0739,
+     "h": 0.0535
+    }
+   ],
+   "evidence": {
+    "visual": "右のグラスに、飲みものがたくさん入っている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.87.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72869",
+    "altClue": "茶色い飲みものが、グラスの口の近くまで来ています。",
+    "explanation": "この模写では、飲みものがグラスの上のほうまであります。館の作品では、半分より下までです。"
+   },
+   "hints": [
+    "1635年の、食事のあとの机の絵です。金属、ガラス、食べもの、どれも少しずつ光っています。",
+    "右の奥にある、まっすぐなグラスを見てみましょう。",
+    "グラスの中の、飲みものの高さを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-1eb4e7d9",
+   "artId": "heda-banquet-mince-pie",
+   "asset": "assets/art/1eb4e7d91644.jpg",
+   "sha256": "1eb4e7d9164457145769e493aebcf35b2684c9e8c99f7932847d792527da8ae9",
+   "width": 1800,
+   "height": 1739,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "高いふたつきの器は金色で、その右下に、ガラスの小さな水さしが立つ。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.87.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72869",
+    "altClue": "右のグラスの飲みものは、半分より下までしか入っていません。",
+    "explanation": "器の色も、ガラスの水さしも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1635年の、食事のあとの机の絵です。金属、ガラス、食べもの、どれも少しずつ光っています。",
+    "机の奥に並ぶ、背の高いものを見てみましょう。",
+    "器の色と、ガラスのものの並びを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-59f17685",
+   "artId": "heda-banquet-mince-pie",
+   "asset": "assets/art/59f176858c16.jpg",
+   "sha256": "59f176858c1689de48187a764403a41fdcd89fabd3178968626070f23148a658",
+   "width": 1800,
+   "height": 1739,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0728,
+     "y": 0.2473,
+     "w": 0.0394,
+     "h": 0.0696
+    }
+   ],
+   "evidence": {
+    "visual": "左のろうそくが、長くのびている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.87.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72869",
+    "altClue": "白いろうの高さが、下の受け口の高さより、ずっと大きくなっています。",
+    "explanation": "この模写では、ろうそくが長く残っています。館の作品では、受け口から少し出るだけの、短いろうそくです。"
+   },
+   "hints": [
+    "1635年の、食事のあとの机の絵です。金属、ガラス、食べもの、どれも少しずつ光っています。",
+    "左のはしの、ろうそく立てを見てみましょう。",
+    "ろうそくの長さを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-9855e9bf",
+   "artId": "heda-banquet-mince-pie",
+   "asset": "assets/art/9855e9bf6835.jpg",
+   "sha256": "9855e9bf68352d3a7bb779a537622a1a2717a438f25a4d48129ad2044a508f1c",
+   "width": 1800,
+   "height": 1739,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3261,
+     "y": 0.0305,
+     "w": 0.1622,
+     "h": 0.3076
+    }
+   ],
+   "evidence": {
+    "visual": "ふたつきの高い器が、銀色をしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.87.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72869",
+    "altClue": "画面の上のほうに、あたたかい金色が見あたりません。",
+    "explanation": "この模写では、高い器が銀色です。館の作品では、この器だけが、こい金色に光っています。"
+   },
+   "hints": [
+    "1635年の、食事のあとの机の絵です。金属、ガラス、食べもの、どれも少しずつ光っています。",
+    "机の奥で、いちばん高いものを見てみましょう。",
+    "ふたのついた高い器の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b94805f3",
+   "artId": "heda-banquet-mince-pie",
+   "asset": "assets/art/b94805f328e7.jpg",
+   "sha256": "b94805f328e7c57c5e72cb3fe632c16e4e612616c0e025b7d2683bdfae235478",
+   "width": 1800,
+   "height": 1739,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0072,
+     "y": 0.5279,
+     "w": 0.0417,
+     "h": 0.0403
+    }
+   ],
+   "evidence": {
+    "visual": "机の上に、皿から出たオリーブが二つある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.87.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72869",
+    "altClue": "レモンの左にも、もう一つ、丸く光るものがあります。",
+    "explanation": "この模写では、レモンの左にオリーブが一つ多くあります。館の作品では、皿の外にあるのは、レモンの右の一つだけです。"
+   },
+   "hints": [
+    "1635年の、食事のあとの机の絵です。金属、ガラス、食べもの、どれも少しずつ光っています。",
+    "左の手前、レモンのまわりを見てみましょう。",
+    "皿の外にあるオリーブの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d5c08770",
+   "artId": "heda-banquet-mince-pie",
+   "asset": "assets/art/d5c087702122.jpg",
+   "sha256": "d5c08770212268bf629cb1051c015a1f801d61826c4f1b6e1d11e6492dccee12",
+   "width": 1800,
+   "height": 1739,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0933,
+     "y": 0.5388,
+     "w": 0.0756,
+     "h": 0.1305
+    }
+   ],
+   "evidence": {
+    "visual": "レモンから、長い皮がたれていない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.87.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72869",
+    "altClue": "レモンの右下は、暗い机だけになっています。",
+    "explanation": "この模写では、たれた皮がなくなっています。館の作品では、くるりと巻いた皮が、机のふちの下までのびています。"
+   },
+   "hints": [
+    "1635年の、食事のあとの机の絵です。金属、ガラス、食べもの、どれも少しずつ光っています。",
+    "左の、切ったレモンを見てみましょう。",
+    "レモンの右下のあたりを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2709e40a",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/2709e40a1048.jpg",
+   "sha256": "2709e40a104805cfdcbd458731e478f2c9df5b179181bc5f612413a40194f379",
+   "width": 1800,
+   "height": 1349,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "手前のまん中に大きな白い牛が立ち、右の奥では二頭の馬が畑をたがやしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "豚の後ろの青い服の人は、右の人へ腕をのばしています。",
+    "explanation": "家畜の色も、人の数と場所も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "手前の家畜と、奥の牧場や畑を見てみましょう。",
+    "牛の色、人の数、畑のようすを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6d96a357",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/6d96a357f40b.jpg",
+   "sha256": "6d96a357f40b0d66e1be93ef8b4ac811044dca5e383d6918a460008445ed5d89",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5422,
+     "y": 0.659,
+     "w": 0.0633,
+     "h": 0.0675
+    }
+   ],
+   "evidence": {
+    "visual": "豚の後ろの青い服の人が、右ではなく左へ腕をのばしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "のばした手の先が、右の茶色い服の人ではなく、反対の人たちへ向いています。",
+    "explanation": "この模写では、青い服の人が左を指しています。館の作品では、青い服の人は、右の茶色い服の人のほうへ腕をのばしています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "黒い豚のすぐ後ろに立つ人たちを見てみましょう。",
+    "青い服の人の、腕の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8db30254",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/8db30254ef64.jpg",
+   "sha256": "8db30254ef642dc8d4752607254dfd11b37ead20a6719bc9a7f53ee85e6aa68a",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.755,
+     "y": 0.6116,
+     "w": 0.0506,
+     "h": 0.0741
+    }
+   ],
+   "evidence": {
+    "visual": "右の草地に、帽子をかぶった二人連れが一組多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "柵の手前に、左の二人連れとよく似た姿があります。",
+    "explanation": "この模写では、草地に二人連れが一組ふえています。館の作品では、その場所には、草だけが広がっています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "茶色い馬の頭の上、柵の手前の草地を見てみましょう。",
+    "草地に立つ人の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-9c7741b1",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/9c7741b1e3ec.jpg",
+   "sha256": "9c7741b1e3ec722dd85dfad30e778e05e82a88b5ca8aad4dfd66d716f7d11909",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8622,
+     "y": 0.5589,
+     "w": 0.1378,
+     "h": 0.066
+    }
+   ],
+   "evidence": {
+    "visual": "右の奥の畑に、馬とたがやす人がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "茶色い土の上のふちが、はしからはしまで見えています。",
+    "explanation": "この模写では、畑をたがやす人と馬が消えています。館の作品では、右の奥で、二頭の馬と一人の人が畑をたがやしています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "右の奥、柵の向こうの畑を見てみましょう。",
+    "茶色い土の上のようすを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-bb220c41",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/bb220c41b36f.jpg",
+   "sha256": "bb220c41b36f2f3f2e8d70bfbb2ffb4dede37b23e1393d0bff8e337880f84c5f",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3928,
+     "y": 0.7947,
+     "w": 0.215,
+     "h": 0.189
+    }
+   ],
+   "evidence": {
+    "visual": "手前のまん中の大きな牛が、白ではなく茶色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "体は茶色で、角と奥の足だけが白く見えます。",
+    "explanation": "この模写では、まん中の牛が茶色になっています。館の作品では、まん中の大きな牛は、頭から足まで白い色です。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "手前にならぶ家畜の、まん中を見てみましょう。",
+    "いちばん大きく見える牛の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f99b9c9a",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/f99b9c9ae3a9.jpg",
+   "sha256": "f99b9c9ae3a91d61d9de21a2d02570693fed2ea7929e55a79f6549fe9f488890",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5472,
+     "y": 0.4996,
+     "w": 0.0361,
+     "h": 0.0489
+    }
+   ],
+   "evidence": {
+    "visual": "遠くの柵のそばに、赤い小さな木がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "小さな建物の右上が、黄土色の林だけになっています。",
+    "explanation": "この模写では、柵の向こうの赤い木が消えています。館の作品では、小さな建物の右上に、赤く色づいた木が一本あります。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "画面のまん中、道の先の小さな建物のまわりを見てみましょう。",
+    "柵の向こうの木の色と数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-34f036fe",
    "artId": "hiroshige-ohashi-shower",
    "asset": "assets/art/34f036fe0fda.jpg",
@@ -2676,6 +4812,369 @@
     "1857年の木版画です。建てなおされたばかりの大きな橋と、急な雨が題材です。",
     "川の水面と橋の上を、大きくして見てみましょう。",
     "いかだがうかぶ場所と、橋の右よりを歩く人を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-016e49a1",
+   "artId": "hiroshige-ryogoku-fireworks",
+   "asset": "assets/art/016e49a181eb.jpg",
+   "sha256": "016e49a181ebd08b0b7873e18695ec9851672ed340d39719bf51e78711aa5ad0",
+   "width": 1177,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.785,
+     "y": 0.66,
+     "w": 0.0433,
+     "h": 0.0356
+    }
+   ],
+   "evidence": {
+    "visual": "橋のむこうの船の一つに、旗がない。",
+    "source": "クリーブランド美術館の作品画像（1940.986）",
+    "sourceUrl": "https://clevelandart.org/art/1940.986",
+    "altClue": "旗を立てた船が、橋のむこうに一そうだけです。",
+    "explanation": "この模写では、右の船の旗とさおが消えています。館の作品では、橋のむこうに、旗を立てた船が二そうならんでいます。"
+   },
+   "hints": [
+    "1858年、江戸の両国の花火をえがいた木版画です。暗い空と、船の多い川に、細かいものがかくれています。",
+    "橋のむこうがわの、小さな船を見てみましょう。",
+    "船に立つ旗の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2720abb7",
+   "artId": "hiroshige-ryogoku-fireworks",
+   "asset": "assets/art/2720abb765ef.jpg",
+   "sha256": "2720abb765efe8c3b52122ffc3bb1626dea9f2dd7673189b644fde97dcfa0680",
+   "width": 1177,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6661,
+     "y": 0.8378,
+     "w": 0.1376,
+     "h": 0.0461
+    }
+   ],
+   "evidence": {
+    "visual": "橋の手前の、旗を立てた船が、左右反対になっている。",
+    "source": "クリーブランド美術館の作品画像（1940.986）",
+    "sourceUrl": "https://clevelandart.org/art/1940.986",
+    "altClue": "旗が船の右がわに立ち、立ってこぐ人が左にいます。",
+    "explanation": "この模写では、旗の船が左右反対を向き、旗は右、立つ人は左にあります。館の作品では、旗は船の左がわに立ち、立ってこぐ人は右のはしにいます。"
+   },
+   "hints": [
+    "1858年、江戸の両国の花火をえがいた木版画です。暗い空と、船の多い川に、細かいものがかくれています。",
+    "橋の手前、右よりの水の上を見てみましょう。",
+    "旗を立てた船の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-5d4bb616",
+   "artId": "hiroshige-ryogoku-fireworks",
+   "asset": "assets/art/5d4bb616a50b.jpg",
+   "sha256": "5d4bb616a50bf3b087ab2e5d46e3bc378f74126f2019c2705c5843a4e8a02451",
+   "width": 1177,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7511,
+     "y": 0.0322,
+     "w": 0.1623,
+     "h": 0.1117
+    }
+   ],
+   "evidence": {
+    "visual": "右上の四角い札が、赤ではなく青い。",
+    "source": "クリーブランド美術館の作品画像（1940.986）",
+    "sourceUrl": "https://clevelandart.org/art/1940.986",
+    "altClue": "となりの細長い札だけが赤く、二枚の色がそろっていません。",
+    "explanation": "この模写では、「両国花火」と書いた四角い札が青くなっています。館の作品では、四角い札も、となりの細長い札と同じ赤い色です。"
+   },
+   "hints": [
+    "1858年、江戸の両国の花火をえがいた木版画です。暗い空と、船の多い川に、細かいものがかくれています。",
+    "右上の、題名が書かれた所を見てみましょう。",
+    "二枚の札の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-78b6484e",
+   "artId": "hiroshige-ryogoku-fireworks",
+   "asset": "assets/art/78b6484e908c.jpg",
+   "sha256": "78b6484e908c597f4de669f4dc452d73e0371eb37a7a7e912c2e9ea9dfffbe10",
+   "width": 1177,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.565,
+     "y": 0.3217,
+     "w": 0.0943,
+     "h": 0.0356
+    }
+   ],
+   "evidence": {
+    "visual": "火花の群れの左下に、火花が一つ多い。",
+    "source": "クリーブランド美術館の作品画像（1940.986）",
+    "sourceUrl": "https://clevelandart.org/art/1940.986",
+    "altClue": "光のすじと火花の群れの間の、暗い所に一つだけ光っています。",
+    "explanation": "この模写では、群れからはなれた左下に、火花が一つふえています。館の作品では、その場所には、暗い夜空だけが見えています。"
+   },
+   "hints": [
+    "1858年、江戸の両国の花火をえがいた木版画です。暗い空と、船の多い川に、細かいものがかくれています。",
+    "光のすじと、火花の群れの間を見てみましょう。",
+    "左下のはずれにある火花の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-82754dd8",
+   "artId": "hiroshige-ryogoku-fireworks",
+   "asset": "assets/art/82754dd8eef8.jpg",
+   "sha256": "82754dd8eef8fa64ae86923021dc3bdc82038075a99c995dd59ea0943627f898",
+   "width": 1177,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "光のすじは上がってから曲がり、右がわへ長く落ちている。右上の札は、二つとも赤い。",
+    "source": "クリーブランド美術館の作品画像（1940.986）",
+    "sourceUrl": "https://clevelandart.org/art/1940.986",
+    "altClue": "橋のむこうの川に、旗を立てた船が二そういます。",
+    "explanation": "花火の光も、題名の札も、船の旗も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1858年、江戸の両国の花火をえがいた木版画です。暗い空と、船の多い川に、細かいものがかくれています。",
+    "空の光と、川の船を見てみましょう。",
+    "光のすじの形と、旗を立てた船の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f15d14b3",
+   "artId": "hiroshige-ryogoku-fireworks",
+   "asset": "assets/art/f15d14b3c7c4.jpg",
+   "sha256": "f15d14b3c7c42b3c580cd692362173a432be384b6d4e10e6a537c80f6be6354f",
+   "width": 1177,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4163,
+     "y": 0.1139,
+     "w": 0.1189,
+     "h": 0.3856
+    }
+   ],
+   "evidence": {
+    "visual": "空へ上がった光のすじが、てっぺんで終わっている。",
+    "source": "クリーブランド美術館の作品画像（1940.986）",
+    "sourceUrl": "https://clevelandart.org/art/1940.986",
+    "altClue": "山の形になるはずの光が、左の一本だけです。",
+    "explanation": "この模写では、落ちていく右がわの光がありません。館の作品では、光は、てっぺんで曲がって、空の中ほどまで落ちています。"
+   },
+   "hints": [
+    "1858年、江戸の両国の花火をえがいた木版画です。暗い空と、船の多い川に、細かいものがかくれています。",
+    "夜空のまん中を見てみましょう。",
+    "細い光のすじの形を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-25e30ab5",
+   "artId": "hiroshige-shono",
+   "asset": "assets/art/25e30ab5d133.jpg",
+   "sha256": "25e30ab5d133acce9492f9452a393d7280eadbf371327ff2a150205dca0cba41",
+   "width": 1800,
+   "height": 1172,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1789,
+     "y": 0.0324,
+     "w": 0.0433,
+     "h": 0.058
+    }
+   ],
+   "evidence": {
+    "visual": "題名の二行目の、いちばん上の「五」の字がない。",
+    "source": "クリーブランド美術館の作品画像（1948.306）",
+    "sourceUrl": "https://clevelandart.org/art/1948.306",
+    "altClue": "「東」の左どなりが、文字のない空です。",
+    "explanation": "この模写では、「五十三次」の「五」が消えています。館の作品では、「東」の左どなりに「五」があり、「五十三次」と読めます。"
+   },
+   "hints": [
+    "1833年、東海道の庄野の急な雨をえがいた木版画です。人の着る物、かさ、文字や印にも目を向けましょう。",
+    "左上の題名の、いちばん上を見てみましょう。",
+    "右から二行目の文字の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2d3691b3",
+   "artId": "hiroshige-shono",
+   "asset": "assets/art/2d3691b33b66.jpg",
+   "sha256": "2d3691b33b665aead02cfe650cdcd41e03cf57dc83a44cab9ab8e5588928e15e",
+   "width": 1800,
+   "height": 1172,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "かさは黄色く、左下の署名の下に、赤い大きな印がおされている。",
+    "source": "クリーブランド美術館の作品画像（1948.306）",
+    "sourceUrl": "https://clevelandart.org/art/1948.306",
+    "altClue": "題名の左に、ひょうたんの形の赤い印があります。",
+    "explanation": "かさの色も、二つの赤い印の場所も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1833年、東海道の庄野の急な雨をえがいた木版画です。人の着る物、かさ、文字や印にも目を向けましょう。",
+    "右のかさと、左がわの文字のまわりを見てみましょう。",
+    "かさの色と、赤い印の場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4852432d",
+   "artId": "hiroshige-shono",
+   "asset": "assets/art/4852432db358.jpg",
+   "sha256": "4852432db35858dfd7f315c5f684edba127efaf7d3ceb9bd2280f8e56066180a",
+   "width": 1800,
+   "height": 1172,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2639,
+     "y": 0.5222,
+     "w": 0.0467,
+     "h": 0.0597
+    }
+   ],
+   "evidence": {
+    "visual": "駕籠の左がわをかつぐ人の、着物のそでが赤い。",
+    "source": "クリーブランド美術館の作品画像（1948.306）",
+    "sourceUrl": "https://clevelandart.org/art/1948.306",
+    "altClue": "茶色いかさの下に、青ではなく、赤い布が見えます。",
+    "explanation": "この模写では、左のかつぎ手のそでが赤くなっています。館の作品では、そでは、道の色に近い青です。"
+   },
+   "hints": [
+    "1833年、東海道の庄野の急な雨をえがいた木版画です。人の着る物、かさ、文字や印にも目を向けましょう。",
+    "黄色いおおいの、すぐ左の人を見てみましょう。",
+    "茶色いかさの下に見える、そでの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-5e5a2f12",
+   "artId": "hiroshige-shono",
+   "asset": "assets/art/5e5a2f12e85c.jpg",
+   "sha256": "5e5a2f12e85c7cbe69c7a07e79ba638903368a8bbbaf28a1d85eeb5251c5f88c",
+   "width": 1800,
+   "height": 1172,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0789,
+     "y": 0.0973,
+     "w": 0.0517,
+     "h": 0.1297
+    },
+    {
+     "id": "r2",
+     "x": 0.2639,
+     "y": 0.1084,
+     "w": 0.05,
+     "h": 0.1186
+    }
+   ],
+   "evidence": {
+    "visual": "ひょうたんの形の赤い印が、題名の右にある。",
+    "source": "クリーブランド美術館の作品画像（1948.306）",
+    "sourceUrl": "https://clevelandart.org/art/1948.306",
+    "altClue": "「庄野」の文字の左があき、「東海道」の右に印があります。",
+    "explanation": "この模写では、赤い印が、題名の右がわへうつっています。館の作品では、赤い印は、「庄野」の文字のすぐ左にあります。"
+   },
+   "hints": [
+    "1833年、東海道の庄野の急な雨をえがいた木版画です。人の着る物、かさ、文字や印にも目を向けましょう。",
+    "左上の、題名のまわりを見てみましょう。",
+    "ひょうたんの形の赤い印の場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a089767c",
+   "artId": "hiroshige-shono",
+   "asset": "assets/art/a089767c7d80.jpg",
+   "sha256": "a089767c7d80e9f69e0b16dfe024f0bb8c98b37f45970bcb86ed0e55a528d968",
+   "width": 1800,
+   "height": 1172,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0233,
+     "y": 0.7329,
+     "w": 0.0928,
+     "h": 0.1399
+    }
+   ],
+   "evidence": {
+    "visual": "左下の、四角い赤い印がない。",
+    "source": "クリーブランド美術館の作品画像（1948.306）",
+    "sourceUrl": "https://clevelandart.org/art/1948.306",
+    "altClue": "署名の下が、何もない紙の色です。",
+    "explanation": "この模写では、署名の下の大きな赤い印が消えています。館の作品では、署名のすぐ下に、「保永堂」の四角い赤い印があります。"
+   },
+   "hints": [
+    "1833年、東海道の庄野の急な雨をえがいた木版画です。人の着る物、かさ、文字や印にも目を向けましょう。",
+    "左下の、道の手前のあいた所を見てみましょう。",
+    "署名のまわりを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e96475a3",
+   "artId": "hiroshige-shono",
+   "asset": "assets/art/e96475a30655.jpg",
+   "sha256": "e96475a30655a17cf03461c26cdfc402772d1fef88b236702f9f3be5ae9778ab",
+   "width": 1800,
+   "height": 1172,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.655,
+     "y": 0.5845,
+     "w": 0.1244,
+     "h": 0.2227
+    }
+   ],
+   "evidence": {
+    "visual": "右の人が持つかさが、黄色ではなく青い。",
+    "source": "クリーブランド美術館の作品画像（1948.306）",
+    "sourceUrl": "https://clevelandart.org/art/1948.306",
+    "altClue": "道の青とかさの青が、近い色に見えます。",
+    "explanation": "この模写では、大きなかさが青くなっています。館の作品では、かさは黄色で、灰色の竹やぶの前に明るくうかびます。"
+   },
+   "hints": [
+    "1833年、東海道の庄野の急な雨をえがいた木版画です。人の着る物、かさ、文字や印にも目を向けましょう。",
+    "坂を下る人たちを見てみましょう。",
+    "開いたかさの色を、館の画像と比べてみましょう。"
    ]
   },
   {
@@ -2888,6 +5387,191 @@
    ]
   },
   {
+   "id": "v-4b416117",
+   "artId": "hokusai-red-fuji",
+   "asset": "assets/art/4b416117f61b.jpg",
+   "sha256": "4b416117f61b51fed5189b6685dff743ec6887d0948ef4ad3c7ddf9d7e0acbc5",
+   "width": 1800,
+   "height": 1212,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6833,
+     "y": 0.6988,
+     "w": 0.0994,
+     "h": 0.052
+    }
+   ],
+   "evidence": {
+    "visual": "赤い山はだの中ほどに、小さな木の群れが一つ多くある。",
+    "source": "クリーブランド美術館の作品画像（1930.189）",
+    "sourceUrl": "https://clevelandart.org/art/1930.189",
+    "altClue": "ふもとの森からはなれた所に、紺色の三角がかたまっています。",
+    "explanation": "この模写では、山の赤い所に、木の群れが生えています。館の作品では、木はふもとの近くに集まり、赤い山はだの中ほどには一本もありません。"
+   },
+   "hints": [
+    "1830年代の初め、赤い富士山をえがいた木版画です。山の雪、空の雲、ふもとの森に、細かい形がならびます。",
+    "山の右がわの、赤く広い所を見てみましょう。",
+    "小さな木がどこまで生えているかを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-506b103d",
+   "artId": "hokusai-red-fuji",
+   "asset": "assets/art/506b103db8db.jpg",
+   "sha256": "506b103db8db26a3ae2d3537edb6090bb8134599e013e05a645dc3008483f107",
+   "width": 1800,
+   "height": 1212,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7933,
+     "y": 0.0941,
+     "w": 0.2067,
+     "h": 0.2921
+    }
+   ],
+   "evidence": {
+    "visual": "山の右の空に、白い雲が一つもない。",
+    "source": "クリーブランド美術館の作品画像（1930.189）",
+    "sourceUrl": "https://clevelandart.org/art/1930.189",
+    "altClue": "左の空は雲でいっぱいなのに、右の空は青いままです。",
+    "explanation": "この模写では、山の右の空から、雲がすべて消えています。館の作品では、山の右の空にも、細長い白い雲が何段もならんでいます。"
+   },
+   "hints": [
+    "1830年代の初め、赤い富士山をえがいた木版画です。山の雪、空の雲、ふもとの森に、細かい形がならびます。",
+    "山をはさんだ、左右の空を見てみましょう。",
+    "空にうかぶ雲を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-995bf2b0",
+   "artId": "hokusai-red-fuji",
+   "asset": "assets/art/995bf2b0bbec.jpg",
+   "sha256": "995bf2b0bbecc6b0a10895826fdcaf5d8101c33e19a82d8e0c983ad5735ee44a",
+   "width": 1800,
+   "height": 1212,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0378,
+     "y": 0.0677,
+     "w": 0.0506,
+     "h": 0.2343
+    }
+   ],
+   "evidence": {
+    "visual": "左上の題名の札が、白ではなく赤い。",
+    "source": "クリーブランド美術館の作品画像（1930.189）",
+    "sourceUrl": "https://clevelandart.org/art/1930.189",
+    "altClue": "札の色が、富士山の赤とよく似ています。",
+    "explanation": "この模写では、題名を書いた札が、赤くぬられています。館の作品では、札は紙の白い色で、紺色の文字と二重の枠がはっきり見えます。"
+   },
+   "hints": [
+    "1830年代の初め、赤い富士山をえがいた木版画です。山の雪、空の雲、ふもとの森に、細かい形がならびます。",
+    "左上の、文字がある所を見てみましょう。",
+    "題名の札の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a8a0875e",
+   "artId": "hokusai-red-fuji",
+   "asset": "assets/art/a8a0875eb584.jpg",
+   "sha256": "a8a0875eb584f4faf87f6e409dea376e2335b5b318e19838637bf0a76d31f8c1",
+   "width": 1800,
+   "height": 1212,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7022,
+     "y": 0.486,
+     "w": 0.0339,
+     "h": 0.0685
+    },
+    {
+     "id": "r2",
+     "x": 0.7967,
+     "y": 0.486,
+     "w": 0.0339,
+     "h": 0.0685
+    }
+   ],
+   "evidence": {
+    "visual": "山の下のほうにある二本の小さな雪が、左へずれている。",
+    "source": "クリーブランド美術館の作品画像（1930.189）",
+    "sourceUrl": "https://clevelandart.org/art/1930.189",
+    "altClue": "右の長い雪のすじの真下が、あいています。",
+    "explanation": "この模写では、二本の短い雪が、まん中の雪のすじより左にあります。館の作品では、二本の短い雪は、右の長い雪のすじの真下にあります。"
+   },
+   "hints": [
+    "1830年代の初め、赤い富士山をえがいた木版画です。山の雪、空の雲、ふもとの森に、細かい形がならびます。",
+    "雪のすじの、いちばん下のあたりを見てみましょう。",
+    "はなれてならぶ二本の短い雪の位置を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-db4f7c2a",
+   "artId": "hokusai-red-fuji",
+   "asset": "assets/art/db4f7c2a93be.jpg",
+   "sha256": "db4f7c2a93be1c99a4e231c420b2191f7bc82762e46517160e8bb4f92fde96b1",
+   "width": 1800,
+   "height": 1212,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "山の右の空にも、左の空にも、白い雲がならんでいる。",
+    "source": "クリーブランド美術館の作品画像（1930.189）",
+    "sourceUrl": "https://clevelandart.org/art/1930.189",
+    "altClue": "題名の札は白く、赤い山の中ほどに木は生えていません。",
+    "explanation": "雲、雪、題名の札が、館の画像とそろっています。"
+   },
+   "hints": [
+    "1830年代の初め、赤い富士山をえがいた木版画です。山の雪、空の雲、ふもとの森に、細かい形がならびます。",
+    "山の右と左の空を見てみましょう。",
+    "雲のならび方と、頂上から下りる雪のすじを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fe1dfe51",
+   "artId": "hokusai-red-fuji",
+   "asset": "assets/art/fe1dfe515f58.jpg",
+   "sha256": "fe1dfe515f58745b1ee9946907a9b4f162b7c23cc69a0809c1a2c1fd298bbff4",
+   "width": 1800,
+   "height": 1212,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.0433,
+     "y": 0.3111,
+     "w": 0.0539,
+     "h": 0.0454
+    }
+   ],
+   "evidence": {
+    "visual": "題名の札の下にある、小さな雲が一つない。",
+    "source": "クリーブランド美術館の作品画像（1930.189）",
+    "sourceUrl": "https://clevelandart.org/art/1930.189",
+    "altClue": "札の左下の雲と、すぐ下の長い雲の間が、青くあいています。",
+    "explanation": "この模写では、札の真下の小さな雲が消えています。館の作品では、札の真下に、短くて平たい雲が一つうかんでいます。"
+   },
+   "hints": [
+    "1830年代の初め、赤い富士山をえがいた木版画です。山の雪、空の雲、ふもとの森に、細かい形がならびます。",
+    "左上の題名の札の、すぐ下を見てみましょう。",
+    "小さな雲の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-46c093e2",
    "artId": "homer-breezing-up",
    "asset": "assets/art/46c093e2fbbd.jpg",
@@ -3063,6 +5747,184 @@
     "1870年代のアメリカの海の絵です。近くのものと遠くのものの組み合わせが、広さを作っています。",
     "舟の上の人たちの、頭のあたりを見てみましょう。",
     "四人がかぶる帽子の色を、一つずつ、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-44f0408b",
+   "artId": "jan-brueghel-river-landscape",
+   "asset": "assets/art/44f0408b84cb.jpg",
+   "sha256": "44f0408b84cb51b946bf12650c69053a1be5ef44a8d148eb3fefeb6d1c8fbef2",
+   "width": 1800,
+   "height": 1155,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8506,
+     "y": 0.316,
+     "w": 0.1044,
+     "h": 0.3584
+    }
+   ],
+   "evidence": {
+    "visual": "右の奥の水の上に、高い帆の船がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（2000.4.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/111124",
+    "altClue": "馬の乗る船の右上が、広い水と空だけになっています。",
+    "explanation": "この模写では、右の奥の船がなくなっています。館の作品では、細長い帆を上げた船が、大きくうかんでいます。"
+   },
+   "hints": [
+    "1607年、小さな銅の板に描かれた川の絵です。船も人も鳥も、とても細かく描かれています。",
+    "画面の右がわ、遠くの水の上を見てみましょう。",
+    "馬の乗る船の、右上のあたりを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a7a4e36f",
+   "artId": "jan-brueghel-river-landscape",
+   "asset": "assets/art/a7a4e36f30bb.jpg",
+   "sha256": "a7a4e36f30bb7cc05b0ac7c2ac3acf87e7830239766b5bea41b88a1ba97e9550",
+   "width": 1800,
+   "height": 1155,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7706,
+     "y": 0.503,
+     "w": 0.0672,
+     "h": 0.1117
+    }
+   ],
+   "evidence": {
+    "visual": "川のまん中に、白い帆の小さな船が一そう多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（2000.4.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/111124",
+    "altClue": "左のほうにある白い帆の小さな船と、よく似た形です。",
+    "explanation": "この模写では、馬の乗る船の帆のすぐ上に、小さな帆の船がふえています。館の作品では、そこには水が広がっているだけです。"
+   },
+   "hints": [
+    "1607年、小さな銅の板に描かれた川の絵です。船も人も鳥も、とても細かく描かれています。",
+    "馬の乗る船より奥の、水の上を見てみましょう。",
+    "白い帆の小さな船の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c3ecd96d",
+   "artId": "jan-brueghel-river-landscape",
+   "asset": "assets/art/c3ecd96d472f.jpg",
+   "sha256": "c3ecd96d472f0262b658beae986e65b17b0dc864a1cf0549b9faa2e9b657f0cb",
+   "width": 1800,
+   "height": 1155,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4306,
+     "y": 0.884,
+     "w": 0.0328,
+     "h": 0.0632
+    }
+   ],
+   "evidence": {
+    "visual": "水鳥のむれの、いちばん左の黒っぽい鳥がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（2000.4.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/111124",
+    "altClue": "岸の船と白い水鳥のあいだに、緑の水だけが広がっています。",
+    "explanation": "この模写では、左はしの鳥がいなくなっています。館の作品では、首をのばした黒っぽい鳥が、むれから少しはなれてうかんでいます。"
+   },
+   "hints": [
+    "1607年、小さな銅の板に描かれた川の絵です。船も人も鳥も、とても細かく描かれています。",
+    "手前の水の、岸の船に近いほうを見てみましょう。",
+    "水鳥の数を、左から順に、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c84fefdb",
+   "artId": "jan-brueghel-river-landscape",
+   "asset": "assets/art/c84fefdb597f.jpg",
+   "sha256": "c84fefdb597ff13181eed7826097fe936622df76be3f9dd9dbac1017c70fb4fc",
+   "width": 1800,
+   "height": 1155,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "右の奥に、高い帆の船が一そううかぶ。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（2000.4.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/111124",
+    "altClue": "水の上で羽を広げた白い鳥は、くちばしを左に向けています。",
+    "explanation": "船の数も、鳥の向きも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1607年、小さな銅の板に描かれた川の絵です。船も人も鳥も、とても細かく描かれています。",
+    "右の広い水の上を見てみましょう。",
+    "帆のある船と、水鳥を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d4834af6",
+   "artId": "jan-brueghel-river-landscape",
+   "asset": "assets/art/d4834af68222.jpg",
+   "sha256": "d4834af682226763747d259324b5972e33f06ac30a8a6b3da0a49b0748036c94",
+   "width": 1800,
+   "height": 1155,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6044,
+     "y": 0.8944,
+     "w": 0.0511,
+     "h": 0.0649
+    }
+   ],
+   "evidence": {
+    "visual": "羽を広げた白い鳥が、右を向いている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（2000.4.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/111124",
+    "altClue": "オレンジ色のくちばしの先が、右を指しています。",
+    "explanation": "この模写では、羽を広げた鳥の向きが左右反対です。館の作品では、くちばしを左に向けています。"
+   },
+   "hints": [
+    "1607年、小さな銅の板に描かれた川の絵です。船も人も鳥も、とても細かく描かれています。",
+    "手前の水にいる、水鳥のむれを見てみましょう。",
+    "羽を広げた鳥の、くちばしの向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fc85f3a2",
+   "artId": "jan-brueghel-river-landscape",
+   "asset": "assets/art/fc85f3a25149.jpg",
+   "sha256": "fc85f3a2514987ae8257e2ebdbb7c0c2dc50b0958284efafb527967624d0bc30",
+   "width": 1800,
+   "height": 1155,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3506,
+     "y": 0.7429,
+     "w": 0.0378,
+     "h": 0.0597
+    }
+   ],
+   "evidence": {
+    "visual": "左の岸の船にすわる人の服が、青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（2000.4.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/111124",
+    "altClue": "暗い船のはしで、赤ではなく、青い色が目立ちます。",
+    "explanation": "この模写では、船のはしにいる人の服が青です。館の作品では、くすんだ赤です。"
+   },
+   "hints": [
+    "1607年、小さな銅の板に描かれた川の絵です。船も人も鳥も、とても細かく描かれています。",
+    "左の岸につけた、暗い色の船を見てみましょう。",
+    "船のはしにすわる人の、服の色を、館の画像と比べてみましょう。"
    ]
   },
   {
@@ -3244,6 +6106,362 @@
    ]
   },
   {
+   "id": "v-6158bd76",
+   "artId": "leyster-self-portrait",
+   "asset": "assets/art/6158bd763f8d.jpg",
+   "sha256": "6158bd763f8d1e469bc92f25571910812729d3e96ef23c92cbea98957e985b95",
+   "width": 1577,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8687,
+     "y": 0,
+     "w": 0.1313,
+     "h": 0.2244
+    }
+   ],
+   "evidence": {
+    "visual": "右上に、画架の木の柱がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1949.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/37003",
+    "altClue": "描きかけの絵の上が、灰色の壁だけになっています。",
+    "explanation": "この模写では、右上の木の柱がなくなっています。館の作品では、絵のうしろから、茶色い木の柱が上へのびています。"
+   },
+   "hints": [
+    "1630年ごろの、画家が自分を描いた絵です。絵をかく道具と、画架の絵にも目を向けてみましょう。",
+    "右上の、描きかけの絵より上を見てみましょう。",
+    "画架の形を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-73026667",
+   "artId": "leyster-self-portrait",
+   "asset": "assets/art/73026667440b.jpg",
+   "sha256": "73026667440b9f6b963f243ba22c5b3c92c1bc364f04694d20aaff8f0c4cf25e",
+   "width": 1577,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9055,
+     "y": 0.8039,
+     "w": 0.0495,
+     "h": 0.0356
+    }
+   ],
+   "evidence": {
+    "visual": "パレットの右よりに、白い絵の具のかたまりが一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1949.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/37003",
+    "altClue": "左のほうにある白いかたまりと、形がそっくりです。",
+    "explanation": "この模写では、同じ形の白い絵の具が二つあります。館の作品では、右がわのそこには白いかたまりがなく、こい茶色の板だけです。"
+   },
+   "hints": [
+    "1630年ごろの、画家が自分を描いた絵です。絵をかく道具と、画架の絵にも目を向けてみましょう。",
+    "右下の、パレットの上のほうを見てみましょう。",
+    "白い絵の具のかたまりの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-78e3ebe4",
+   "artId": "leyster-self-portrait",
+   "asset": "assets/art/78e3ebe470ed.jpg",
+   "sha256": "78e3ebe470ed94b9e8b57f0d9291913e9af23f5d91e0533361daec82c516f7e2",
+   "width": 1577,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "右上に画架の木の柱があり、絵の中のバイオリンをひく人は、青い帽子をかぶっている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1949.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/37003",
+    "altClue": "右手の筆の先は、絵の中の人の服のすそより下までとどいています。",
+    "explanation": "画架の柱も、帽子の色も、筆の長さも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1630年ごろの、画家が自分を描いた絵です。絵をかく道具と、画架の絵にも目を向けてみましょう。",
+    "画架のまわりと、手に持った道具を見てみましょう。",
+    "帽子の色や、筆の長さを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-79eb461b",
+   "artId": "leyster-self-portrait",
+   "asset": "assets/art/79eb461becf7.jpg",
+   "sha256": "79eb461becf746adbaefea0068b743917081845ecd43ba68a67a6ea52a554fab",
+   "width": 1577,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8554,
+     "y": 0.2667,
+     "w": 0.1446,
+     "h": 0.1083
+    }
+   ],
+   "evidence": {
+    "visual": "画架の絵の中で、バイオリンをひく人の帽子が、青ではなく赤むらさき色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1949.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/37003",
+    "altClue": "帽子と、服の青い色がそろっていません。",
+    "explanation": "この模写では、絵の中の人の帽子が赤むらさき色です。館の作品では、帽子は服と同じような青です。"
+   },
+   "hints": [
+    "1630年ごろの、画家が自分を描いた絵です。絵をかく道具と、画架の絵にも目を向けてみましょう。",
+    "右の、描きかけの絵の中を見てみましょう。",
+    "バイオリンをひく人の、帽子の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-88a11bf7",
+   "artId": "leyster-self-portrait",
+   "asset": "assets/art/88a11bf7833d.jpg",
+   "sha256": "88a11bf7833dcf33d3b30045c3e0b1517da96dc64d3bd00e44312f95b7e75620",
+   "width": 1577,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6982,
+     "y": 0.63,
+     "w": 0.1072,
+     "h": 0.0561
+    }
+   ],
+   "evidence": {
+    "visual": "右手に持った筆が、館の作品より短い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1949.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/37003",
+    "altClue": "筆の先が、絵の中の人の服のすそに、とどいていません。",
+    "explanation": "この模写では、筆が短くなっています。館の作品では、筆の先は、絵の中の人の足のところまでのびています。"
+   },
+   "hints": [
+    "1630年ごろの、画家が自分を描いた絵です。絵をかく道具と、画架の絵にも目を向けてみましょう。",
+    "画家の右手から、描きかけの絵にかけてを見てみましょう。",
+    "筆の先がどこまでのびているかを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f11a627a",
+   "artId": "leyster-self-portrait",
+   "asset": "assets/art/f11a627a5405.jpg",
+   "sha256": "f11a627a54054e3b523744d4d8a01e063974f3705b0402eac8615482473b96a7",
+   "width": 1577,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8649,
+     "y": 0.8467,
+     "w": 0.0501,
+     "h": 0.0367
+    }
+   ],
+   "evidence": {
+    "visual": "パレットの下のふちに近い絵の具が、黄色ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1949.6.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/37003",
+    "altClue": "パレットの上の色が、白と赤と青になっています。",
+    "explanation": "この模写では、黄色い絵の具が青になっています。館の作品では、パレットの下のほうに、黄色い絵の具がのっています。"
+   },
+   "hints": [
+    "1630年ごろの、画家が自分を描いた絵です。絵をかく道具と、画架の絵にも目を向けてみましょう。",
+    "右下の、パレットの手前のふちを見てみましょう。",
+    "小さな絵の具の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-180c91e5",
+   "artId": "manet-railway",
+   "asset": "assets/art/180c91e5fa7a.jpg",
+   "sha256": "180c91e5fa7a8158c6990dbd700b3a43b19d65740bc6a2e7a45d5bf3263710d7",
+   "width": 1800,
+   "height": 1461,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1972,
+     "y": 0.5818,
+     "w": 0.1067,
+     "h": 0.0589
+    }
+   ],
+   "evidence": {
+    "visual": "子犬の右上にあるとじた扇が、赤ではなく緑色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1956.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/43624",
+    "altClue": "帽子の花の赤と、色がそろっていません。",
+    "explanation": "この模写では、とじた扇が緑です。館の作品では、扇は赤い色です。"
+   },
+   "hints": [
+    "1873年の、さくの前にいる二人の絵です。服や持ちものの色と数を、ゆっくりたどってみましょう。",
+    "女の人の、うでと服のボタンの間を見てみましょう。",
+    "細長い扇の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-23cea4ec",
+   "artId": "manet-railway",
+   "asset": "assets/art/23cea4ec893d.jpg",
+   "sha256": "23cea4ec893dd82e37d91c28aa4f4fd5be41aff39b60a19a3b844c2c68490942",
+   "width": 1800,
+   "height": 1461,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2206,
+     "y": 0.5154,
+     "w": 0.0456,
+     "h": 0.0465
+    }
+   ],
+   "evidence": {
+    "visual": "こい青の服の前で、三つならぶ大きなボタンの、まん中の一つがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1956.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/43624",
+    "altClue": "上のボタンと下のボタンの間が、広くあいています。",
+    "explanation": "この模写では、大きなボタンが二つです。館の作品では、大きな丸いボタンが、縦に三つならんでいます。"
+   },
+   "hints": [
+    "1873年の、さくの前にいる二人の絵です。服や持ちものの色と数を、ゆっくりたどってみましょう。",
+    "女の人の、胸からおなかのあたりを見てみましょう。",
+    "丸いボタンの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-ac465d28",
+   "artId": "manet-railway",
+   "asset": "assets/art/ac465d283ea9.jpg",
+   "sha256": "ac465d283ea978965bb88894df3de8fcb784435bf74fa64bb1315428b3f7453e",
+   "width": 1800,
+   "height": 1461,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9189,
+     "y": 0.848,
+     "w": 0.0811,
+     "h": 0.0903
+    }
+   ],
+   "evidence": {
+    "visual": "右下のぶどうで、石のふちから下へたれる房がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1956.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/43624",
+    "altClue": "ぶどうの下に、石のふちが横にまっすぐ見えています。",
+    "explanation": "この模写では、ぶどうの下の部分がなくなっています。館の作品では、右がわの房が、石のふちをこえて下へたれています。"
+   },
+   "hints": [
+    "1873年の、さくの前にいる二人の絵です。服や持ちものの色と数を、ゆっくりたどってみましょう。",
+    "右下のすみの、石の上を見てみましょう。",
+    "ぶどうの房の形を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b538ad29",
+   "artId": "manet-railway",
+   "asset": "assets/art/b538ad29991f.jpg",
+   "sha256": "b538ad29991f905e6059bebfbd2b8d1f58f55fa19401467505b9761c87da03c1",
+   "width": 1800,
+   "height": 1461,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2872,
+     "y": 0.0684,
+     "w": 0.0339,
+     "h": 0.0349
+    }
+   ],
+   "evidence": {
+    "visual": "帽子にかざった白い花の、まん中が、黄色ではなく赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1956.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/43624",
+    "altClue": "白い花びらの中に、となりの赤い花と同じような色があります。",
+    "explanation": "この模写では、白い花のまん中が赤です。館の作品では、白い花のまん中は黄色です。"
+   },
+   "hints": [
+    "1873年の、さくの前にいる二人の絵です。服や持ちものの色と数を、ゆっくりたどってみましょう。",
+    "黒い帽子の、右上のかざりを見てみましょう。",
+    "花のまん中の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-bf81413f",
+   "artId": "manet-railway",
+   "asset": "assets/art/bf81413ffca9.jpg",
+   "sha256": "bf81413ffca95dd2cdca740029cbf4e93dac96a68a8a88f4c3a69d3f9d48a3df",
+   "width": 1800,
+   "height": 1461,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "白い服の子の帯は、むすび目もたれた所も青く、右下の石の上からぶどうがたれている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1956.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/43624",
+    "altClue": "こい青の服の前には、大きな丸いボタンが三つならんでいます。",
+    "explanation": "帯の色も、ボタンの数も、ぶどうの形も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1873年の、さくの前にいる二人の絵です。服や持ちものの色と数を、ゆっくりたどってみましょう。",
+    "二人の服と、右下のすみを見てみましょう。",
+    "帯の色や、ボタンの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c3a8f469",
+   "artId": "manet-railway",
+   "asset": "assets/art/c3a8f4696ec7.jpg",
+   "sha256": "c3a8f4696ec7497027ae50f26b040f91a1c7a6aee331468f04c75dfcf803ae4a",
+   "width": 1800,
+   "height": 1461,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5472,
+     "y": 0.4825,
+     "w": 0.2244,
+     "h": 0.3251
+    }
+   ],
+   "evidence": {
+    "visual": "白い服の子の帯の、たれた部分が、青ではなく赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1956.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/43624",
+    "altClue": "むすび目は青いままなので、上と下で色がちがいます。",
+    "explanation": "この模写では、帯のたれた部分が赤です。館の作品では、むすび目からすそまで、帯はすべて青です。"
+   },
+   "hints": [
+    "1873年の、さくの前にいる二人の絵です。服や持ちものの色と数を、ゆっくりたどってみましょう。",
+    "うしろを向いた子の、腰から下を見てみましょう。",
+    "大きな帯の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-06a85445",
    "artId": "merian-convolvulus-moth",
    "asset": "assets/art/06a85445824b.jpg",
@@ -3419,6 +6637,184 @@
     "17世紀の終わりごろの、虫と花の観察の絵です。一ぴきずつ、向きや姿を描き分けています。",
     "画面の左下の、太いつるを、大きくして見てみましょう。",
     "つるの上にのっている、赤いものの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-09b4ad8f",
+   "artId": "mitsuyoshi-peacocks-bamboo",
+   "asset": "assets/art/09b4ad8fb3fd.jpg",
+   "sha256": "09b4ad8fb3fda0e30ea9b3999336256eedbaf15f096bc361e99bacd0977d911d",
+   "width": 1800,
+   "height": 792,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7028,
+     "y": 0.3965,
+     "w": 0.0439,
+     "h": 0.0682
+    }
+   ],
+   "evidence": {
+    "visual": "右の桐の葉の左に、小さな葉のかけらが二つある。",
+    "source": "クリーブランド美術館の作品画像（1986.2.2）",
+    "sourceUrl": "https://clevelandart.org/art/1986.2.2",
+    "altClue": "雲の間に見える小さな葉と、同じ形のものが左下にもあります。",
+    "explanation": "この模写では、小さな葉のかけらが一つふえて、二つになっています。館の作品では、金の雲の間に見える小さな葉は、一つだけです。"
+   },
+   "hints": [
+    "16世紀の終わりの、金色の大きな屏風です。二羽のクジャクのほかに、小鳥や草花もえがかれています。",
+    "右がわの、桐の葉の左を見てみましょう。",
+    "はなれて見える小さな葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-15baf52e",
+   "artId": "mitsuyoshi-peacocks-bamboo",
+   "asset": "assets/art/15baf52ed27b.jpg",
+   "sha256": "15baf52ed27b9d4e33f966d8ea4e4a7a58895dd9ef50eb4e5ceae09c8ca079a3",
+   "width": 1800,
+   "height": 792,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7128,
+     "y": 0.7058,
+     "w": 0.1267,
+     "h": 0.0758
+    }
+   ],
+   "evidence": {
+    "visual": "右がわの緑の地面の、長くのびた先が短い。",
+    "source": "クリーブランド美術館の作品画像（1986.2.2）",
+    "sourceUrl": "https://clevelandart.org/art/1986.2.2",
+    "altClue": "二本の緑の帯の先が、ほとんど同じ所でそろっています。",
+    "explanation": "この模写では、上の緑の帯が短くなり、下の帯と長さがそろっています。館の作品では、上の緑の帯は、下の帯よりずっと左まで長くのびています。"
+   },
+   "hints": [
+    "16世紀の終わりの、金色の大きな屏風です。二羽のクジャクのほかに、小鳥や草花もえがかれています。",
+    "画面の右よりの、竹の足もとを見てみましょう。",
+    "緑の地面が左へのびる長さを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-3fa09873",
+   "artId": "mitsuyoshi-peacocks-bamboo",
+   "asset": "assets/art/3fa098730c79.jpg",
+   "sha256": "3fa098730c79c0dbc5c1762aade928663aea679957798abe5edb44713464feaa",
+   "width": 1800,
+   "height": 792,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "羽を広げたクジャクの尾のつけ根は、だいだい色をしている。",
+    "source": "クリーブランド美術館の作品画像（1986.2.2）",
+    "sourceUrl": "https://clevelandart.org/art/1986.2.2",
+    "altClue": "右の竹の根もとに、白と灰色の小鳥が一羽います。",
+    "explanation": "クジャクの羽の色も、小鳥も、緑の地面の形も、館の画像とそろっています。"
+   },
+   "hints": [
+    "16世紀の終わりの、金色の大きな屏風です。二羽のクジャクのほかに、小鳥や草花もえがかれています。",
+    "クジャクの体と、右の竹の根もとを見てみましょう。",
+    "羽の色と、小鳥のいる場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-88baf279",
+   "artId": "mitsuyoshi-peacocks-bamboo",
+   "asset": "assets/art/88baf2799eef.jpg",
+   "sha256": "88baf2799eef0ac2bf855700b0153896b5bdda4e8959fd40a3923cfdeac90ecf",
+   "width": 1800,
+   "height": 792,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3367,
+     "y": 0.553,
+     "w": 0.0783,
+     "h": 0.1528
+    }
+   ],
+   "evidence": {
+    "visual": "羽を広げたクジャクの、尾のつけ根の羽が青い。",
+    "source": "クリーブランド美術館の作品画像（1986.2.2）",
+    "sourceUrl": "https://clevelandart.org/art/1986.2.2",
+    "altClue": "白い羽の下に、だいだい色がまったく見えません。",
+    "explanation": "この模写では、尾のつけ根の羽が青くなっています。館の作品では、尾のつけ根の羽は、あざやかなだいだい色です。"
+   },
+   "hints": [
+    "16世紀の終わりの、金色の大きな屏風です。二羽のクジャクのほかに、小鳥や草花もえがかれています。",
+    "羽を広げたクジャクの体を見てみましょう。",
+    "尾のつけ根の、やわらかい羽の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-ba10dc81",
+   "artId": "mitsuyoshi-peacocks-bamboo",
+   "asset": "assets/art/ba10dc814bda.jpg",
+   "sha256": "ba10dc814bdacf0f5ab2c8e6790654a7c1d8f386e68c6ec6e0998aaaffd0ffa7",
+   "width": 1800,
+   "height": 792,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1161,
+     "y": 0.4419,
+     "w": 0.0278,
+     "h": 0.0644
+    }
+   ],
+   "evidence": {
+    "visual": "竹のかげのクジャクの頭の上に、赤い葉がない。",
+    "source": "クリーブランド美術館の作品画像（1986.2.2）",
+    "sourceUrl": "https://clevelandart.org/art/1986.2.2",
+    "altClue": "緑の二枚の葉から下がるつるの先に、何もついていません。",
+    "explanation": "この模写では、頭のすぐ上の赤い葉が消えています。館の作品では、緑の葉の下、クジャクの頭のすぐ上に、ハートの形の赤い葉があります。"
+   },
+   "hints": [
+    "16世紀の終わりの、金色の大きな屏風です。二羽のクジャクのほかに、小鳥や草花もえがかれています。",
+    "左の、竹のかげにいるクジャクの頭のまわりを見てみましょう。",
+    "つるについた赤い葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-cda99190",
+   "artId": "mitsuyoshi-peacocks-bamboo",
+   "asset": "assets/art/cda991902506.jpg",
+   "sha256": "cda9919025068c6252119d6776e3dbf4ef85a88c3d11aa4774a46c2815e8a2b1",
+   "width": 1800,
+   "height": 792,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8661,
+     "y": 0.5896,
+     "w": 0.0433,
+     "h": 0.1023
+    }
+   ],
+   "evidence": {
+    "visual": "右の竹の根もとに、小鳥がいない。",
+    "source": "クリーブランド美術館の作品画像（1986.2.2）",
+    "sourceUrl": "https://clevelandart.org/art/1986.2.2",
+    "altClue": "竹の左の、ささの葉のとなりが、金色のままあいています。",
+    "explanation": "この模写では、白と灰色の小鳥がいなくなっています。館の作品では、竹のすぐ左で、小鳥が頭を下げて地面を見ています。"
+   },
+   "hints": [
+    "16世紀の終わりの、金色の大きな屏風です。二羽のクジャクのほかに、小鳥や草花もえがかれています。",
+    "右の太い竹の根もとを見てみましょう。",
+    "緑の地面の上にいるものを、館の画像と比べてみましょう。"
    ]
   },
   {
@@ -3628,6 +7024,725 @@
     "1899年、モネは自分の庭の橋と池をくり返し描きました。橋をどの高さに置いたかも見どころです。",
     "池のまん中より、少し右のあたりを見てみましょう。",
     "大きな花の間に咲く、小さな花の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-0192dee0",
+   "artId": "monet-woman-parasol",
+   "asset": "assets/art/0192dee0df1d.jpg",
+   "sha256": "0192dee0df1d07339ff2bc4cf17e3f5c06c02f0a148f990ab1c0b5dd044df2a2",
+   "width": 1452,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "左の草の向こうに帽子の男の子がいて、女の人の首もとの布は青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.29）",
+    "sourceUrl": "https://www.nga.gov/artworks/61379",
+    "altClue": "右下の名前のあとに、「75」の数字があります。",
+    "explanation": "男の子も、首もとの青い布も、黄色い花も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1875年、風のふく丘の上を描いた絵です。人だけでなく、空と草にもたくさんの筆の跡があります。",
+    "女の人のまわりと、草の中を見てみましょう。",
+    "人の数や、花の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-19340ab0",
+   "artId": "monet-woman-parasol",
+   "asset": "assets/art/19340ab03e92.jpg",
+   "sha256": "19340ab03e922136e291488142646a9b6772ef4117f87446b5f097efffc4e142",
+   "width": 1452,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2045,
+     "y": 0.5161,
+     "w": 0.1446,
+     "h": 0.1917
+    }
+   ],
+   "evidence": {
+    "visual": "左の草の向こうに、帽子の男の子がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.29）",
+    "sourceUrl": "https://www.nga.gov/artworks/61379",
+    "altClue": "女の人の左が、空と草だけになっています。",
+    "explanation": "この模写では、男の子がいなくなっています。館の作品では、女の人の左の奥に、帽子をかぶった男の子が立っています。"
+   },
+   "hints": [
+    "1875年、風のふく丘の上を描いた絵です。人だけでなく、空と草にもたくさんの筆の跡があります。",
+    "女の人の左、草と空のさかい目を見てみましょう。",
+    "描かれている人の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-99e184b8",
+   "artId": "monet-woman-parasol",
+   "asset": "assets/art/99e184b84f15.jpg",
+   "sha256": "99e184b84f1530fd9eedd799d210f9e6389821014af68823473ef10a60ea0e3c",
+   "width": 1452,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6019,
+     "y": 0.6644,
+     "w": 0.0964,
+     "h": 0.0511
+    }
+   ],
+   "evidence": {
+    "visual": "スカートのすその前に咲く花の一部が、黄色ではなく赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.29）",
+    "sourceUrl": "https://www.nga.gov/artworks/61379",
+    "altClue": "すぐ上に咲く花は黄色いままなので、色がそろっていません。",
+    "explanation": "この模写では、すその前の花が赤くなっています。館の作品では、このあたりの花はどれも黄色です。"
+   },
+   "hints": [
+    "1875年、風のふく丘の上を描いた絵です。人だけでなく、空と草にもたくさんの筆の跡があります。",
+    "スカートのすそと、草のさかい目を見てみましょう。",
+    "咲いている花の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-9c11ae5a",
+   "artId": "monet-woman-parasol",
+   "asset": "assets/art/9c11ae5a2340.jpg",
+   "sha256": "9c11ae5a234096dfb2ade5459b832ded9333c5f315545fadf7eb068713d52f0f",
+   "width": 1452,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9628,
+     "y": 0.955,
+     "w": 0.0372,
+     "h": 0.0317
+    }
+   ],
+   "evidence": {
+    "visual": "右下の名前のあとに、「75」の数字がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.29）",
+    "sourceUrl": "https://www.nga.gov/artworks/61379",
+    "altClue": "名前の右が、草の色だけになっています。",
+    "explanation": "この模写では、年を表す「75」がなくなっています。館の作品では、名前のすぐ右に、こい青で「75」と書かれています。"
+   },
+   "hints": [
+    "1875年、風のふく丘の上を描いた絵です。人だけでなく、空と草にもたくさんの筆の跡があります。",
+    "右下のすみを見てみましょう。",
+    "青い文字のならびの、終わりのところを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a1aabcbe",
+   "artId": "monet-woman-parasol",
+   "asset": "assets/art/a1aabcbe9c8b.jpg",
+   "sha256": "a1aabcbe9c8b737f1f6267665722d8d630c0945097e130370f7b847fc93bde8b",
+   "width": 1452,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.531,
+     "y": 0.2367,
+     "w": 0.0579,
+     "h": 0.0483
+    }
+   ],
+   "evidence": {
+    "visual": "女の人の首もとの布が、青ではなく赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.29）",
+    "sourceUrl": "https://www.nga.gov/artworks/61379",
+    "altClue": "空や服の青の中で、首もとだけが赤く目立ちます。",
+    "explanation": "この模写では、首もとの布が赤です。館の作品では、首もとの布はこい青です。"
+   },
+   "hints": [
+    "1875年、風のふく丘の上を描いた絵です。人だけでなく、空と草にもたくさんの筆の跡があります。",
+    "女の人の顔の、すぐ下を見てみましょう。",
+    "首もとの布の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f11d63b2",
+   "artId": "monet-woman-parasol",
+   "asset": "assets/art/f11d63b24bb9.jpg",
+   "sha256": "f11d63b24bb94078bfd4595081c45835ef1c4c5fea6ce9f3079dd6720be9423f",
+   "width": 1452,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7176,
+     "y": 0.3917,
+     "w": 0.1026,
+     "h": 0.0461
+    }
+   ],
+   "evidence": {
+    "visual": "女の人の腰の右に、白くはっきりした雲が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1983.1.29）",
+    "sourceUrl": "https://www.nga.gov/artworks/61379",
+    "altClue": "右上の雲と、形がよく似ています。",
+    "explanation": "この模写では、腰の右の青空に白い雲がふえています。館の作品では、そこはうすい青の空で、大きな白い雲はありません。"
+   },
+   "hints": [
+    "1875年、風のふく丘の上を描いた絵です。人だけでなく、空と草にもたくさんの筆の跡があります。",
+    "女の人の右がわの空を見てみましょう。",
+    "雲の数と場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2ec49085",
+   "artId": "pahari-krishna-cows",
+   "asset": "assets/art/2ec490857211.jpg",
+   "sha256": "2ec49085721139b441d989c7a79238a515400a91018fe34e1cb0cc65597e79b3",
+   "width": 1800,
+   "height": 1448,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.165,
+     "y": 0.2196,
+     "w": 0.0433,
+     "h": 0.0753
+    }
+   ],
+   "evidence": {
+    "visual": "左の木の葉の中に、尾の長い鳥が一羽多い。",
+    "source": "クリーブランド美術館の作品画像（1989.339）",
+    "sourceUrl": "https://clevelandart.org/art/1989.339",
+    "altClue": "鳥が五羽います。同じ形の鳥が、ななめにならんで見えます。",
+    "explanation": "この模写では、木の葉の中の鳥が、五羽になっています。館の作品では、左の木にいる尾の長い鳥は、四羽です。"
+   },
+   "hints": [
+    "1780年から1790年ごろの、北インドの細密画です。人と牛のまわりに、鳥や木やいなずまも細かくえがかれています。",
+    "左上の、しげった木の葉を見てみましょう。",
+    "尾の長い鳥の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-3c1b9918",
+   "artId": "pahari-krishna-cows",
+   "asset": "assets/art/3c1b9918487c.jpg",
+   "sha256": "3c1b9918487ca3ffc257a4ac5f0b65cd31bc0c92cbe8e56695ff956dd6326273",
+   "width": 1800,
+   "height": 1448,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "右上の黒い雲の中を、大きないなずまが、右はしの近くまで何本も走っている。",
+    "source": "クリーブランド美術館の作品画像（1989.339）",
+    "sourceUrl": "https://clevelandart.org/art/1989.339",
+    "altClue": "左の木には鳥が四羽、右の川岸には鶴のような鳥が二羽います。",
+    "explanation": "いなずまも、鳥たちも、子牛の色も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1780年から1790年ごろの、北インドの細密画です。人と牛のまわりに、鳥や木やいなずまも細かくえがかれています。",
+    "空と、木の間の鳥を見てみましょう。",
+    "いなずまの数と、鳥の数や向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4f53e91b",
+   "artId": "pahari-krishna-cows",
+   "asset": "assets/art/4f53e91b0c42.jpg",
+   "sha256": "4f53e91b0c42ff43d79fa9ca676d0d876ac1460fae2b3bc0138d32155e1a3688",
+   "width": 1800,
+   "height": 1448,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3611,
+     "y": 0.7831,
+     "w": 0.0906,
+     "h": 0.0912
+    }
+   ],
+   "evidence": {
+    "visual": "牛たちの間の子牛が、桃色ではなく白っぽい灰色をしている。",
+    "source": "クリーブランド美術館の作品画像（1989.339）",
+    "sourceUrl": "https://clevelandart.org/art/1989.339",
+    "altClue": "左の白い牛と、色がよく似ています。",
+    "explanation": "この模写では、小さな子牛が、白っぽい灰色です。館の作品では、子牛は、うしろの大きな牛の一頭と同じ桃色です。"
+   },
+   "hints": [
+    "1780年から1790年ごろの、北インドの細密画です。人と牛のまわりに、鳥や木やいなずまも細かくえがかれています。",
+    "手前の草の上を歩く牛たちを見てみましょう。",
+    "いちばん小さな子牛の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-5efa211c",
+   "artId": "pahari-krishna-cows",
+   "asset": "assets/art/5efa211c0a48.jpg",
+   "sha256": "5efa211c0a48c99bdfdf5d8849db366a9689fdf9dda1d3e0c512c282edd1aded",
+   "width": 1800,
+   "height": 1448,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8389,
+     "y": 0.3204,
+     "w": 0.0361,
+     "h": 0.0304
+    }
+   ],
+   "evidence": {
+    "visual": "右の丘の上のほうに、三つならんだ黒っぽい茂みがない。",
+    "source": "クリーブランド美術館の作品画像（1989.339）",
+    "sourceUrl": "https://clevelandart.org/art/1989.339",
+    "altClue": "頂上の左下の斜面が、黄色いまま広くあいています。",
+    "explanation": "この模写では、頂上の左下の、三つの黒っぽい茂みが消えています。館の作品では、頂上の左下に、黒っぽい丸い茂みが、横に三つならんでいます。"
+   },
+   "hints": [
+    "1780年から1790年ごろの、北インドの細密画です。人と牛のまわりに、鳥や木やいなずまも細かくえがかれています。",
+    "右の丘の、頂上の近くを見てみましょう。",
+    "丘に点々とある、丸い茂みの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-65fa23e8",
+   "artId": "pahari-krishna-cows",
+   "asset": "assets/art/65fa23e88660.jpg",
+   "sha256": "65fa23e886608d7974d0e17b5bf7d5def1bc6ee05cabb4a09d036186d68cacf5",
+   "width": 1800,
+   "height": 1448,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.845,
+     "y": 0.0152,
+     "w": 0.1433,
+     "h": 0.2541
+    }
+   ],
+   "evidence": {
+    "visual": "右上の雲の、いちばん右の大きないなずまがない。",
+    "source": "クリーブランド美術館の作品画像（1989.339）",
+    "sourceUrl": "https://clevelandart.org/art/1989.339",
+    "altClue": "右はしの黒い雲が、広くあいています。",
+    "explanation": "この模写では、いちばん右の太いいなずまが消えています。館の作品では、右はしの近くにも、枝分かれした太いいなずまが走っています。"
+   },
+   "hints": [
+    "1780年から1790年ごろの、北インドの細密画です。人と牛のまわりに、鳥や木やいなずまも細かくえがかれています。",
+    "右上の黒い雲を見てみましょう。",
+    "金色のいなずまの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d9fd1a98",
+   "artId": "pahari-krishna-cows",
+   "asset": "assets/art/d9fd1a9832c7.jpg",
+   "sha256": "d9fd1a9832c73c6910fadf0d73c895a38e0ecb3571681ba883ce579d89517a0f",
+   "width": 1800,
+   "height": 1448,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9272,
+     "y": 0.4102,
+     "w": 0.0494,
+     "h": 0.0822
+    }
+   ],
+   "evidence": {
+    "visual": "右の川岸の、首をのばした鳥が、左を向いている。",
+    "source": "クリーブランド美術館の作品画像（1989.339）",
+    "sourceUrl": "https://clevelandart.org/art/1989.339",
+    "altClue": "二羽とも、頭が左がわにあります。",
+    "explanation": "この模写では、首を上へのばした鳥が、左を向いています。館の作品では、首をのばした鳥は右を向き、もう一羽と背中あわせになっています。"
+   },
+   "hints": [
+    "1780年から1790年ごろの、北インドの細密画です。人と牛のまわりに、鳥や木やいなずまも細かくえがかれています。",
+    "右がわの川岸にいる、二羽の白い鳥を見てみましょう。",
+    "首を上へのばした鳥の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-06c7e2cd",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/06c7e2cde3a2.jpg",
+   "sha256": "06c7e2cde3a2d2fc265c91a9111d61cdcbdef009b76eddd723bab49183fea324",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7161,
+     "y": 0.15,
+     "w": 0.0431,
+     "h": 0.0472
+    }
+   ],
+   "evidence": {
+    "visual": "上のほうの太い茎につく、小さな若い葉が赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "花ではないのに、花と同じような赤い色をしています。",
+    "explanation": "この模写では、茎の若い葉が赤くなっています。館の作品では、茎の若い葉は、ほかの葉と同じ緑色です。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの上のほう、二つの花のあいだの太い茎を見てみましょう。",
+    "茎についた小さな若い葉の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-29267bd6",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/29267bd62727.jpg",
+   "sha256": "29267bd62727dc2546270b49a7e83150fc37337fd2723676566be79c337d812c",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.78,
+     "y": 0.4644,
+     "w": 0.2069,
+     "h": 0.185
+    }
+   ],
+   "evidence": {
+    "visual": "右の中ほどに、大きな緑の葉がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "太い茎の右が、茶色の背景だけになっています。",
+    "explanation": "この模写では、右の中ほどの大きな葉が消えています。館の作品では、太い茎の右に、手のひらより大きな葉が広がっています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの右がわ、画面の中ほどを見てみましょう。",
+    "茎の右に広がる葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-579cac3e",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/579cac3ed228.jpg",
+   "sha256": "579cac3ed228243eedbc09aaa428eab8cb9710897f66f0db4b85d4aee38ccba2",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7356,
+     "y": 0.025,
+     "w": 0.0816,
+     "h": 0.0394
+    }
+   ],
+   "evidence": {
+    "visual": "鉢植えのてっぺんで、小さな葉が左へのびている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "先の若い葉のうち、長いほうが左にあります。",
+    "explanation": "この模写では、てっぺんの若い葉が、左右逆になっています。館の作品では、てっぺんの若い葉は、長いほうが右へのびています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの、いちばん高い所を見てみましょう。",
+    "茎の先の若い葉の、のびる向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6962ea15",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/6962ea154a43.jpg",
+   "sha256": "6962ea154a435391822bf8f60179b6debf794bb3b0722965920132d454bdd043",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5418,
+     "y": 0.1406,
+     "w": 0.1227,
+     "h": 0.0761
+    }
+   ],
+   "evidence": {
+    "visual": "青年の頭の右にある、赤い花のかたまりがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "大きな葉の上が、茶色の背景だけになっています。",
+    "explanation": "この模写では、左の花のかたまりが消えています。館の作品では、大きな葉の上に、赤い花のかたまりが咲いています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "青年の頭の右、大きな葉の上を見てみましょう。",
+    "赤い花が咲く場所の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8cd0989e",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/8cd0989e4c5f.jpg",
+   "sha256": "8cd0989e4c5fcad8cebc7567a27cfd1a71020bea06b79d4590990e4620aa9c5b",
+   "width": 1532,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "赤い花のかたまりが二つあり、右の中ほどに大きな葉が広がっている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "鉢の右下には、落ちた葉が二枚あります。",
+    "explanation": "花の色も、葉の数と向きも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの上から下までを見てみましょう。",
+    "花の色と、葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d0e149f0",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/d0e149f072df.jpg",
+   "sha256": "d0e149f072dfa82dda002f4a3ce0fe784743a8248b118487e4876d214dd07135",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7826,
+     "y": 0.1994,
+     "w": 0.1051,
+     "h": 0.0628
+    },
+    {
+     "id": "r2",
+     "x": 0.7604,
+     "y": 0.2422,
+     "w": 0.0444,
+     "h": 0.0361
+    }
+   ],
+   "evidence": {
+    "visual": "右の花のかたまりが、赤ではなく黄色い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "左の赤い花と、色がそろっていません。",
+    "explanation": "この模写では、右の花が黄色くなっています。館の作品では、花のかたまりは、左も右も赤い色です。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの右上を見てみましょう。",
+    "小さな花が集まった所の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-0488ad40",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/0488ad4002c5.jpg",
+   "sha256": "0488ad4002c5403cc12f7509927c0eb08fe5d6c1650a1fa0c9381fb3fdaf228c",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4678,
+     "y": 0.5969,
+     "w": 0.0422,
+     "h": 0.0535
+    }
+   ],
+   "evidence": {
+    "visual": "通りのまん中を走る馬車の、後ろの車輪が青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "前の車輪は朱色なのに、後ろの車輪とは色がそろっていません。",
+    "explanation": "この模写では、奥の馬車の後ろの車輪が青くなっています。館の作品では、前の車輪も後ろの車輪も、朱色です。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "緑の乗り合い馬車より奥、茶色い馬が引く馬車を見てみましょう。",
+    "丸い車輪の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-757340ff",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/757340ff461d.jpg",
+   "sha256": "757340ff461d55232d91559dcc1ed2baf8defd72019609005d69f6c3902d7180",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2372,
+     "y": 0.6838,
+     "w": 0.1111,
+     "h": 0.1751
+    }
+   ],
+   "evidence": {
+    "visual": "緑の乗り合い馬車の左に、黒い箱形の馬車がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "緑の馬車の左どなりに、道が広くあいています。",
+    "explanation": "この模写では、緑の馬車の左の、黒い馬車が消えています。館の作品では、緑の馬車のすぐ左に、黄色い車輪の黒い馬車がいます。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "白い馬が引く緑の馬車の、左どなりを見てみましょう。",
+    "道の上の馬車の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-91d823bf",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/91d823bf0672.jpg",
+   "sha256": "91d823bf0672037b4c860466a4066ffedded9a5668730e95aea75b2852795d92",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8728,
+     "y": 0.754,
+     "w": 0.0656,
+     "h": 0.0987
+    }
+   ],
+   "evidence": {
+    "visual": "右の歩道で、長い服の黒い人が、前の人の頭にふれるほど左にいる。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "黒い人の右どなりの、日かげの道が広くあいています。",
+    "explanation": "この模写では、歩道の黒い人が、左へずれています。館の作品では、長い服の黒い人は、日かげの道のまん中に、一人だけはなれて立っています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "赤い塔の下のほう、歩道の日かげを見てみましょう。",
+    "長い服の黒い人が立つ場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-94a245b8",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/94a245b89c9f.jpg",
+   "sha256": "94a245b89c9f82c93eb09b671ceef90ea23840b79192843cfca425f28e1ca9c8",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4683,
+     "y": 0.1626,
+     "w": 0.1994,
+     "h": 0.0931
+    }
+   ],
+   "evidence": {
+    "visual": "奥の建物の帯が、赤ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "並木の上に見える、縦の窓がならぶ所の色が、空の影のような青です。",
+    "explanation": "この模写では、奥の建物の帯が青くなっています。館の作品では、並木のすぐ上に、赤い帯が見えています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "並木の上、奥の建物を見てみましょう。",
+    "縦の窓がならぶ帯の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a5236416",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/a5236416aefe.jpg",
+   "sha256": "a5236416aefe77b7a69634cf118edf4f22d0e906bdab8dc8114e437e655fe73e",
+   "width": 1800,
+   "height": 1439,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "奥の建物に赤い帯があり、通りには黒い箱形の馬車が何台も走っている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "通りを走る馬車には、朱色の車輪がいくつも見えます。",
+    "explanation": "建物の色も、馬車や人の場所も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "通り全体と、奥の建物を見てみましょう。",
+    "建物の色、馬車の数、人のいる場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f39ebf4b",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/f39ebf4b69db.jpg",
+   "sha256": "f39ebf4b69db9eb29d4511760b98b94c392d86ca361d2c2d2b693c4c127a714f",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8172,
+     "y": 0.8499,
+     "w": 0.0439,
+     "h": 0.0973
+    }
+   ],
+   "evidence": {
+    "visual": "右下の歩道で、黒い服の人が一人多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "二人連れの左上の、明るい歩道に、小さめの人かげがあります。",
+    "explanation": "この模写では、歩道のあいた所に、黒い服の人が一人ふえています。館の作品では、その場所には、明るい歩道だけが見えています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "右下の、明るい歩道を見てみましょう。",
+    "黒い服で歩く人の数を、館の画像と比べてみましょう。"
    ]
   },
   {
@@ -3994,6 +8109,540 @@
    ]
   },
   {
+   "id": "v-13506c04",
+   "artId": "renoir-pont-neuf",
+   "asset": "assets/art/13506c041f0f.jpg",
+   "sha256": "13506c041f0f5ce6efc0bf0611fda7abdfcee04e45327106c7f3455a0a0e4652",
+   "width": 1800,
+   "height": 1434,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8322,
+     "y": 0.7999,
+     "w": 0.045,
+     "h": 0.0551
+    }
+   ],
+   "evidence": {
+    "visual": "右下の人の日傘が、桃色ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.58）",
+    "sourceUrl": "https://www.nga.gov/artworks/52202",
+    "altClue": "うしろの川と、日傘の色が近くなっています。",
+    "explanation": "この模写では、右下の日傘が青です。館の作品では、日傘は明るい桃色です。"
+   },
+   "hints": [
+    "1872年、晴れた日のパリの橋を描いた絵です。小さな人が、一人ずつ別のことをしています。",
+    "右下の、橋の手すりのそばを見てみましょう。",
+    "日傘の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-3c5aa44e",
+   "artId": "renoir-pont-neuf",
+   "asset": "assets/art/3c5aa44e5846.jpg",
+   "sha256": "3c5aa44e58462bd90bcf266f20e82ebdb00d29b893ccb39da3f524f16f241448",
+   "width": 1800,
+   "height": 1434,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1328,
+     "y": 0.788,
+     "w": 0.0972,
+     "h": 0.1785
+    }
+   ],
+   "evidence": {
+    "visual": "左下に、黒い日傘をさした黒い服の人がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.58）",
+    "sourceUrl": "https://www.nga.gov/artworks/52202",
+    "altClue": "名前の右上が、何もない明るい道になっています。",
+    "explanation": "この模写では、黒い日傘の人がいなくなっています。館の作品では、左下の明るい道に、黒い服の人が青いかげを落として立っています。"
+   },
+   "hints": [
+    "1872年、晴れた日のパリの橋を描いた絵です。小さな人が、一人ずつ別のことをしています。",
+    "左下の、明るい道の上を見てみましょう。",
+    "歩いている人の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4ae5da50",
+   "artId": "renoir-pont-neuf",
+   "asset": "assets/art/4ae5da506f26.jpg",
+   "sha256": "4ae5da506f26718cd336cda79c2c992657016d9a085449e4fe32cfefbbbbcaeb",
+   "width": 1800,
+   "height": 1434,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "左下に黒い日傘の人がいて、その右の人は、左がわにかごを持っている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.58）",
+    "sourceUrl": "https://www.nga.gov/artworks/52202",
+    "altClue": "右の川の上の旗は、青、白、赤の三色です。",
+    "explanation": "人も犬も旗の色も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1872年、晴れた日のパリの橋を描いた絵です。小さな人が、一人ずつ別のことをしています。",
+    "橋の上の人たちと、川の上の旗を見てみましょう。",
+    "人の持ちものや、旗の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-727adb01",
+   "artId": "renoir-pont-neuf",
+   "asset": "assets/art/727adb01cf66.jpg",
+   "sha256": "727adb01cf66f4c06961ac36cfab87bda3868ca79262091f1a7c126a8f09a027",
+   "width": 1800,
+   "height": 1434,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6156,
+     "y": 0.8543,
+     "w": 0.05,
+     "h": 0.06
+    }
+   ],
+   "evidence": {
+    "visual": "右の歩道の、手前のほうに、小さな犬が一匹多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.58）",
+    "sourceUrl": "https://www.nga.gov/artworks/52202",
+    "altClue": "歩道のまん中あたりにいる犬と、形がそっくりです。",
+    "explanation": "この模写では、歩道に犬が二匹います。館の作品では、犬は一匹で、もっと左の奥を歩いています。"
+   },
+   "hints": [
+    "1872年、晴れた日のパリの橋を描いた絵です。小さな人が、一人ずつ別のことをしています。",
+    "橋の右がわの、白っぽい歩道を見てみましょう。",
+    "歩道にいる動物の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-747d20e1",
+   "artId": "renoir-pont-neuf",
+   "asset": "assets/art/747d20e12a96.jpg",
+   "sha256": "747d20e12a96089ec99ef13cdf0c142be3537902ff4c54d7ab6b5554ce1e3d58",
+   "width": 1800,
+   "height": 1434,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9233,
+     "y": 0.5265,
+     "w": 0.0356,
+     "h": 0.09
+    }
+   ],
+   "evidence": {
+    "visual": "右の川の上の旗で、赤いはずのところが緑色になっている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.58）",
+    "sourceUrl": "https://www.nga.gov/artworks/52202",
+    "altClue": "うしろの木と色が近く、旗が目立ちません。",
+    "explanation": "この模写では、旗の一部が緑です。館の作品では、旗は青、白、赤の三色で、いちばん左が赤です。"
+   },
+   "hints": [
+    "1872年、晴れた日のパリの橋を描いた絵です。小さな人が、一人ずつ別のことをしています。",
+    "右はし近くの、川と木の前を見てみましょう。",
+    "旗の三つの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-7a0f1612",
+   "artId": "renoir-pont-neuf",
+   "asset": "assets/art/7a0f16125b86.jpg",
+   "sha256": "7a0f16125b86ae80d734baf38b5ec13b2f5594bf09c0e35324f7930299135e3a",
+   "width": 1800,
+   "height": 1434,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3183,
+     "y": 0.0669,
+     "w": 0.1728,
+     "h": 0.1604
+    }
+   ],
+   "evidence": {
+    "visual": "空のまん中の左にある大きな雲で、横につき出た部分が、右ではなく左にある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1970.17.58）",
+    "sourceUrl": "https://www.nga.gov/artworks/52202",
+    "altClue": "はなれた小さな雲のかけらが、大きな雲の左ではなく右にあります。",
+    "explanation": "この模写では、大きな雲の形が左右逆です。館の作品では、雲は右へつき出ていて、小さなかけらは左にあります。"
+   },
+   "hints": [
+    "1872年、晴れた日のパリの橋を描いた絵です。小さな人が、一人ずつ別のことをしています。",
+    "空の、まん中から少し左を見てみましょう。",
+    "いちばん大きな雲の形を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-25bd80fe",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/25bd80fea50b.jpg",
+   "sha256": "25bd80fea50b600ea08b3a97d4fe909edbc57462fa1e62ce4f0b4284e99ca39f",
+   "width": 1800,
+   "height": 1613,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "まん中の大きな葉は緑で、上の空には桃色の花が左右に二つある。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "手前の草の中に、だいだい色の実が三つ見える。",
+    "explanation": "葉の色も、花の色も、草の中の実の数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "大きな葉、空の花、手前の草を順に見てみましょう。",
+    "葉と花の色、落ちた実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-9eca56db",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/9eca56dbe41a.jpg",
+   "sha256": "9eca56dbe41aec6101b70a643b08d6e87c1000f9ce6994494733784e35adcd0a",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1711,
+     "y": 0.4141,
+     "w": 0.0433,
+     "h": 0.0453
+    }
+   ],
+   "evidence": {
+    "visual": "虎のしっぽの右上に、丸い実が一つ多い。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "しっぽにふれる実の右上に、同じ形の実がもう一つあります。",
+    "explanation": "この模写では、葉のあいだの実が一つ増えています。館の作品では、同じ所に細い葉と暗いすきまが見えます。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面の左、虎のしっぽのまわりを見てみましょう。",
+    "しっぽの近くにある丸い実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c9efa25d",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/c9efa25deff2.jpg",
+   "sha256": "c9efa25deff2eaaa3cc617db36bf9c2eb22d19b22a5446b508ae3fbb26184377",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4939,
+     "y": 0.0719,
+     "w": 0.0506,
+     "h": 0.0583
+    }
+   ],
+   "evidence": {
+    "visual": "空の左の方の花が、黄色い。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "右にある同じ形の花は、桃色です。",
+    "explanation": "この模写では、左の花とつぼみが黄色です。館の作品では、左右の花がどちらも桃色です。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面の上、空の見える所を見てみましょう。",
+    "枝の先に咲く、二つの花の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-cda08a51",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/cda08a51f737.jpg",
+   "sha256": "cda08a51f7372e59c32ee5ec589a2c8b168512fe84745c570d9dfcee30b03191",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4756,
+     "y": 0.9039,
+     "w": 0.06,
+     "h": 0.0589
+    }
+   ],
+   "evidence": {
+    "visual": "手前の草の中に落ちた、だいだい色の実が二つしかない。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "水牛のすぐ下のあたりは、草だけになっています。",
+    "explanation": "この模写では、いちばん左の実がなくなっています。館の作品では、草の中に実が三つあります。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面のいちばん下、草の中を見てみましょう。",
+    "落ちている丸い実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e691e5f0",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/e691e5f0e5e2.jpg",
+   "sha256": "e691e5f0e5e277e223227c39ab9912454221c7e23db1a66eab54454c6686df87",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2839,
+     "y": 0.2691,
+     "w": 0.2761,
+     "h": 0.1662
+    }
+   ],
+   "evidence": {
+    "visual": "まん中の大きな葉が、緑ではなく赤い。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "葉のすじはそのままで、葉の全体が秋の葉のような色です。",
+    "explanation": "この模写では、まん中を横切る大きな葉が赤です。館の作品では、この葉も、ほかの大きな葉と同じ緑色です。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面のまん中より、少し上を見てみましょう。",
+    "バナナの房のあいだに横たわる、大きな葉の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fdd9908e",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/fdd9908e7924.jpg",
+   "sha256": "fdd9908e79245df7e5791bbfdf9ce6f56e259bfb821f0bf01728e3860814997b",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2656,
+     "y": 0.1135,
+     "w": 0.09,
+     "h": 0.1451
+    }
+   ],
+   "evidence": {
+    "visual": "木の幹のすぐ右にさがるバナナの房が、とても大きい。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "その右の、空のそばの房と、同じくらいの大きさに見えます。",
+    "explanation": "この模写では、バナナの房が大きくなっています。館の作品では、この房は、右の房よりずっと小さく描かれています。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面の上、左よりにある黒い幹のまわりを見てみましょう。",
+    "幹のすぐ右にさがるバナナの房の大きさを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-14bf8aec",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/14bf8aec5f6f.jpg",
+   "sha256": "14bf8aec5f6fcdd807e9e7f774962288bac3427b12c9aead86a8a633a9fdcec1",
+   "width": 1800,
+   "height": 1298,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "風車の長い羽根が空へのび、左の道を小さな二人が歩いている。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "右のえんとつは低く、煙が右上へ流れている。",
+    "explanation": "風車の羽根も、歩く人の大きさも、えんとつも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "風車、左の道、右のえんとつを順に見てみましょう。",
+    "羽根の形と、人やえんとつの大きさを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6328fc94",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/6328fc9451dd.jpg",
+   "sha256": "6328fc9451dd3f7ea546932849c9fb3b020d0c7ca3f067cf3c16301dbf1d63be",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8044,
+     "y": 0.3074,
+     "w": 0.03,
+     "h": 0.0578
+    }
+   ],
+   "evidence": {
+    "visual": "風車の屋根の右わきに、つき出た木がない。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "屋根の右のふちが、空の前でまっすぐ続いています。",
+    "explanation": "この模写では、屋根のわきの短い木と、そこからさがるものがなくなっています。館の作品では、屋根の右わきから、短い木が空へつき出ています。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "風車の建物の、右のふちを見てみましょう。",
+    "屋根のわきから空へ出ているものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-649e3a9d",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/649e3a9d3a2e.jpg",
+   "sha256": "649e3a9d3a2e4db045900eca339780ee91bc4aba9bd678d426b91504e4369d26",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7061,
+     "y": 0.1055,
+     "w": 0.0717,
+     "h": 0.2404
+    }
+   ],
+   "evidence": {
+    "visual": "風車に、上へのびる長い羽根がない。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "風車の上の空が、雲だけになっています。",
+    "explanation": "この模写では、上の羽根がなくなっています。館の作品では、長い羽根が一本、空へ高くのびています。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "画面の右、風車のあたりを見てみましょう。",
+    "風車の羽根を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-81bccb3f",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/81bccb3f4c2d.jpg",
+   "sha256": "81bccb3f4c2d17ae24a332cb79f95acb6278e392a22c04e8d3239e89557d54dc",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2039,
+     "y": 0.6402,
+     "w": 0.0761,
+     "h": 0.1556
+    }
+   ],
+   "evidence": {
+    "visual": "左の道を歩く二人が、とても大きい。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "二人の頭が、うしろの家の屋根より高く見えます。",
+    "explanation": "この模写では、歩く二人が二倍近い大きさです。館の作品では、二人はもっと小さく、頭は家の屋根より低い所にあります。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "画面の左、野原と道のさかいを見てみましょう。",
+    "道を歩く二人の大きさを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c4688fb8",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/c4688fb8fe93.jpg",
+   "sha256": "c4688fb8fe9358c9c9c747d5dbeefb3aa051fd176feba13fabd4ea8bf1e25b4a",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8661,
+     "y": 0.4676,
+     "w": 0.0394,
+     "h": 0.0817
+    }
+   ],
+   "evidence": {
+    "visual": "風車の右の、煙の出るえんとつが高い。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "えんとつの頭が、となりの木の葉のまん中あたりまで来ています。",
+    "explanation": "この模写では、えんとつが上へのびています。館の作品では、えんとつはもっと低く、頭の上に煙が長く見えます。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "画面の右、煙の見える所を見てみましょう。",
+    "えんとつの高さを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c5c764a3",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/c5c764a39a04.jpg",
+   "sha256": "c5c764a39a04f651deaffb1a5ec66cee9da4fcdd9bb33cad6a406696b9271b77",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3161,
+     "y": 0.6287,
+     "w": 0.0878,
+     "h": 0.1032
+    }
+   ],
+   "evidence": {
+    "visual": "遠くの野原に、丸くしげった木が一本多い。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "家のそばの木と、赤茶色の塔とのあいだに、空をさえぎる木があります。",
+    "explanation": "この模写では、橋のような木組みのうしろに、木が立っています。館の作品では、そこには低いしげみと遠い丘だけが見えます。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "歩く二人と、赤茶色の塔のあいだを見てみましょう。",
+    "遠くの丘の前に立つものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-1a3d6d35",
    "artId": "seurat-lighthouse-honfleur",
    "asset": "assets/art/1a3d6d358f2a.jpg",
@@ -4357,6 +9006,362 @@
    ]
   },
   {
+   "id": "v-36956d4e",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/36956d4e097b.jpg",
+   "sha256": "36956d4e097b272c2cb0c9159989ab4661e112bd8425360ad3baeb36b21471c9",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4818,
+     "y": 0.1272,
+     "w": 0.1388,
+     "h": 0.1672
+    }
+   ],
+   "evidence": {
+    "visual": "黒い帽子の三人のうち、左の人の服が青い。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "三人の服は、左から青、緑、うす紫になっています。",
+    "explanation": "この模写では、左の人の服が青です。館の作品では、左の人は赤い服を着ています。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "丘の下にすわる、三人を見てみましょう。",
+    "三人の服の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6d7bce20",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/6d7bce20879a.jpg",
+   "sha256": "6d7bce20879a9c2e5a90ec2d518fba1b333a6a1598c1edae71efa344e1e11ba1",
+   "width": 1426,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "金色の空に青と白の雲がうかび、黒い帽子の三人が赤、緑、うす紫の服ですわっている。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "左の台には器が六つのり、右下の人の白いターバンの上は青い。",
+    "explanation": "空の雲も、三人の服の色も、台の上の器の数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "空、三人の服、下の台の順に見てみましょう。",
+    "雲の形、服の色、器の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d7d3f303",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/d7d3f3037eb3.jpg",
+   "sha256": "d7d3f3037eb3ac22312762dfffb9d64a4337fb1d775975cad8a4d74cefde732a",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9201,
+     "y": 0.7094,
+     "w": 0.0337,
+     "h": 0.0211
+    }
+   ],
+   "evidence": {
+    "visual": "右下で台を持つ人の、白いターバンの上が赤い。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "ターバンのてっぺんの小さな丸い所に、青が見えません。",
+    "explanation": "この模写では、ターバンのてっぺんが赤です。館の作品では、同じ所が明るい青です。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "右下で台を運ぶ、ひげの人の頭を見てみましょう。",
+    "白いターバンのてっぺんの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e7f95133",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/e7f951338109.jpg",
+   "sha256": "e7f9513381097bb9f9e5b3c5140a11a1422e6f9028e1c12e711743e0182f0106",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4979,
+     "y": 0.765,
+     "w": 0.0947,
+     "h": 0.0367
+    }
+   ],
+   "evidence": {
+    "visual": "左の台の上の列に、大きな青い器がない。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "台の上の列で、左と右の小さな器のあいだが広くあいています。",
+    "explanation": "この模写では、台の器が五つです。館の作品では、上の列のまん中に大きな青い器があり、全部で六つです。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "画面の下で、二人が運ぶ左の台を見てみましょう。",
+    "台の上の器の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-ed395064",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/ed39506431b4.jpg",
+   "sha256": "ed39506431b4959f13d26bf48e8b7918d3e31f35a2c79d2974fb6e15d18d0c47",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2707,
+     "y": 0.0039,
+     "w": 0.2398,
+     "h": 0.0856
+    }
+   ],
+   "evidence": {
+    "visual": "左上の金色の空に、青と白のうずまく雲がない。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "帽子の人たちの上から丘の上まで、金色だけが続いています。",
+    "explanation": "この模写では、空の雲がなくなっています。館の作品では、うずをまいた青と白の雲が、金色の空にうかんでいます。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "画面のいちばん上を見てみましょう。",
+    "金色の空にあるものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-efd2199d",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/efd2199dda62.jpg",
+   "sha256": "efd2199dda62a173ce43a59c9291df77a711e0d0ed01da78d9c3c86bd2ef8afd",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2391,
+     "y": 0.3344,
+     "w": 0.0484,
+     "h": 0.0406
+    }
+   ],
+   "evidence": {
+    "visual": "左の赤い服の人が持つ棒の、先の黒い玉が大きい。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "黒い玉が、すぐ左の人のそでに、はっきり重なっています。",
+    "explanation": "この模写では、棒の先の玉が二倍ほどの大きさです。館の作品では、玉は小さく、そでにふれるくらいです。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "画面の左、まん中より少し上を見てみましょう。",
+    "黒く長い棒の、先の玉を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-17ebe85c",
+   "artId": "shunman-making-dolls",
+   "asset": "assets/art/17ebe85cbe3b.jpg",
+   "sha256": "17ebe85cbe3b2a407bf026d948df0c5884d8cc1d1b25cbba274c0d864c1c0bbd",
+   "width": 1622,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8637,
+     "y": 0.7433,
+     "w": 0.0364,
+     "h": 0.0528
+    }
+   ],
+   "evidence": {
+    "visual": "右の人の、右うでの丸い模様が、青ではなく赤い。",
+    "source": "クリーブランド美術館の作品画像（1922.175）",
+    "sourceUrl": "https://clevelandart.org/art/1922.175",
+    "altClue": "白い衣の上のほうに、赤い丸が目立ちます。",
+    "explanation": "この模写では、右うでの丸い模様が赤くなっています。館の作品では、右うでの丸い模様は青で、赤い花の模様は下のほうに集まっています。"
+   },
+   "hints": [
+    "1790年代、人形を作る宮中の女性たちをえがいた木版画です。着物の色と模様、部屋の飾りが見どころです。",
+    "黒い帽子の二人のうち、右の人を見てみましょう。",
+    "白い衣の、右うでの模様の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-22b008c3",
+   "artId": "shunman-making-dolls",
+   "asset": "assets/art/22b008c366d3.jpg",
+   "sha256": "22b008c366d3debbae76bb812fec28096637361746e52a266b692060733a236d",
+   "width": 1622,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "手前の二人のうち、左の人は、緑がかった灰色の衣を着ている。",
+    "source": "クリーブランド美術館の作品画像（1922.175）",
+    "sourceUrl": "https://clevelandart.org/art/1922.175",
+    "altClue": "左下のふすまの飾りは二つで、庭の木には細い枝が何本も立っています。",
+    "explanation": "衣の色も、ふすまの飾りの数も、庭の木の枝も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1790年代、人形を作る宮中の女性たちをえがいた木版画です。着物の色と模様、部屋の飾りが見どころです。",
+    "手前の二人と、奥の庭を見てみましょう。",
+    "衣の色と、ふすまの飾りの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2a06c704",
+   "artId": "shunman-making-dolls",
+   "asset": "assets/art/2a06c7042861.jpg",
+   "sha256": "2a06c704286194d3df8415bbe03d07d817e4a223a844a28eb8f6f68e84a9a3a5",
+   "width": 1622,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5203,
+     "y": 0.16,
+     "w": 0.0845,
+     "h": 0.1683
+    }
+   ],
+   "evidence": {
+    "visual": "庭の木の右がわに立つ、細長い枝がない。",
+    "source": "クリーブランド美術館の作品画像（1922.175）",
+    "sourceUrl": "https://clevelandart.org/art/1922.175",
+    "altClue": "太い幹の右が、広くあいています。",
+    "explanation": "この模写では、木の右がわの、長くのびた枝が消えています。館の作品では、幹の右に、上へのびる細い枝が何本も立っています。"
+   },
+   "hints": [
+    "1790年代、人形を作る宮中の女性たちをえがいた木版画です。着物の色と模様、部屋の飾りが見どころです。",
+    "柱の右の、庭の木を見てみましょう。",
+    "太い幹の右がわを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2d137f1c",
+   "artId": "shunman-making-dolls",
+   "asset": "assets/art/2d137f1c755c.jpg",
+   "sha256": "2d137f1c755c6f0d1712f22688d476df5a14774583d180e354ee65bfcf70b2fc",
+   "width": 1622,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5789,
+     "y": 0.7422,
+     "w": 0.2084,
+     "h": 0.2128
+    }
+   ],
+   "evidence": {
+    "visual": "手前の二人のうち、左の人の衣が紫色になっている。",
+    "source": "クリーブランド美術館の作品画像（1922.175）",
+    "sourceUrl": "https://clevelandart.org/art/1922.175",
+    "altClue": "松のような模様も、緑ではなく、こい紫に見えます。",
+    "explanation": "この模写では、左の人の衣が、紫色です。館の作品では、衣は緑がかった灰色で、こい緑の模様が散らばっています。"
+   },
+   "hints": [
+    "1790年代、人形を作る宮中の女性たちをえがいた木版画です。着物の色と模様、部屋の飾りが見どころです。",
+    "右下の、黒い帽子の二人を見てみましょう。",
+    "左の人の衣の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-844967c3",
+   "artId": "shunman-making-dolls",
+   "asset": "assets/art/844967c3c798.jpg",
+   "sha256": "844967c3c798beccda46936b2c0bbfbcac6bfc003935ceec15dfc4e00f9cd99f",
+   "width": 1622,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3662,
+     "y": 0.5867,
+     "w": 0.0493,
+     "h": 0.0367
+    }
+   ],
+   "evidence": {
+    "visual": "人形の手前の、十字の形の白いものがない。",
+    "source": "クリーブランド美術館の作品画像（1922.175）",
+    "sourceUrl": "https://clevelandart.org/art/1922.175",
+    "altClue": "小さな台の手前の床が、広くあいています。",
+    "explanation": "この模写では、床の、十字の形をした白いものが消えています。館の作品では、台の手前に、四角をつないだ十字の形の、白いものがあります。"
+   },
+   "hints": [
+    "1790年代、人形を作る宮中の女性たちをえがいた木版画です。着物の色と模様、部屋の飾りが見どころです。",
+    "三人の女性の間の床を見てみましょう。",
+    "人形の手前にならぶ、小さなものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-ec9280d3",
+   "artId": "shunman-making-dolls",
+   "asset": "assets/art/ec9280d3962b.jpg",
+   "sha256": "ec9280d3962b271a563ad28eb98ae950cbdaa5d3dfa608fe4d1393519517b611",
+   "width": 1622,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1732,
+     "y": 0.8789,
+     "w": 0.0376,
+     "h": 0.0806
+    }
+   ],
+   "evidence": {
+    "visual": "左下のふすまの、黄色い飾りが三つある。",
+    "source": "クリーブランド美術館の作品画像（1922.175）",
+    "sourceUrl": "https://clevelandart.org/art/1922.175",
+    "altClue": "柱の左に、同じ飾りが二つならんでいます。",
+    "explanation": "この模写では、ふすまの飾りが一つふえて、三つあります。館の作品では、飾りは、灰色の太い線をはさんで左右に一つずつ、二つです。"
+   },
+   "hints": [
+    "1790年代、人形を作る宮中の女性たちをえがいた木版画です。着物の色と模様、部屋の飾りが見どころです。",
+    "左下の、山の絵のあるふすまを見てみましょう。",
+    "黄色い輪のついた飾りの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-55eb972e",
    "artId": "song-bird-plum",
    "asset": "assets/art/55eb972e2922.jpg",
@@ -4713,6 +9718,184 @@
    ]
   },
   {
+   "id": "v-15ddfdb2",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/15ddfdb28575.jpg",
+   "sha256": "15ddfdb28575a1197991ea51185792f535819f9ceefd3b1e4793dc239d56a18a",
+   "width": 1800,
+   "height": 1624,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "屋根の上に小さな塔がならび、フジャスタはだいだい色の上着を着ている。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "赤い部屋には黒いふさが上に二つさがり、下に金の台が二つならぶ。",
+    "explanation": "屋根の塔も、上着の色も、部屋の飾りの数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "屋根の上、服、赤い部屋の順に見てみましょう。",
+    "塔の数、服の色、部屋の飾りを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-26d7c5e9",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/26d7c5e9ab2f.jpg",
+   "sha256": "26d7c5e9ab2f178d55099077224d0529f001179a3cf014786be50536b955fc67",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8139,
+     "y": 0.3725,
+     "w": 0.0617,
+     "h": 0.0961
+    }
+   ],
+   "evidence": {
+    "visual": "赤い部屋の上から、黒いふさが三つさがっている。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "二つのふさのまん中に、もう一つ、ひものかざりのないふさがあります。",
+    "explanation": "この模写では、黒いふさが一つ多くなっています。館の作品では、部屋の上のふさは左右に二つで、まん中は赤い壁だけです。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "右の赤い部屋の、上の方を見てみましょう。",
+    "上からさがる黒いふさの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2b1e77dd",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/2b1e77dd4a6f.jpg",
+   "sha256": "2b1e77dd4a6f7fa8c4dfae04316f3213dc6af554601cdc66587f93ea17cb9be6",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4367,
+     "y": 0.5382,
+     "w": 0.1839,
+     "h": 0.1287
+    }
+   ],
+   "evidence": {
+    "visual": "フジャスタの上着が緑色になっている。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "服の中で、だいだい色の広い面が見えません。",
+    "explanation": "この模写では、上着が緑です。館の作品では、あざやかなだいだい色の上着です。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "画面のまん中に立つ人を見てみましょう。",
+    "上着の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-97589487",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/97589487d44d.jpg",
+   "sha256": "97589487d44db64dbfba82f44075aecfa02fc6f1d8ca7b4126c571f509972ef0",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.18,
+     "y": 0.2654,
+     "w": 0.0522,
+     "h": 0.0517
+    }
+   ],
+   "evidence": {
+    "visual": "左の建物の屋根の帯で、花の一つが青い。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "同じ帯の、ほかの花びらは桃色です。",
+    "explanation": "この模写では、右から二つめの花の花びらが青です。館の作品では、花びらは桃色で、青いのはまん中だけです。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "左の建物の、白い帯の模様を見てみましょう。",
+    "帯にならぶ花の、花びらの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b5bfa14f",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/b5bfa14f572c.jpg",
+   "sha256": "b5bfa14f572c7f42e8db1f8a95f6f0c769fe55946cc414a479a5f006ddffbaa4",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5433,
+     "y": 0.0111,
+     "w": 0.1789,
+     "h": 0.2352
+    }
+   ],
+   "evidence": {
+    "visual": "右の建物の屋根の左の方に、丸い屋根の小さな塔がない。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "大きな丸屋根の左に、空と暗い丘だけが見えています。",
+    "explanation": "この模写では、右の建物の小さな塔が一つなくなっています。館の作品では、大きな丸屋根の左に、金の飾りをのせた小さな塔が立っています。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "建物の屋根の上を見てみましょう。",
+    "右の建物の、丸い屋根の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-cd781f1f",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/cd781f1f4f68.jpg",
+   "sha256": "cd781f1f4f68bf05549ea6e177cd3c40992a687266de9e5fabb89cab0e9fd54f",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7506,
+     "y": 0.8565,
+     "w": 0.0644,
+     "h": 0.0973
+    }
+   ],
+   "evidence": {
+    "visual": "赤い部屋の下の方で、金の台が一つしかない。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "細い口の水さしの左に、赤い面が広くあいています。",
+    "explanation": "この模写では、右の金の台がなくなっています。館の作品では、同じ形の金の台が二つ、となり合っています。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "赤い部屋の、ゆかに近い所を見てみましょう。",
+    "水さしの左にならぶ金の器を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
    "id": "v-167cc18f",
    "artId": "unicorn-rests-garden",
    "asset": "assets/art/167cc18f7cc9.jpg",
@@ -5066,6 +10249,184 @@
     "1796年ごろの木版画です。夏の夜の蛍狩りに、うちわや小さな道具がいくつも出てきます。",
     "立っている女の人と男の子を、大きくして見てみましょう。",
     "髪にさした長いかんざしと、男の子が手にさげたものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-1aa40415",
+   "artId": "vermeer-lady-writing",
+   "asset": "assets/art/1aa40415f7b6.jpg",
+   "sha256": "1aa40415f7b6ba5673b61a7dfe6ba129a24ca945dc64c27531b2b6ba85a567d6",
+   "width": 1576,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5451,
+     "y": 0.335,
+     "w": 0.0895,
+     "h": 0.0617
+    }
+   ],
+   "evidence": {
+    "visual": "頭の右がわのリボンが、赤い色をしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1962.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46437",
+    "altClue": "頭の上や左のリボンは白いのに、右だけ色がちがいます。",
+    "explanation": "この模写では、右のリボンが赤です。館の作品では、白く光る、うすい色のリボンです。"
+   },
+   "hints": [
+    "1665年ごろの、手紙を書く人の絵です。暗い部屋の中で、光の当たる小さなものに気をつけます。",
+    "女の人の髪を見てみましょう。",
+    "髪にむすんだリボンの色を、一つずつ、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-3b806f11",
+   "artId": "vermeer-lady-writing",
+   "asset": "assets/art/3b806f116cc5.jpg",
+   "sha256": "3b806f116cc5fb1bfa45f5f057851dac46183a05ce1300107e65ae5adadebea8",
+   "width": 1576,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8972,
+     "y": 0.5072,
+     "w": 0.0812,
+     "h": 0.0856
+    }
+   ],
+   "evidence": {
+    "visual": "いすの背の、右がわのかざりがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1962.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46437",
+    "altClue": "いすの背の上に出ているのは、左の一つだけです。",
+    "explanation": "この模写では、右のかざりがなくなっています。館の作品では、いすの背の左右に、ほりもののようなかざりが立っています。"
+   },
+   "hints": [
+    "1665年ごろの、手紙を書く人の絵です。暗い部屋の中で、光の当たる小さなものに気をつけます。",
+    "女の人のうしろにあるいすを見てみましょう。",
+    "いすの背の上を、左右とも、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b67d0cdf",
+   "artId": "vermeer-lady-writing",
+   "asset": "assets/art/b67d0cdf26e7.jpg",
+   "sha256": "b67d0cdf26e7b2afc42c8d39dedb955d2f455e58cb9681ac15438531dbd03691",
+   "width": 1576,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5635,
+     "y": 0.4728,
+     "w": 0.165,
+     "h": 0.2233
+    }
+   ],
+   "evidence": {
+    "visual": "上着の、こちら側のふくらんだそでが青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1962.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46437",
+    "altClue": "毛皮をはさんで、上着のほかの所と色がそろっていません。",
+    "explanation": "この模写では、手前のそでが青です。館の作品では、そでも上着も、同じ黄色です。"
+   },
+   "hints": [
+    "1665年ごろの、手紙を書く人の絵です。暗い部屋の中で、光の当たる小さなものに気をつけます。",
+    "女の人の上着を見てみましょう。",
+    "ふくらんだそでの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-dacebb4d",
+   "artId": "vermeer-lady-writing",
+   "asset": "assets/art/dacebb4db21f.jpg",
+   "sha256": "dacebb4db21f23693104db08eece5e680e0089f556d6ed0b2f951511156d7ac3",
+   "width": 1576,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4283,
+     "y": 0.3839,
+     "w": 0.0387,
+     "h": 0.0533
+    }
+   ],
+   "evidence": {
+    "visual": "頭の左がわに、白いリボンがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1962.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46437",
+    "altClue": "ひたいの左は、すぐ暗い壁になっています。",
+    "explanation": "この模写では、左のリボンがなくなっています。館の作品では、ひたいの左に、白いリボンが二つに分かれて見えます。"
+   },
+   "hints": [
+    "1665年ごろの、手紙を書く人の絵です。暗い部屋の中で、光の当たる小さなものに気をつけます。",
+    "女の人のひたいのまわりを見てみましょう。",
+    "髪にむすんだリボンの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e8f02324",
+   "artId": "vermeer-lady-writing",
+   "asset": "assets/art/e8f02324523e.jpg",
+   "sha256": "e8f02324523e8da2a830f3dcc4b319d332e201be42756749adf15e18d18a4459",
+   "width": 1576,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5266,
+     "y": 0.5289,
+     "w": 0.0298,
+     "h": 0.0278
+    }
+   ],
+   "evidence": {
+    "visual": "えりの白い毛皮に、黒いはん点が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1962.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46437",
+    "altClue": "そでの左上のあたりで、はん点とはん点のあいだがつまっています。",
+    "explanation": "この模写では、胸の毛皮に、はん点が一つふえています。館の作品では、そこは広く白い毛皮です。"
+   },
+   "hints": [
+    "1665年ごろの、手紙を書く人の絵です。暗い部屋の中で、光の当たる小さなものに気をつけます。",
+    "胸の前の、白い毛皮のふちを見てみましょう。",
+    "黒いはん点の並びを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-eb43c643",
+   "artId": "vermeer-lady-writing",
+   "asset": "assets/art/eb43c643ceaf.jpg",
+   "sha256": "eb43c643ceaf45aad05d4c8c2c1557af86197f351705d0e3f2cc13bde782091b",
+   "width": 1576,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "上着のそでは黄色く、いすの背の上には、二つのかざりがある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1962.10.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/46437",
+    "altClue": "髪のリボンは、白っぽいものばかりです。",
+    "explanation": "そでの色も、いすのかざりも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1665年ごろの、手紙を書く人の絵です。暗い部屋の中で、光の当たる小さなものに気をつけます。",
+    "女の人の服と、うしろのいすを見てみましょう。",
+    "そでの色と、いすの背のかざりを、館の画像と比べてみましょう。"
    ]
   },
   {

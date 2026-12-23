@@ -1,0 +1,863 @@
+{
+ "schemaVersion": 1,
+ "artworks": [
+  {
+   "id": "chardin-house-of-cards",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1937.1.90",
+   "titles": {
+    "ja": "トランプの家",
+    "original": "The House of Cards"
+   },
+   "artist": {
+    "ja": "ジャン・シメオン・シャルダン",
+    "original": "Jean Siméon Chardin",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1699,
+    "died": 1779,
+    "country": "フランス"
+   },
+   "date": {
+    "text": "1737年ごろ",
+    "from": 1737,
+    "to": 1737,
+    "certainty": "館の記録では「おそらく1737年」"
+   },
+   "medium": "油彩",
+   "technique": "落ち着いた色を重ね、カードの白と布の緑をきわだたせる",
+   "support": "カンヴァス",
+   "movement": "フランスの風俗画",
+   "dimensions": {
+    "h": 82.2,
+    "w": 66.0,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "下のほう、机のわくに、こげ茶の字で「J. Chardin」",
+   "place": "不明",
+   "hitokoto": "そうっと、そうっと。息をとめて、つぎのカードを立てます。",
+   "highlights": [
+    {
+     "title": "立てたカード",
+     "text": "折り目をつけたカードが、机のはしに並んで立っています。赤いひし形や黒いしるしが、すきまからのぞきます。",
+     "region": {
+      "x": 0.0,
+      "y": 0.6389,
+      "w": 0.2189,
+      "h": 0.15
+     }
+    },
+    {
+     "title": "しずかな横顔",
+     "text": "目をふせて、手もとだけを見ています。ほおの赤みが、暗い背景の前で明るく見えます。",
+     "region": {
+      "x": 0.4378,
+      "y": 0.1833,
+      "w": 0.2502,
+      "h": 0.2444
+     }
+    },
+    {
+     "title": "あいた引き出し",
+     "text": "手前の引き出しから、絵のあるカードと白いカードが顔を出しています。",
+     "region": {
+      "x": 0.1008,
+      "y": 0.8167,
+      "w": 0.3822,
+      "h": 0.1556
+     }
+    }
+   ],
+   "detail": {
+    "composition": "少年を右に大きく、立てたカードを左の下に置く。のばした腕が、その二つをつなぐ。",
+    "color": "茶色と灰色の画面に、机の布の青緑と、カードの白がうかぶ。",
+    "iconography": "少年が、折ったカードを机に立てて遊んでいる。机の上には、まるく平たいものや小さな札もある。",
+    "history": "館の記録は、制作の年を「おそらく1737年」としている。",
+    "provenance": "1774年までにロシアのエカチェリーナ2世が所有。1931年にアンドリュー・メロンが購入し、1937年に館へ寄贈。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "館の来歴の注によると、エルミタージュの古い目録では、羽根つきの羽を持つ少女の絵が、この絵の一つ前の番号にのっている。",
+    "bibliography": "Pierre Rosenberg, \"Chardin, 1699-1779\" (1979), p. 234, no. 72。館の来歴の注からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 97（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/97",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Andrew W. Mellon Collection"
+   },
+   "image": {
+    "path": "assets/art/59a4795ad109.jpg",
+    "width": 1439,
+    "height": 1800,
+    "sha256": "59a4795ad109d6dcf8589b3b6d85ed6033980077071f36e11eaf2b458635dd3e",
+    "sourceUrl": "https://api.nga.gov/iiif/f6e10702-e32f-4517-9147-ee0df032d0f0/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "a23dc16023d679087d3e50261f4127eac5e8675f3ac60b92aa38b84308f9701e"
+   },
+   "tags": [
+    "少年",
+    "トランプ",
+    "机",
+    "引き出し",
+    "横顔",
+    "室内",
+    "リボン"
+   ],
+   "palette": [
+    "#433e31",
+    "#554b37",
+    "#392a19",
+    "#744721",
+    "#a17f54",
+    "#ceb38b"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "dehooch-dutch-courtyard",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1937.1.56",
+   "titles": {
+    "ja": "オランダの中庭",
+    "original": "A Dutch Courtyard"
+   },
+   "artist": {
+    "ja": "ピーテル・デ・ホーホ",
+    "original": "Pieter de Hooch",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1629,
+    "died": "不明",
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1658〜1660年",
+    "from": 1658,
+    "to": 1660,
+    "certainty": "館の記録による"
+   },
+   "medium": "油彩",
+   "technique": "れんがや板の一つ一つを、細かい筆で描き分ける",
+   "support": "カンヴァス",
+   "movement": "オランダの風俗画",
+   "dimensions": {
+    "h": 69.5,
+    "w": 60.0,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "不明",
+   "place": "オランダの中庭",
+   "hitokoto": "晴れた日の中庭。テーブルをかこんで、ひと休みしています。",
+   "highlights": [
+    {
+     "title": "テーブルの三人",
+     "text": "細いパイプをくわえた人、よろいの胸当てをつけた人、立ってグラスを口に運ぶ女の人がいます。",
+     "region": {
+      "x": 0.1223,
+      "y": 0.5111,
+      "w": 0.4118,
+      "h": 0.4
+     }
+    },
+    {
+     "title": "小さな女の子",
+     "text": "白いずきんの女の子が、両手で何かを大事そうに持っています。",
+     "region": {
+      "x": 0.7819,
+      "y": 0.6889,
+      "w": 0.1544,
+      "h": 0.2722
+     }
+    },
+    {
+     "title": "へいの向こうの塔",
+     "text": "板べいの上に、遠くの塔が見えます。広い空が、せまい庭を明るくしています。",
+     "region": {
+      "x": 0.0386,
+      "y": 0.4139,
+      "w": 0.0837,
+      "h": 0.1222
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左に人の集まり、右に小さな女の子を置き、まん中はあけて、奥の戸口へ目をみちびく。",
+    "color": "れんがと赤いスカート、赤い板戸が、青い空と青い前かけに引き立つ。",
+    "iconography": "飲みものとパイプを楽しむ人たちと、給仕するように立つ女の人。右の子は、手に小さなうつわを持っている。",
+    "history": "館の記録は、1658年から1660年の作としている。",
+    "provenance": "1820年にアムステルダムで売り立て。1842年までにロンドンのライオネル・ド・ロスチャイルドが購入。1924年にアンドリュー・メロンへ渡り、1937年に館へ寄贈。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "John Smith, \"A Catalogue Raisonné of the Works of the Most Eminent Dutch, Flemish and French Painters\" (1829-1842), 9: 573, no. 30。館の来歴の注からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 63（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/63",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Andrew W. Mellon Collection"
+   },
+   "image": {
+    "path": "assets/art/99f3d54cc4e8.jpg",
+    "width": 1554,
+    "height": 1800,
+    "sha256": "99f3d54cc4e85b69e01278b5057b64f5474c1ffe30ec7ff9d881d4292a0a0f95",
+    "sourceUrl": "https://api.nga.gov/iiif/1a1caf2d-5284-4849-9873-4560341a4b25/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "88c9a6c8b926872deb0dfbabffdcc5632770ffdd8c205c9becf9d213c4d467cf"
+   },
+   "tags": [
+    "中庭",
+    "れんが",
+    "塔",
+    "女の子",
+    "パイプ",
+    "赤いスカート",
+    "青い空"
+   ],
+   "palette": [
+    "#633c1b",
+    "#a08258",
+    "#765c39",
+    "#b8c6c7",
+    "#8baabf",
+    "#2b1d11"
+   ],
+   "hue": "赤",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "vermeer-lady-writing",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1962.10.1",
+   "titles": {
+    "ja": "手紙を書く女",
+    "original": "A Lady Writing"
+   },
+   "artist": {
+    "ja": "ヨハネス・フェルメール",
+    "original": "Johannes Vermeer",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1632,
+    "died": 1675,
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1665年ごろ",
+    "from": 1665,
+    "to": 1665,
+    "certainty": "館の記録では「1665年ごろ」"
+   },
+   "medium": "油彩",
+   "technique": "光の当たる所を明るい点で、かげをやわらかなぼかしで描く",
+   "support": "カンヴァス",
+   "movement": "オランダの風俗画",
+   "dimensions": {
+    "h": 45.0,
+    "w": 39.9,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左の中ほど、壁の絵の額ぶちに「IVMEER」（IVMは組み文字）",
+   "place": "不明",
+   "hitokoto": "書く手をふと止めて、こちらを見ています。だれへの手紙でしょう。",
+   "highlights": [
+    {
+     "title": "こちらを見る顔",
+     "text": "髪に白いリボン、耳に光る玉。光のほうから、やさしいまなざしを向けています。",
+     "region": {
+      "x": 0.4315,
+      "y": 0.3111,
+      "w": 0.203,
+      "h": 0.2
+     }
+    },
+    {
+     "title": "羽根のペン",
+     "text": "紙の上に、白い羽根のペンを持つ手があります。机には、光る玉のかざりも置かれています。",
+     "region": {
+      "x": 0.1618,
+      "y": 0.55,
+      "w": 0.2538,
+      "h": 0.1389
+     }
+    },
+    {
+     "title": "毛皮のふち",
+     "text": "黄色い上着のふちは、黒いはん点のある白い毛皮です。",
+     "region": {
+      "x": 0.3807,
+      "y": 0.45,
+      "w": 0.3109,
+      "h": 0.3056
+     }
+    }
+   ],
+   "detail": {
+    "composition": "机と腕が左から右へ流れ、女の人の顔で止まる。上の左には、暗い大きな絵がかかる。",
+    "color": "黄色い上着と、机の青い布。暗い部屋の中で、この二つの色が光を受ける。",
+    "iconography": "手紙を書いていた人が、顔を上げた場面。机には、小さなかざり箱と、インクの道具らしいものがある。",
+    "history": "館の記録は、1665年ごろの作としている。",
+    "provenance": "1696年にアムステルダムで売り立て。1907年にJ. ピアポント・モルガンが購入。1946年からヘイヴマイヤー家が持ち、1962年に館へ寄贈。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "John Michael Montias, \"Vermeer and His Milieu: A Web of Social History\" (1989), pp. 363-364, doc. 439。館の来歴の注からの抜粋。"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 46437（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/46437",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of Harry Waldron Havemeyer and Horace Havemeyer, Jr., in memory of their father, Horace Havemeyer"
+   },
+   "image": {
+    "path": "assets/art/dddfae8c3697.jpg",
+    "width": 1576,
+    "height": 1800,
+    "sha256": "dddfae8c3697cd473c896db27819dcedbb4cbff094ae3fd4811040ebc1565803",
+    "sourceUrl": "https://api.nga.gov/iiif/ea55879e-57f1-494d-9043-6dedb384bdc8/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "146049ecd72384376b84232a61e01eda058cdee80225e4578da0e94dc68bd1a5"
+   },
+   "tags": [
+    "手紙",
+    "羽根のペン",
+    "黄色い上着",
+    "白い毛皮",
+    "リボン",
+    "青い布",
+    "室内"
+   ],
+   "palette": [
+    "#101411",
+    "#242015",
+    "#3f3830",
+    "#514a41",
+    "#b8b49c",
+    "#868069"
+   ],
+   "hue": "黄",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "deheem-vase-of-flowers",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1961.6.1",
+   "titles": {
+    "ja": "花瓶の花",
+    "original": "Vase of Flowers"
+   },
+   "artist": {
+    "ja": "ヤン・ダーフィツゾーン・デ・ヘーム",
+    "original": "Jan Davidsz de Heem",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1606,
+    "died": "不明",
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1660年ごろ",
+    "from": 1660,
+    "to": 1660,
+    "certainty": "館の記録では「1660年ごろ」"
+   },
+   "medium": "油彩",
+   "technique": "花びらのふちや虫の足まで、細い筆でくっきり描く",
+   "support": "カンヴァス",
+   "movement": "オランダの花の静物画",
+   "dimensions": {
+    "h": 69.6,
+    "w": 56.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左下の石の台に「J.D. De Heem f.」",
+   "place": "不明",
+   "hitokoto": "花も、麦も、豆も、虫も。季節がひとつの花瓶に集まりました。",
+   "highlights": [
+    {
+     "title": "まっ白な大きな花",
+     "text": "こまかく切れた花びらが、暗い背景の前で光ります。くきの近くには、毛虫もいます。",
+     "region": {
+      "x": 0.4172,
+      "y": 0.0472,
+      "w": 0.2702,
+      "h": 0.1917
+     }
+    },
+    {
+     "title": "台の上のかたつむり",
+     "text": "石の台のはしを、しまのからのかたつむりが進んでいます。",
+     "region": {
+      "x": 0.0581,
+      "y": 0.8333,
+      "w": 0.1163,
+      "h": 0.0611
+     }
+    },
+    {
+     "title": "ガラスにうつる窓",
+     "text": "丸い花瓶のガラスに、明るい窓のかたちがうつっています。",
+     "region": {
+      "x": 0.3865,
+      "y": 0.7278,
+      "w": 0.0787,
+      "h": 0.0528
+     }
+    }
+   ],
+   "detail": {
+    "composition": "花瓶をまん中に置き、花を上や横へ大きく広げる。長い麦のくきが、曲がりながら手前へたれる。",
+    "color": "黒に近い背景に、白と赤の花が強くうかび、青い花と緑の葉があいだをつなぐ。",
+    "iconography": "花のほかに、麦、さやの豆、黒いちご、チョウ、かたつむり、トカゲのような小さな生きものがいる。",
+    "history": "館の記録は、1660年ごろの作としている。",
+    "provenance": "ロンドンのライオネル・ド・ロスチャイルドから家族へ受けつがれ、1947年に売却。1961年に館が購入。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 46097（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/46097",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Andrew W. Mellon Fund"
+   },
+   "image": {
+    "path": "assets/art/c4a0d2a9c7db.jpg",
+    "width": 1462,
+    "height": 1800,
+    "sha256": "c4a0d2a9c7db8f766a5224b701c9145512f4345d6ec23186fa55666db885aa13",
+    "sourceUrl": "https://api.nga.gov/iiif/bfc54c5f-a5ea-4aca-9e8e-e2ff169c48b5/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "3c0f100c81a59d9e99710e4468577491c5c0b1dff72cf15df64a23a579080800"
+   },
+   "tags": [
+    "花束",
+    "白い花",
+    "赤い花",
+    "チョウ",
+    "かたつむり",
+    "麦",
+    "ガラスの花瓶"
+   ],
+   "palette": [
+    "#211b15",
+    "#3a2d21",
+    "#504b39",
+    "#89392b",
+    "#84745f",
+    "#bcb49d"
+   ],
+   "hue": "黒",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "heda-banquet-mince-pie",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1991.87.1",
+   "titles": {
+    "ja": "ミンスパイのある食卓",
+    "original": "Banquet Piece with Mince Pie"
+   },
+   "artist": {
+    "ja": "ウィレム・クラースゾーン・ヘダ",
+    "original": "Willem Claesz Heda",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1594,
+    "died": 1680,
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1635年",
+    "from": 1635,
+    "to": 1635,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "金属、ガラス、布の光り方を、少ない色で描き分ける",
+   "support": "カンヴァス",
+   "movement": "オランダの静物画",
+   "dimensions": {
+    "h": 106.7,
+    "w": 111.1,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下、テーブルクロスのはしに「.HEDA.1635.」",
+   "place": "不明",
+   "hitokoto": "ごちそうのあと。たおれた器まで、しずかに光っています。",
+   "highlights": [
+    {
+     "title": "金色のふたつきの器",
+     "text": "ふたの上に、小さな像が立っています。灰色の画面で、いちばんあたたかい色です。",
+     "region": {
+      "x": 0.3333,
+      "y": 0.0345,
+      "w": 0.1472,
+      "h": 0.299
+     }
+    },
+    {
+     "title": "むきかけのレモン",
+     "text": "皮がくるりと長くたれて、机のふちからこぼれています。",
+     "region": {
+      "x": 0.0556,
+      "y": 0.5089,
+      "w": 0.1028,
+      "h": 0.1495
+     }
+    },
+    {
+     "title": "食べかけのパイ",
+     "text": "大きな皿の上に、中身の見えるパイが残っています。題にあるミンスパイです。",
+     "region": {
+      "x": 0.4639,
+      "y": 0.4284,
+      "w": 0.3278,
+      "h": 0.092
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左に背の高い水さしと器を集め、右へ低くなっていく。白い布が、暗い机の前に大きくたれる。",
+    "color": "灰色と茶色をおもにして、金色の器、黄色いレモン、パンの色を少しだけ置く。",
+    "iconography": "パイ、パン、レモン、オリーブ、カキが並び、器やグラスがたおれている。食事のあとのように見える。",
+    "history": "布のはしに、画家の名と1635年の年記がある。",
+    "provenance": "オランダの個人の所蔵をへて、1990年にパリで売り立てに出る。1991年に館が購入。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 72869（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/72869",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Patrons' Permanent Fund"
+   },
+   "image": {
+    "path": "assets/art/1ccd460f35e1.jpg",
+    "width": 1800,
+    "height": 1739,
+    "sha256": "1ccd460f35e141af94090996fe84b29a3701cd67fe92e76d0927e0249e1bf187",
+    "sourceUrl": "https://api.nga.gov/iiif/0331bb3f-90d2-4fe8-a079-57315ac929a6/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "361c958e09da9c7edfc1370b91fc2120bdb608ffaa85e186fd15af848cd14288"
+   },
+   "tags": [
+    "食卓",
+    "パイ",
+    "レモン",
+    "金色の器",
+    "白い布",
+    "ガラス",
+    "ろうそく"
+   ],
+   "palette": [
+    "#321e1a",
+    "#827156",
+    "#9a8869",
+    "#584534",
+    "#b1a38d",
+    "#cac1b0"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "jan-brueghel-river-landscape",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "2000.4.1",
+   "titles": {
+    "ja": "川の風景",
+    "original": "River Landscape"
+   },
+   "artist": {
+    "ja": "ヤン・ブリューゲル（父）",
+    "original": "Jan Brueghel the Elder",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1568,
+    "died": 1625,
+    "country": "フランドル"
+   },
+   "date": {
+    "text": "1607年",
+    "from": 1607,
+    "to": 1607,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "なめらかな銅の板に、木の葉や小さな人を細い筆で描く",
+   "support": "銅の板",
+   "movement": "フランドルの風景画",
+   "dimensions": {
+    "h": 20.7,
+    "w": 32.1,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "左下に「BRVEGHEL 1607」",
+   "place": "不明",
+   "hitokoto": "小さな銅の板の中に、川の一日がまるごと入っています。",
+   "highlights": [
+    {
+     "title": "馬も人ものせる船",
+     "text": "右の船には、馬と、たくさんの人が乗りこんでいます。",
+     "region": {
+      "x": 0.6722,
+      "y": 0.6061,
+      "w": 0.2556,
+      "h": 0.2814
+     }
+    },
+    {
+     "title": "岸に立つ人たち",
+     "text": "白いえりの女の人たちと、小さな子、小さな犬が、岸に集まっています。",
+     "region": {
+      "x": 0.0,
+      "y": 0.7446,
+      "w": 0.1444,
+      "h": 0.1818
+     }
+    },
+    {
+     "title": "青くかすむ塔",
+     "text": "木のあいだに、遠くの高い塔が、うすい青で描かれています。",
+     "region": {
+      "x": 0.1083,
+      "y": 0.1688,
+      "w": 0.1,
+      "h": 0.2294
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左に高い木と岸、右に広い川と空を置く。船がだんだん小さくなり、遠さを感じさせる。",
+    "color": "手前は茶色、中ほどは緑、遠くは青へと、色が変わっていく。",
+    "iconography": "船で川をわたる人や動物、岸で待つ人、水鳥、空の鳥が、細かく描かれている。",
+    "history": "左下に、画家の名と1607年の年記がある。",
+    "provenance": "イギリスのチャンドス公爵の家に伝わり、2000年に館が購入。どの公爵が最初に持っていたかは分かっていない。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 111124（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/111124",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Patrons' Permanent Fund and Nell and Robert Weidenhammer Fund"
+   },
+   "image": {
+    "path": "assets/art/f662c3c3e2e4.jpg",
+    "width": 1800,
+    "height": 1155,
+    "sha256": "f662c3c3e2e4fb9c748cb44dc06a67faf6285ac0d05241fbacc53a2212a563db",
+    "sourceUrl": "https://api.nga.gov/iiif/0ef454d7-7988-4044-81e3-38daf8dbf70e/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "2183ff31cda262e07d0a0b4627ea8842d39e399465a71e7d7475471f79eaf468"
+   },
+   "tags": [
+    "川",
+    "船",
+    "水鳥",
+    "木",
+    "塔",
+    "馬",
+    "青い空"
+   ],
+   "palette": [
+    "#353319",
+    "#575c3e",
+    "#757c64",
+    "#7190a0",
+    "#366d8a",
+    "#b3b6a7"
+   ],
+   "hue": "青",
+   "updatedOn": "2026-12-23"
+  }
+ ]
+}

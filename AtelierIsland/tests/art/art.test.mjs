@@ -5,11 +5,11 @@ const data = loadData(), works = data.artworks.artworks, vars = data.variants.va
 const of = a => vars.filter(v => v.artId === a.id);
 const strings = (o, out = []) => { if (typeof o === 'string') out.push(o); else if (o && typeof o === 'object') Object.values(o).forEach(v => strings(v, out)); return out; };
 
-test('三十作品の台帳がそろい、必要な項目が埋まっている', () => {
+test('六十作品の台帳がそろい、必要な項目が埋まっている', () => {
   assert.equal(data.artworks.schemaVersion, 1); assert.equal(data.variants.schemaVersion, 1);
-  assert.equal(works.length, 30);
-  assert.equal(new Set(works.map(a => a.id)).size, 30);
-  assert.equal(new Set(works.map(a => a.museum + a.accession)).size, 30);
+  assert.equal(works.length, 60);
+  assert.equal(new Set(works.map(a => a.id)).size, 60);
+  assert.equal(new Set(works.map(a => a.museum + a.accession)).size, 60);
   const top = ['id', 'museum', 'accession', 'titles', 'artist', 'date', 'medium', 'technique', 'support', 'movement', 'dimensions', 'signature', 'place', 'hitokoto', 'highlights', 'detail', 'sources', 'rights', 'image', 'tags', 'palette', 'hue', 'updatedOn'];
   const sub = {titles: ['ja', 'original'], artist: ['ja', 'original', 'aliases', 'born', 'died', 'country'], date: ['text', 'from', 'to', 'certainty'], dimensions: ['h', 'w', 'd', 'unit'],
     detail: ['composition', 'color', 'iconography', 'history', 'provenance', 'exhibitions', 'conservation', 'comparisons', 'bibliography'],

@@ -1,0 +1,37 @@
+{
+ "avercamp-scene-on-ice": [
+  "animal",
+  "people",
+  "stone"
+ ],
+ "canaletto-grand-canal-entrance": [
+  "sea",
+  "stone",
+  "animal",
+  "people"
+ ],
+ "monet-woman-parasol": [
+  "field",
+  "flower",
+  "child",
+  "people"
+ ],
+ "renoir-pont-neuf": [
+  "bridge",
+  "sea",
+  "people",
+  "stone",
+  "animal"
+ ],
+ "manet-railway": [
+  "people",
+  "child",
+  "animal",
+  "book",
+  "food"
+ ],
+ "leyster-self-portrait": [
+  "people",
+  "craft"
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "schemaVersion": 1,
+ "artworks": [
+  {
+   "id": "pissarro-boulevard-italiens",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1963.10.198",
+   "titles": {
+    "ja": "イタリアン大通り、朝、陽光",
+    "original": "Boulevard des Italiens, Morning, Sunlight"
+   },
+   "artist": {
+    "ja": "カミーユ・ピサロ",
+    "original": "Camille Pissarro",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1830,
+    "died": 1903,
+    "country": "フランス"
+   },
+   "date": {
+    "text": "1897年",
+    "from": 1897,
+    "to": 1897,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "短い筆のあとを重ねて、人や馬車を小さな色のかたまりで描く",
+   "support": "カンヴァス",
+   "movement": "印象派",
+   "dimensions": {
+    "h": 73.2,
+    "w": 92.1,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に「C.Pissarro.97」",
+   "place": "フランス、パリ",
+   "hitokoto": "朝の大通りは、馬車と人でいっぱい。上から見おろすと、街の音まで聞こえてきそうです。",
+   "highlights": [
+    {
+     "title": "二階にも人がいる馬車",
+     "text": "緑の乗り合い馬車の屋根の上に、お客さんがぎっしり。二頭の白い馬が引いています。",
+     "region": {
+      "x": 0.2472,
+      "y": 0.6463,
+      "w": 0.2222,
+      "h": 0.3336
+     }
+    },
+    {
+     "title": "丸い屋根の塔",
+     "text": "歩道に立つ、緑の丸い屋根の塔。赤い色が、灰色の街の中で目をひきます。",
+     "region": {
+      "x": 0.8889,
+      "y": 0.4517,
+      "w": 0.0833,
+      "h": 0.278
+     }
+    },
+    {
+     "title": "小さな人かげ",
+     "text": "近くで見ると、人はほんの数回の筆のあと。それでも、歩いているように見えます。",
+     "region": {
+      "x": 0.7722,
+      "y": 0.7992,
+      "w": 0.1833,
+      "h": 0.1876
+     }
+    }
+   ],
+   "detail": {
+    "composition": "高い所から大通りを見おろす。馬車が行きかう道を左に、人の歩く歩道を右に置き、奥を建物でふさぐ。",
+    "color": "灰色と青緑の街に、馬車の車輪や看板の赤と黄が点々と散る。",
+    "iconography": "乗り合い馬車、荷馬車、買い物や散歩の人びとが、同じ画面に入っている。",
+    "history": "1897年の作品。館の記録では、画家はこの年の5月に画商へ売っている。",
+    "provenance": "1897年に画家から画商デュラン=リュエルへ。ベルリン、ロンドン、ニューヨークの持ち主をへて、1963年にチェスター・デールの遺贈で館に入った。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 46673（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/46673",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Chester Dale Collection"
+   },
+   "image": {
+    "path": "assets/art/f64f8188052b.jpg",
+    "width": 1800,
+    "height": 1439,
+    "sha256": "f64f8188052ba888178655ff795081e994d1c692f89420a5ad14abf66b840f26",
+    "sourceUrl": "https://api.nga.gov/iiif/1921981a-82c4-46ee-8cec-185aa18e2538/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "6218cc58015b88cf64a717bde5e36cbf9da2eee8bdacb44a9ffd9525bd85796f"
+   },
+   "tags": [
+    "大通り",
+    "馬車",
+    "白い馬",
+    "街路樹",
+    "人ごみ",
+    "朝の光",
+    "パリ"
+   ],
+   "palette": [
+    "#9f9e88",
+    "#787868",
+    "#8d8b78",
+    "#63665a",
+    "#b6b199",
+    "#495049"
+   ],
+   "hue": "青",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "gogh-roses",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1991.67.1",
+   "titles": {
+    "ja": "ばら",
+    "original": "Roses"
+   },
+   "artist": {
+    "ja": "フィンセント・ファン・ゴッホ",
+    "original": "Vincent van Gogh",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1853,
+    "died": 1890,
+    "country": "オランダ"
+   },
+   "date": {
+    "text": "1890年",
+    "from": 1890,
+    "to": 1890,
+    "certainty": "館の記録による"
+   },
+   "medium": "油彩",
+   "technique": "絵の具をあつく置き、背景はななめの線、花びらはうずまく線で描き分ける",
+   "support": "カンヴァス",
+   "movement": "ポスト印象派",
+   "dimensions": {
+    "h": 71.0,
+    "w": 90.0,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "なし",
+   "place": "不明",
+   "hitokoto": "つぼからあふれるほどの白いばら。みどりの風の中で、花びらがくるくる回っているようです。",
+   "highlights": [
+    {
+     "title": "まん中の白いばら",
+     "text": "白、黄、水色の線がうずを巻いて、花びらになっています。",
+     "region": {
+      "x": 0.4889,
+      "y": 0.4825,
+      "w": 0.15,
+      "h": 0.1818
+     }
+    },
+    {
+     "title": "ななめに流れる背景",
+     "text": "壁には、雨のようなななめの線。花のまわりに動きが生まれます。",
+     "region": {
+      "x": 0.7389,
+      "y": 0.042,
+      "w": 0.2333,
+      "h": 0.2657
+     }
+    },
+    {
+     "title": "こぼれた枝",
+     "text": "左下では、花のついた枝が机の上に横たわっています。",
+     "region": {
+      "x": 0.0,
+      "y": 0.6643,
+      "w": 0.2667,
+      "h": 0.3287
+     }
+    }
+   ],
+   "detail": {
+    "composition": "大きな花束を、まん中より少し右のつぼにいける。左下と、つぼの前に、こぼれた花を置く。",
+    "color": "緑の壁と机に、白い花。つぼの黄土色と、つぼみのくすんだ赤が、わずかにまじる。",
+    "iconography": "白いばらと、そのつぼみや葉。つぼには取っ手がついている。",
+    "history": "画家が亡くなった1890年の作品。",
+    "provenance": "画家の死後、弟テオ、その妻ヨハンナへ伝わり、1891年にパリのガリマールへ売られた。1991年にハリマン夫人から館へ贈られ、1997年に寄贈が終わった。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 72328（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/72328",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of Pamela Harriman in memory of W. Averell Harriman"
+   },
+   "image": {
+    "path": "assets/art/0d3a625e1f23.jpg",
+    "width": 1800,
+    "height": 1430,
+    "sha256": "0d3a625e1f233aa2dbc7e58bf44ebd366af2c4b486e75bf8b75ee3ae1e9c3be5",
+    "sourceUrl": "https://api.nga.gov/iiif/bef8c58d-15ae-4649-b2ff-ae0ead24714e/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "dca92dd02e653fb735ff0b9a72bb6d163e1d123c04951531c4ee59cfcdca7cf3"
+   },
+   "tags": [
+    "白いばら",
+    "花束",
+    "つぼ",
+    "緑の背景",
+    "つぼみ",
+    "あつい絵の具"
+   ],
+   "palette": [
+    "#a9cfa5",
+    "#c5d6b3",
+    "#70a67a",
+    "#96b28b",
+    "#56895e",
+    "#376142"
+   ],
+   "hue": "緑",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "cezanne-apples-peaches",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1959.15.1",
+   "titles": {
+    "ja": "りんごと桃のある静物",
+    "original": "Still Life with Apples and Peaches"
+   },
+   "artist": {
+    "ja": "ポール・セザンヌ",
+    "original": "Paul Cezanne",
+    "aliases": [
+     "Paul Cézanne"
+    ],
+    "born": 1839,
+    "died": 1906,
+    "country": "フランス"
+   },
+   "date": {
+    "text": "1905年ごろ",
+    "from": 1905,
+    "to": 1905,
+    "certainty": "推定（館の表記は c.）"
+   },
+   "medium": "油彩",
+   "technique": "短い筆の面をならべ、青黒い線で輪郭を何度も確かめながら描く",
+   "support": "カンヴァス",
+   "movement": "ポスト印象派",
+   "dimensions": {
+    "h": 81.0,
+    "w": 100.5,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "なし",
+   "place": "不明",
+   "hitokoto": "ころがり落ちそうで、落ちない果物たち。机のかたむきも、画家のたくらみかもしれません。",
+   "highlights": [
+    {
+     "title": "山になった果物",
+     "text": "お皿の上に、丸い果物が積み重なっています。赤、黄、だいだいの面が、丸みを作ります。",
+     "region": {
+      "x": 0.4611,
+      "y": 0.4372,
+      "w": 0.1889,
+      "h": 0.2776
+     }
+    },
+    {
+     "title": "もようの布",
+     "text": "後ろにたれる大きな布。葉のようなもようが、青と茶色で描かれています。",
+     "region": {
+      "x": 0.1556,
+      "y": 0.0,
+      "w": 0.6111,
+      "h": 0.4164
+     }
+    },
+    {
+     "title": "白い布のひだ",
+     "text": "机から流れ落ちる白い布。影は黒ではなく、青や紫です。",
+     "region": {
+      "x": 0.1611,
+      "y": 0.5829,
+      "w": 0.3333,
+      "h": 0.4164
+     }
+    }
+   ],
+   "detail": {
+    "composition": "右に果物と鉢、左に水差し、上にもようの布を置く。机は右へ広がり、白い布が手前へたれる。",
+    "color": "暗い赤茶色の部屋に、果物の赤と黄、布の青が光る。",
+    "iconography": "りんごや桃、丸くふくらんだ黄色い実、花もようの水差し、青と白の鉢。",
+    "history": "画家が亡くなる前の年ごろの作品。",
+    "provenance": "画商ヴォラールの手をへて、1912年に写真家スタイケンがマイヤー夫妻のために買った。1959年に夫妻が館へ贈った。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 45986（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/45986",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of Eugene and Agnes E. Meyer"
+   },
+   "image": {
+    "path": "assets/art/73f58cd5a51f.jpg",
+    "width": 1800,
+    "height": 1441,
+    "sha256": "73f58cd5a51f2c03004f2d08af26891e1363e1cb69203c232ace4a98d45cb187",
+    "sourceUrl": "https://api.nga.gov/iiif/5c394976-ec50-4c25-9c36-a39365a5fffe/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "1cb648491b10bb12d74a75d5c32c84e2d90630855ad0d022dab6c6bc47c46731"
+   },
+   "tags": [
+    "りんご",
+    "桃",
+    "水差し",
+    "白い布",
+    "青白い鉢",
+    "もようの布"
+   ],
+   "palette": [
+    "#24211a",
+    "#3d2f22",
+    "#554837",
+    "#8b5c35",
+    "#a29788",
+    "#6c6b66"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "hicks-cornell-farm",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1964.23.4",
+   "titles": {
+    "ja": "コーネル農場",
+    "original": "The Cornell Farm"
+   },
+   "artist": {
+    "ja": "エドワード・ヒックス",
+    "original": "Edward Hicks",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1780,
+    "died": 1849,
+    "country": "アメリカ"
+   },
+   "date": {
+    "text": "1848年",
+    "from": 1848,
+    "to": 1848,
+    "certainty": "館の記録による"
+   },
+   "medium": "油彩",
+   "technique": "輪郭をくっきりさせ、動物を一頭ずつ横から見た形で描く",
+   "support": "カンヴァス",
+   "movement": "アメリカの素朴派",
+   "dimensions": {
+    "h": 93.3,
+    "w": 124.4,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "画面の下に、絵の説明とともに「Painted by E. Hicks」",
+   "place": "アメリカ、ペンシルベニア州",
+   "hitokoto": "牛も馬も豚も羊も、みんなせいぞろい。じまんの農場の、記念写真のような一枚です。",
+   "highlights": [
+    {
+     "title": "ならんだ家畜",
+     "text": "牛や馬が、体の形がよく分かるように横向きでならびます。もようも一頭ずつちがいます。",
+     "region": {
+      "x": 0.0,
+      "y": 0.6894,
+      "w": 1.0,
+      "h": 0.2817
+     }
+    },
+    {
+     "title": "赤い扉の納屋",
+     "text": "丘の上に、赤い扉と屋根の白い納屋。遠くからでもよく目立ちます。",
+     "region": {
+      "x": 0.7056,
+      "y": 0.404,
+      "w": 0.1833,
+      "h": 0.1186
+     }
+    },
+    {
+     "title": "下に書かれた言葉",
+     "text": "だれの農場か、いつ賞をとったか、画家が何歳で描いたかが、文字で書かれています。",
+     "region": {
+      "x": 0.1556,
+      "y": 0.9711,
+      "w": 0.7,
+      "h": 0.0289
+     }
+    }
+   ],
+   "detail": {
+    "composition": "手前に家畜を横一列にならべ、奥に牧場、畑、家と納屋を小さく置く。空が画面の上半分をしめる。",
+    "color": "桃色の空と黄緑の草に、赤茶と白の牛、赤い屋根がならぶ。",
+    "iconography": "牛、馬、豚、羊と、帽子をかぶった人びと。右の奥では、馬で畑をたがやしている。",
+    "history": "画面の言葉によると、ジェームズ・C・コーネルの農場と家畜を描いたもので、農業の会で賞をとった1848年10月12日の日付がある。画家は、生まれて69年目の年に描いたと書いている。",
+    "provenance": "コーネルのために描かれ、その家に伝わった。1954年にガービッシュ夫妻が買い、1964年に館へ贈った。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 50261（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/50261",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of Edgar William and Bernice Chrysler Garbisch"
+   },
+   "image": {
+    "path": "assets/art/64d29d81feb2.jpg",
+    "width": 1800,
+    "height": 1349,
+    "sha256": "64d29d81feb20bf0575e5fbc891ea6aebd91402e68aad0e7051013bb5b0b9626",
+    "sourceUrl": "https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "592c9e7000959e4a4a185165c8ea8ac0185a8600860e91c70ffa172f450e2772"
+   },
+   "tags": [
+    "農場",
+    "白い牛",
+    "馬",
+    "赤い納屋",
+    "桃色の空",
+    "柵",
+    "文字のある絵"
+   ],
+   "palette": [
+    "#d5c5b5",
+    "#b2945a",
+    "#c5a585",
+    "#8e7954",
+    "#794a2e",
+    "#495849"
+   ],
+   "hue": "黄",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "peale-rubens-geranium",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1985.59.1",
+   "titles": {
+    "ja": "ルーベンス・ピールとゼラニウム",
+    "original": "Rubens Peale with a Geranium"
+   },
+   "artist": {
+    "ja": "レンブラント・ピール",
+    "original": "Rembrandt Peale",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1778,
+    "died": 1860,
+    "country": "アメリカ"
+   },
+   "date": {
+    "text": "1801年",
+    "from": 1801,
+    "to": 1801,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "暗い背景から、顔と手と葉を光でうかび上がらせ、葉の筋まで細かく描く",
+   "support": "カンヴァス",
+   "movement": "アメリカの肖像画",
+   "dimensions": {
+    "h": 71.4,
+    "w": 61.0,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に「Rem Peale / 1801」",
+   "place": "不明",
+   "hitokoto": "眼鏡の青年と、同じくらい大きな鉢植え。まるで二人ならんだ肖像画です。",
+   "highlights": [
+    {
+     "title": "もう一人の主役",
+     "text": "背の高いゼラニウム。日の当たる葉、かげの葉、落ちた葉まで、ていねいに描かれています。",
+     "region": {
+      "x": 0.4178,
+      "y": 0.0333,
+      "w": 0.5809,
+      "h": 0.7778
+     }
+    },
+    {
+     "title": "二つの眼鏡",
+     "text": "一つは顔に、もう一つは手に。細い枠が、光を受けています。",
+     "region": {
+      "x": 0.2023,
+      "y": 0.9389,
+      "w": 0.1828,
+      "h": 0.0556
+     }
+    },
+    {
+     "title": "鉢にそえた手",
+     "text": "指が、土の鉢のふちにそっとふれています。",
+     "region": {
+      "x": 0.4634,
+      "y": 0.7389,
+      "w": 0.2415,
+      "h": 0.1444
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左に青年、右に鉢植えを置き、頭と葉の高さをそろえる。両方の手が、二つを結ぶ。",
+    "color": "茶色の背景と上着に、葉の緑、花の赤、えりもとの白がうかぶ。",
+    "iconography": "眼鏡をかけた青年が、もう一つの眼鏡を手に持つ。鉢には赤い花のゼラニウム。",
+    "history": "1801年の作品。館の記録では、描かれたルーベンス・ピールの娘が、のちにこの絵を持っていた。",
+    "provenance": "娘のメアリー・ジェーン・ピールから、ピール家の親類へ伝わる。1985年にニューヨークの競売をへて、館が買った。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 66250（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/66250",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Patrons' Permanent Fund"
+   },
+   "image": {
+    "path": "assets/art/57b5752cc479.jpg",
+    "width": 1532,
+    "height": 1800,
+    "sha256": "57b5752cc479aaf3b19d1395c132f98e309d8fca65bce46173cebc0a840938c5",
+    "sourceUrl": "https://api.nga.gov/iiif/4edf65ab-136c-4c73-a6c1-57630a3e8fcb/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "8ce2302f6c04233b63dfc103dff5524ec0614b6e56329a45770fc60b2b2bcd39"
+   },
+   "tags": [
+    "ゼラニウム",
+    "眼鏡",
+    "鉢植え",
+    "青年",
+    "赤い花",
+    "肖像"
+   ],
+   "palette": [
+    "#332011",
+    "#482e18",
+    "#1d130b",
+    "#5b4022",
+    "#785439",
+    "#a17664"
+   ],
+   "hue": "茶",
+   "updatedOn": "2026-12-23"
+  },
+  {
+   "id": "heade-cattleya-hummingbirds",
+   "museum": "ワシントン・ナショナル・ギャラリー",
+   "accession": "1982.73.1",
+   "titles": {
+    "ja": "カトレアと三羽のハチドリ",
+    "original": "Cattleya Orchid and Three Hummingbirds"
+   },
+   "artist": {
+    "ja": "マーティン・ジョンソン・ヒード",
+    "original": "Martin Johnson Heade",
+    "aliases": [
+     "不明"
+    ],
+    "born": 1819,
+    "died": 1904,
+    "country": "アメリカ"
+   },
+   "date": {
+    "text": "1871年",
+    "from": 1871,
+    "to": 1871,
+    "certainty": "館の記録と、画面の年記による"
+   },
+   "medium": "油彩",
+   "technique": "花びらの筋や鳥の羽を細い筆で描き、遠くの森は霧のようにぼかす",
+   "support": "板",
+   "movement": "アメリカの風景画と自然の絵",
+   "dimensions": {
+    "h": 34.8,
+    "w": 45.6,
+    "d": "不明",
+    "unit": "cm"
+   },
+   "signature": "右下に「M. J. Heade / 1871」",
+   "place": "不明",
+   "hitokoto": "大きなランの花と、小さな三羽の鳥。しめった森の空気まで伝わってきます。",
+   "highlights": [
+    {
+     "title": "主役のカトレア",
+     "text": "桃色の大きな花びらと、紫のひだ。ひだの奥には、黄色い筋が見えます。",
+     "region": {
+      "x": 0.1222,
+      "y": 0.2048,
+      "w": 0.4,
+      "h": 0.4974
+     }
+    },
+    {
+     "title": "巣と卵",
+     "text": "赤茶色の小さな巣。中には、白い卵が二つ入っています。",
+     "region": {
+      "x": 0.6722,
+      "y": 0.5633,
+      "w": 0.1111,
+      "h": 0.2414
+     }
+    },
+    {
+     "title": "長い尾のハチドリ",
+     "text": "黄色いのどと緑の背中、赤くかがやく長い二本の尾を持つ鳥です。",
+     "region": {
+      "x": 0.8167,
+      "y": 0.5852,
+      "w": 0.1333,
+      "h": 0.3804
+     }
+    }
+   ],
+   "detail": {
+    "composition": "左の手前に大きな花、右に巣と三羽の鳥を置く。上の枝が、画面をふちどる。",
+    "color": "灰色と茶色の森の中で、花の桃色と、鳥の緑と赤があざやかに見える。",
+    "iconography": "カトレアというランの花、三羽のハチドリ、卵のある巣、こけのさがる枝。",
+    "history": "1871年の作品。",
+    "provenance": "個人の持ち主から、1982年にワシントンの競売に出る。同じ年に、ニューヨークの画廊をへて館が買った。",
+    "exhibitions": "不明",
+    "conservation": "不明",
+    "comparisons": "不明",
+    "bibliography": "不明"
+   },
+   "sources": [
+    {
+     "label": "NGA Open Data objects.csv 61244（作品名、年、素材、寸法、来歴、書き込み、館番号）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Open Data published_images.csv（この画像は openaccess=1、IIIFの所在）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/data/published_images.csv",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA Data Dictionary（openaccess=1 は利用制限のない公開画像という定義）",
+     "url": "https://github.com/NationalGalleryOfArt/opendata/blob/main/documentation/Data%20Dictionary.txt",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 作品ページ",
+     "url": "https://www.nga.gov/artworks/61244",
+     "checkedOn": "2026-12-23"
+    },
+    {
+     "label": "NGA 画像の公開方針：CC0",
+     "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+     "checkedOn": "2026-12-23"
+    }
+   ],
+   "rights": {
+    "status": "CC0",
+    "url": "https://www.nga.gov/artworks/free-images-and-open-access",
+    "modifiable": true,
+    "shippable": true,
+    "checkedOn": "2026-12-23",
+    "credit": "Courtesy National Gallery of Art, Washington. Gift of The Morris and Gwendolyn Cafritz Foundation"
+   },
+   "image": {
+    "path": "assets/art/2e2168ac24a8.jpg",
+    "width": 1800,
+    "height": 1367,
+    "sha256": "2e2168ac24a8b729f1cc6ab1b8b38e912f605b12b445d56cdce63d9d37b3dbbf",
+    "sourceUrl": "https://api.nga.gov/iiif/0dde1c3c-6c08-431d-85e2-7288c2c93f26/full/!2800,2800/0/default.jpg",
+    "sourceSha256": "fa117eb64f8c028d181355243eb4f3e95bf0d07a4712551a18c01a34d963f5e1"
+   },
+   "tags": [
+    "ラン",
+    "カトレア",
+    "ハチドリ",
+    "鳥の巣",
+    "卵",
+    "森",
+    "霧"
+   ],
+   "palette": [
+    "#847c71",
+    "#6b6050",
+    "#564534",
+    "#3a2a1e",
+    "#a78f84",
+    "#c5afa7"
+   ],
+   "hue": "桃",
+   "updatedOn": "2026-12-23"
+  }
+ ]
+}

@@ -292,7 +292,7 @@ def main():
                 if 'path' in i:
                     imgs[(s, i['sid'])] = i
     used_acc, used_title = set(), set()
-    for p in ['data/artworks.json'] + [f'data/parts/{x}/artworks.json' for x in 'abc']:
+    for p in ['data/artworks.json'] + [f'data/parts/{x}/artworks.json' for x in 'abcdefgh']:
         if os.path.exists(f'{ROOT}/{p}'):
             d = load(f'{ROOT}/{p}')
             for w in d.get('artworks', d.get('works', [])) if isinstance(d, dict) else d:

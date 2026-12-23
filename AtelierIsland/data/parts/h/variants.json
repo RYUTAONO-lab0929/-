@@ -1,0 +1,1080 @@
+{
+ "schemaVersion": 1,
+ "variants": [
+  {
+   "id": "v-2c3043a0",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/2c3043a0dca4.jpg",
+   "sha256": "2c3043a0dca46ed75f39b5cb778738820e9d1ed11ab5f2b033038ee487a73c54",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5256,
+     "y": 0.4316,
+     "w": 0.0661,
+     "h": 0.0777
+    }
+   ],
+   "evidence": {
+    "visual": "お皿の果物の山で、いちばん上の黄色い実がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "山のてっぺんが、赤い実になっています。",
+    "explanation": "この模写では、山のてっぺんの、黄色い実が消えています。館の作品では、赤い実の上に、黄色い実が一つのっています。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "お皿に積まれた果物の、上のほうを見てみましょう。",
+    "山になった果物の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4ad23788",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/4ad23788154e.jpg",
+   "sha256": "4ad23788154e5bc690c21cf414fc08681f83c1b61495b0cad05b65fe65687196",
+   "width": 1800,
+   "height": 1441,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "果物の後ろに青白い鉢があり、山のいちばん上に黄色い実がのっている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "お皿の手前の机には、何も置かれていません。",
+    "explanation": "果物の数も、鉢と水差しのようすも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "果物の山と、二つの器を見てみましょう。",
+    "果物の数と色、器のもようを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8371fc94",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/8371fc942fba.jpg",
+   "sha256": "8371fc942fbac9b5df20005a82b4bc02885588541881eb9eecc6d2954d5aa09f",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6256,
+     "y": 0.372,
+     "w": 0.2344,
+     "h": 0.1756
+    }
+   ],
+   "evidence": {
+    "visual": "右の果物の後ろに、青白い鉢がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "果物の上が、暗い赤茶色の壁だけになっています。",
+    "explanation": "この模写では、右の奥の鉢が消えています。館の作品では、果物の後ろに、ふちが波の形をした、青と白の鉢があります。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "右の果物の、すぐ後ろを見てみましょう。",
+    "机にならぶ器の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c9bf18a3",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/c9bf18a35c42.jpg",
+   "sha256": "c9bf18a35c42b4e4ed4a415f7f4deb53bac357efc9bb03b716c0e99e230720b4",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5756,
+     "y": 0.6849,
+     "w": 0.065,
+     "h": 0.0881
+    }
+   ],
+   "evidence": {
+    "visual": "お皿の手前の机に、黄色い果物が一つ多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "お皿の白いふちの下に、丸い影が重なっています。",
+    "explanation": "この模写では、お皿の手前に、果物が一つふえています。館の作品では、お皿の手前には、机の板だけが見えています。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "お皿の手前、机のふちの近くを見てみましょう。",
+    "机にころがる果物の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f9d9cb05",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/f9d9cb051eba.jpg",
+   "sha256": "f9d9cb051eba7d4e2c50e05f51663831563236dbff2a58df1a25219aa74192d9",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2889,
+     "y": 0.4858,
+     "w": 0.0406,
+     "h": 0.0562
+    }
+   ],
+   "evidence": {
+    "visual": "水差しの右下の丸いもようが、青黒い色ではなく赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "茶色の花びらのようなもようの中に、赤い丸があります。",
+    "explanation": "この模写では、水差しの丸いもようが赤くなっています。館の作品では、水差しの丸いもようは、黒に近い青緑です。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "水差しの、下のほうを見てみましょう。",
+    "右下にある丸いもようの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fac4e697",
+   "artId": "cezanne-apples-peaches",
+   "asset": "assets/art/fac4e697b1be.jpg",
+   "sha256": "fac4e697b1be05b11210ae80e9d4096977df480fcfeedde5a414aba2f416f8af",
+   "width": 1800,
+   "height": 1441,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2867,
+     "y": 0.5767,
+     "w": 0.0861,
+     "h": 0.1069
+    }
+   ],
+   "evidence": {
+    "visual": "白い布の左上にある丸い果物が、赤ではなく黄緑色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1959.15.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/45986",
+    "altClue": "水差しの下で、一つだけ若い実のような色をしています。",
+    "explanation": "この模写では、布のかげの果物が黄緑色です。館の作品では、布のかげの果物は、赤い色です。"
+   },
+   "hints": [
+    "1905年ごろ、机の上の果物と器を描いた絵です。",
+    "水差しの下、白い布のきわを見てみましょう。",
+    "布に半分かくれた果物の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4758641b",
+   "artId": "gogh-roses",
+   "asset": "assets/art/4758641bf32c.jpg",
+   "sha256": "4758641bf32c5a20b14d65f14aa5899d2e56903beda785435e85786717f95cce",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.87,
+     "y": 0.4301,
+     "w": 0.0672,
+     "h": 0.0783
+    }
+   ],
+   "evidence": {
+    "visual": "花束の右はしの葉が、緑ではなく赤茶色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "ほかの葉の仲間の中で、一枚だけ秋の葉のような色です。",
+    "explanation": "この模写では、右はしの葉が赤茶色になっています。館の作品では、右はしの葉は、こい緑色です。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の右はし、いちばん外側を見てみましょう。",
+    "とがった葉の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4bee1e4b",
+   "artId": "gogh-roses",
+   "asset": "assets/art/4bee1e4b50e0.jpg",
+   "sha256": "4bee1e4b50e04a129967b169136d803058c0a6658483884979b4b90427f77f14",
+   "width": 1800,
+   "height": 1430,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "黄土色のつぼに白いばらがあふれ、右の机の上には何も置かれていない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "葉はどれも緑の仲間の色で、赤い葉はありません。",
+    "explanation": "つぼの色も、花と葉のならびも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束と、つぼと、机の上を見てみましょう。",
+    "つぼの色と、花や葉の場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-89f6f66f",
+   "artId": "gogh-roses",
+   "asset": "assets/art/89f6f66f8080.jpg",
+   "sha256": "89f6f66f808027202f502ed6d2e55cf2b1e27dc135e019fb92373a7364f0e67a",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8389,
+     "y": 0.8762,
+     "w": 0.0961,
+     "h": 0.0902
+    }
+   ],
+   "evidence": {
+    "visual": "右下の机の上に、白いばらが一つ落ちている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "広くあいた緑の机のまん中に、白いかたまりがあります。",
+    "explanation": "この模写では、右の机の上に、ばらが一つふえています。館の作品では、右の机の上には、緑の筆のあとだけがあります。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "右下の、緑の机の上を見てみましょう。",
+    "机に置かれた花の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8c1ef2a2",
+   "artId": "gogh-roses",
+   "asset": "assets/art/8c1ef2a24e64.jpg",
+   "sha256": "8c1ef2a24e649a8091e095c4a7b8a751300a8ba195bf42c168fbc4981b3d4fa0",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2133,
+     "y": 0.3783,
+     "w": 0.065,
+     "h": 0.0531
+    }
+   ],
+   "evidence": {
+    "visual": "左のほうで、こい緑の葉の下に、赤茶色のつぼみがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "左の白い花と、こい緑の葉のあいだが、薄緑の壁だけになっています。",
+    "explanation": "この模写では、左の小さなつぼみが消えています。館の作品では、こい緑の葉の下から、赤茶色のつぼみが左へのびています。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の左、はなれて咲く白い花の右どなりを見てみましょう。",
+    "葉の下にのびる小さな物を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b3322092",
+   "artId": "gogh-roses",
+   "asset": "assets/art/b3322092522e.jpg",
+   "sha256": "b3322092522e999b9c52f0ea3066e8253bf9f8fdd1d6b1a3366b42fe285a5b34",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6411,
+     "y": 0.2007,
+     "w": 0.0933,
+     "h": 0.1133
+    }
+   ],
+   "evidence": {
+    "visual": "花束の上のほうで、葉脈の見える大きな緑の葉が一枚ない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "上の白いばらの右に、薄緑の壁が広く見えています。",
+    "explanation": "この模写では、上の白いばらの右の、大きな葉が消えています。館の作品では、黒い線で葉脈を描いた葉が、右へつき出しています。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の上のほう、高くのびた花の右下を見てみましょう。",
+    "壁の前につき出す葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fcffcb67",
+   "artId": "gogh-roses",
+   "asset": "assets/art/fcffcb67d8fb.jpg",
+   "sha256": "fcffcb67d8fb988be85fa806e7b36972cedc5948cfe933a53027957289d17dd7",
+   "width": 1800,
+   "height": 1430,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3689,
+     "y": 0.6797,
+     "w": 0.2533,
+     "h": 0.2965
+    }
+   ],
+   "evidence": {
+    "visual": "ばらをいけたつぼが、黄土色ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1991.67.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/72328",
+    "altClue": "葉の下に見えるつぼの丸い胴が、青むらさきです。",
+    "explanation": "この模写では、つぼが青くなっています。館の作品では、つぼは、土のような黄土色です。"
+   },
+   "hints": [
+    "1890年、つぼいっぱいの白いばらを描いた絵です。",
+    "花束の下を見てみましょう。",
+    "つぼの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-1fd4d90f",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/1fd4d90ffb38.jpg",
+   "sha256": "1fd4d90ffb38fee53b0bfd629e9a7ca89c92bffa32334901730b845973eebac3",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3144,
+     "y": 0.2034,
+     "w": 0.1022,
+     "h": 0.1968
+    }
+   ],
+   "evidence": {
+    "visual": "ランの花で、右上へのびる細長い花びらがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "花の上に、灰色の空がくさびの形に入りこんでいます。",
+    "explanation": "この模写では、上へのびる花びらが消えています。館の作品では、花のまん中から右上へ、細長い花びらが一枚のびています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "大きなランの花の、上のほうを見てみましょう。",
+    "花びらの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-783bbe1a",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/783bbe1ae704.jpg",
+   "sha256": "783bbe1ae7042e46ae0f52624bfd11ba21189d7c5eea1d1bf7e92c9f741d9497",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5917,
+     "y": 0.4653,
+     "w": 0.0622,
+     "h": 0.0571
+    }
+   ],
+   "evidence": {
+    "visual": "枝にとまる鳥ののどが、桃色ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "緑の頭のすぐ下が、宝石のような青です。",
+    "explanation": "この模写では、枝の鳥ののどが青くなっています。館の作品では、枝の鳥ののどは、あざやかな桃色です。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "花と巣のあいだの枝にとまる鳥を見てみましょう。",
+    "頭のすぐ下の羽の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8313b283",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/8313b2831bd7.jpg",
+   "sha256": "8313b2831bd7b0d14cee01ac675b73aa33f40eddd06d0c1e7a76f70bbb122b65",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1328,
+     "y": 0.1127,
+     "w": 0.0361,
+     "h": 0.0805
+    }
+   ],
+   "evidence": {
+    "visual": "左上のかれ枝で、上へのびる小枝が一本ない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "左の長い小枝と、右の折れまがった小枝のあいだが、広くあいています。",
+    "explanation": "この模写では、かれ枝のまん中の小枝が消えています。館の作品では、二つの小枝のあいだから、もう一本が上へのびています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "左上の、かれた枝を見てみましょう。",
+    "空へのびる小枝の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b946f36e",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/b946f36e3283.jpg",
+   "sha256": "b946f36e32830058a4f78d187ffcd217d81b9d98a5b2a7971517bbbdcb1af2c4",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7178,
+     "y": 0.6342,
+     "w": 0.0306,
+     "h": 0.0329
+    }
+   ],
+   "evidence": {
+    "visual": "巣の中の卵が、二つではなく三つある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "二つの卵の上に、もう一つ小さな白い丸がのっています。",
+    "explanation": "この模写では、巣の卵が一つふえて、三つになっています。館の作品では、巣の中の卵は二つです。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "赤茶色の巣の中を見てみましょう。",
+    "白い卵の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d36e86c8",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/d36e86c864dd.jpg",
+   "sha256": "d36e86c864ddb5ca252c1fc1fb759a1b635bf983960d0c2cd6640ce9300d4bab",
+   "width": 1800,
+   "height": 1367,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "ランの花びらの一枚が上へまっすぐのび、巣には白い卵が二つある。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "枝にとまる鳥ののどは桃色で、羽を広げた鳥のくちばしは右下を向いています。",
+    "explanation": "花の形も、鳥の色と向きも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "大きな花と、三羽の鳥のまわりを見てみましょう。",
+    "花びらの数、鳥の色と向き、巣の中を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-eecef252",
+   "artId": "heade-cattleya-hummingbirds",
+   "asset": "assets/art/eecef2524f71.jpg",
+   "sha256": "eecef2524f71704044c64721d464af930429b9602b5c26e4613eea6f72087034",
+   "width": 1800,
+   "height": 1367,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.6556,
+     "y": 0.3307,
+     "w": 0.1161,
+     "h": 0.1346
+    }
+   ],
+   "evidence": {
+    "visual": "羽を広げた鳥が、右ではなく左を向いている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1982.73.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/61244",
+    "altClue": "細いくちばしの先が、左下をさしています。",
+    "explanation": "この模写では、羽を広げた鳥が、左右逆を向いています。館の作品では、羽を広げた鳥は、頭とくちばしを右下へ向けています。"
+   },
+   "hints": [
+    "1871年、ランの花と三羽の小さな鳥を描いた絵です。",
+    "巣の上のほう、羽を広げた鳥を見てみましょう。",
+    "くちばしの向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2709e40a",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/2709e40a1048.jpg",
+   "sha256": "2709e40a104805cfdcbd458731e478f2c9df5b179181bc5f612413a40194f379",
+   "width": 1800,
+   "height": 1349,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "手前のまん中に大きな白い牛が立ち、右の奥では二頭の馬が畑をたがやしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "豚の後ろの青い服の人は、右の人へ腕をのばしています。",
+    "explanation": "家畜の色も、人の数と場所も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "手前の家畜と、奥の牧場や畑を見てみましょう。",
+    "牛の色、人の数、畑のようすを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6d96a357",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/6d96a357f40b.jpg",
+   "sha256": "6d96a357f40b0d66e1be93ef8b4ac811044dca5e383d6918a460008445ed5d89",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5422,
+     "y": 0.659,
+     "w": 0.0633,
+     "h": 0.0675
+    }
+   ],
+   "evidence": {
+    "visual": "豚の後ろの青い服の人が、右ではなく左へ腕をのばしている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "のばした手の先が、右の茶色い服の人ではなく、反対の人たちへ向いています。",
+    "explanation": "この模写では、青い服の人が左を指しています。館の作品では、青い服の人は、右の茶色い服の人のほうへ腕をのばしています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "黒い豚のすぐ後ろに立つ人たちを見てみましょう。",
+    "青い服の人の、腕の向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8db30254",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/8db30254ef64.jpg",
+   "sha256": "8db30254ef642dc8d4752607254dfd11b37ead20a6719bc9a7f53ee85e6aa68a",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.755,
+     "y": 0.6116,
+     "w": 0.0506,
+     "h": 0.0741
+    }
+   ],
+   "evidence": {
+    "visual": "右の草地に、帽子をかぶった二人連れが一組多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "柵の手前に、左の二人連れとよく似た姿があります。",
+    "explanation": "この模写では、草地に二人連れが一組ふえています。館の作品では、その場所には、草だけが広がっています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "茶色い馬の頭の上、柵の手前の草地を見てみましょう。",
+    "草地に立つ人の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-9c7741b1",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/9c7741b1e3ec.jpg",
+   "sha256": "9c7741b1e3ec722dd85dfad30e778e05e82a88b5ca8aad4dfd66d716f7d11909",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8622,
+     "y": 0.5589,
+     "w": 0.1378,
+     "h": 0.066
+    }
+   ],
+   "evidence": {
+    "visual": "右の奥の畑に、馬とたがやす人がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "茶色い土の上のふちが、はしからはしまで見えています。",
+    "explanation": "この模写では、畑をたがやす人と馬が消えています。館の作品では、右の奥で、二頭の馬と一人の人が畑をたがやしています。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "右の奥、柵の向こうの畑を見てみましょう。",
+    "茶色い土の上のようすを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-bb220c41",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/bb220c41b36f.jpg",
+   "sha256": "bb220c41b36f2f3f2e8d70bfbb2ffb4dede37b23e1393d0bff8e337880f84c5f",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3928,
+     "y": 0.7947,
+     "w": 0.215,
+     "h": 0.189
+    }
+   ],
+   "evidence": {
+    "visual": "手前のまん中の大きな牛が、白ではなく茶色。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "体は茶色で、角と奥の足だけが白く見えます。",
+    "explanation": "この模写では、まん中の牛が茶色になっています。館の作品では、まん中の大きな牛は、頭から足まで白い色です。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "手前にならぶ家畜の、まん中を見てみましょう。",
+    "いちばん大きく見える牛の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f99b9c9a",
+   "artId": "hicks-cornell-farm",
+   "asset": "assets/art/f99b9c9ae3a9.jpg",
+   "sha256": "f99b9c9ae3a91d61d9de21a2d02570693fed2ea7929e55a79f6549fe9f488890",
+   "width": 1800,
+   "height": 1349,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5472,
+     "y": 0.4996,
+     "w": 0.0361,
+     "h": 0.0489
+    }
+   ],
+   "evidence": {
+    "visual": "遠くの柵のそばに、赤い小さな木がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1964.23.4）",
+    "sourceUrl": "https://www.nga.gov/artworks/50261",
+    "altClue": "小さな建物の右上が、黄土色の林だけになっています。",
+    "explanation": "この模写では、柵の向こうの赤い木が消えています。館の作品では、小さな建物の右上に、赤く色づいた木が一本あります。"
+   },
+   "hints": [
+    "1848年、賞をとった農場と家畜を描いた絵です。",
+    "画面のまん中、道の先の小さな建物のまわりを見てみましょう。",
+    "柵の向こうの木の色と数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-06c7e2cd",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/06c7e2cde3a2.jpg",
+   "sha256": "06c7e2cde3a2d2fc265c91a9111d61cdcbdef009b76eddd723bab49183fea324",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7161,
+     "y": 0.15,
+     "w": 0.0431,
+     "h": 0.0472
+    }
+   ],
+   "evidence": {
+    "visual": "上のほうの太い茎につく、小さな若い葉が赤い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "花ではないのに、花と同じような赤い色をしています。",
+    "explanation": "この模写では、茎の若い葉が赤くなっています。館の作品では、茎の若い葉は、ほかの葉と同じ緑色です。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの上のほう、二つの花のあいだの太い茎を見てみましょう。",
+    "茎についた小さな若い葉の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-29267bd6",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/29267bd62727.jpg",
+   "sha256": "29267bd62727dc2546270b49a7e83150fc37337fd2723676566be79c337d812c",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.78,
+     "y": 0.4644,
+     "w": 0.2069,
+     "h": 0.185
+    }
+   ],
+   "evidence": {
+    "visual": "右の中ほどに、大きな緑の葉がない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "太い茎の右が、茶色の背景だけになっています。",
+    "explanation": "この模写では、右の中ほどの大きな葉が消えています。館の作品では、太い茎の右に、手のひらより大きな葉が広がっています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの右がわ、画面の中ほどを見てみましょう。",
+    "茎の右に広がる葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-579cac3e",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/579cac3ed228.jpg",
+   "sha256": "579cac3ed228243eedbc09aaa428eab8cb9710897f66f0db4b85d4aee38ccba2",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7356,
+     "y": 0.025,
+     "w": 0.0816,
+     "h": 0.0394
+    }
+   ],
+   "evidence": {
+    "visual": "鉢植えのてっぺんで、小さな葉が左へのびている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "先の若い葉のうち、長いほうが左にあります。",
+    "explanation": "この模写では、てっぺんの若い葉が、左右逆になっています。館の作品では、てっぺんの若い葉は、長いほうが右へのびています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの、いちばん高い所を見てみましょう。",
+    "茎の先の若い葉の、のびる向きを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6962ea15",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/6962ea154a43.jpg",
+   "sha256": "6962ea154a435391822bf8f60179b6debf794bb3b0722965920132d454bdd043",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5418,
+     "y": 0.1406,
+     "w": 0.1227,
+     "h": 0.0761
+    }
+   ],
+   "evidence": {
+    "visual": "青年の頭の右にある、赤い花のかたまりがない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "大きな葉の上が、茶色の背景だけになっています。",
+    "explanation": "この模写では、左の花のかたまりが消えています。館の作品では、大きな葉の上に、赤い花のかたまりが咲いています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "青年の頭の右、大きな葉の上を見てみましょう。",
+    "赤い花が咲く場所の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8cd0989e",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/8cd0989e4c5f.jpg",
+   "sha256": "8cd0989e4c5fcad8cebc7567a27cfd1a71020bea06b79d4590990e4620aa9c5b",
+   "width": 1532,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "赤い花のかたまりが二つあり、右の中ほどに大きな葉が広がっている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "鉢の右下には、落ちた葉が二枚あります。",
+    "explanation": "花の色も、葉の数と向きも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの上から下までを見てみましょう。",
+    "花の色と、葉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d0e149f0",
+   "artId": "peale-rubens-geranium",
+   "asset": "assets/art/d0e149f072df.jpg",
+   "sha256": "d0e149f072dfa82dda002f4a3ce0fe784743a8248b118487e4876d214dd07135",
+   "width": 1532,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7826,
+     "y": 0.1994,
+     "w": 0.1051,
+     "h": 0.0628
+    },
+    {
+     "id": "r2",
+     "x": 0.7604,
+     "y": 0.2422,
+     "w": 0.0444,
+     "h": 0.0361
+    }
+   ],
+   "evidence": {
+    "visual": "右の花のかたまりが、赤ではなく黄色い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1985.59.1）",
+    "sourceUrl": "https://www.nga.gov/artworks/66250",
+    "altClue": "左の赤い花と、色がそろっていません。",
+    "explanation": "この模写では、右の花が黄色くなっています。館の作品では、花のかたまりは、左も右も赤い色です。"
+   },
+   "hints": [
+    "1801年、眼鏡の青年と鉢植えをならべて描いた絵です。",
+    "鉢植えの右上を見てみましょう。",
+    "小さな花が集まった所の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-0488ad40",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/0488ad4002c5.jpg",
+   "sha256": "0488ad4002c5403cc12f7509927c0eb08fe5d6c1650a1fa0c9381fb3fdaf228c",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4678,
+     "y": 0.5969,
+     "w": 0.0422,
+     "h": 0.0535
+    }
+   ],
+   "evidence": {
+    "visual": "通りのまん中を走る馬車の、後ろの車輪が青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "前の車輪は朱色なのに、後ろの車輪とは色がそろっていません。",
+    "explanation": "この模写では、奥の馬車の後ろの車輪が青くなっています。館の作品では、前の車輪も後ろの車輪も、朱色です。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "緑の乗り合い馬車より奥、茶色い馬が引く馬車を見てみましょう。",
+    "丸い車輪の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-757340ff",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/757340ff461d.jpg",
+   "sha256": "757340ff461d55232d91559dcc1ed2baf8defd72019609005d69f6c3902d7180",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2372,
+     "y": 0.6838,
+     "w": 0.1111,
+     "h": 0.1751
+    }
+   ],
+   "evidence": {
+    "visual": "緑の乗り合い馬車の左に、黒い箱形の馬車がいない。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "緑の馬車の左どなりに、道が広くあいています。",
+    "explanation": "この模写では、緑の馬車の左の、黒い馬車が消えています。館の作品では、緑の馬車のすぐ左に、黄色い車輪の黒い馬車がいます。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "白い馬が引く緑の馬車の、左どなりを見てみましょう。",
+    "道の上の馬車の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-91d823bf",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/91d823bf0672.jpg",
+   "sha256": "91d823bf0672037b4c860466a4066ffedded9a5668730e95aea75b2852795d92",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8728,
+     "y": 0.754,
+     "w": 0.0656,
+     "h": 0.0987
+    }
+   ],
+   "evidence": {
+    "visual": "右の歩道で、長い服の黒い人が、前の人の頭にふれるほど左にいる。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "黒い人の右どなりの、日かげの道が広くあいています。",
+    "explanation": "この模写では、歩道の黒い人が、左へずれています。館の作品では、長い服の黒い人は、日かげの道のまん中に、一人だけはなれて立っています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "赤い塔の下のほう、歩道の日かげを見てみましょう。",
+    "長い服の黒い人が立つ場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-94a245b8",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/94a245b89c9f.jpg",
+   "sha256": "94a245b89c9f82c93eb09b671ceef90ea23840b79192843cfca425f28e1ca9c8",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4683,
+     "y": 0.1626,
+     "w": 0.1994,
+     "h": 0.0931
+    }
+   ],
+   "evidence": {
+    "visual": "奥の建物の帯が、赤ではなく青い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "並木の上に見える、縦の窓がならぶ所の色が、空の影のような青です。",
+    "explanation": "この模写では、奥の建物の帯が青くなっています。館の作品では、並木のすぐ上に、赤い帯が見えています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "並木の上、奥の建物を見てみましょう。",
+    "縦の窓がならぶ帯の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a5236416",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/a5236416aefe.jpg",
+   "sha256": "a5236416aefe77b7a69634cf118edf4f22d0e906bdab8dc8114e437e655fe73e",
+   "width": 1800,
+   "height": 1439,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "奥の建物に赤い帯があり、通りには黒い箱形の馬車が何台も走っている。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "通りを走る馬車には、朱色の車輪がいくつも見えます。",
+    "explanation": "建物の色も、馬車や人の場所も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "通り全体と、奥の建物を見てみましょう。",
+    "建物の色、馬車の数、人のいる場所を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-f39ebf4b",
+   "artId": "pissarro-boulevard-italiens",
+   "asset": "assets/art/f39ebf4b69db.jpg",
+   "sha256": "f39ebf4b69db9eb29d4511760b98b94c392d86ca361d2c2d2b693c4c127a714f",
+   "width": 1800,
+   "height": 1439,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8172,
+     "y": 0.8499,
+     "w": 0.0439,
+     "h": 0.0973
+    }
+   ],
+   "evidence": {
+    "visual": "右下の歩道で、黒い服の人が一人多い。",
+    "source": "ワシントン・ナショナル・ギャラリーの作品画像（1963.10.198）",
+    "sourceUrl": "https://www.nga.gov/artworks/46673",
+    "altClue": "二人連れの左上の、明るい歩道に、小さめの人かげがあります。",
+    "explanation": "この模写では、歩道のあいた所に、黒い服の人が一人ふえています。館の作品では、その場所には、明るい歩道だけが見えています。"
+   },
+   "hints": [
+    "1897年、朝のパリの大通りを、高い所から描いた絵です。",
+    "右下の、明るい歩道を見てみましょう。",
+    "黒い服で歩く人の数を、館の画像と比べてみましょう。"
+   ]
+  }
+ ]
+}

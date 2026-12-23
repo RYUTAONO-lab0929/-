@@ -1,0 +1,30 @@
+{
+ "pissarro-boulevard-italiens": [
+  "stone",
+  "people",
+  "animal",
+  "light"
+ ],
+ "gogh-roses": [
+  "flower"
+ ],
+ "cezanne-apples-peaches": [
+  "food",
+  "craft"
+ ],
+ "hicks-cornell-farm": [
+  "animal",
+  "field",
+  "people",
+  "stone"
+ ],
+ "peale-rubens-geranium": [
+  "people",
+  "flower"
+ ],
+ "heade-cattleya-hummingbirds": [
+  "flower",
+  "animal",
+  "garden"
+ ]
+}

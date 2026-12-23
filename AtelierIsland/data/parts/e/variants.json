@@ -1,0 +1,1073 @@
+{
+ "schemaVersion": 1,
+ "variants": [
+  {
+   "id": "v-16c010ed",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/16c010ed3163.jpg",
+   "sha256": "16c010ed31632627e1665f17462357a5a05d0dac3b13fdc5978adab2d306c25f",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4756,
+     "y": 0.5171,
+     "w": 0.0561,
+     "h": 0.0332
+    }
+   ],
+   "evidence": {
+    "visual": "まん中の空に、青緑の細い雲のすきまが一つ多い。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "遠くの紫の山の上に、横に細く光る所があります。",
+    "explanation": "この模写では、紫の山の左上に、青緑の細いすきまが増えています。館の作品では、そこは赤茶色の雲だけです。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "遠くの紫の山の、上の空を見てみましょう。",
+    "雲の中の、横に細く明るい所の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4778c04f",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/4778c04f0277.jpg",
+   "sha256": "4778c04f02772d6c37a3ecbc9c470dc3cdeeda5156cf569b70864ff6c8f10acd",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.02,
+     "y": 0.4785,
+     "w": 0.035,
+     "h": 0.0619
+    }
+   ],
+   "evidence": {
+    "visual": "左の枯れ木のてっぺんに、鳥のとまる細い枝がない。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "枯れ木の先が短く切れ、上は空だけです。",
+    "explanation": "この模写では、鳥と、鳥のとまる枝がなくなっています。館の作品では、曲がった細い枝の先に、小さな鳥が一羽とまっています。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面の左のはし、枯れ木を見てみましょう。",
+    "枯れ木のいちばん上の枝を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-4cfd3853",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/4cfd38532b10.jpg",
+   "sha256": "4cfd38532b1074085e1e57817edd5ab71f6e9012632e45a2f0fe219e28583a82",
+   "width": 1800,
+   "height": 1114,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "遠くの紫の山はなだらかで、手前の水ぎわに折れた切り株が立っている。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "左の枯れ木のてっぺんに、小さな鳥が一羽とまっている。",
+    "explanation": "山の形も、切り株も、木の上の鳥も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "遠くの山、手前の水ぎわ、左の枯れ木を順に見てみましょう。",
+    "山の高さと、水ぎわや木の上にあるものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-5cbdd610",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/5cbdd610d484.jpg",
+   "sha256": "5cbdd610d484acaf2d7b74d9cde3252b11bfc11d218f81e633f17ba58621270f",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3967,
+     "y": 0.5889,
+     "w": 0.335,
+     "h": 0.114
+    }
+   ],
+   "evidence": {
+    "visual": "遠くの紫の山が、とがって高くそびえている。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "山の頂が、黄色い空の上の方まで来ています。",
+    "explanation": "この模写では、まん中の遠い山が高くとがっています。館の作品では、山はなだらかで低く、黄色い空が広く見えます。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面のまん中、地平線を見てみましょう。",
+    "遠くの山の高さと形を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-613ccf42",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/613ccf4245af.jpg",
+   "sha256": "613ccf4245af0014a0b79ddc6c6cecf5fc2acf323416d9b0ddfdb6c0d8c9565b",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.24,
+     "y": 0.8698,
+     "w": 0.0817,
+     "h": 0.1302
+    }
+   ],
+   "evidence": {
+    "visual": "手前の水ぎわに、折れた切り株が立っていない。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "左右の低いしげみのあいだに、水面が広く見えます。",
+    "explanation": "この模写では、切り株がなくなり、低い根だけが残っています。館の作品では、折れて先のさけた太い切り株が、水を背に黒く立っています。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面の下、左よりの水ぎわを見てみましょう。",
+    "水の手前に立つものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-95c49df2",
+   "artId": "church-twilight-wilderness",
+   "asset": "assets/art/95c49df27bbb.jpg",
+   "sha256": "95c49df27bbbb12f5986c13179a97581cfc62193e296f0472a61ae5f110b977d",
+   "width": 1800,
+   "height": 1114,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3728,
+     "y": 0.8725,
+     "w": 0.0511,
+     "h": 0.0646
+    }
+   ],
+   "evidence": {
+    "visual": "水の上に、木の生えた小さな島が二つある。",
+    "source": "クリーブランド美術館の作品画像（1965.233）",
+    "sourceUrl": "https://clevelandart.org/art/1965.233",
+    "altClue": "まん中の島の左下に、同じ形の島とそのかげがあります。",
+    "explanation": "この模写では、小さな島が一つ増えています。館の作品では、水の上の小さな島は、岸の先の一つだけです。"
+   },
+   "hints": [
+    "1860年、夕焼けの荒野を描いた大きな絵です。人は見あたらず、空と水と木が広がっています。",
+    "画面の下、まん中の水面を見てみましょう。",
+    "水にうかぶ小さな島の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-095e0562",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/095e0562ee6a.jpg",
+   "sha256": "095e0562ee6aa77d3cd935d59477d63a86078fbf801dc4247875b68cdbc2a073",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8117,
+     "y": 0.4382,
+     "w": 0.0317,
+     "h": 0.0779
+    }
+   ],
+   "evidence": {
+    "visual": "金の台にさがる、白い玉の飾りが四つある。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "まん中の飾りのすぐ右に、同じ飾りがもう一つあります。",
+    "explanation": "この模写では、玉の飾りが一つ多くなっています。館の作品では、左、まん中、右の三つです。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "ガラスの杯の下、金の台を見てみましょう。",
+    "台のまわりにさがる玉の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-1eac407c",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/1eac407ce6d6.jpg",
+   "sha256": "1eac407ce6d6e298a63019da5acd57162400a660e8fe1fefa76f3ae6ed527b26",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3856,
+     "y": 0.5418,
+     "w": 0.0856,
+     "h": 0.0915
+    }
+   ],
+   "evidence": {
+    "visual": "鉢の中の、右の大きなすももが黄色い。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "二つならんだ大きな実の、色がそろっていません。",
+    "explanation": "この模写では、右のすももが黄緑がかった黄色です。館の作品では、左の実と同じ、暗い赤色です。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "青いもようの鉢の中を見てみましょう。",
+    "二つならんだ大きな丸い実の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-339549ac",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/339549acb192.jpg",
+   "sha256": "339549acb192c2d22df9b532a56dac706477aec096c0b33a910196b0c46e94da",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2267,
+     "y": 0.732,
+     "w": 0.3206,
+     "h": 0.268
+    }
+   ],
+   "evidence": {
+    "visual": "台の上のザリガニが青い。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "細いひげだけが、赤いまま残っています。",
+    "explanation": "この模写では、ザリガニの体とはさみが青です。館の作品では、体もはさみも、あざやかな赤です。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "画面の下、台のはしを見てみましょう。",
+    "ザリガニの体の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-7c0ed655",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/7c0ed65570de.jpg",
+   "sha256": "7c0ed65570de2027f984e5d0b10856a829e0333620cc6a69b24dd8857a604590",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4944,
+     "y": 0.6369,
+     "w": 0.0411,
+     "h": 0.0536
+    }
+   ],
+   "evidence": {
+    "visual": "鉢とぶどうのあいだで、小さな赤い実が一つない。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "緑の細い柄の先に、茶色い面だけが見えます。",
+    "explanation": "この模写では、上の赤い実がなくなっています。館の作品では、ぶどうの左に、小さないちごのような実が上と下に一つずつ見えます。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "画面のまん中、ぶどうの左わきを見てみましょう。",
+    "細い柄の先にさがる小さな実を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-8742c357",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/8742c357b3ce.jpg",
+   "sha256": "8742c357b3ce25b67279cc9f42fe7bead0ec9aeaf4abd82be9ce37d8795c5b39",
+   "width": 1800,
+   "height": 1399,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "赤いザリガニが台のはしにいて、右下にさくらんぼが三つたれさがる。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "鉢の中の二つのすももは、どちらも暗い赤色をしている。",
+    "explanation": "ザリガニの色も、さくらんぼの数も、鉢の中の実も、館の画像とそろっています。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "台の上を、左から右へ順に見てみましょう。",
+    "生きものの色と、小さな実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-a41d8025",
+   "artId": "deheem-crayfish-oysters",
+   "asset": "assets/art/a41d8025f011.jpg",
+   "sha256": "a41d8025f011d46936523d6719a281d887ad608df8173ea43b5300fb766a0d8e",
+   "width": 1800,
+   "height": 1399,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8939,
+     "y": 0.8385,
+     "w": 0.0856,
+     "h": 0.1615
+    }
+   ],
+   "evidence": {
+    "visual": "右下で、台のはしからたれるさくらんぼがない。",
+    "source": "クリーブランド美術館の作品画像（2008.290）",
+    "sourceUrl": "https://clevelandart.org/art/2008.290",
+    "altClue": "台の下の右の方が、暗い布だけになっています。",
+    "explanation": "この模写では、たれさがる三つのさくらんぼがなくなっています。館の作品では、細い柄の先に、赤い実が三つさがっています。"
+   },
+   "hints": [
+    "ごちそうと、大切な器をならべた静物画です。小さな実や飾りも、ていねいに描かれています。",
+    "画面の右下、台より下の暗い所を見てみましょう。",
+    "台のはしからさがるものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-25bd80fe",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/25bd80fea50b.jpg",
+   "sha256": "25bd80fea50b600ea08b3a97d4fe909edbc57462fa1e62ce4f0b4284e99ca39f",
+   "width": 1800,
+   "height": 1613,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "まん中の大きな葉は緑で、上の空には桃色の花が左右に二つある。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "手前の草の中に、だいだい色の実が三つ見える。",
+    "explanation": "葉の色も、花の色も、草の中の実の数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "大きな葉、空の花、手前の草を順に見てみましょう。",
+    "葉と花の色、落ちた実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-9eca56db",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/9eca56dbe41a.jpg",
+   "sha256": "9eca56dbe41aec6101b70a643b08d6e87c1000f9ce6994494733784e35adcd0a",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.1711,
+     "y": 0.4141,
+     "w": 0.0433,
+     "h": 0.0453
+    }
+   ],
+   "evidence": {
+    "visual": "虎のしっぽの右上に、丸い実が一つ多い。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "しっぽにふれる実の右上に、同じ形の実がもう一つあります。",
+    "explanation": "この模写では、葉のあいだの実が一つ増えています。館の作品では、同じ所に細い葉と暗いすきまが見えます。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面の左、虎のしっぽのまわりを見てみましょう。",
+    "しっぽの近くにある丸い実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c9efa25d",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/c9efa25deff2.jpg",
+   "sha256": "c9efa25deff2eaaa3cc617db36bf9c2eb22d19b22a5446b508ae3fbb26184377",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4939,
+     "y": 0.0719,
+     "w": 0.0506,
+     "h": 0.0583
+    }
+   ],
+   "evidence": {
+    "visual": "空の左の方の花が、黄色い。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "右にある同じ形の花は、桃色です。",
+    "explanation": "この模写では、左の花とつぼみが黄色です。館の作品では、左右の花がどちらも桃色です。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面の上、空の見える所を見てみましょう。",
+    "枝の先に咲く、二つの花の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-cda08a51",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/cda08a51f737.jpg",
+   "sha256": "cda08a51f7372e59c32ee5ec589a2c8b168512fe84745c570d9dfcee30b03191",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4756,
+     "y": 0.9039,
+     "w": 0.06,
+     "h": 0.0589
+    }
+   ],
+   "evidence": {
+    "visual": "手前の草の中に落ちた、だいだい色の実が二つしかない。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "水牛のすぐ下のあたりは、草だけになっています。",
+    "explanation": "この模写では、いちばん左の実がなくなっています。館の作品では、草の中に実が三つあります。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面のいちばん下、草の中を見てみましょう。",
+    "落ちている丸い実の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e691e5f0",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/e691e5f0e5e2.jpg",
+   "sha256": "e691e5f0e5e277e223227c39ab9912454221c7e23db1a66eab54454c6686df87",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2839,
+     "y": 0.2691,
+     "w": 0.2761,
+     "h": 0.1662
+    }
+   ],
+   "evidence": {
+    "visual": "まん中の大きな葉が、緑ではなく赤い。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "葉のすじはそのままで、葉の全体が秋の葉のような色です。",
+    "explanation": "この模写では、まん中を横切る大きな葉が赤です。館の作品では、この葉も、ほかの大きな葉と同じ緑色です。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面のまん中より、少し上を見てみましょう。",
+    "バナナの房のあいだに横たわる、大きな葉の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-fdd9908e",
+   "artId": "rousseau-tiger-buffalo",
+   "asset": "assets/art/fdd9908e7924.jpg",
+   "sha256": "fdd9908e79245df7e5791bbfdf9ce6f56e259bfb821f0bf01728e3860814997b",
+   "width": 1800,
+   "height": 1613,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2656,
+     "y": 0.1135,
+     "w": 0.09,
+     "h": 0.1451
+    }
+   ],
+   "evidence": {
+    "visual": "木の幹のすぐ右にさがるバナナの房が、とても大きい。",
+    "source": "クリーブランド美術館の作品画像（1949.186）",
+    "sourceUrl": "https://clevelandart.org/art/1949.186",
+    "altClue": "その右の、空のそばの房と、同じくらいの大きさに見えます。",
+    "explanation": "この模写では、バナナの房が大きくなっています。館の作品では、この房は、右の房よりずっと小さく描かれています。"
+   },
+   "hints": [
+    "1908年、画家が想像で描いたジャングルの絵です。葉と実が、画面いっぱいにあります。",
+    "画面の上、左よりにある黒い幹のまわりを見てみましょう。",
+    "幹のすぐ右にさがるバナナの房の大きさを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-14bf8aec",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/14bf8aec5f6f.jpg",
+   "sha256": "14bf8aec5f6fcdd807e9e7f774962288bac3427b12c9aead86a8a633a9fdcec1",
+   "width": 1800,
+   "height": 1298,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "風車の長い羽根が空へのび、左の道を小さな二人が歩いている。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "右のえんとつは低く、煙が右上へ流れている。",
+    "explanation": "風車の羽根も、歩く人の大きさも、えんとつも、館の画像とそろっています。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "風車、左の道、右のえんとつを順に見てみましょう。",
+    "羽根の形と、人やえんとつの大きさを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6328fc94",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/6328fc9451dd.jpg",
+   "sha256": "6328fc9451dd3f7ea546932849c9fb3b020d0c7ca3f067cf3c16301dbf1d63be",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8044,
+     "y": 0.3074,
+     "w": 0.03,
+     "h": 0.0578
+    }
+   ],
+   "evidence": {
+    "visual": "風車の屋根の右わきに、つき出た木がない。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "屋根の右のふちが、空の前でまっすぐ続いています。",
+    "explanation": "この模写では、屋根のわきの短い木と、そこからさがるものがなくなっています。館の作品では、屋根の右わきから、短い木が空へつき出ています。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "風車の建物の、右のふちを見てみましょう。",
+    "屋根のわきから空へ出ているものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-649e3a9d",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/649e3a9d3a2e.jpg",
+   "sha256": "649e3a9d3a2e4db045900eca339780ee91bc4aba9bd678d426b91504e4369d26",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7061,
+     "y": 0.1055,
+     "w": 0.0717,
+     "h": 0.2404
+    }
+   ],
+   "evidence": {
+    "visual": "風車に、上へのびる長い羽根がない。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "風車の上の空が、雲だけになっています。",
+    "explanation": "この模写では、上の羽根がなくなっています。館の作品では、長い羽根が一本、空へ高くのびています。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "画面の右、風車のあたりを見てみましょう。",
+    "風車の羽根を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-81bccb3f",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/81bccb3f4c2d.jpg",
+   "sha256": "81bccb3f4c2d17ae24a332cb79f95acb6278e392a22c04e8d3239e89557d54dc",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2039,
+     "y": 0.6402,
+     "w": 0.0761,
+     "h": 0.1556
+    }
+   ],
+   "evidence": {
+    "visual": "左の道を歩く二人が、とても大きい。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "二人の頭が、うしろの家の屋根より高く見えます。",
+    "explanation": "この模写では、歩く二人が二倍近い大きさです。館の作品では、二人はもっと小さく、頭は家の屋根より低い所にあります。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "画面の左、野原と道のさかいを見てみましょう。",
+    "道を歩く二人の大きさを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c4688fb8",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/c4688fb8fe93.jpg",
+   "sha256": "c4688fb8fe9358c9c9c747d5dbeefb3aa051fd176feba13fabd4ea8bf1e25b4a",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8661,
+     "y": 0.4676,
+     "w": 0.0394,
+     "h": 0.0817
+    }
+   ],
+   "evidence": {
+    "visual": "風車の右の、煙の出るえんとつが高い。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "えんとつの頭が、となりの木の葉のまん中あたりまで来ています。",
+    "explanation": "この模写では、えんとつが上へのびています。館の作品では、えんとつはもっと低く、頭の上に煙が長く見えます。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "画面の右、煙の見える所を見てみましょう。",
+    "えんとつの高さを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-c5c764a3",
+   "artId": "ruisdael-windmill-1646",
+   "asset": "assets/art/c5c764a39a04.jpg",
+   "sha256": "c5c764a39a04f651deaffb1a5ec66cee9da4fcdd9bb33cad6a406696b9271b77",
+   "width": 1800,
+   "height": 1298,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.3161,
+     "y": 0.6287,
+     "w": 0.0878,
+     "h": 0.1032
+    }
+   ],
+   "evidence": {
+    "visual": "遠くの野原に、丸くしげった木が一本多い。",
+    "source": "クリーブランド美術館の作品画像（1967.19）",
+    "sourceUrl": "https://clevelandart.org/art/1967.19",
+    "altClue": "家のそばの木と、赤茶色の塔とのあいだに、空をさえぎる木があります。",
+    "explanation": "この模写では、橋のような木組みのうしろに、木が立っています。館の作品では、そこには低いしげみと遠い丘だけが見えます。"
+   },
+   "hints": [
+    "1646年、若い画家が描いた風車の風景です。暗い所にも、遠くにも、小さなものがかくれています。",
+    "歩く二人と、赤茶色の塔のあいだを見てみましょう。",
+    "遠くの丘の前に立つものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-36956d4e",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/36956d4e097b.jpg",
+   "sha256": "36956d4e097b272c2cb0c9159989ab4661e112bd8425360ad3baeb36b21471c9",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4818,
+     "y": 0.1272,
+     "w": 0.1388,
+     "h": 0.1672
+    }
+   ],
+   "evidence": {
+    "visual": "黒い帽子の三人のうち、左の人の服が青い。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "三人の服は、左から青、緑、うす紫になっています。",
+    "explanation": "この模写では、左の人の服が青です。館の作品では、左の人は赤い服を着ています。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "丘の下にすわる、三人を見てみましょう。",
+    "三人の服の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-6d7bce20",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/6d7bce20879a.jpg",
+   "sha256": "6d7bce20879a9c2e5a90ec2d518fba1b333a6a1598c1edae71efa344e1e11ba1",
+   "width": 1426,
+   "height": 1800,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "金色の空に青と白の雲がうかび、黒い帽子の三人が赤、緑、うす紫の服ですわっている。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "左の台には器が六つのり、右下の人の白いターバンの上は青い。",
+    "explanation": "空の雲も、三人の服の色も、台の上の器の数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "空、三人の服、下の台の順に見てみましょう。",
+    "雲の形、服の色、器の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-d7d3f303",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/d7d3f3037eb3.jpg",
+   "sha256": "d7d3f3037eb3ac22312762dfffb9d64a4337fb1d775975cad8a4d74cefde732a",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.9201,
+     "y": 0.7094,
+     "w": 0.0337,
+     "h": 0.0211
+    }
+   ],
+   "evidence": {
+    "visual": "右下で台を持つ人の、白いターバンの上が赤い。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "ターバンのてっぺんの小さな丸い所に、青が見えません。",
+    "explanation": "この模写では、ターバンのてっぺんが赤です。館の作品では、同じ所が明るい青です。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "右下で台を運ぶ、ひげの人の頭を見てみましょう。",
+    "白いターバンのてっぺんの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-e7f95133",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/e7f951338109.jpg",
+   "sha256": "e7f9513381097bb9f9e5b3c5140a11a1422e6f9028e1c12e711743e0182f0106",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4979,
+     "y": 0.765,
+     "w": 0.0947,
+     "h": 0.0367
+    }
+   ],
+   "evidence": {
+    "visual": "左の台の上の列に、大きな青い器がない。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "台の上の列で、左と右の小さな器のあいだが広くあいています。",
+    "explanation": "この模写では、台の器が五つです。館の作品では、上の列のまん中に大きな青い器があり、全部で六つです。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "画面の下で、二人が運ぶ左の台を見てみましょう。",
+    "台の上の器の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-ed395064",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/ed39506431b4.jpg",
+   "sha256": "ed39506431b4959f13d26bf48e8b7918d3e31f35a2c79d2974fb6e15d18d0c47",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2707,
+     "y": 0.0039,
+     "w": 0.2398,
+     "h": 0.0856
+    }
+   ],
+   "evidence": {
+    "visual": "左上の金色の空に、青と白のうずまく雲がない。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "帽子の人たちの上から丘の上まで、金色だけが続いています。",
+    "explanation": "この模写では、空の雲がなくなっています。館の作品では、うずをまいた青と白の雲が、金色の空にうかんでいます。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "画面のいちばん上を見てみましょう。",
+    "金色の空にあるものを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-efd2199d",
+   "artId": "shiraz-royal-reception",
+   "asset": "assets/art/efd2199dda62.jpg",
+   "sha256": "efd2199dda62a173ce43a59c9291df77a711e0d0ed01da78d9c3c86bd2ef8afd",
+   "width": 1426,
+   "height": 1800,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.2391,
+     "y": 0.3344,
+     "w": 0.0484,
+     "h": 0.0406
+    }
+   ],
+   "evidence": {
+    "visual": "左の赤い服の人が持つ棒の、先の黒い玉が大きい。",
+    "source": "クリーブランド美術館の作品画像（1956.10.a）",
+    "sourceUrl": "https://clevelandart.org/art/1956.10.a",
+    "altClue": "黒い玉が、すぐ左の人のそでに、はっきり重なっています。",
+    "explanation": "この模写では、棒の先の玉が二倍ほどの大きさです。館の作品では、玉は小さく、そでにふれるくらいです。"
+   },
+   "hints": [
+    "1444年、本のはじめを飾った宴の絵です。たくさんの人と、細かな持ちものが描かれています。",
+    "画面の左、まん中より少し上を見てみましょう。",
+    "黒く長い棒の、先の玉を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-15ddfdb2",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/15ddfdb28575.jpg",
+   "sha256": "15ddfdb28575a1197991ea51185792f535819f9ceefd3b1e4793dc239d56a18a",
+   "width": 1800,
+   "height": 1624,
+   "truth": "original",
+   "difficulty": 1,
+   "regions": [],
+   "evidence": {
+    "visual": "屋根の上に小さな塔がならび、フジャスタはだいだい色の上着を着ている。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "赤い部屋には黒いふさが上に二つさがり、下に金の台が二つならぶ。",
+    "explanation": "屋根の塔も、上着の色も、部屋の飾りの数も、館の画像とそろっています。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "屋根の上、服、赤い部屋の順に見てみましょう。",
+    "塔の数、服の色、部屋の飾りを、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-26d7c5e9",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/26d7c5e9ab2f.jpg",
+   "sha256": "26d7c5e9ab2f178d55099077224d0529f001179a3cf014786be50536b955fc67",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 3,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.8139,
+     "y": 0.3725,
+     "w": 0.0617,
+     "h": 0.0961
+    }
+   ],
+   "evidence": {
+    "visual": "赤い部屋の上から、黒いふさが三つさがっている。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "二つのふさのまん中に、もう一つ、ひものかざりのないふさがあります。",
+    "explanation": "この模写では、黒いふさが一つ多くなっています。館の作品では、部屋の上のふさは左右に二つで、まん中は赤い壁だけです。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "右の赤い部屋の、上の方を見てみましょう。",
+    "上からさがる黒いふさの数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-2b1e77dd",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/2b1e77dd4a6f.jpg",
+   "sha256": "2b1e77dd4a6f7fa8c4dfae04316f3213dc6af554601cdc66587f93ea17cb9be6",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 2,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.4367,
+     "y": 0.5382,
+     "w": 0.1839,
+     "h": 0.1287
+    }
+   ],
+   "evidence": {
+    "visual": "フジャスタの上着が緑色になっている。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "服の中で、だいだい色の広い面が見えません。",
+    "explanation": "この模写では、上着が緑です。館の作品では、あざやかなだいだい色の上着です。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "画面のまん中に立つ人を見てみましょう。",
+    "上着の色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-97589487",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/97589487d44d.jpg",
+   "sha256": "97589487d44db64dbfba82f44075aecfa02fc6f1d8ca7b4126c571f509972ef0",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 5,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.18,
+     "y": 0.2654,
+     "w": 0.0522,
+     "h": 0.0517
+    }
+   ],
+   "evidence": {
+    "visual": "左の建物の屋根の帯で、花の一つが青い。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "同じ帯の、ほかの花びらは桃色です。",
+    "explanation": "この模写では、右から二つめの花の花びらが青です。館の作品では、花びらは桃色で、青いのはまん中だけです。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "左の建物の、白い帯の模様を見てみましょう。",
+    "帯にならぶ花の、花びらの色を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-b5bfa14f",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/b5bfa14f572c.jpg",
+   "sha256": "b5bfa14f572c7f42e8db1f8a95f6f0c769fe55946cc414a479a5f006ddffbaa4",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 1,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.5433,
+     "y": 0.0111,
+     "w": 0.1789,
+     "h": 0.2352
+    }
+   ],
+   "evidence": {
+    "visual": "右の建物の屋根の左の方に、丸い屋根の小さな塔がない。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "大きな丸屋根の左に、空と暗い丘だけが見えています。",
+    "explanation": "この模写では、右の建物の小さな塔が一つなくなっています。館の作品では、大きな丸屋根の左に、金の飾りをのせた小さな塔が立っています。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "建物の屋根の上を見てみましょう。",
+    "右の建物の、丸い屋根の数を、館の画像と比べてみましょう。"
+   ]
+  },
+  {
+   "id": "v-cd781f1f",
+   "artId": "tutinama-parrot-khujasta",
+   "asset": "assets/art/cd781f1f4f68.jpg",
+   "sha256": "cd781f1f4f68bf05549ea6e177cd3c40992a687266de9e5fabb89cab0e9fd54f",
+   "width": 1800,
+   "height": 1624,
+   "truth": "altered",
+   "difficulty": 4,
+   "regions": [
+    {
+     "id": "r1",
+     "x": 0.7506,
+     "y": 0.8565,
+     "w": 0.0644,
+     "h": 0.0973
+    }
+   ],
+   "evidence": {
+    "visual": "赤い部屋の下の方で、金の台が一つしかない。",
+    "source": "クリーブランド美術館の作品画像（1962.279.43.a）",
+    "sourceUrl": "https://clevelandart.org/art/1962.279.43.a",
+    "altClue": "細い口の水さしの左に、赤い面が広くあいています。",
+    "explanation": "この模写では、右の金の台がなくなっています。館の作品では、同じ形の金の台が二つ、となり合っています。"
+   },
+   "hints": [
+    "1560年ごろのインドで作られた、オウムの物語の絵です。小さな画面に、飾りがたくさんあります。",
+    "赤い部屋の、ゆかに近い所を見てみましょう。",
+    "水さしの左にならぶ金の器を、館の画像と比べてみましょう。"
+   ]
+  }
+ ]
+}
