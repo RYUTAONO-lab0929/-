@@ -1,5 +1,7 @@
 # STATUS
 
+公開版: https://ryutaono-lab0929.github.io/-/ （main へ記録したあと `sh tools/publish.sh` で出し直す）
+
 ブラウザ3D版は、第1章の引っ越しから第11章の大芸術祭まで遊べる。Unity版（`../AtelierIslandUnity`）も、同じ物語を終わりまで遊べる。
 
 ## 遊びかた
