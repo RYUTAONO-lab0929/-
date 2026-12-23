@@ -1,0 +1,34 @@
+{
+ "schemaVersion":1,
+ "note":"places は行き先、posts は道しるべ。向きと時間は src/core/signs.js が計算する。unlock がまだの所は closed を添える",
+ "places":{
+  "plaza":{"name":"ひろば","x":56,"z":57,"text":"噴水のまわりに、住民が集まります。芸術祭の会場にもなります"},
+  "museum":{"name":"大美術館","x":56,"z":40,"text":"大きな展示室。絵を何枚もならべて、美術展をひらけます","unlock":"museum","closed":"いまは修理の前"},
+  "gallery":{"name":"小さな美術館","x":60,"z":76,"text":"最初の展示室。気に入った一枚を飾れます"},
+  "home":{"name":"わが家","x":45.5,"z":75.9,"text":"あなたの家です"},
+  "market":{"name":"パレット商店街","x":70,"z":74,"text":"画材店と、ミモザの花屋。顔料や額が買えます","unlock":"market","closed":"いまは再開の前"},
+  "harbour":{"name":"みなと","x":58,"z":84,"text":"船着場。セピオが、船荷の絵をひらいています"},
+  "ferry":{"name":"連絡船のりば","x":74,"z":90,"text":"船で海外の工房へ。絵を借りられます","unlock":"ferry","closed":"いまは修理の前"},
+  "work":{"name":"みんなの工房","x":69,"z":55.5,"text":"集めた花や石から、顔料や飾りを作れます","unlock":"workshop","closed":"もうすぐ使えます"},
+  "stone":{"name":"グラノの石工房","x":77,"z":55.5,"text":"グラノが石をほっています。大理石や道具が買えます","unlock":"grano","closed":"もうすぐ開きます"},
+  "lake":{"name":"みずうみの庭","x":90,"z":46,"text":"静かな湖。釣りをしたり、ベンチで休んだりできます"},
+  "hall":{"name":"よるの音楽堂","x":97,"z":59.5,"text":"ノクタの音楽堂。曲を聞けます","unlock":"musichall","closed":"いまは再開の前"},
+  "field":{"name":"いろの花畑","x":74.6,"z":28,"text":"ひまわりや矢車菊が咲きます。顔料の花をつめます"},
+  "wood":{"name":"彫刻の森","x":82.6,"z":27.3,"text":"石の彫刻がならぶ森です","unlock":"sculpture","closed":"いまは準備中"},
+  "hill":{"name":"みはらしの丘","x":61,"z":16,"text":"島を見わたせる丘。光る額が、絵の中の世界につながります"},
+  "bridge":{"name":"石橋","x":45.2,"z":55.2,"text":"川をわたると、島の西側へ行けます","unlock":"bridge","closed":"いまは修理の前"},
+  "orchard":{"name":"果樹園","x":24,"z":42,"text":"オレンジの木がならびます","unlock":"bridge","closed":"石橋がなおると行けます"},
+  "west":{"name":"西の浜","x":15,"z":68,"text":"貝がらの多い、静かな浜です","unlock":"bridge","closed":"石橋がなおると行けます"}
+ },
+ "posts":{
+  "sign-harbour":{"x":54.9,"z":79,"title":"みなとの前","note":"島の南です。","to":["gallery","home","plaza","market","harbour"]},
+  "sign-plaza":{"x":58.6,"z":61.4,"title":"ひろばの南","note":"島のまん中です。","to":["museum","work","bridge","market","harbour"]},
+  "sign-museum":{"x":61.4,"z":43.8,"title":"大美術館の前","note":"島の北へ行く道の、入口です。","to":["museum","plaza","field","lake","hill"]},
+  "sign-market":{"x":72.9,"z":77.2,"title":"商店街の入口","note":"買いものと、船の旅はこちら。","to":["market","harbour","ferry","work"]},
+  "sign-field":{"x":72,"z":30,"title":"いろの花畑の前","note":"花は、朝と昼がつみごろです。","to":["field","hill","wood","museum"]},
+  "sign-hall":{"x":91.4,"z":61.9,"title":"音楽堂の前","note":"夜になると、灯りがともります。","to":["hall","work","stone","lake"]},
+  "sign-bridge":{"x":46.4,"z":52.2,"title":"石橋のたもと","note":"橋の向こうは、島の西側です。","to":["bridge","plaza","museum","orchard","west"]},
+  "sign-west":{"x":25,"z":58.9,"title":"島の西側","note":"果樹園と浜が、近くにあります。","to":["orchard","west","plaza"]},
+  "museum-label":{"x":58.6,"z":38.95,"kind":"館の札","title":"大美術館","note":"展示室は、入って正面です。絵の前に立つと、一枚ずつ近づいて、じっくり見られます。美術展は、三枚からひらけます。"}
+ }
+}

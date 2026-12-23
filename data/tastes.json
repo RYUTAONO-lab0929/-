@@ -1,0 +1,271 @@
+{
+ "schemaVersion": 1,
+ "points": {
+  "base": 50,
+  "hue": 12,
+  "motif": 12,
+  "wall": 10,
+  "light": 8,
+  "floor": 4,
+  "music": 6,
+  "theme": 12,
+  "kind": 10,
+  "feeStep": 10,
+  "feeMax": 20
+ },
+ "bands": {
+  "love": 80,
+  "like": 62
+ },
+ "trust":{"hit":12,"max":36,"right":6,"perDay":2,"friend":2},
+ "visits": {
+  "perDay": 3,
+  "least": 8,
+  "most": 85,
+  "base": 20,
+  "rate": 65,
+  "feeStep": 5
+ },
+ "lights": {
+  "bright": {
+   "name": "あかるい光",
+   "intensity": [1.2,1.8]
+  },
+  "soft": {
+   "name": "ひかえめな光",
+   "intensity": [0.3,0.8]
+  },
+  "warm": {
+   "name": "夕あかり",
+   "temperature": [2700,3500]
+  },
+  "cool": {
+   "name": "昼の光",
+   "temperature": [5000,6500]
+  }
+ },
+ "walls": {
+  "#eee6d6": "漆喰",
+  "#c9d8cf": "うすみどり",
+  "#b9cfdc": "空色",
+  "#e8c3b4": "珊瑚",
+  "#2f4f42": "深みどり",
+  "#5b2438": "葡萄"
+ },
+ "floors": {
+  "wood": "木の床",
+  "marble": "大理石の床"
+ },
+ "songs": {
+  "gallery": "「白い回廊」",
+  "impressionism": "「光の粒」",
+  "romantic": "「宵の手紙」",
+  "ukiyoe": "「橋のたもと」",
+  "viewing": "「額の向こう」",
+  "water-lilies": "「睡蓮の水面」"
+ },
+ "motifs": {
+  "sea": "海",
+  "rain": "雨や雪",
+  "bridge": "橋",
+  "flower": "花",
+  "garden": "庭や水べ",
+  "animal": "どうぶつ",
+  "people": "人の顔",
+  "child": "子ども",
+  "book": "本や地図",
+  "food": "食べもの",
+  "field": "畑や草原",
+  "stone": "建物や石",
+  "stage": "舞台や踊り",
+  "print": "木版画",
+  "night": "夜や夕ぐれ",
+  "light": "窓の光",
+  "craft": "手しごと",
+  "kimono": "着物"
+ },
+ "works": {
+  "gogh-straw-hat": ["people"],
+  "monet-footbridge": ["garden","bridge","flower"],
+  "hokusai-great-wave": ["sea","print"],
+  "arcimboldo-four-seasons": ["people","food","flower"],
+  "bosschaert-bouquet": ["flower","animal"],
+  "botticelli-giuliano": ["people","light","animal"],
+  "bruegel-harvesters": ["field","food","people"],
+  "christus-goldsmith": ["craft","people"],
+  "greco-view-of-toledo": ["stone","bridge","rain","sea"],
+  "rembrandt-mill": ["stone","sea","night"],
+  "vermeer-water-pitcher": ["light","people","book"],
+  "zurbaran-nazareth": ["child","people","light","food","book","animal"],
+  "seurat-lighthouse-honfleur": ["sea","light"],
+  "renoir-madame-monet-son": ["child","garden","people","animal"],
+  "cezanne-milk-jug-fruit": ["food"],
+  "degas-dance-class": ["stage","people"],
+  "cassatt-blue-armchair": ["child","animal"],
+  "turner-mortlake-terrace": ["night","sea","animal"],
+  "homer-breezing-up": ["sea","child"],
+  "gogh-farmhouse-provence": ["field","flower","stone"],
+  "fragonard-girl-reading": ["book","people"],
+  "hiroshige-ohashi-shower": ["rain","bridge","sea","print"],
+  "utamaro-firefly-catching": ["night","child","animal","kimono","print"],
+  "sharaku-ebizo": ["stage","people","kimono","print"],
+  "korin-yatsuhashi": ["flower","garden","bridge"],
+  "song-bird-plum": ["animal","flower"],
+  "habiballah-concourse-birds": ["animal","night","garden"],
+  "bundi-flower-bouquet": ["flower"],
+  "unicorn-rests-garden": ["animal","garden","flower","craft"],
+  "merian-convolvulus-moth": ["animal","flower","book"],
+  "hokusai-red-fuji": ["print","field"],
+  "hiroshige-ryogoku-fireworks": ["print","night","bridge"],
+  "hiroshige-shono": ["print","rain","people"],
+  "shunman-making-dolls": ["print","craft","kimono","people"],
+  "mitsuyoshi-peacocks-bamboo": ["animal","garden","flower"],
+  "pahari-krishna-cows": ["animal","field","people"],
+  "shiraz-royal-reception": ["people","garden","animal","flower"],
+  "tutinama-parrot-khujasta": ["animal","people","stone","night"],
+  "rousseau-tiger-buffalo": ["animal","food","flower","garden"],
+  "deheem-crayfish-oysters": ["food","craft","flower"],
+  "ruisdael-windmill-1646": ["field","stone","people"],
+  "church-twilight-wilderness": ["night","field","light","animal"],
+  "chardin-house-of-cards": ["child","people"],
+  "dehooch-dutch-courtyard": ["garden","stone","people","child"],
+  "vermeer-lady-writing": ["people","light"],
+  "deheem-vase-of-flowers": ["flower","animal","food"],
+  "heda-banquet-mince-pie": ["food"],
+  "jan-brueghel-river-landscape": ["garden","animal","people"],
+  "avercamp-scene-on-ice": ["animal","people","stone"],
+  "canaletto-grand-canal-entrance": ["sea","stone","animal","people"],
+  "monet-woman-parasol": ["field","flower","child","people"],
+  "renoir-pont-neuf": ["bridge","sea","people","stone","animal"],
+  "manet-railway": ["people","child","animal","book","food"],
+  "leyster-self-portrait": ["people","craft"],
+  "pissarro-boulevard-italiens": ["stone","people","animal","light"],
+  "gogh-roses": ["flower"],
+  "cezanne-apples-peaches": ["food","craft"],
+  "hicks-cornell-farm": ["animal","field","people","stone"],
+  "peale-rubens-geranium": ["people","flower"],
+  "heade-cattleya-hummingbirds": ["flower","animal","garden"]
+ },
+ "residents": {
+  "ryumi": {
+   "hues": ["黄","桃","橙"],
+   "motifs": ["flower","child","light"],
+   "walls": ["#e8c3b4","#b9cfdc"],
+   "light": "bright",
+   "floor": "wood",
+   "music": "impressionism",
+   "fee": 100,
+   "kind": null
+  },
+  "perne": {
+   "hues": ["緑","茶"],
+   "motifs": ["book","people","garden"],
+   "walls": ["#2f4f42","#eee6d6"],
+   "light": "soft",
+   "floor": "wood",
+   "music": "gallery",
+   "fee": 200,
+   "kind": "authentic"
+  },
+  "sepio": {
+   "hues": ["金","赤"],
+   "motifs": ["craft","kimono","people"],
+   "walls": ["#5b2438","#e8c3b4"],
+   "light": "warm",
+   "floor": "marble",
+   "music": "viewing",
+   "fee": 300,
+   "kind": "authentic"
+  },
+  "mimosa": {
+   "hues": ["緑","黄"],
+   "motifs": ["flower","garden","field"],
+   "walls": ["#c9d8cf","#e8c3b4"],
+   "light": "bright",
+   "floor": "wood",
+   "music": "water-lilies",
+   "fee": 100,
+   "kind": null
+  },
+  "grano": {
+   "hues": ["茶","白"],
+   "motifs": ["stone","craft","bridge"],
+   "walls": ["#eee6d6","#2f4f42"],
+   "light": "soft",
+   "floor": "marble",
+   "music": "gallery",
+   "fee": 100,
+   "kind": null
+  },
+  "nocta": {
+   "hues": ["紫","黒"],
+   "motifs": ["night","stage","rain"],
+   "walls": ["#5b2438","#2f4f42"],
+   "light": "warm",
+   "floor": "marble",
+   "music": "romantic",
+   "fee": 300,
+   "kind": null
+  },
+  "polka": {
+   "hues": ["橙","黄","赤"],
+   "motifs": ["food","field"],
+   "walls": ["#e8c3b4","#eee6d6"],
+   "light": "bright",
+   "floor": "wood",
+   "music": "impressionism",
+   "fee": 50,
+   "kind": null
+  },
+  "fuki": {
+   "hues": ["青","黒"],
+   "motifs": ["print","rain","bridge","kimono"],
+   "walls": ["#eee6d6","#c9d8cf"],
+   "light": "soft",
+   "floor": "wood",
+   "music": "ukiyoe",
+   "fee": 50,
+   "kind": null
+  },
+  "loupe": {
+   "hues": ["茶","白"],
+   "motifs": ["book","animal"],
+   "walls": ["#2f4f42","#eee6d6"],
+   "light": "cool",
+   "floor": "wood",
+   "music": "viewing",
+   "fee": 100,
+   "kind": "study"
+  },
+  "marino": {
+   "hues": ["青","緑"],
+   "motifs": ["sea","bridge"],
+   "walls": ["#b9cfdc","#c9d8cf"],
+   "light": "cool",
+   "floor": "wood",
+   "music": "water-lilies",
+   "fee": 100,
+   "kind": null
+  },
+  "coco": {
+   "hues": ["黄","桃"],
+   "motifs": ["animal","child"],
+   "walls": ["#b9cfdc","#e8c3b4"],
+   "light": "bright",
+   "floor": "wood",
+   "music": "impressionism",
+   "fee": 0,
+   "kind": null
+  },
+  "oribe": {
+   "hues": ["金","緑","白"],
+   "motifs": ["flower","garden","print"],
+   "walls": ["#2f4f42","#c9d8cf"],
+   "light": "soft",
+   "floor": "wood",
+   "music": "ukiyoe",
+   "fee": 100,
+   "kind": null
+  }
+ }
+}

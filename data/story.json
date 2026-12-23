@@ -1,0 +1,929 @@
+{
+ "schemaVersion":1,
+ "chapters":[
+  {
+   "n":1,
+   "id":"move-in",
+   "title":"引っ越し",
+   "intro":{"speaker":null,"lines":["船をおりると、潮の香りがした。","ここは、かつて絵を描く人でにぎわった島。","船着場のそばで、だれかが額をひらいている。"]},
+   "steps":[
+    {
+     "id":"meet-sepio",
+     "text":"船着場のセピオに話しかける",
+     "hint":"船着場のそば。額をかかえたカメレオンです。",
+     "need":[{"count":"talk:sepio","gte":1}],
+     "spot":{"area":"outdoor","id":"sepio"}
+    },
+    {"id":"first-buy","text":"見くらべて、一枚えらんで買う","hint":"気になるところを拡大。見立てを決めると買えます。","need":[{"count":"buy","gte":1}],"spot":{"area":"outdoor","id":"sepio"}},
+    {
+     "id":"first-appraise",
+     "text":"買った絵をペルネに見てもらう",
+     "hint":"展示室の近くにいるラッコの館長です。外れても大丈夫。",
+     "need":[{"count":"appraise","gte":1}],
+     "spot":{"area":"outdoor","id":"perne"}
+    },
+    {
+     "id":"first-show",
+     "text":"小さな一枚展をひらく",
+     "hint":"ペルネに話すか、展示室の壁へ。模写も飾れます。",
+     "need":[{"count":"exhibit.open","gte":1}],
+     "spot":{"area":"gallery","id":"galleryInside"}
+    },
+    {
+     "id":"first-visitor",
+     "text":"最初のお客さまをむかえる",
+     "hint":"展示室で待つと、リュミが見にきます。",
+     "need":[{"count":"visit:ryumi","gte":1}],
+     "spot":{"area":"gallery","id":"ryumiView"}
+    }
+   ],
+   "outro":{"speaker":"perne","lines":["一枚の絵と、一人のお客さま。それで立派な展覧会だよ。","セピオの船に、花と顔料が少しのこっていたそうだ。","使っていない工房の鍵もわたそう。花畑の道もあいたよ。"]},
+   "reward":{"wallet":500,"items":{"flower-sunflower":2,"pigment-indigo":1,"pigment-white":1},"unlocks":["flowerfield","workshop"]}
+  },
+  {
+   "n":2,
+   "id":"first-atelier",
+   "title":"はじめてのアトリエ",
+   "intro":{"speaker":"ryumi","lines":["花にはね、色がねむってるの。","起こしかた、いっしょにやってみよう。まずは島をおさんぽ。"]},
+   "steps":[
+    {
+     "id":"gather-colors",
+     "text":"花や貝を三つあつめる",
+     "hint":"花畑や浜を歩いてみましょう。石や果物でも大丈夫。",
+     "need":[{"count":"gather","gte":3}],
+     "spot":{"area":"outdoor","id":"flowerfield"}
+    },
+    {
+     "id":"first-pigment",
+     "text":"工房で顔料を一つ作る",
+     "hint":"ひまわり二本で黄色に。はじめの分は手もとにあります。",
+     "need":[{"count":"craft","gte":1}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {"id":"ask-ryumi","text":"リュミに描きかたを聞く","hint":"海のそばで描いていることが多いようです。","need":[{"count":"talk:ryumi","gte":1}],"spot":{"area":"outdoor","id":"ryumi"}},
+    {
+     "id":"first-picture",
+     "text":"自分の絵を一枚描く",
+     "hint":"工房で描けます。持っている顔料の色が使えます。",
+     "need":[{"count":"creation","gte":1}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {
+     "id":"first-present",
+     "text":"描いた絵をだれかに贈る",
+     "hint":"ペルネ、セピオ、リュミ。だれに贈ってもかまいません。",
+     "need":[{"count":"creation.gift","gte":1}],
+     "spot":{"area":"outdoor","id":"ryumi"}
+    },
+    {
+     "id":"after-present",
+     "text":"ペルネに贈りものの話をする",
+     "hint":"展示室の近くで、ペルネが待っています。",
+     "need":[{"count":"seen:after-present","gte":1}],
+     "spot":{"area":"outdoor","id":"perne"},
+     "scene":{
+      "speaker":"perne",
+      "lines":["きみの絵が、だれかの部屋にかかったそうだねぇ。","館で飾る絵と、部屋で毎日見る絵。どちらも幸せな絵だよ。","描いているあいだ、何を考えていたんだい。"],
+      "choices":[
+       {"id":"color","label":"色のこと","reply":{"speaker":"perne","lines":["色から始める人は、よく歩く人だ。島に色を探しにいくからねぇ。"]}},
+       {"id":"person","label":"わたす相手のこと","reply":{"speaker":"perne","lines":["それは絵にうつるよ。相手の名前を書かなくても、ちゃんとねぇ。"]}},
+       {"id":"nothing","label":"なにも考えていなかった","reply":{"speaker":"perne","lines":["よいことだ。手が先に歩く日も、あっていいんだよ。"]}}
+      ]
+     }
+    }
+   ],
+   "outro":{"speaker":"perne","lines":["ところで、北のほうに古い大きな館があるんだ。","屋根はしっかりしている。壁をぬる貝がらも、少しとってある。","いつか開けたいと思っていてねぇ。一緒に来てくれるかい。"]},
+   "reward":{"wallet":700,"items":{"shell-scallop":2,"pigment-blue":1}}
+  },
+  {
+   "n":3,
+   "id":"old-museum",
+   "title":"旧館の扉",
+   "intro":{"speaker":"perne","lines":["北の旧館にはね、最後の展覧会の札がまだ残っている。","ほこりの下に、広い壁がねむっているよ。"]},
+   "steps":[
+    {
+     "id":"hear-perne",
+     "text":"ペルネに旧館のことを聞く",
+     "hint":"もう話していれば、このまま次へ進みます。",
+     "need":[{"count":"talk:perne","gte":1}],
+     "spot":{"area":"outdoor","id":"perne"}
+    },
+    {
+     "id":"repair-museum",
+     "text":"旧館の修理に出資する",
+     "hint":"800 Pと、ほたて貝二つ。貝は壁の白い上ぬりになります。",
+     "need":[{"count":"fund:museum","gte":1}],
+     "spot":{"area":"outdoor","id":"museum"}
+    },
+    {
+     "id":"old-label",
+     "text":"入口に残った札を読む",
+     "hint":"旧館の入口に、古い札があります。",
+     "need":[{"count":"seen:old-label","gte":1}],
+     "spot":{"area":"outdoor","id":"museum"},
+     "scene":{
+      "speaker":"perne",
+      "lines":["「ゆっくり見てください。閉館時間は、日が暮れるころ」","前の館長が書いた札だよ。時計の時刻が、どこにもない。","新しい札には、なんと書こうかねぇ。"],
+      "choices":[
+       {"id":"slow","label":"ゆっくり見てください","reply":{"speaker":"perne","lines":["いちばん大事なところを、残してくれたねぇ。"]}},
+       {"id":"again","label":"また来てください","reply":{"speaker":"perne","lines":["よいねぇ。絵は二度目のほうが、よくしゃべるものだよ。"]}},
+       {"id":"talk","label":"感想を聞かせてください","reply":{"speaker":"perne","lines":["では、感想帳の鉛筆を多めにけずっておこう。"]}}
+      ]
+     }
+    },
+    {
+     "id":"second-work",
+     "text":"二枚目の作品をむかえる",
+     "hint":"セピオの額から選び、ペルネに見せましょう。",
+     "need":[{"count":"buy","gte":2},{"count":"appraise","gte":2}],
+     "spot":{"area":"outdoor","id":"sepio"}
+    },
+    {
+     "id":"museum-opening",
+     "text":"大展示室で二点の展示をひらく",
+     "hint":"足りないときは、一枚展を閉じて絵を戻しましょう。",
+     "need":[{"count":"exhibit.open:museum","gte":1}],
+     "spot":{"area":"museum","id":"entry"}
+    }
+   ],
+   "outro":{"speaker":"perne","lines":["二枚がならぶと、絵どうしが話をはじめるねぇ。","奥の資料庫も使えるようになった。古い記録がたっぷりだよ。","つぎは、道具や額が買える店がほしいところだ。"]},
+   "reward":{"wallet":1300,"items":{"stone-marble":2},"unlocks":["archive"]}
+  },
+  {
+   "n":4,
+   "id":"market",
+   "title":"商店街に明かりを",
+   "intro":{"speaker":"sepio","lines":["空き店が三つ、橋が一つ。どちらも手入れ待ちですな。","品物は、わたくしの船が運びましょう。","店先に明かりがつけば、人の足は自然とむくものです。"]},
+   "steps":[
+    {"id":"open-market","text":"商店街の再開に出資する","hint":"600 Pで、棚と看板を直します。","need":[{"count":"fund:market","gte":1}],"spot":{"area":"outdoor","id":"market"}},
+    {
+     "id":"buy-boards",
+     "text":"商店街で木の板を二枚買う",
+     "hint":"画材店の棚にあります。一枚 110 Pです。",
+     "need":[{"count":"shop.buy:market-board","gte":2}],
+     "spot":{"area":"outdoor","id":"market"}
+    },
+    {
+     "id":"build-frame",
+     "text":"工房で木の額を組む",
+     "hint":"板二枚で額が一つできます。",
+     "need":[{"count":"craft:make-frame","gte":1}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {"id":"share-gift","text":"だれかに贈りものをする","hint":"組んだ額でも、花でも。その日まだ贈っていない相手に。","need":[{"count":"gift","gte":2}],"spot":{"area":"outdoor","id":"perne"}},
+    {
+     "id":"mend-bridge",
+     "text":"石橋の修理に出資する",
+     "hint":"600 Pと、大理石二つ。石は商店街でも買えます。",
+     "need":[{"count":"fund:bridge","gte":1}],
+     "spot":{"area":"outdoor","id":"bridge"}
+    }
+   ],
+   "outro":{"speaker":"sepio","lines":["橋がつながると、便りも早い。三通、お返事が来ました。","花屋に、石の職人に、音楽堂の支配人。みな島に住みたいと。","お目が高い方々ですよ。どうぞ、むかえてあげてくださいな。"]},
+   "reward":{"wallet":1100,"items":{"decor-lamp":1,"furniture-cloth":2},"unlocks":["mimosa","grano","nocta"]}
+  },
+  {
+   "n":5,
+   "id":"settlers",
+   "title":"新しい隣人",
+   "intro":{"speaker":null,"lines":["島に、三つの荷物が届いた。","花の種の箱。ずしりと重い道具箱。それから、細長い楽器の箱。"]},
+   "steps":[
+    {
+     "id":"meet-mimosa",
+     "text":"ミモザにあいさつする",
+     "hint":"緑のショールをした、花屋の子ヤギです。",
+     "need":[{"count":"talk:mimosa","gte":1}],
+     "spot":{"area":"outdoor","id":"mimosa"}
+    },
+    {"id":"meet-grano","text":"グラノにあいさつする","hint":"革の前掛けをした、石と木の職人です。","need":[{"count":"talk:grano","gte":1}],"spot":{"area":"outdoor","id":"grano"}},
+    {"id":"meet-nocta","text":"ノクタにあいさつする","hint":"桃色の大きな耳のコウモリ。昼でも話せます。","need":[{"count":"talk:nocta","gte":1}],"spot":{"area":"outdoor","id":"nocta"}},
+    {
+     "id":"build-musichall",
+     "text":"音楽堂の再開に出資する",
+     "hint":"700 Pと、丈夫な布二枚。布は舞台の幕になります。",
+     "need":[{"count":"fund:musichall","gte":1}],
+     "spot":{"area":"outdoor","id":"musichall"}
+    },
+    {
+     "id":"poster",
+     "text":"音楽堂にかざる絵を描く",
+     "hint":"二枚目の自作の絵です。工房で描いて保存しましょう。",
+     "need":[{"count":"creation","gte":2}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {
+     "id":"first-sound",
+     "text":"音楽堂で、最初の音を決める",
+     "hint":"音楽堂の舞台に、ノクタが立っています。",
+     "need":[{"count":"seen:first-sound","gte":1}],
+     "spot":{"area":"outdoor","id":"musichall"},
+     "scene":{
+      "speaker":"nocta",
+      "lines":["いい絵だ。入口にかざれば、扉まで聞き耳をたてるよ。","幕はミモザがぬい、舞台はグラノがならしてくれた。","さて、この場所で最初にひびかせる音。きみなら何にする？"],
+      "choices":[
+       {"id":"sea","label":"遠い波の音","reply":{"speaker":"nocta","lines":["いいね。低くて、終わりがない。眠る前の一曲目だ。"]}},
+       {"id":"brush","label":"筆が紙をなでる音","reply":{"speaker":"nocta","lines":["静かだ。客席がみんな、息をひそめるだろうね。"]}},
+       {"id":"steps","label":"みんなの足音","reply":{"speaker":"nocta","lines":["にぎやかでいい。拍子は少しずれるほうが楽しいさ。"]}}
+      ]
+     }
+    }
+   ],
+   "outro":{"speaker":"nocta","lines":["六人ぶんの足音だ。島の音が、すこし厚くなったね。","ところで館長が、資料庫で首をかしげていたよ。","中身のない額を、かかえたままでね。"]},
+   "reward":{"wallet":1000,"items":{"pigment-violet":1}}
+  },
+  {
+   "n":6,
+   "id":"lost-picture",
+   "title":"消えた絵",
+   "intro":{"speaker":"perne","lines":["資料庫の棚の奥から、額だけが出てきたんだよ。","裏に「ゆうなぎの船着場」とある。島の灯台守が描いた絵だ。","さて、中の絵はどこへ行ったのかねぇ。"]},
+   "steps":[
+    {
+     "id":"empty-frame",
+     "text":"資料庫で、古い台帳を読む",
+     "hint":"ペルネと一緒に、資料庫の台帳をひらきましょう。",
+     "need":[{"count":"seen:empty-frame","gte":1}],
+     "spot":{"area":"outdoor","id":"archive"},
+     "scene":{
+      "speaker":"perne",
+      "lines":["台帳にはこうある。「ゆうなぎの船着場。横長の板絵」","「裏に貝の焼き印。修理のため、旧館から工房へ運ぶ」","記録はそこで終わりだ。さて、何を手がかりに探そうか。"],
+      "choices":[
+       {"id":"mark","label":"板の形と、裏の焼き印","reply":{"speaker":"perne","lines":["うん。書かれたものと、物に残ったもの。両方で確かめよう。"]}},
+       {"id":"bright","label":"いちばん色があざやかな絵","retry":true,"reply":{"speaker":"perne","lines":["色は、置き場所や光で変わることがあるからねぇ。","台帳に書いてあることを、もう一度見てみようか。"]}},
+       {"id":"old","label":"いちばん古そうな絵","retry":true,"reply":{"speaker":"perne","lines":["古そうに見える、だけでは決め手が足りないんだよ。","台帳に書いてあることを、もう一度見てみようか。"]}}
+      ]
+     }
+    },
+    {
+     "id":"three-boards",
+     "text":"グラノが見つけた三枚を比べる",
+     "hint":"グラノが、工房の物置で板絵を見つけました。",
+     "need":[{"count":"seen:three-boards","gte":1}],
+     "spot":{"area":"outdoor","id":"grano"},
+     "scene":{
+      "speaker":"grano",
+      "lines":["物置に船着場の絵が三枚あった。裏も見ろ。","一枚目。横長で、焼き印は魚。","二枚目。縦長で、焼き印は貝。","三枚目。横長で、焼き印は貝。……台帳に合うのは、どれだ。"],
+      "choices":[
+       {"id":"first","label":"一枚目","retry":true,"reply":{"speaker":"grano","lines":["形は合う。だが魚の印だ。台帳は貝だったな。","悪い線じゃない。もう一度、裏と形をいっしょに見ろ。"]}},
+       {"id":"second","label":"二枚目","retry":true,"reply":{"speaker":"grano","lines":["印は合う。だが縦長だ。この額には入らん。","片方だけじゃ足りんな。もう一度だ。"]}},
+       {"id":"third","label":"三枚目","reply":{"speaker":"grano","lines":["そうだ。形も印も合う。角の留め穴も、額とぴったりだ。","だが、念には念を入れる。絵の中の光も見てもらえ。"]}}
+      ]
+     }
+    },
+    {
+     "id":"evening-light",
+     "text":"ノクタと、絵の中の光を見る",
+     "hint":"音楽堂の近くのノクタに、板絵を見せましょう。",
+     "need":[{"count":"seen:evening-light","gte":1}],
+     "spot":{"area":"outdoor","id":"nocta"},
+     "scene":{
+      "speaker":"nocta",
+      "lines":["夕暮れなら、ぼくの起きる時間だ。まかせておくれ。","これは船着場から、南の海をまっすぐ見た絵だね。","題のとおり夕方なら、低いお日さまはどちら側にある？"],
+      "choices":[
+       {"id":"right","label":"右側","reply":{"speaker":"nocta","lines":["そう。南をむけば、右手が西。絵の光も右から来ている。","題と、場所と、光。三つとも声がそろったね。"]}},
+       {"id":"left","label":"左側","retry":true,"reply":{"speaker":"nocta","lines":["南をむいたとき、左手は東。朝日がのぼるほうだ。","朝の絵なら、それでいい。では夕方なら、どうかな。"]}},
+       {"id":"above","label":"真上","retry":true,"reply":{"speaker":"nocta","lines":["夕方のお日さまは、もっと低い。影も長くなるだろう？","南をむいて立ったつもりで、西をさがしてごらん。"]}}
+      ]
+     }
+    },
+    {
+     "id":"build-easel",
+     "text":"絵を立てるイーゼルを作る",
+     "hint":"工房で板二枚から。額を直すあいだ、絵を休ませます。",
+     "need":[{"count":"craft:make-easel","gte":1}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {
+     "id":"honest-record",
+     "text":"ペルネと、来歴を書きなおす",
+     "hint":"資料庫で、台帳の続きを書きましょう。",
+     "need":[{"count":"seen:honest-record","gte":1}],
+     "spot":{"area":"outdoor","id":"archive"},
+     "scene":{
+      "speaker":"perne",
+      "lines":["セピオの昔の荷札も調べたが、売り買いの記録はなかった。","工房へ運ばれてから、物置で見つかるまでの間がわからない。","この空いたところに、なんと書いておこうかねぇ。"],
+      "choices":[
+       {"id":"unknown","label":"「この間のことは不明」","reply":{"speaker":"perne","lines":["それがいい。わからないと書くのも、大切な記録だよ。","いつか続きを知る人が、ここへ書きたせるからねぇ。"]}},
+       {"id":"stolen","label":"「たぶん、盗まれていた」","retry":true,"reply":{"speaker":"perne","lines":["物語としては面白いねぇ。でも、証拠は一つもないんだ。","だれかを疑う言葉は、とくに慎重に。もう一度考えよう。"]}},
+       {"id":"blank","label":"なにも書かず、だまっておく","retry":true,"reply":{"speaker":"perne","lines":["そうすると、つぎに読む人が見落としてしまうかもしれない。","わからない、と伝える書きかたはないかねぇ。"]}}
+      ]
+     }
+    }
+   ],
+   "outro":{"speaker":"perne","lines":["おかえり、「ゆうなぎの船着場」。額も喜んでいるよ。","不思議だねぇ。絵を戻したら、奥の古い額が光りだした。","神奈川沖浪裏の複製だ。のぞくと、潮の匂いがするんだよ。"]},
+   "reward":{"wallet":900,"unlocks":["portal"],"items":{"pigment-indigo":1}}
+  },
+  {
+   "n":7,
+   "id":"into-picture",
+   "title":"絵の中へ",
+   "intro":{"speaker":"ryumi","lines":["光る額の前で、耳がふわって浮いたの。","むこうは、絵をもとに島が思いえがいた岸なんだって。","帰りたくなったら、いつでも出口から帰れるよ。"]},
+   "steps":[
+    {
+     "id":"enter-wave",
+     "text":"光る額から、波の岸へ入る",
+     "hint":"光る額の前で調べると、中へ入れます。",
+     "need":[{"count":"painting.enter","gte":1}],
+     "spot":{"area":"outdoor","id":"portal"}
+    },
+    {
+     "id":"find-view",
+     "text":"絵と同じながめの場所をさがす",
+     "hint":"遠くの富士と大きな波が、かさなって見える岸へ。",
+     "need":[{"count":"painting.find:viewpoint","gte":1}],
+     "spot":{"area":"painting","id":"viewpoint"}
+    },
+    {
+     "id":"find-boat",
+     "text":"波間の舟を見つける",
+     "hint":"大きな波のすぐ下を、よく見てみましょう。",
+     "need":[{"count":"painting.find:boat","gte":1}],
+     "spot":{"area":"painting","id":"boat"}
+    },
+    {
+     "id":"find-four",
+     "text":"波の岸で、四つの発見をする",
+     "hint":"しぶき、富士、貝のほら穴も。出入りしても記録は残ります。",
+     "need":[{"count":"painting.find","gte":4}],
+     "spot":{"area":"painting","id":"foam"}
+    },
+    {
+     "id":"paint-wave",
+     "text":"見てきたものを一枚に描く",
+     "hint":"三枚目の自作の絵です。工房へ戻って描きましょう。",
+     "need":[{"count":"creation","gte":3}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {
+     "id":"show-ryumi",
+     "text":"リュミに絵の中の話をする",
+     "hint":"海のそばのリュミに、見てきたことを話しましょう。",
+     "need":[{"count":"seen:show-ryumi","gte":1}],
+     "spot":{"area":"outdoor","id":"ryumi"},
+     "scene":{
+      "speaker":"ryumi",
+      "lines":["おかえり。耳をすませたら、まだ波の音がついてるよ。","ねえ、いちばん忘れたくないのは、どれ？"],
+      "choices":[
+       {"id":"wave","label":"見あげるほどの波","reply":{"speaker":"ryumi","lines":["大きいものを小さな紙に描くの、わくわくするね。"]}},
+       {"id":"fuji","label":"遠くの小さな富士","reply":{"speaker":"ryumi","lines":["きらりん。あんなに遠いのに、ちゃんと目が合うんだよね。"]}},
+       {"id":"people","label":"舟の上の人たち","reply":{"speaker":"ryumi","lines":["波ばかり見てた。つぎは、わたしも人をさがしてみる。"]}}
+      ]
+     }
+    }
+   ],
+   "outro":{"speaker":"sepio","lines":["絵の海を旅したお顔ですな。では、本物の海はいかがです。","対岸に、古い友人の工房がありましてね。","連絡船さえ直れば、いつでもご案内いたしますよ。"]},
+   "reward":{"wallet":1100,"items":{"furniture-board":2,"pigment-green":1}}
+  },
+  {
+   "n":8,
+   "id":"voyage",
+   "title":"海のむこうの工房",
+   "intro":{"speaker":"sepio","lines":["船の修理には、板が二枚。帆柱はまだ元気です。","荷物は軽く、目はしっかり開けてまいりましょう。"]},
+   "steps":[
+    {
+     "id":"repair-ferry",
+     "text":"連絡船の修理に出資する",
+     "hint":"900 Pと、木の板二枚。船着場で申しこめます。",
+     "need":[{"count":"fund:ferry","gte":1}],
+     "spot":{"area":"outdoor","id":"ferry"}
+    },
+    {"id":"set-sail","text":"連絡船で海外の工房へ行く","hint":"船着場の連絡船に乗りましょう。帰りもすぐ乗れます。","need":[{"count":"travel","gte":1}],"spot":{"area":"outdoor","id":"ferry"}},
+    {
+     "id":"foreign-table",
+     "text":"工房の大きな机を見せてもらう",
+     "hint":"海外の工房で、中の様子を見てみましょう。",
+     "need":[{"count":"seen:foreign-table","gte":1}],
+     "spot":{"area":"abroad","id":"entry"},
+     "scene":{
+      "speaker":"sepio",
+      "lines":["ごらんなさい。机の傷は、みんなここで学んだ人のものです。","言葉がちがっても、筆の洗いかたはよく似ておりますな。","島から来たしるしに、何を置いていきましょうか。"],
+      "choices":[
+       {"id":"song","label":"島の波の話","reply":{"speaker":"sepio","lines":["絵のない土産もよろしい。話は荷物になりませんからな。"]}},
+       {"id":"sketch","label":"小さな写生","reply":{"speaker":"sepio","lines":["ほう、もう壁にはってくださいましたよ。早いこと。"]}},
+       {"id":"shell","label":"浜でひろった貝","reply":{"speaker":"sepio","lines":["筆置きにちょうどよいと、たいそうお喜びです。"]}}
+      ]
+     }
+    },
+    {"id":"borrow-work","text":"展示する作品を借りる","hint":"一度に二点まで。会期が終わると自動で返却されます。","need":[{"count":"borrow","gte":1}],"spot":{"area":"abroad","id":"entry"}},
+    {
+     "id":"exchange-show",
+     "text":"大展示室で三点の交流展をひらく",
+     "hint":"借りた絵と手もとの絵で。展示中の絵は会期を閉じて戻します。",
+     "need":[{"count":"exhibit.works","gte":3}],
+     "spot":{"area":"museum","id":"entry"}
+    }
+   ],
+   "outro":{"speaker":"mimosa","lines":["交流展の帰り道、みなさんの足がゆっくりでした。","すわる場所や花があったら、もっと話せそうですね。","ふわっとね。つぎは、道そのものを飾りませんか。"]},
+   "reward":{"wallet":1500,"items":{"decor-bench":1,"decor-flag":1,"stone-ochre":2}}
+  },
+  {
+   "n":9,
+   "id":"landscape",
+   "title":"めぐる庭",
+   "intro":{"speaker":"grano","lines":["庭と、彫刻の森。二つをつなぐ道を作る。","館の中だけが、展示の場所じゃないからな。"]},
+   "steps":[
+    {
+     "id":"plan-path",
+     "text":"ミモザと、道の道すじを決める",
+     "hint":"ミモザが、庭の図面をひろげています。",
+     "need":[{"count":"seen:plan-path","gte":1}],
+     "spot":{"area":"outdoor","id":"mimosa"},
+     "scene":{
+      "speaker":"mimosa",
+      "lines":["庭から彫刻の森まで、ひとまわりできる道にしたいんです。","曲がり角のむこうに、なにが見えたらうれしいですか。"],
+      "choices":[
+       {"id":"sea","label":"海","reply":{"speaker":"mimosa","lines":["では、背の低い花にしましょう。海がかくれないように。"]}},
+       {"id":"flower","label":"花のかたまり","reply":{"speaker":"mimosa","lines":["同じ色を三つずつ、ふわっとね。遠くからも見えますよ。"]}},
+       {"id":"statue","label":"ぽつんと立つ石像","reply":{"speaker":"mimosa","lines":["グラノさん、きっと知らん顔で喜びますよ。"]}}
+      ]
+     }
+    },
+    {
+     "id":"make-garden",
+     "text":"庭園の整備に出資する",
+     "hint":"800 Pと、黄土二つ。黄土は道の土台になります。",
+     "need":[{"count":"fund:garden","gte":1}],
+     "spot":{"area":"outdoor","id":"garden"}
+    },
+    {
+     "id":"make-sculpture",
+     "text":"彫刻の森に出資する",
+     "hint":"800 Pと、大理石二つ。石は商店街でも買えます。",
+     "need":[{"count":"fund:sculpture","gte":1}],
+     "spot":{"area":"outdoor","id":"sculpture"}
+    },
+    {"id":"place-decor","text":"外に飾りを三つ置く","hint":"街灯、ベンチ、旗など。通り道をふさがない場所へ。","need":[{"count":"decor","gte":3}],"spot":{"area":"outdoor","id":"garden"}},
+    {
+     "id":"walk-around",
+     "text":"グラノと、できた道を歩く",
+     "hint":"彫刻の森の近くで、グラノが待っています。",
+     "need":[{"count":"seen:walk-around","gte":1}],
+     "spot":{"area":"outdoor","id":"grano"},
+     "scene":{"speaker":"grano","lines":["歩いてみて、わかることがある。足が止まる場所だ。","止まったところが、いい場所だ。図面にはのらん。","……悪くない道だ。祭りの列も、これなら通れる。"]}
+    }
+   ],
+   "outro":{"speaker":"nocta","lines":["祭り、と言ったね。聞こえたよ、この耳だもの。","絵があり、花があり、石がある。あとは音と、人だ。","島じゅうで芸術祭をひらこう。夜はこれからさ。"]},
+   "reward":{"wallet":1500,"items":{"furniture-cloth":2,"stone-lapis":1}}
+  },
+  {
+   "n":10,
+   "id":"festival-prep",
+   "title":"芸術祭の準備",
+   "intro":{"speaker":"perne","lines":["芸術祭の言いだしっぺは、いつのまにか、きみになったよ。","なに、六人で支える。一つずつ、じっくりねぇ。"]},
+   "steps":[
+    {
+     "id":"choose-theme",
+     "text":"ノクタと、祭りの流れを決める",
+     "hint":"音楽堂の近くで、ノクタが曲順を考えています。",
+     "need":[{"count":"seen:choose-theme","gte":1}],
+     "spot":{"area":"outdoor","id":"nocta"},
+     "scene":{
+      "speaker":"nocta",
+      "lines":["絵の順番は、曲の順番に似ている。はじまり、変化、余韻。","お客が最初に出会う一枚は、どんな絵がいい？"],
+      "choices":[
+       {"id":"quiet","label":"静かな絵","reply":{"speaker":"nocta","lines":["では一曲目は弦だけで。足音まで音楽になる。"]}},
+       {"id":"bright","label":"明るい絵","reply":{"speaker":"nocta","lines":["いいね、笛で始めよう。帽子をぬぐ手も軽くなる。"]}},
+       {"id":"mystery","label":"ふしぎな絵","reply":{"speaker":"nocta","lines":["では、最後の音をわざと残そう。答えは次の部屋さ。"]}}
+      ]
+     }
+    },
+    {
+     "id":"make-flag",
+     "text":"祭りの旗を作る",
+     "hint":"工房で、丈夫な布二枚から一つできます。",
+     "need":[{"count":"craft:make-flag","gte":1}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {
+     "id":"festival-poster",
+     "text":"芸術祭の知らせを描く",
+     "hint":"四枚目の自作の絵です。遠くから見える形にしましょう。",
+     "need":[{"count":"creation","gte":4}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {
+     "id":"main-exhibition",
+     "text":"大展示室で四点の展示をひらく",
+     "hint":"自分の絵が足りなければ、連絡船で二点まで借りられます。",
+     "need":[{"count":"exhibit.works","gte":4}],
+     "spot":{"area":"museum","id":"entry"}
+    },
+    {
+     "id":"rehearse",
+     "text":"音楽堂で通し稽古をする",
+     "hint":"音楽堂へ行くと、ノクタと稽古ができます。",
+     "need":[{"count":"rehearsal","gte":1}],
+     "spot":{"area":"outdoor","id":"musichall"}
+    }
+   ],
+   "outro":{"speaker":"nocta","lines":["止まったのは三回。笑ったのは七回。上出来の稽古だ。","客席の椅子も、旗も、花もそろった。","あとは、きみが始まりを告げるだけさ。"]},
+   "reward":{"wallet":1500,"items":{"gift-paper":3,"pigment-indigo":1},"unlocks":["festival"]}
+  },
+  {
+   "n":11,
+   "id":"festival",
+   "title":"大芸術祭",
+   "intro":{"speaker":null,"lines":["道には旗。庭には花。大展示室には、選びぬいた絵。","島が、いちばん絵の似合う日をむかえようとしている。"]},
+   "steps":[
+    {
+     "id":"make-catalogue",
+     "text":"記念の図録を作る",
+     "hint":"工房で、白い紙三枚と藍の顔料一つから作れます。",
+     "need":[{"count":"craft:make-catalogue","gte":1}],
+     "spot":{"area":"outdoor","id":"workshop"}
+    },
+    {
+     "id":"share-pictures",
+     "text":"自分の絵を、合わせて三枚贈る",
+     "hint":"これまでの分も数えます。住民の部屋も会場になります。",
+     "need":[{"count":"creation.gift","gte":3}],
+     "spot":{"area":"outdoor","id":"ryumi"}
+    },
+    {
+     "id":"festival-eve",
+     "text":"ペルネと、最後の見まわりをする",
+     "hint":"大展示室の前で、ペルネが図録を読んでいます。",
+     "need":[{"count":"seen:festival-eve","gte":1}],
+     "spot":{"area":"outdoor","id":"museum"},
+     "scene":{
+      "speaker":"perne",
+      "lines":["図録の最初に、きみの一枚展をのせたよ。","あの日は、お客さまが一人。よく覚えているねぇ。","準備はもう十分だ。きみは、どんな気持ちだい。"],
+      "choices":[
+       {"id":"happy","label":"楽しみでたまらない","reply":{"speaker":"perne","lines":["その顔を見たら、わたしのひげまで落ちつかないよ。"]}},
+       {"id":"nervous","label":"すこし緊張している","reply":{"speaker":"perne","lines":["わたしもだよ。だから二人で、深く息をすおうねぇ。"]}},
+       {"id":"same","label":"いつもどおり","reply":{"speaker":"perne","lines":["それが一番だ。いつもの島を、見てもらうのだからねぇ。"]}}
+      ]
+     }
+    },
+    {
+     "id":"open-festival",
+     "text":"大芸術祭の始まりを告げる",
+     "hint":"大展示室の展示が開いていれば、広場で始められます。",
+     "need":[{"count":"festival","gte":1}],
+     "spot":{"area":"outdoor","id":"festival"}
+    },
+    {
+     "id":"festival-end",
+     "text":"音楽堂の前で、みんなと会う",
+     "hint":"演奏が終わりました。リュミが手をふっています。",
+     "need":[{"count":"seen:festival-end","gte":1}],
+     "spot":{"area":"outdoor","id":"musichall"},
+     "scene":{
+      "speaker":"ryumi",
+      "lines":["きらりん。拍手って、色がまざるときの音に似てるね。","ミモザの花も、グラノの鳥も、ノクタの曲も、ここにあるよ。","セピオったら、うれしくて頬が桃色なの。","ねえ、明日はなにを描く？"],
+      "choices":[
+       {"id":"island","label":"この島を描く","reply":{"speaker":"ryumi","lines":["じゃあ、同じ場所で会おうね。きっと違う色になるから。"]}},
+       {"id":"friends","label":"みんなの顔を描く","reply":{"speaker":"ryumi","lines":["耳は長めでお願い。ペルネのお話も、長めにね。"]}},
+       {"id":"rest","label":"まずは、ゆっくり眠る","reply":{"speaker":"ryumi","lines":["うん。夢で見た色も、忘れずに教えてね。"]}}
+      ]
+     }
+    }
+   ],
+   "outro":{"speaker":"perne","lines":["図録の最後のページは、白いままにしておいたよ。","芸術祭が終わっても、島の絵は増えていくからねぇ。","ありがとう。明日もまた、展示室で待っているよ。"]},
+   "reward":{"wallet":5000,"items":{"decor-arch":1,"decor-statue":1,"gift-tea":1}}
+  }
+ ],
+ "projects":[
+  {"id":"museum","name":"旧館の修理","chapter":3,"cost":800,"items":{"shell-scallop":2},"unlock":"museum","text":"壁を貝の白でぬりなおし、五点まで飾れる大展示室をひらく。"},
+  {"id":"market","name":"商店街の再開","chapter":4,"cost":600,"items":{},"unlock":"market","text":"棚と看板を直し、画材と道具の店をひらく。"},
+  {"id":"bridge","name":"石橋の修理","chapter":4,"cost":600,"items":{"stone-marble":2},"unlock":"bridge","text":"欠けた石をつぎ、川のむこうへ安心して渡れるようにする。"},
+  {"id":"musichall","name":"音楽堂の再開","chapter":5,"cost":700,"items":{"furniture-cloth":2},"unlock":"musichall","text":"舞台に幕をかけ、ノクタの演奏と稽古の場所にする。"},
+  {"id":"ferry","name":"連絡船の修理","chapter":8,"cost":900,"items":{"furniture-board":2},"unlock":"ferry","text":"船底の板を張りかえ、海外の工房と行き来できるようにする。"},
+  {"id":"garden","name":"庭園の整備","chapter":9,"cost":800,"items":{"stone-ochre":2},"unlock":"garden","text":"花と小道をととのえ、ひと休みできる庭にする。"},
+  {"id":"sculpture","name":"彫刻の森","chapter":9,"cost":800,"items":{"stone-marble":2},"unlock":"sculpture","text":"木立の間に台座をならべ、外で石像に会える森にする。"}
+ ],
+ "shops":[
+  {
+   "id":"market",
+   "name":"商店街の画材店",
+   "keeper":"sepio",
+   "wares":[
+    {"id":"market-board","itemId":"furniture-board","price":110,"unlock":"market"},
+    {"id":"market-cloth","itemId":"furniture-cloth","price":110,"unlock":"market"},
+    {"id":"market-paper","itemId":"gift-paper","price":60,"unlock":"market"},
+    {"id":"market-marble","itemId":"stone-marble","price":180,"unlock":"market"},
+    {"id":"market-ochre","itemId":"stone-ochre","price":160,"unlock":"market"},
+    {"id":"market-lapis","itemId":"stone-lapis","price":320,"unlock":"market"},
+    {"id":"market-white","itemId":"pigment-white","price":360,"unlock":"market"},
+    {"id":"market-indigo","itemId":"pigment-indigo","price":360,"unlock":"market"},
+    {"id":"market-scallop","itemId":"shell-scallop","price":170,"unlock":"market"},
+    {"id":"market-lamp","itemId":"decor-lamp","price":380,"unlock":"market"}
+   ]
+  },
+  {
+   "id":"flower",
+   "name":"ミモザの花屋",
+   "keeper":"mimosa",
+   "wares":[
+    {"id":"flower-sunflower","itemId":"flower-sunflower","price":170,"unlock":"mimosa"},
+    {"id":"flower-iris","itemId":"flower-iris","price":170,"unlock":"mimosa"},
+    {"id":"flower-poppy","itemId":"flower-poppy","price":170,"unlock":"mimosa"},
+    {"id":"flower-cornflower","itemId":"flower-cornflower","price":170,"unlock":"mimosa"},
+    {"id":"flower-rose","itemId":"flower-rose","price":170,"unlock":"mimosa"},
+    {"id":"flower-herb","itemId":"plant-herb","price":100,"unlock":"mimosa"},
+    {"id":"flower-orange","itemId":"fruit-orange","price":150,"unlock":"mimosa"},
+    {"id":"flower-planter","itemId":"decor-planter","price":400,"unlock":"mimosa"},
+    {"id":"flower-flowerbed","itemId":"decor-flowerbed","price":600,"unlock":"mimosa"}
+   ]
+  },
+  {
+   "id":"stone",
+   "name":"グラノの作業場",
+   "keeper":"grano",
+   "wares":[
+    {"id":"stone-marble","itemId":"stone-marble","price":180,"unlock":"grano"},
+    {"id":"stone-board","itemId":"furniture-board","price":110,"unlock":"grano"},
+    {"id":"stone-frame","itemId":"gift-frame","price":340,"unlock":"grano"},
+    {"id":"stone-bench","itemId":"decor-bench","price":480,"unlock":"grano"},
+    {"id":"stone-easel","itemId":"decor-easel","price":340,"unlock":"grano"},
+    {"id":"stone-statue","itemId":"decor-statue","price":780,"unlock":"grano"}
+   ]
+  }
+ ],
+ "requests":[
+  {
+   "id":"perne-shell",
+   "resident":"perne",
+   "text":"展示札の台に、ほたて貝を二つ使いたいんだよ。",
+   "itemId":"shell-scallop",
+   "n":2,
+   "reward":{"wallet":450},
+   "thanks":"角がまるいねぇ。札までやさしく見えるよ。"
+  },
+  {
+   "id":"perne-tea",
+   "resident":"perne",
+   "text":"話が長くなりそうでね。オレンジのお茶を一つ頼めるかい。",
+   "itemId":"gift-tea",
+   "n":1,
+   "reward":{"wallet":550},
+   "thanks":"では一杯だけ。……二杯目の話も、聞いていくかい。"
+  },
+  {
+   "id":"perne-white",
+   "resident":"perne",
+   "text":"古い札の文字をなぞる、白の顔料を一つさがしているよ。",
+   "itemId":"pigment-white",
+   "n":1,
+   "reward":{"wallet":600},
+   "thanks":"これで読める。前の館長の字は、少し右あがりだねぇ。"
+  },
+  {
+   "id":"sepio-whelk",
+   "resident":"sepio",
+   "text":"つぶ貝を二つ、荷ほどきの重しに使いたいのです。",
+   "itemId":"shell-whelk",
+   "n":2,
+   "reward":{"wallet":480},
+   "thanks":"形も重さも申しぶんない。お目が高い。"
+  },
+  {
+   "id":"sepio-orange",
+   "resident":"sepio",
+   "text":"船旅のおともに、オレンジを二つお願いできますか。",
+   "itemId":"fruit-orange",
+   "n":2,
+   "reward":{"wallet":500},
+   "thanks":"よい香りだ。船室が朝の市場になりますよ。"
+  },
+  {
+   "id":"sepio-postcard",
+   "resident":"sepio",
+   "text":"遠くの友人へ送る、島の絵葉書を一枚いただけますか。",
+   "itemId":"gift-postcard",
+   "n":1,
+   "reward":{"wallet":450},
+   "thanks":"切手は波の柄にいたしましょう。喜びますよ。"
+  },
+  {
+   "id":"ryumi-blue",
+   "resident":"ryumi",
+   "text":"青をぜんぶ海に使っちゃった。青の顔料、一つほしいの。",
+   "itemId":"pigment-blue",
+   "n":1,
+   "reward":{"wallet":600},
+   "thanks":"これこれ。今日の海の、いちばん遠いところの色。"
+  },
+  {
+   "id":"ryumi-sunflower",
+   "resident":"ryumi",
+   "text":"ひまわりを一本、いろんな向きから描いてみたいな。",
+   "itemId":"flower-sunflower",
+   "n":1,
+   "reward":{"wallet":400},
+   "thanks":"うしろ姿もすてき。くきに、小さな毛があるんだね。"
+  },
+  {
+   "id":"ryumi-yellow",
+   "resident":"ryumi",
+   "text":"窓の明かりを描くのに、黄の顔料を一つください。",
+   "itemId":"pigment-yellow",
+   "n":1,
+   "reward":{"wallet":600},
+   "thanks":"小さく置くと、ぽっと灯るの。ほら。"
+  },
+  {
+   "id":"mimosa-ochre",
+   "resident":"mimosa",
+   "text":"花だんのふちに、黄土を二つ使わせてくださいな。",
+   "itemId":"stone-ochre",
+   "n":2,
+   "reward":{"wallet":520},
+   "thanks":"土の色があると、花がほっとして見えますね。",
+   "unlock":"mimosa"
+  },
+  {
+   "id":"mimosa-rose",
+   "resident":"mimosa",
+   "text":"花束の真ん中に、ばらを二本入れたいんです。",
+   "itemId":"flower-rose",
+   "n":2,
+   "reward":{"wallet":520},
+   "thanks":"ふわっとね。すきまも花束のうちなんですよ。",
+   "unlock":"mimosa"
+  },
+  {
+   "id":"grano-marble",
+   "resident":"grano",
+   "text":"小鳥の台座にする。大理石を二つだ。",
+   "itemId":"stone-marble",
+   "n":2,
+   "reward":{"wallet":560},
+   "thanks":"いい石だ。割れ目の向きが、すなおだな。",
+   "unlock":"grano"
+  },
+  {
+   "id":"grano-board",
+   "resident":"grano",
+   "text":"椅子の脚が短い。木の板を二枚頼む。",
+   "itemId":"furniture-board",
+   "n":2,
+   "reward":{"wallet":500},
+   "thanks":"これでがたつかん。すわって確かめていけ。",
+   "unlock":"grano"
+  },
+  {
+   "id":"nocta-indigo",
+   "resident":"nocta",
+   "text":"楽譜の表紙を夜の色にしたい。藍の顔料を一つおくれ。",
+   "itemId":"pigment-indigo",
+   "n":1,
+   "reward":{"wallet":620},
+   "thanks":"深いね。金の題字が、星みたいに浮かぶよ。",
+   "unlock":"nocta"
+  },
+  {
+   "id":"nocta-cloth",
+   "resident":"nocta",
+   "text":"譜面台が鳴ってしまうんだ。布を一枚はさみたい。",
+   "itemId":"furniture-cloth",
+   "n":1,
+   "reward":{"wallet":450},
+   "thanks":"静かになった。休符の音まで聞こえるよ。",
+   "unlock":"nocta"
+  },
+  {
+   "id": "polka-orange",
+   "resident": "polka",
+   "text": "オレンジの皮をパンに入れたいのさ。二つ、急ぎで頼むよ！",
+   "itemId": "fruit-orange",
+   "n": 2,
+   "reward": {
+    "wallet": 500
+   },
+   "thanks": "いい香り！ 焼けるまで、そこを動いちゃだめだよ。",
+   "unlock": "market"
+  },
+  {
+   "id": "polka-ochre",
+   "resident": "polka",
+   "text": "かまどのふちを塗りなおすんだ。黄土を二つおくれよ。",
+   "itemId": "stone-ochre",
+   "n": 2,
+   "reward": {
+    "wallet": 520
+   },
+   "thanks": "これで火が逃げないよ。最初の一個は、あんたのぶんさ。",
+   "unlock": "market"
+  },
+  {
+   "id": "fuki-paper",
+   "resident": "fuki",
+   "text": "小さな傘を張りたくてねえ。白い紙を三枚ほしいんだなあ。",
+   "itemId": "gift-paper",
+   "n": 3,
+   "reward": {
+    "wallet": 450
+   },
+   "thanks": "うん、いい紙だ。ココくらいの背なら、すっぽり入るねえ。",
+   "unlock": "bridge"
+  },
+  {
+   "id": "fuki-indigo",
+   "resident": "fuki",
+   "text": "傘の柄が消えかけてねえ。藍の顔料を一つ、いいかなあ。",
+   "itemId": "pigment-indigo",
+   "n": 1,
+   "reward": {
+    "wallet": 620
+   },
+   "thanks": "きれいだなあ。これでまた、雨を待つのが楽しみだねえ。",
+   "unlock": "bridge"
+  },
+  {
+   "id": "loupe-iris",
+   "resident": "loupe",
+   "text": "図鑑の絵と見くらべたいので、アイリスを二本お願いします。",
+   "itemId": "flower-iris",
+   "n": 2,
+   "reward": {
+    "wallet": 520
+   },
+   "thanks": "花びらの筋は、図鑑より多いですね。書きたしておきます。",
+   "unlock": "archive"
+  },
+  {
+   "id": "loupe-postcard",
+   "resident": "loupe",
+   "text": "今の島の姿も残したいんです。絵葉書を一枚いただけますか。",
+   "itemId": "gift-postcard",
+   "n": 1,
+   "reward": {
+    "wallet": 450
+   },
+   "thanks": "今日の日付を入れました。もう、りっぱな資料です。",
+   "unlock": "archive"
+  },
+  {
+   "id": "marino-red",
+   "resident": "marino",
+   "text": "郵便船の旗がうすくなりました。赤の顔料を一つ、願います！",
+   "itemId": "pigment-red",
+   "n": 1,
+   "reward": {
+    "wallet": 600
+   },
+   "thanks": "沖からでもよく見えます。もう通りすぎずにすむのであります。",
+   "unlock": "ferry"
+  },
+  {
+   "id": "marino-cloth",
+   "resident": "marino",
+   "text": "かばんの底に穴であります！ 布を一枚、お願いできますか。",
+   "itemId": "furniture-cloth",
+   "n": 1,
+   "reward": {
+    "wallet": 450
+   },
+   "thanks": "手紙が落ちなくなりました。小石の重しも、もう卒業です。",
+   "unlock": "ferry"
+  },
+  {
+   "id": "coco-sunflower",
+   "resident": "coco",
+   "text": "ねえねえ、ひまわり一本ちょうだい。せいくらべするの！",
+   "itemId": "flower-sunflower",
+   "n": 1,
+   "reward": {
+    "wallet": 400
+   },
+   "thanks": "まけたー！ でも、しっぽをたしたら、ココのかち！",
+   "unlock": "flowerfield"
+  },
+  {
+   "id": "coco-whelk",
+   "resident": "coco",
+   "text": "海の音がするかい、二こほしいの。みぎとひだりのぶん！",
+   "itemId": "shell-whelk",
+   "n": 2,
+   "reward": {
+    "wallet": 480
+   },
+   "thanks": "すごーい！ りょうほうの耳が、海になったよ！",
+   "unlock": "flowerfield"
+  },
+  {
+   "id": "oribe-tea",
+   "resident": "oribe",
+   "text": "客に出したい。オレンジの茶を一つ、頼めるかな。",
+   "itemId": "gift-tea",
+   "n": 1,
+   "reward": {
+    "wallet": 550
+   },
+   "thanks": "日なたの香りである。……客は、おぬしであるなあ。",
+   "unlock": "garden"
+  },
+  {
+   "id": "oribe-marble",
+   "resident": "oribe",
+   "text": "庭に飛び石がいる。大理石を二つ、急がずともよい。",
+   "itemId": "stone-marble",
+   "n": 2,
+   "reward": {
+    "wallet": 560
+   },
+   "thanks": "よい間で置けた。これで、みな少しゆっくり歩く。",
+   "unlock": "garden"
+  }
+ ]
+}

@@ -1,0 +1,2871 @@
+{
+  "schemaVersion": 1,
+  "cues": [
+    {
+      "id": "opening",
+      "title": "みんなのアトリエじま",
+      "placeholder": false,
+      "conditions": {
+        "special": "opening"
+      },
+      "priority": 90,
+      "path": "assets/music/c4f71c5f49ce.mp3",
+      "loopStart": 0.166,
+      "loopEnd": 110.892,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "c4f71c5f49ce272902200b1b627e1cb2760853d29714e144e82339c629e5fc86",
+      "bpm": 86.7,
+      "key": "C (推定)",
+      "duration": 112.56,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.86,
+      "peakDbTP": -3.05,
+      "loopStartSample": 7968,
+      "loopEndSample": 5322816,
+      "gain": -7.1,
+      "style": {
+        "genre": "みんなのアトリエじま",
+        "instruments": "フルート・ハープ",
+        "bpm": 86
+      }
+    },
+    {
+      "id": "hour.00.clear",
+      "title": "00時のナイトジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 0,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/f0f94d8a136e.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 145.882,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "f0f94d8a136ee787d87f6e03fe44d02ea599db65e4e9e07a1e6e76b1182594f2",
+      "bpm": 70.8,
+      "key": "D#m (推定)",
+      "duration": 149.36,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.49,
+      "peakDbTP": -2.91,
+      "loopStartSample": 5712,
+      "loopEndSample": 7002336,
+      "gain": -5.5,
+      "style": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72
+      }
+    },
+    {
+      "id": "hour.00.rain",
+      "sourceCueId": "hour.00.clear",
+      "title": "00時のナイトジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 0,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 26.666666666666668,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72
+      }
+    },
+    {
+      "id": "hour.00.snow",
+      "sourceCueId": "hour.00.clear",
+      "title": "00時のナイトジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 0,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 26.666666666666668,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ナイトジャズ",
+        "instruments": "エレピ・ベース",
+        "bpm": 72
+      }
+    },
+    {
+      "id": "hour.01.clear",
+      "title": "01時のアンビエント（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 1,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/57a05c3cdbcd.mp3",
+      "loopStart": 0.096,
+      "loopEnd": 120.096,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "57a05c3cdbcdc30f66eccc5fa13437a135c5e7b4b2f09cb87ad46503e90532ef",
+      "bpm": 60,
+      "key": "F#m (推定)",
+      "duration": 123.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.33,
+      "peakDbTP": -3.66,
+      "loopStartSample": 4608,
+      "loopEndSample": 5764608,
+      "gain": -6.7,
+      "style": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60
+      }
+    },
+    {
+      "id": "hour.01.rain",
+      "sourceCueId": "hour.01.clear",
+      "title": "01時のアンビエント（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 1,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 32,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60
+      }
+    },
+    {
+      "id": "hour.01.snow",
+      "sourceCueId": "hour.01.clear",
+      "title": "01時のアンビエント（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 1,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 32,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アンビエント",
+        "instruments": "パッド・ベル",
+        "bpm": 60
+      }
+    },
+    {
+      "id": "hour.02.clear",
+      "title": "02時のバラード（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 2,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/616d6175eceb.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 135.968,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "616d6175eceb049ac8ca432682c3decc6efb09920d14693456bfe6d93cfb378b",
+      "bpm": 58.3,
+      "key": "D# (推定)",
+      "duration": 137.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.44,
+      "peakDbTP": -2.96,
+      "loopStartSample": 5712,
+      "loopEndSample": 6526464,
+      "gain": -6.6,
+      "style": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58
+      }
+    },
+    {
+      "id": "hour.02.rain",
+      "sourceCueId": "hour.02.clear",
+      "title": "02時のバラード（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 2,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 33.10344827586207,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58
+      }
+    },
+    {
+      "id": "hour.02.snow",
+      "sourceCueId": "hour.02.clear",
+      "title": "02時のバラード（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 2,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 33.10344827586207,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "バラード",
+        "instruments": "フェルトピアノ",
+        "bpm": 58
+      }
+    },
+    {
+      "id": "hour.03.clear",
+      "title": "03時のユーモラスジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 3,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/5a46e83ff57e.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 147.713,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "5a46e83ff57e3758c5f6e72cc6f7d0622ae448a3bf24fde5b7637d01f1d128fd",
+      "bpm": 74.8,
+      "key": "F#m (推定)",
+      "duration": 150,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.45,
+      "peakDbTP": -2.86,
+      "loopStartSample": 5712,
+      "loopEndSample": 7090224,
+      "gain": -6.6,
+      "style": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76
+      }
+    },
+    {
+      "id": "hour.03.rain",
+      "sourceCueId": "hour.03.clear",
+      "title": "03時のユーモラスジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 3,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 25.263157894736842,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76
+      }
+    },
+    {
+      "id": "hour.03.snow",
+      "sourceCueId": "hour.03.clear",
+      "title": "03時のユーモラスジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 3,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 25.263157894736842,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ユーモラスジャズ",
+        "instruments": "ファゴット・ピチカート",
+        "bpm": 76
+      }
+    },
+    {
+      "id": "hour.04.clear",
+      "title": "04時のドリームポップ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 4,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/be8388f24985.mp3",
+      "loopStart": 0.131,
+      "loopEnd": 134.71,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "be8388f2498567eea09938cb4ba7919330734791c6ec41d3c1d902a10e5dc9ce",
+      "bpm": 64.2,
+      "key": "E (推定)",
+      "duration": 141,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.5,
+      "peakDbTP": -3.8,
+      "loopStartSample": 6288,
+      "loopEndSample": 6466080,
+      "gain": -6.5,
+      "style": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64
+      }
+    },
+    {
+      "id": "hour.04.rain",
+      "sourceCueId": "hour.04.clear",
+      "title": "04時のドリームポップ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 4,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 30,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64
+      }
+    },
+    {
+      "id": "hour.04.snow",
+      "sourceCueId": "hour.04.clear",
+      "title": "04時のドリームポップ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 4,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 30,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ドリームポップ",
+        "instruments": "パッド・ギター",
+        "bpm": 64
+      }
+    },
+    {
+      "id": "hour.05.clear",
+      "title": "05時の印象主義（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 5,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/8f5b6d3ae9a0.mp3",
+      "loopStart": 0.108,
+      "loopEnd": 134.423,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "8f5b6d3ae9a05fa2c903718b910b7dcf4f60f6fd07ca0d4d3d35777aaeb5f149",
+      "bpm": 67.9,
+      "key": "C (推定)",
+      "duration": 138.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.63,
+      "peakDbTP": -2.91,
+      "loopStartSample": 5184,
+      "loopEndSample": 6452304,
+      "gain": -7.4,
+      "style": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68
+      }
+    },
+    {
+      "id": "hour.05.rain",
+      "sourceCueId": "hour.05.clear",
+      "title": "05時の印象主義（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 5,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68
+      }
+    },
+    {
+      "id": "hour.05.snow",
+      "sourceCueId": "hour.05.clear",
+      "title": "05時の印象主義（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 5,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "印象主義",
+        "instruments": "ピアノ・ハープ",
+        "bpm": 68
+      }
+    },
+    {
+      "id": "hour.06.clear",
+      "title": "06時のアコースティック（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 6,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/605f03d5da47.mp3",
+      "loopStart": 0.177,
+      "loopEnd": 137.237,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "605f03d5da476a3ec7273b0354ed74517ff7a4aa057788f77e6fa53366c321c4",
+      "bpm": 82.3,
+      "key": "F (推定)",
+      "duration": 141.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.39,
+      "peakDbTP": -3.57,
+      "loopStartSample": 8496,
+      "loopEndSample": 6587376,
+      "gain": -6.6,
+      "style": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82
+      }
+    },
+    {
+      "id": "hour.06.rain",
+      "sourceCueId": "hour.06.clear",
+      "title": "06時のアコースティック（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 6,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 23.414634146341463,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82
+      }
+    },
+    {
+      "id": "hour.06.snow",
+      "sourceCueId": "hour.06.clear",
+      "title": "06時のアコースティック（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 6,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 23.414634146341463,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティック",
+        "instruments": "ギター・フルート",
+        "bpm": 82
+      }
+    },
+    {
+      "id": "hour.07.clear",
+      "title": "07時の朝のポップ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 7,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/1d445a380c13.mp3",
+      "loopStart": 0.108,
+      "loopEnd": 136.262,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "1d445a380c13e19f4cf9345c015d9a7c240bd2e2b976b182b86710d0c6f448b1",
+      "bpm": 104,
+      "key": "D# (推定)",
+      "duration": 137.68,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.08,
+      "peakDbTP": -3.29,
+      "loopStartSample": 5184,
+      "loopEndSample": 6540576,
+      "alternates": [
+        {
+          "path": "assets/music/3ed5439ffd9a.mp3",
+          "sha256": "3ed5439ffd9aa83d6002be320017f8153fa2aa6ea2b27c3e7e27daba8457ddff",
+          "rights": {
+            "plan": "Premier",
+            "url": "https://suno.com/terms",
+            "downloadedOn": "2026-12-22"
+          },
+          "bpm": 103.2,
+          "key": "B (推定)",
+          "loopStart": 0.096,
+          "loopEnd": 141.957,
+          "duration": 144,
+          "sampleRate": 48000,
+          "loudnessLUFS": -14.45,
+          "peakDbTP": -3.9,
+          "loopStartSample": 4608,
+          "loopEndSample": 6813936,
+          "gain": -7.6
+        }
+      ],
+      "gain": -7.9,
+      "style": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102
+      }
+    },
+    {
+      "id": "hour.07.rain",
+      "sourceCueId": "hour.07.clear",
+      "title": "07時の朝のポップ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 7,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.823529411764707,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102
+      }
+    },
+    {
+      "id": "hour.07.snow",
+      "sourceCueId": "hour.07.clear",
+      "title": "07時の朝のポップ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 7,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.823529411764707,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "朝のポップ",
+        "instruments": "ウクレレ・クラリネット",
+        "bpm": 102
+      }
+    },
+    {
+      "id": "hour.08.clear",
+      "title": "08時のボサノバ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 8,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/5e6fe9a9e508.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 145.371,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "5e6fe9a9e508388f6f48f8678e302c08ea90e10a456bcf3cf22d31651cd6bb4f",
+      "bpm": 107.4,
+      "key": "Am (推定)",
+      "duration": 147.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.32,
+      "peakDbTP": -4.36,
+      "loopStartSample": 5712,
+      "loopEndSample": 6977808,
+      "gain": -6.7,
+      "style": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108
+      }
+    },
+    {
+      "id": "hour.08.rain",
+      "sourceCueId": "hour.08.clear",
+      "title": "08時のボサノバ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 8,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 17.77777777777778,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108
+      }
+    },
+    {
+      "id": "hour.08.snow",
+      "sourceCueId": "hour.08.clear",
+      "title": "08時のボサノバ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 8,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 17.77777777777778,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ボサノバ",
+        "instruments": "ナイロンギター",
+        "bpm": 108
+      }
+    },
+    {
+      "id": "hour.09.clear",
+      "title": "09時のスウィング（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 9,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/7e79f053e9e6.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 143.869,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "7e79f053e9e6f7f76e9818882ccf6734b1e6cb9e31bee42f103708ef128a48c2",
+      "bpm": 115.2,
+      "key": "Cm (推定)",
+      "duration": 146.76,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.8,
+      "peakDbTP": -3.86,
+      "loopStartSample": 5712,
+      "loopEndSample": 6905712,
+      "gain": -7.2,
+      "style": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116
+      }
+    },
+    {
+      "id": "hour.09.rain",
+      "sourceCueId": "hour.09.clear",
+      "title": "09時のスウィング（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 9,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 16.551724137931036,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116
+      }
+    },
+    {
+      "id": "hour.09.snow",
+      "sourceCueId": "hour.09.clear",
+      "title": "09時のスウィング（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 9,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 16.551724137931036,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "スウィング",
+        "instruments": "ピアノ・ウッドベース",
+        "bpm": 116
+      }
+    },
+    {
+      "id": "hour.10.clear",
+      "title": "10時のカントリー（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 10,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/21567be5ac70.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 137.14,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "21567be5ac70a3c4409da2d4c4ca285d6147fb771b2908b0d65995606aaa3f7e",
+      "bpm": 112.1,
+      "key": "E (推定)",
+      "duration": 140.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.53,
+      "peakDbTP": -4.24,
+      "loopStartSample": 5712,
+      "loopEndSample": 6582720,
+      "gain": -6.5,
+      "style": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112
+      }
+    },
+    {
+      "id": "hour.10.rain",
+      "sourceCueId": "hour.10.clear",
+      "title": "10時のカントリー（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 10,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 17.142857142857142,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112
+      }
+    },
+    {
+      "id": "hour.10.snow",
+      "sourceCueId": "hour.10.clear",
+      "title": "10時のカントリー（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 10,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 17.142857142857142,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "カントリー",
+        "instruments": "バンジョー・ギター",
+        "bpm": 112
+      }
+    },
+    {
+      "id": "hour.11.clear",
+      "title": "11時のアコースティックポップ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 11,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/950ac8ac3733.mp3",
+      "loopStart": 0.096,
+      "loopEnd": 118.055,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "950ac8ac37334a324790f0d01e12930cec8d684f187d67e490c729b2dd517f75",
+      "bpm": 105.8,
+      "key": "B (推定)",
+      "duration": 119.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.72,
+      "peakDbTP": -3.9,
+      "loopStartSample": 4608,
+      "loopEndSample": 5666640,
+      "gain": -6.3,
+      "style": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105
+      }
+    },
+    {
+      "id": "hour.11.rain",
+      "sourceCueId": "hour.11.clear",
+      "title": "11時のアコースティックポップ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 11,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.285714285714285,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105
+      }
+    },
+    {
+      "id": "hour.11.snow",
+      "sourceCueId": "hour.11.clear",
+      "title": "11時のアコースティックポップ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 11,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.285714285714285,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "アコースティックポップ",
+        "instruments": "ギター・マリンバ",
+        "bpm": 105
+      }
+    },
+    {
+      "id": "hour.12.clear",
+      "title": "12時のラテンジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 12,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/b99adee27957.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 138.659,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "b99adee27957cceff3e7ccbf30b76005c0ab36d2113c9f7fa7cb2f4604fd1916",
+      "bpm": 117.8,
+      "key": "E (推定)",
+      "duration": 142.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.82,
+      "peakDbTP": -4.25,
+      "loopStartSample": 5712,
+      "loopEndSample": 6655632,
+      "gain": -6.2,
+      "style": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118
+      }
+    },
+    {
+      "id": "hour.12.rain",
+      "sourceCueId": "hour.12.clear",
+      "title": "12時のラテンジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 12,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 16.271186440677965,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118
+      }
+    },
+    {
+      "id": "hour.12.snow",
+      "sourceCueId": "hour.12.clear",
+      "title": "12時のラテンジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 12,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 16.271186440677965,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラテンジャズ",
+        "instruments": "コンガ・ピアノ",
+        "bpm": 118
+      }
+    },
+    {
+      "id": "hour.13.clear",
+      "title": "13時のトロピカル（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 13,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/8eb59d933cde.mp3",
+      "loopStart": 0.108,
+      "loopEnd": 85.822,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "8eb59d933cdec9ae27cf679fba167e43de9685a5c834dda261a1df496b0d9682",
+      "bpm": 106.4,
+      "key": "A# (推定)",
+      "duration": 89.92,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.43,
+      "peakDbTP": -4.1,
+      "loopStartSample": 5184,
+      "loopEndSample": 4119456,
+      "gain": -6.6,
+      "style": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106
+      }
+    },
+    {
+      "id": "hour.13.rain",
+      "sourceCueId": "hour.13.clear",
+      "title": "13時のトロピカル（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 13,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.11320754716981,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106
+      }
+    },
+    {
+      "id": "hour.13.snow",
+      "sourceCueId": "hour.13.clear",
+      "title": "13時のトロピカル（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 13,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.11320754716981,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "トロピカル",
+        "instruments": "スティールパン",
+        "bpm": 106
+      }
+    },
+    {
+      "id": "hour.14.clear",
+      "title": "14時のファンク（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 14,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/a540904300ca.mp3",
+      "loopStart": 0,
+      "loopEnd": 119.77,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "a540904300caeee838f4a5cd8da2e1613c8d2f0de95f25c48e2b8a01ec98358c",
+      "bpm": 104.2,
+      "key": "F (推定)",
+      "duration": 120.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.79,
+      "peakDbTP": -3.8,
+      "loopStartSample": 0,
+      "loopEndSample": 5748960,
+      "gain": -7.2,
+      "style": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104
+      }
+    },
+    {
+      "id": "hour.14.rain",
+      "sourceCueId": "hour.14.clear",
+      "title": "14時のファンク（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 14,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.46153846153846,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104
+      }
+    },
+    {
+      "id": "hour.14.snow",
+      "sourceCueId": "hour.14.clear",
+      "title": "14時のファンク（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 14,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 18.46153846153846,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ファンク",
+        "instruments": "クラビネット・ベース",
+        "bpm": 104
+      }
+    },
+    {
+      "id": "hour.15.clear",
+      "title": "15時のフュージョン（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 15,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/018a05a80ebd.mp3",
+      "loopStart": 0.096,
+      "loopEnd": 122.619,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "018a05a80ebd2b07da195d6827796cced5885a26002324fd301fde39d67eedcf",
+      "bpm": 99.9,
+      "key": "G# (推定)",
+      "duration": 127.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.93,
+      "peakDbTP": -4.41,
+      "loopStartSample": 4608,
+      "loopEndSample": 5885712,
+      "gain": -7.1,
+      "style": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100
+      }
+    },
+    {
+      "id": "hour.15.rain",
+      "sourceCueId": "hour.15.clear",
+      "title": "15時のフュージョン（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 15,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 19.2,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100
+      }
+    },
+    {
+      "id": "hour.15.snow",
+      "sourceCueId": "hour.15.clear",
+      "title": "15時のフュージョン（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 15,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 19.2,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フュージョン",
+        "instruments": "エレピ・ギター",
+        "bpm": 100
+      }
+    },
+    {
+      "id": "hour.16.clear",
+      "title": "16時のソフトロック（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 16,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/1aad8128049d.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 112.619,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "1aad8128049dd92b36d7990d64eb1bd3807eca189011fac033fd751f4f826f3c",
+      "bpm": 96,
+      "key": "A (推定)",
+      "duration": 117.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.05,
+      "peakDbTP": -4.6,
+      "loopStartSample": 5712,
+      "loopEndSample": 5405712,
+      "gain": -6.9,
+      "style": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96
+      }
+    },
+    {
+      "id": "hour.16.rain",
+      "sourceCueId": "hour.16.clear",
+      "title": "16時のソフトロック（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 16,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 20,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96
+      }
+    },
+    {
+      "id": "hour.16.snow",
+      "sourceCueId": "hour.16.clear",
+      "title": "16時のソフトロック（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 16,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 20,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ソフトロック",
+        "instruments": "クリーンギター",
+        "bpm": 96
+      }
+    },
+    {
+      "id": "hour.17.clear",
+      "title": "17時のメロウジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 17,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/7e05ead41c5e.mp3",
+      "loopStart": 0.154,
+      "loopEnd": 131.317,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sourceCueId": "hour.17.rain",
+      "sha256": "7e05ead41c5ef06fd30cf3f69cb0a664e9afc9499de17e0e3c41af24a602d627",
+      "bpm": 86,
+      "key": "B (推定)",
+      "duration": 137.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.84,
+      "peakDbTP": -3.46,
+      "loopStartSample": 7392,
+      "loopEndSample": 6303216,
+      "gain": -6.2,
+      "style": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88
+      }
+    },
+    {
+      "id": "hour.17.rain",
+      "sourceCueId": "hour.17.clear",
+      "title": "17時のメロウジャズ（雨）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 17,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": "assets/music/abb8d75256b9.mp3",
+      "loopStart": 0.166,
+      "loopEnd": 129.97,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "abb8d75256b9f921b6a5fc0e7d7de795c5fd0cdc90b909cdd2094fa4c4f2ecb0",
+      "bpm": 86.9,
+      "key": "Cm (推定)",
+      "duration": 133.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.59,
+      "peakDbTP": -3.89,
+      "loopStartSample": 7968,
+      "loopEndSample": 6238560,
+      "alternates": [
+        {
+          "path": "assets/music/3be12e4a6480.mp3",
+          "sha256": "3be12e4a64807462e051c4a5ae7afcd58627dd251b67b6958a6d9237a5412201",
+          "rights": {
+            "plan": "Premier",
+            "url": "https://suno.com/terms",
+            "downloadedOn": "2026-12-22"
+          },
+          "bpm": 84.9,
+          "key": "Am (推定)",
+          "loopStart": 0.154,
+          "loopEnd": 133.016,
+          "duration": 136.4,
+          "sampleRate": 48000,
+          "loudnessLUFS": -16.07,
+          "peakDbTP": -3.78,
+          "loopStartSample": 7392,
+          "loopEndSample": 6384768,
+          "gain": -5.9
+        }
+      ],
+      "gain": -6.4,
+      "style": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88
+      }
+    },
+    {
+      "id": "hour.17.snow",
+      "sourceCueId": "hour.17.rain",
+      "title": "17時のメロウジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 17,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 21.818181818181817,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "メロウジャズ",
+        "instruments": "サックス・エレピ",
+        "bpm": 88
+      }
+    },
+    {
+      "id": "hour.18.clear",
+      "title": "18時のフォーク（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 18,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/5982ca9268d8.mp3",
+      "loopStart": 0.166,
+      "loopEnd": 133.837,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "5982ca9268d8517a883291910e538afa7e4dbfcf6ab542fa5509a36eb4011b44",
+      "bpm": 79,
+      "key": "G (推定)",
+      "duration": 136,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.69,
+      "peakDbTP": -2.43,
+      "loopStartSample": 7968,
+      "loopEndSample": 6424176,
+      "gain": -7.3,
+      "style": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80
+      }
+    },
+    {
+      "id": "hour.18.rain",
+      "sourceCueId": "hour.18.clear",
+      "title": "18時のフォーク（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 18,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 24,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80
+      }
+    },
+    {
+      "id": "hour.18.snow",
+      "sourceCueId": "hour.18.clear",
+      "title": "18時のフォーク（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 18,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 24,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "フォーク",
+        "instruments": "ギター・弦",
+        "bpm": 80
+      }
+    },
+    {
+      "id": "hour.19.clear",
+      "title": "19時のシャンソン（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 19,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/4d4a515afdf1.mp3",
+      "loopStart": 0.143,
+      "loopEnd": 144.312,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "4d4a515afdf1a04a6bfaadfa5346f6af134a9dbaf91666fe53094e912cacc21c",
+      "bpm": 84.9,
+      "key": "Am (推定)",
+      "duration": 148.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.43,
+      "peakDbTP": -3.14,
+      "loopStartSample": 6864,
+      "loopEndSample": 6926976,
+      "gain": -7.6,
+      "style": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84
+      }
+    },
+    {
+      "id": "hour.19.rain",
+      "sourceCueId": "hour.19.clear",
+      "title": "19時のシャンソン（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 19,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 22.857142857142858,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84
+      }
+    },
+    {
+      "id": "hour.19.snow",
+      "sourceCueId": "hour.19.clear",
+      "title": "19時のシャンソン（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 19,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 22.857142857142858,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "シャンソン",
+        "instruments": "アコーディオン",
+        "bpm": 84
+      }
+    },
+    {
+      "id": "hour.20.clear",
+      "title": "20時のスムースジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 20,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/2fcff1562e4b.mp3",
+      "loopStart": 0.177,
+      "loopEnd": 136.245,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "2fcff1562e4b71acac508c84f6b448c335a994a846868ef002633269be786255",
+      "bpm": 82.9,
+      "key": "Bm (推定)",
+      "duration": 138.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.82,
+      "peakDbTP": -3.6,
+      "loopStartSample": 8496,
+      "loopEndSample": 6539760,
+      "gain": -6.2,
+      "style": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82
+      }
+    },
+    {
+      "id": "hour.20.rain",
+      "sourceCueId": "hour.20.clear",
+      "title": "20時のスムースジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 20,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 23.414634146341463,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82
+      }
+    },
+    {
+      "id": "hour.20.snow",
+      "sourceCueId": "hour.20.clear",
+      "title": "20時のスムースジャズ（雪）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 20,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": "assets/music/84f35cadbbdb.mp3",
+      "loopStart": 0.154,
+      "loopEnd": 152.349,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "84f35cadbbdb188505528225162536112a18fef65ed2c5e15241783911a7901d",
+      "bpm": 82,
+      "key": "F# (推定)",
+      "duration": 154,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.52,
+      "peakDbTP": -3.29,
+      "loopStartSample": 7392,
+      "loopEndSample": 7312752,
+      "gain": -6.5,
+      "style": {
+        "genre": "スムースジャズ",
+        "instruments": "サックス・ピアノ",
+        "bpm": 82
+      }
+    },
+    {
+      "id": "hour.21.clear",
+      "title": "21時のラウンジ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 21,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/6f450a51492f.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 136.553,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "6f450a51492f0a9a77706c604e66a2585a3edbe519067a9ef65ba06923a1286b",
+      "bpm": 77.4,
+      "key": "A#m (推定)",
+      "duration": 139.84,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.31,
+      "peakDbTP": -3.79,
+      "loopStartSample": 5712,
+      "loopEndSample": 6554544,
+      "gain": -6.7,
+      "style": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78
+      }
+    },
+    {
+      "id": "hour.21.rain",
+      "sourceCueId": "hour.21.clear",
+      "title": "21時のラウンジ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 21,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 24.615384615384617,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78
+      }
+    },
+    {
+      "id": "hour.21.snow",
+      "sourceCueId": "hour.21.clear",
+      "title": "21時のラウンジ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 21,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 24.615384615384617,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "ラウンジ",
+        "instruments": "Rhodes・ベース",
+        "bpm": 78
+      }
+    },
+    {
+      "id": "hour.22.clear",
+      "title": "22時のチルアウト（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 22,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/79288f475670.mp3",
+      "loopStart": 0.154,
+      "loopEnd": 127.156,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "79288f475670d9b8107250b460cbc79717f2acbaa4b6e9bf8ad7ea2270b26a9f",
+      "bpm": 73.7,
+      "key": "B (推定)",
+      "duration": 129.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.38,
+      "peakDbTP": -3.78,
+      "loopStartSample": 7392,
+      "loopEndSample": 6103488,
+      "gain": -7.6,
+      "style": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74
+      }
+    },
+    {
+      "id": "hour.22.rain",
+      "sourceCueId": "hour.22.clear",
+      "title": "22時のチルアウト（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 22,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 25.945945945945947,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74
+      }
+    },
+    {
+      "id": "hour.22.snow",
+      "sourceCueId": "hour.22.clear",
+      "title": "22時のチルアウト（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 22,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 25.945945945945947,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "チルアウト",
+        "instruments": "シンセ・ギター",
+        "bpm": 74
+      }
+    },
+    {
+      "id": "hour.23.clear",
+      "title": "23時の深夜ジャズ（晴れ）",
+      "placeholder": false,
+      "conditions": {
+        "hour": 23,
+        "weather": "clear"
+      },
+      "priority": 10,
+      "path": "assets/music/33ea4385092d.mp3",
+      "loopStart": 0.201,
+      "loopEnd": 143.058,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "33ea4385092d5f266f5d742b8749c3506b9779dffaf29a44f90c2543b7365da9",
+      "bpm": 67.2,
+      "key": "F#m (推定)",
+      "duration": 146.76,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.61,
+      "peakDbTP": -3.08,
+      "loopStartSample": 9648,
+      "loopEndSample": 6866784,
+      "gain": -5.4,
+      "style": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68
+      }
+    },
+    {
+      "id": "hour.23.rain",
+      "sourceCueId": "hour.23.clear",
+      "title": "23時の深夜ジャズ（雨）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 23,
+        "weather": "rain"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68
+      }
+    },
+    {
+      "id": "hour.23.snow",
+      "sourceCueId": "hour.23.clear",
+      "title": "23時の深夜ジャズ（雪）",
+      "placeholder": true,
+      "conditions": {
+        "hour": 23,
+        "weather": "snow"
+      },
+      "priority": 20,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 28.235294117647058,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "深夜ジャズ",
+        "instruments": "コントラバス・ブラシ",
+        "bpm": 68
+      }
+    },
+    {
+      "id": "gallery",
+      "title": "白い回廊",
+      "placeholder": false,
+      "conditions": {
+        "area": "gallery"
+      },
+      "priority": 50,
+      "path": "assets/music/18df19cb6803.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 171.548,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sourceCueId": "impressionism",
+      "sha256": "18df19cb6803ebe64e6b24aa3a8c1c869e230c66b42ee9ae5cb9c0d2866ec7ea",
+      "bpm": 70,
+      "key": "A#m (推定)",
+      "duration": 174.16,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.3,
+      "peakDbTP": -3.3,
+      "loopStartSample": 5712,
+      "loopEndSample": 8234304,
+      "gain": -6.7,
+      "style": {
+        "genre": "白い回廊",
+        "instruments": "フェルトピアノ・弦",
+        "bpm": 72
+      }
+    },
+    {
+      "id": "impressionism",
+      "title": "光の粒",
+      "placeholder": false,
+      "conditions": {
+        "exhibitCueId": "impressionism"
+      },
+      "priority": 60,
+      "path": "assets/music/9bbe98ab0850.mp3",
+      "loopStart": 0.108,
+      "loopEnd": 94.653,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "9bbe98ab0850d5578897b6ece12dec0ea5e442e4876a3748b8dc897ae6309c99",
+      "bpm": 66,
+      "key": "G (推定)",
+      "duration": 99.64,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.23,
+      "peakDbTP": -3.03,
+      "loopStartSample": 5184,
+      "loopEndSample": 4543344,
+      "alternates": [
+        {
+          "path": "assets/music/cacaf2d000e6.mp3",
+          "sha256": "cacaf2d000e6ff16f458db53797e3ecb88c8e0ea9f0fa2f1903eca6c5ecbc57d",
+          "rights": {
+            "plan": "Premier",
+            "url": "https://suno.com/terms",
+            "downloadedOn": "2026-12-22"
+          },
+          "bpm": 66.2,
+          "key": "Bm (推定)",
+          "loopStart": 0.108,
+          "loopEnd": 119.745,
+          "duration": 123.72,
+          "sampleRate": 48000,
+          "loudnessLUFS": -15.18,
+          "peakDbTP": -3.28,
+          "loopStartSample": 5184,
+          "loopEndSample": 5747760,
+          "gain": -6.8
+        }
+      ],
+      "gain": -6.8,
+      "style": {
+        "genre": "光の粒",
+        "instruments": "ハープ・パッド",
+        "bpm": 66
+      }
+    },
+    {
+      "id": "romantic",
+      "title": "宵の手紙",
+      "placeholder": false,
+      "conditions": {
+        "exhibitCueId": "romantic"
+      },
+      "priority": 60,
+      "path": "assets/music/fb60232c6f05.mp3",
+      "loopStart": 0.119,
+      "loopEnd": 133.453,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "fb60232c6f05566957bf1a06e6cb1010f780a0b5131be362e155799139e736c8",
+      "bpm": 63,
+      "key": "G (推定)",
+      "duration": 134.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.12,
+      "peakDbTP": -3.18,
+      "loopStartSample": 5712,
+      "loopEndSample": 6405744,
+      "gain": -6.9,
+      "style": {
+        "genre": "宵の手紙",
+        "instruments": "チェロ・ピアノ",
+        "bpm": 62
+      }
+    },
+    {
+      "id": "ukiyoe",
+      "title": "橋のたもと",
+      "placeholder": false,
+      "conditions": {
+        "exhibitCueId": "ukiyoe"
+      },
+      "priority": 60,
+      "path": "assets/music/9e0c10e02ee1.mp3",
+      "loopStart": 0.34,
+      "loopEnd": 133.512,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "9e0c10e02ee1ff2b9fd30bd234d047ac44c3de21d3e2c5c8ba35fd28cca0a67a",
+      "bpm": 82.9,
+      "key": "F (推定)",
+      "duration": 137.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.85,
+      "peakDbTP": -3.21,
+      "loopStartSample": 16320,
+      "loopEndSample": 6408576,
+      "gain": -7.2,
+      "style": {
+        "genre": "橋のたもと",
+        "instruments": "三味線・笛",
+        "bpm": 82
+      }
+    },
+    {
+      "id": "viewing",
+      "title": "額の向こう",
+      "placeholder": false,
+      "conditions": {
+        "viewing": true
+      },
+      "priority": 70,
+      "path": "assets/music/b2352a1a5fce.mp3",
+      "loopStart": 0.084,
+      "loopEnd": 126.4,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "b2352a1a5fce5fcfd57b2185379632fd2a3aaf600f971e4996bb8af8701a8a96",
+      "bpm": 57,
+      "key": "D#m (推定)",
+      "duration": 132.12,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.82,
+      "peakDbTP": -3.18,
+      "loopStartSample": 4032,
+      "loopEndSample": 6067200,
+      "gain": -6.2,
+      "style": {
+        "genre": "額の向こう",
+        "instruments": "ピアノ・弦",
+        "bpm": 56
+      }
+    },
+    {
+      "id": "water-lilies",
+      "title": "睡蓮の水面",
+      "placeholder": true,
+      "conditions": {
+        "artId": "water-lilies"
+      },
+      "priority": 70,
+      "path": null,
+      "loopStart": 0,
+      "loopEnd": 33.10344827586207,
+      "rights": "sourceCueId の Suno の録音を流す",
+      "style": {
+        "genre": "睡蓮の水面",
+        "instruments": "ハープ・ベル",
+        "bpm": 58
+      },
+      "sourceCueId": "viewing"
+    },
+    {
+      "id": "title",
+      "title": "みんなのアトリエじま",
+      "placeholder": false,
+      "conditions": {
+        "special": "title"
+      },
+      "priority": 90,
+      "path": "assets/music/c4f71c5f49ce.mp3",
+      "loopStart": 0.166,
+      "loopEnd": 110.892,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "c4f71c5f49ce272902200b1b627e1cb2760853d29714e144e82339c629e5fc86",
+      "bpm": 86.7,
+      "key": "C (推定)",
+      "duration": 112.56,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.86,
+      "peakDbTP": -3.05,
+      "loopStartSample": 7968,
+      "loopEndSample": 5322816,
+      "gain": -7.1,
+      "style": {
+        "genre": "みんなのアトリエじま",
+        "instruments": "フルート・ハープ",
+        "bpm": 86
+      }
+    },
+    {
+      "id": "piece.gallery-02",
+      "title": "大展示室の高い天井",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/d01d662b9e2a.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.096,
+      "loopEnd": 152.654,
+      "sha256": "d01d662b9e2a7ffa7231941b60df4040d2bf9775ade9e79382ab1be1fac96be7",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 64.5,
+      "key": "A# (推定)",
+      "duration": 154.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.74,
+      "peakDbTP": -3.2,
+      "loopStartSample": 4608,
+      "loopEndSample": 7327392,
+      "gain": -7.3,
+      "style": {
+        "genre": "大展示室の高い天井",
+        "instruments": "ピアノ・弦",
+        "bpm": 65
+      }
+    },
+    {
+      "id": "piece.painting-01",
+      "title": "波の裏の浜",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/68815bf76beb.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.131,
+      "loopEnd": 153.057,
+      "sha256": "68815bf76beb74060e653570cb5ede98c005a01b1834dc5735b1e20d9bf13b3e",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 76.9,
+      "key": "C#m (推定)",
+      "duration": 155.36,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.83,
+      "peakDbTP": -3.35,
+      "loopStartSample": 6288,
+      "loopEndSample": 7346736,
+      "gain": -7.2,
+      "style": {
+        "genre": "波の裏の浜",
+        "instruments": "ピアノ・弦",
+        "bpm": 77
+      }
+    },
+    {
+      "id": "piece.shop-02",
+      "title": "石だたみの商店街",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/3348666e701b.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0,
+      "loopEnd": 107.201,
+      "sha256": "3348666e701b69a6abf6b55f2b44222844c1aa338c3194446bfa60306635ea15",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 109.7,
+      "key": "A (推定)",
+      "duration": 109.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.18,
+      "peakDbTP": -3.82,
+      "loopStartSample": 0,
+      "loopEndSample": 5145648,
+      "gain": -6.8,
+      "style": {
+        "genre": "石だたみの商店街",
+        "instruments": "ピアノ・弦",
+        "bpm": 110
+      }
+    },
+    {
+      "id": "piece.travel-02",
+      "title": "海のむこうの工房",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/18c1e9cbe9da.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.154,
+      "loopEnd": 144.265,
+      "sha256": "18c1e9cbe9da373d6bc3e7c50fdfcb4b3a1847a5f1bfbc5c5a3d69eba34a1345",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 86.6,
+      "key": "F#m (推定)",
+      "duration": 147.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.84,
+      "peakDbTP": -2.95,
+      "loopStartSample": 7392,
+      "loopEndSample": 6924720,
+      "gain": -7.2,
+      "style": {
+        "genre": "海のむこうの工房",
+        "instruments": "ピアノ・弦",
+        "bpm": 87
+      }
+    },
+    {
+      "id": "piece.special-03",
+      "title": "ノクタの開館演奏会",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/084e2cfa67a8.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.015,
+      "loopEnd": 101.482,
+      "sha256": "084e2cfa67a85fbfaf6f2081dc7ec6abe141d80976b34cb590490bee58ca782a",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 115.9,
+      "key": "Bm (推定)",
+      "duration": 103.2,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.72,
+      "peakDbTP": -3.43,
+      "loopStartSample": 720,
+      "loopEndSample": 4871136,
+      "gain": -6.3,
+      "style": {
+        "genre": "ノクタの開館演奏会",
+        "instruments": "ピアノ・弦",
+        "bpm": 116
+      }
+    },
+    {
+      "id": "piece.special-04",
+      "title": "真作か、写しか",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/38d99c064366.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.108,
+      "loopEnd": 112.608,
+      "sha256": "38d99c0643664fadf236936a88f7155e1e06caed4665759cf841a8f74aa45bd1",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 96,
+      "key": "Bm (推定)",
+      "duration": 115.48,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.03,
+      "peakDbTP": -3.27,
+      "loopStartSample": 5184,
+      "loopEndSample": 5405184,
+      "gain": -6.0,
+      "style": {
+        "genre": "真作か、写しか",
+        "instruments": "ピアノ・弦",
+        "bpm": 96
+      }
+    },
+    {
+      "id": "piece.story-01",
+      "title": "港に着いた朝",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/a4694051062b.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.154,
+      "loopEnd": 105.836,
+      "sha256": "a4694051062b72dbd27be3e9e86468ad82f7871183c302051e9963cbc18ea791",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 70.4,
+      "key": "F#m (推定)",
+      "duration": 109.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.68,
+      "peakDbTP": -2.97,
+      "loopStartSample": 7392,
+      "loopEndSample": 5080128,
+      "gain": -6.3,
+      "style": {
+        "genre": "港に着いた朝",
+        "instruments": "ピアノ・弦",
+        "bpm": 70
+      }
+    },
+    {
+      "id": "piece.story-22",
+      "title": "大芸術祭の朝",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/0027cd77dbee.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.143,
+      "loopEnd": 88.733,
+      "sha256": "0027cd77dbeedd2ddbbd803e0ba2a6adf187b7cd073b3de334d8e11fae8103e3",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 119.2,
+      "key": "G# (推定)",
+      "duration": 89.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.6,
+      "peakDbTP": -2.82,
+      "loopStartSample": 6864,
+      "loopEndSample": 4259184,
+      "gain": -7.4,
+      "style": {
+        "genre": "大芸術祭の朝",
+        "instruments": "ピアノ・弦",
+        "bpm": 119
+      }
+    },
+    {
+      "id": "piece.resident-perne-1",
+      "title": "ペルネの長いおはなし",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/34e98cf758a5.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.119,
+      "loopEnd": 89.81,
+      "sha256": "34e98cf758a56a532d802e3b2b5d48037af63caf1b190593e7b68942776701c4",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 77.6,
+      "key": "Am (推定)",
+      "duration": 92,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.11,
+      "peakDbTP": -2.62,
+      "loopStartSample": 5712,
+      "loopEndSample": 4310880,
+      "gain": -5.9,
+      "style": {
+        "genre": "ペルネの長いおはなし",
+        "instruments": "ピアノ・弦",
+        "bpm": 78
+      }
+    },
+    {
+      "id": "piece.resident-sepio-1",
+      "title": "お目が高い旅商人",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/9bd244f2aaba.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.143,
+      "loopEnd": 98.626,
+      "sha256": "9bd244f2aabaf38861048c0d19e1de9ddf4221177b061603fa8080ca917c3616",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 112.1,
+      "key": "Dm (推定)",
+      "duration": 99.88,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.69,
+      "peakDbTP": -2.22,
+      "loopStartSample": 6864,
+      "loopEndSample": 4734048,
+      "gain": -6.3,
+      "style": {
+        "genre": "お目が高い旅商人",
+        "instruments": "ピアノ・弦",
+        "bpm": 112
+      }
+    },
+    {
+      "id": "piece.resident-ryumi-1",
+      "title": "リュミのきらりん画帖",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/20ff2cdf44d3.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.34,
+      "loopEnd": 74.874,
+      "sha256": "20ff2cdf44d3ccfd7e0e3703db9d5903a1a7d6ba0c5a0d6c5a0b9e66994c1854",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 112.7,
+      "key": "G (推定)",
+      "duration": 76.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.33,
+      "peakDbTP": -2,
+      "loopStartSample": 16320,
+      "loopEndSample": 3593952,
+      "gain": -6.7,
+      "style": {
+        "genre": "リュミのきらりん画帖",
+        "instruments": "ピアノ・弦",
+        "bpm": 113
+      }
+    },
+    {
+      "id": "piece.resident-mimosa-1",
+      "title": "ふわっとね、ミモザ",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/91c512171327.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.154,
+      "loopEnd": 80.24,
+      "sha256": "91c512171327037a22acd137410edc9c12e94a47e2492ca5f7d4a8c7bdc09765",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 92.9,
+      "key": "G#m (推定)",
+      "duration": 82.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.18,
+      "peakDbTP": -3.1,
+      "loopStartSample": 7392,
+      "loopEndSample": 3851520,
+      "gain": -5.8,
+      "style": {
+        "genre": "ふわっとね、ミモザ",
+        "instruments": "ピアノ・弦",
+        "bpm": 93
+      }
+    },
+    {
+      "id": "piece.resident-grano-1",
+      "title": "グラノの石のリズム",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/34ecfd7c2868.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0,
+      "loopEnd": 88.098,
+      "sha256": "34ecfd7c2868799225db2e0f518cdd791e2ffcb1d123d5e4225e0eef23be472f",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 89.9,
+      "key": "Gm (推定)",
+      "duration": 89.68,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.18,
+      "peakDbTP": -4.13,
+      "loopStartSample": 0,
+      "loopEndSample": 4228704,
+      "gain": -6.8,
+      "style": {
+        "genre": "グラノの石のリズム",
+        "instruments": "ピアノ・弦",
+        "bpm": 90
+      }
+    },
+    {
+      "id": "piece.resident-nocta-1",
+      "title": "ノクタ、夜はこれから",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/a5e5997a16bb.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.015,
+      "loopEnd": 91.27,
+      "sha256": "a5e5997a16bbfc042f735c8244ad7c9e357fa823183d2dab5a7378648c9c065f",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 105.2,
+      "key": "Bm (推定)",
+      "duration": 93.6,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.98,
+      "peakDbTP": -3.47,
+      "loopStartSample": 720,
+      "loopEndSample": 4380960,
+      "gain": -7.0,
+      "style": {
+        "genre": "ノクタ、夜はこれから",
+        "instruments": "ピアノ・弦",
+        "bpm": 105
+      }
+    },
+    {
+      "id": "piece.shop-07",
+      "title": "うきが沈むまで",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/a5870f2ee09c.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.166,
+      "loopEnd": 107.578,
+      "sha256": "a5870f2ee09cccc6827aba08c20bdccbb6f76843530117034d6a458de98159d8",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 71.5,
+      "key": "C (推定)",
+      "duration": 110,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.18,
+      "peakDbTP": -3.33,
+      "loopStartSample": 7968,
+      "loopEndSample": 5163744,
+      "gain": -5.8,
+      "style": {
+        "genre": "うきが沈むまで",
+        "instruments": "ピアノ・弦",
+        "bpm": 72
+      }
+    },
+    {
+      "id": "piece.shop-06",
+      "title": "十六かける十六",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/a6f15389d007.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.096,
+      "loopEnd": 85.052,
+      "sha256": "a6f15389d007a18423459ab5e889776ed8320bf87cbd2fdece4d67d796e2e42a",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 113,
+      "key": "A# (推定)",
+      "duration": 87.88,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.21,
+      "peakDbTP": -4.21,
+      "loopStartSample": 4608,
+      "loopEndSample": 4082496,
+      "gain": -6.8,
+      "style": {
+        "genre": "十六かける十六",
+        "instruments": "ピアノ・弦",
+        "bpm": 113
+      }
+    },
+    {
+      "id": "piece.shop-04",
+      "title": "木くずのワルツ",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/5d83da105378.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.026,
+      "loopEnd": 100.445,
+      "sha256": "5d83da105378b8d8e9909a513c0ebc520798c5fc7ba0774f52ad3df28e9b1fb1",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 95.6,
+      "key": "G (推定)",
+      "duration": 102.4,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16,
+      "peakDbTP": -2.94,
+      "loopStartSample": 1248,
+      "loopEndSample": 4821360,
+      "gain": -6.0,
+      "style": {
+        "genre": "木くずのワルツ",
+        "instruments": "ピアノ・弦",
+        "bpm": 96
+      }
+    },
+    {
+      "id": "piece.special-01",
+      "title": "原画とおなじ場所に立つ",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/86153134c53f.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.108,
+      "loopEnd": 115.283,
+      "sha256": "86153134c53f21e7ae010d24742d7b41c65007bbe5830ab05a1cb50f8efe02b1",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 77.1,
+      "key": "D (推定)",
+      "duration": 118.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.08,
+      "peakDbTP": -2.8,
+      "loopStartSample": 5184,
+      "loopEndSample": 5533584,
+      "gain": -5.9,
+      "style": {
+        "genre": "原画とおなじ場所に立つ",
+        "instruments": "ピアノ・弦",
+        "bpm": 77
+      }
+    },
+    {
+      "id": "piece.story-06",
+      "title": "とびらに光がもどる",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/e40d5007f81c.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.166,
+      "loopEnd": 105.114,
+      "sha256": "e40d5007f81c45cd225b6053c914e2d36f257bd760c3b1d21997a71c759c148a",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 86.9,
+      "key": "E (推定)",
+      "duration": 109.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.44,
+      "peakDbTP": -3.55,
+      "loopStartSample": 7968,
+      "loopEndSample": 5045472,
+      "gain": -6.6,
+      "style": {
+        "genre": "とびらに光がもどる",
+        "instruments": "ピアノ・弦",
+        "bpm": 87
+      }
+    },
+    {
+      "id": "piece.story-11",
+      "title": "空いた額ぶち",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/1df73901cfa8.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.119,
+      "loopEnd": 96.119,
+      "sha256": "1df73901cfa8777e9fd21d371d96cbfb64b22bff30d98a1ea4492e6278c0efa7",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 67.5,
+      "key": "Gm (推定)",
+      "duration": 101.72,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.25,
+      "peakDbTP": -4.36,
+      "loopStartSample": 5712,
+      "loopEndSample": 4613712,
+      "gain": -6.8,
+      "style": {
+        "genre": "空いた額ぶち",
+        "instruments": "ピアノ・弦",
+        "bpm": 68
+      }
+    },
+    {
+      "id": "piece.story-14",
+      "title": "額のむこうへ一歩",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/8db2525f41c5.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.096,
+      "loopEnd": 110.08,
+      "sha256": "8db2525f41c5c48d714f6d916a130fe749b64893bdc4e523cf58e2ed0d271748",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 61.1,
+      "key": "C (推定)",
+      "duration": 117.56,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.1,
+      "peakDbTP": -3.52,
+      "loopStartSample": 4608,
+      "loopEndSample": 5283840,
+      "gain": -5.9,
+      "style": {
+        "genre": "額のむこうへ一歩",
+        "instruments": "ピアノ・弦",
+        "bpm": 61
+      }
+    },
+    {
+      "id": "piece.travel-01",
+      "title": "白い帆の渡し船",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/5129fa9a60bf.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.131,
+      "loopEnd": 114.199,
+      "sha256": "5129fa9a60bfbd58311e8831dd9236acd33e9663955351a405b5b8330b59449b",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 105.2,
+      "key": "C#m (推定)",
+      "duration": 118,
+      "sampleRate": 48000,
+      "loudnessLUFS": -14.56,
+      "peakDbTP": -2.51,
+      "loopStartSample": 6288,
+      "loopEndSample": 5481552,
+      "gain": -7.4,
+      "style": {
+        "genre": "白い帆の渡し船",
+        "instruments": "ピアノ・弦",
+        "bpm": 105
+      }
+    },
+    {
+      "id": "piece.story-21",
+      "title": "音あわせの夕暮れ",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/63d1286c5194.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.015,
+      "loopEnd": 74.433,
+      "sha256": "63d1286c5194fa002fcda04fa767b0f47a57b886a33b2296f1ceb1278614f689",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 77.4,
+      "key": "Dm (推定)",
+      "duration": 75.68,
+      "sampleRate": 48000,
+      "loudnessLUFS": -16.42,
+      "peakDbTP": -2.8,
+      "loopStartSample": 720,
+      "loopEndSample": 3572784,
+      "gain": -5.6,
+      "style": {
+        "genre": "音あわせの夕暮れ",
+        "instruments": "ピアノ・弦",
+        "bpm": 77
+      }
+    },
+    {
+      "id": "piece.special-05",
+      "title": "大芸術祭　夜の部",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/b7411fd8f062.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.131,
+      "loopEnd": 92.77,
+      "sha256": "b7411fd8f0626cab4f316548c023a9ad9be1ce615f2635886e297252d045627a",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 111.4,
+      "key": "G (推定)",
+      "duration": 94.96,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.44,
+      "peakDbTP": -3.5,
+      "loopStartSample": 6288,
+      "loopEndSample": 4452960,
+      "gain": -6.6,
+      "style": {
+        "genre": "大芸術祭　夜の部",
+        "instruments": "ピアノ・弦",
+        "bpm": 111
+      }
+    },
+    {
+      "id": "piece.story-24",
+      "title": "灯りを消す人たち",
+      "placeholder": false,
+      "conditions": {},
+      "priority": 50,
+      "path": "assets/music/a6b7e085ec9b.mp3",
+      "sourceCueId": "viewing",
+      "loopStart": 0.166,
+      "loopEnd": 110.642,
+      "sha256": "a6b7e085ec9b29e78241dac109a89d888b327c72211ad69202d06eb3e13ebcad",
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "bpm": 63,
+      "key": "F (推定)",
+      "duration": 114.8,
+      "sampleRate": 48000,
+      "loudnessLUFS": -15.96,
+      "peakDbTP": -3.66,
+      "loopStartSample": 7968,
+      "loopEndSample": 5310816,
+      "gain": -6.0,
+      "style": {
+        "genre": "灯りを消す人たち",
+        "instruments": "ピアノ・弦",
+        "bpm": 63
+      }
+    }
+  ]
+}
