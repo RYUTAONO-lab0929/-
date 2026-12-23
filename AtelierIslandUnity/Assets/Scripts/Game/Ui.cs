@@ -4,7 +4,7 @@ namespace Atelier.Play
 {
     public static class El
     {
-        public static readonly Color Ink = C("#3f2c22"), Soft = C("#7a5f49"), Paper = C("#fbf3e2"), Paper2 = C("#f1e3c8"), Gold = C("#c39a4e"), Wine = C("#5b1f33"), Green = C("#1f4638"), Blue = C("#1f4f7a"), White = C("#fffaf0");
+        public static readonly Color Ink = C("#3f2c22"), Soft = C("#7a5f49"), Paper = C("#fbf3e2"), Paper2 = C("#f1e3c8"), Gold = C("#c39a4e"), Wine = C("#5b1f33"), Green = C("#1f4638"), Pick = C("#e4570b"), PickFill = C("#ffd44a"), White = C("#fffaf0");
         public static Color C(string hex) { ColorUtility.TryParseHtmlString(hex, out var c); return c; }
         public static T Put<T>(this VisualElement p, T c, Action<IStyle> s = null) where T : VisualElement { s?.Invoke(c.style); p.Add(c); return c; }
         public static VisualElement Box(Action<IStyle> s = null, params VisualElement[] kids) { var e = new VisualElement(); s?.Invoke(e.style); foreach (var k in kids) if (k != null) e.Add(k); return e; }
@@ -33,7 +33,14 @@ namespace Atelier.Play
             Name = text; Click = click; AddToClassList("btn"); style.Pad(9, 20); style.Gap(4, 4); style.Round(20); style.alignItems = Align.Center; style.justifyContent = Justify.Center; style.flexShrink = 0;
             style.backgroundColor = primary ? El.Wine : El.White; style.Border(2, El.Gold); if (text != null) Add(Caption = El.Text(text, size, primary ? El.White : El.Ink)); RegisterCallback<ClickEvent>(e => { Click?.Invoke(); e.StopPropagation(); });
         }
-        public void Look(bool on) { style.Border(on ? 4 : 2, on ? El.Blue : El.Gold); style.Pad(on ? 7 : 9, on ? 18 : 20); if (on) Focused?.Invoke(); }
+        bool lit; StyleColor ground, letters;
+        /// 選んでいる間は、丸ごと黄色で、ふちは太い橙。はずれたら元の色へもどす
+        public void Look(bool on)
+        {
+            if (on && !lit) { ground = style.backgroundColor; style.backgroundColor = El.PickFill; if (Caption != null) { letters = Caption.style.color; Caption.style.color = El.Ink; style.scale = new Scale(new Vector2(1.05f, 1.05f)); } }
+            else if (!on && lit) { style.backgroundColor = ground; if (Caption != null) { Caption.style.color = letters; style.scale = StyleKeyword.Null; } }
+            lit = on; style.Border(on ? 5 : 2, on ? El.Pick : El.Gold); style.Pad(on ? 6 : 9, on ? 17 : 20); if (on) Focused?.Invoke();
+        }
         /// 二度押しで決める
         public static Btn Confirm(string text, string ask, Action go) { bool armed = false; Btn b = null; b = new Btn(text, () => { if (!armed) { armed = true; b.Caption.text = b.Name = ask; } else go(); }, true); return b; }
     }

@@ -1,6 +1,6 @@
 /* みんなの アトリエじま。生成りの紙、葡萄のビロード、深緑の布、金糸の刺繍。 */
 .aj-ui{
-  --paper:#fbf2e1;--paper2:#f3e5cb;--line:#d9c39c;--ink:#3a2820;--soft:#6a5142;--wine:#5e1f35;--wine2:#421225;--green:#1f4a3c;--green2:#143329;--gold:#d9b45e;--golddeep:#8a5f17;
+  --paper:#fbf2e1;--paper2:#f3e5cb;--line:#d9c39c;--ink:#3a2820;--soft:#6a5142;--wine:#5e1f35;--wine2:#421225;--green:#1f4a3c;--green2:#143329;--gold:#d9b45e;--golddeep:#8a5f17;--pick:#e4570b;--pickfill:#ffd44a;
   --coral:#e9806e;--coraldeep:#a63f33;--mint:#a5dcc6;--sky:#a8d3ea;--grey:#77756f;
   --round:"Hiragino Maru Gothic ProN","YuGothic","Noto Sans JP",sans-serif;--mincho:"Hiragino Mincho ProN","YuMincho","Noto Serif JP",serif;
   --ts:1;--vs:1;--s0:calc(14px*var(--ts));--s1:calc(16px*var(--ts));--s2:calc(18px*var(--ts));--s3:calc(22px*var(--ts));--s4:calc(28px*var(--ts));
@@ -19,10 +19,13 @@
 .aj-emblem{width:calc(52px*var(--vs));height:calc(52px*var(--vs));flex:none}
 .aj-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .aj-layers>*{pointer-events:auto}
-/* フォーカス: 白と紺の二重線。色が見えなくても太さと隙間で分かる */
+/* いま選んでいるもの: 太い橙のふちと白いすきま。文字のボタンは、丸ごと黄色になる。色が見えなくても、太さと大きさで分かる */
 .aj-ui :focus{outline:none}
-.aj-ui[data-input=keys] :focus,.aj-ui input[type=text]:focus{outline:4px solid #12496f;outline-offset:3px;box-shadow:0 0 0 3px #fff,0 0 0 10px #fff!important;z-index:3}
+.aj-ui[data-input=keys] :focus,.aj-ui input[type=text]:focus{outline:5px solid var(--pick);outline-offset:3px;box-shadow:0 0 0 3px #fff,0 0 0 11px #fff,0 0 22px 10px rgba(255,190,40,.75)!important;z-index:3}
+.aj-ui[data-input=keys] button:is(.aj-btn,.aj-chip,.aj-opt,.aj-tab,.aj-ribbon,.aj-key-btn,.aj-switch,.aj-letter,.aj-map-row,.aj-master-row,.aj-mk-row,.aj-chapter-row,.aj-offer-tab,.aj-verdict-pick):focus:not(:disabled,[aria-disabled=true]){background:var(--pickfill)!important;color:#3a2010!important}
+.aj-ui[data-input=keys] button:is(.aj-btn,.aj-chip,.aj-opt,.aj-key-btn):focus:not(:disabled,[aria-disabled=true]){scale:1.05}.aj-ui[data-input=keys] button:is(.aj-btn,.aj-chip,.aj-opt,.aj-tab,.aj-ribbon,.aj-switch,.aj-letter,.aj-map-row,.aj-master-row,.aj-mk-row,.aj-chapter-row,.aj-offer-tab,.aj-verdict-pick):focus:not(:disabled,[aria-disabled=true]) :is(span,b,small,p):not(.aj-key){color:inherit}
 .aj-ui[data-input=keys] :is(.aj-tab,.aj-ribbon):focus{outline-offset:-5px;box-shadow:none!important}
+.aj-ui[data-input=keys] .aj-offer:focus{outline-offset:-6px;box-shadow:inset 0 0 0 9px #fff!important}.aj-ui[data-input=keys] .aj-btn.aj-link:focus{outline-width:3px;outline-offset:0;box-shadow:none!important;scale:none}
 .aj-ui [role=dialog]:focus{outline:none!important;box-shadow:none!important}
 .aj-screen{isolation:isolate;position:absolute;inset:0;display:flex;flex-direction:column}
 .aj-row{display:flex;gap:12px;flex-wrap:wrap}

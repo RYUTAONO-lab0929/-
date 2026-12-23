@@ -48,7 +48,7 @@ export function openPixelStudio(ctx, creationId) {
     // カーソルは白と紺の二重線。中の丸が、いま置かれる色
     function cursor(x, y, px, dpr, ghost) {
       const X = x * px, Y = y * px, box = (o, w, c) => { g.lineWidth = w * dpr; g.strokeStyle = c; g.strokeRect(X - o * dpr, Y - o * dpr, px + 2 * o * dpr, px + 2 * o * dpr); };
-      g.save(); if (ghost) g.setLineDash([px * .2, px * .14]); box(3.5, 7, '#fff'); box(3.5, 3.5, '#12496f'); g.restore(); if (ghost) return;
+      g.save(); if (ghost) g.setLineDash([px * .2, px * .14]); box(3.5, 7, '#fff'); box(3.5, 3.5, '#e4570b'); g.restore(); if (ghost) return;
       g.beginPath(); g.arc(X + px / 2, Y + px / 2, px * .2, 0, 7); g.fillStyle = colors[ink()].hex; g.fill(); g.lineWidth = 2 * dpr; g.strokeStyle = '#fff'; g.stroke(); g.beginPath(); g.arc(X + px / 2, Y + px / 2, px * .2 + 1.8 * dpr, 0, 7); g.lineWidth = 1.6 * dpr; g.strokeStyle = '#2b2433'; g.stroke();
     }
     const ink = () => tool === 'erase' ? 0 : color;
