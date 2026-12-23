@@ -159,6 +159,11 @@ export function createPlay(env) {
     const ex = openIn('museum'); if (!ex) return planMuseum();
     if (await gaze(ex, it.instanceId, true) === 'close') return closeShow(ex);
   }
+  // --- アトリエじま だより ---
+  const newsDue = () => ['outdoor', 'gallery', 'museum'].includes(env.area()) && core.newsDue(S(), getClock());
+  /** その日の最初の放送。中身は島の記録から決まる。聞き終えたら、もうその日は流れない */
+  async function news() { const c = getClock(), v = core.newsView(S(), data, c, env.skies()); sfx('bell'); await ui.openNews(v); act({type: 'settings.set', patch: core.newsHeard(c)}); }
+  function newsHour() { const w = core.newsHour(S(), data, getClock()); if (w && act({type: 'settings.set', patch: w.patch}).ok) ui.toast(w.text); }
   /** 来訪。部屋にいる時だけ、一人ずつ */
   const dueHere = () => { const room = env.area(); return !['gallery', 'museum'].includes(room) ? null : core.visitsDue(S(), getClock(), data).find(v => (S().exhibitions.find(e => e.id === v.exhibitionId)?.room ?? 'gallery') === room) ?? null; };
   async function visit(due) {
@@ -267,5 +272,5 @@ export function createPlay(env) {
       case 'mailbox': return mailbox();
     }
   }
-  return {during, theme, present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, resumeCards, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow, gaze};
+  return {during, theme, present, home, greet, talk, smallTalk, interact, extraPoints, decorate, syncWorld, syncGathered, onChapter, resumeCards, showCards, hasCards: () => cards.length > 0, dueHere, visit, nextStep, closeShow, gaze, newsDue, news, newsHour};
 }

@@ -40,6 +40,14 @@ static class Program
         "fond",data["tastes"].Truthy?ArrayOf(state["exhibitions"].Rows.Where(e=>e["state"].S=="open").Select(e=>ArrayOf(data["tastes"]["residents"].Keys.Select(id=>Game.Fondness(state,e,data,id))))):A(),
         "known",Game.KnownWorks(state,data),"valid",Game.ValidateSave(state));
 
+    static Json News(Json state,Json clock,Json data,Json probe)
+    {
+        if (!data["news"].Truthy || !data["tastes"].Truthy) return Null;
+        var at=clock.Clone(); at["hour"]=probe["hour"]; var heard=state;
+        if (probe["news"].Truthy) { heard=state.Clone(); heard["settings"]["news"]=probe["news"]; }
+        return O("due",Game.NewsDue(heard,at),"view",Game.NewsView(heard,data,at,probe["skies"].Rows.Select(x=>x.S).ToArray()),"hour",Game.NewsHour(heard,data,at),"heard",Game.NewsHeard(at));
+    }
+
     static int Main(string[] args)
     {
         try { Replay(args.Single()); return 0; }
@@ -92,7 +100,7 @@ static class Program
                         if (result.State!=s) throw new Exception("failure replaced state");
                     }
                     s=result.State;
-                    Compare(row["views"],Views(s,clock,data),"views");
+                    var views=Views(s,clock,data); views["news"]=News(s,clock,data,row["probe"]); Compare(row["views"],views,"views");
                     if (row["views"]["valid"].B)
                     {
                         var text=Game.Serialize(s);

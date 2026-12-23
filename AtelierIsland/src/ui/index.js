@@ -13,6 +13,7 @@ import {openRequests, openProjects, openBorrow, openArchive, openExhibitPicker} 
 import {openWorldBook} from './worldbook.js';
 import {openGaze} from './gaze.js';
 import {openSignpost} from './signpost.js';
+import {openNews} from './news.js';
 import {AREA_NAMES, ROOM, exhibitable, progressText, guideView, residentName} from './book.js';
 
 const WEATHER = {clear: '晴れ', rain: '雨', snow: '雪'};
@@ -104,7 +105,7 @@ export function createUI({root, data, getState = () => null, act, sfx = () => {}
     dialogue, openScene, hud, prompt, toast, caption, setInputDevice,
     openAppraisal: id => screen(() => openAppraisal(ctx, id)), showVerdict: id => screen(() => showVerdict(ctx, id)), openExhibitPlanner: (id, o) => screen(() => openPlanner(ctx, id, o)),
     openNotebook: tab => screen(() => openNotebook(ctx, tab)), openSettings: () => screen(() => openSettings(ctx)), openMail: id => screen(() => openMail(ctx, id)), titleScreen: o => screen(() => titleScreen(ctx, o)),
-    openGaze: o => screen(() => openGaze(ctx, o)), openSignpost: s => screen(() => openSignpost(ctx, s)),
+    openGaze: o => screen(() => openGaze(ctx, o)), openSignpost: s => screen(() => openSignpost(ctx, s)), openNews: v => { toastEl.hidden = true; return screen(() => openNews(ctx, v)); },
     openStudio: make('openPixelStudio'), openFishing: make('openFishing'), openWorkshop: make('openWorkshop'), openShop: make('openShop'), openDecor: make('openDecor'),
     openChapterCard: (chapter, phase, o) => screen(() => openChapterCard(ctx, chapter, phase, o)), openRequests: () => screen(() => openRequests(ctx)), openProjects: area => screen(() => openProjects(ctx, area)), openBorrow: o => screen(() => openBorrow(ctx, o)), openArchive: id => screen(() => openArchive(ctx, id)), openWorldBook: () => screen(() => openWorldBook(ctx)),
     openExhibitPicker: ({room = 'museum', max, min} = {}) => screen(() => openExhibitPicker(ctx, {room, min: min ?? ROOM[room]?.min ?? 1, max: Math.min(max ?? 99, ROOM[room]?.max ?? 1), list: () => exhibitable(getState(), room)})),

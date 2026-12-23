@@ -14,7 +14,7 @@ namespace Atelier.Play
         }
         public static Json LoadData()
         {
-            var d = Json.O(); d["artworks"] = Read("data/artworks.json")["artworks"]; d["variants"] = Read("data/variants.json")["variants"]; foreach (var n in new[] {"voices", "story", "items", "talk", "island", "tastes", "reactions", "soundtrack", "signs"}) d[n] = Read($"data/{n}.json"); d["cues"] = Read("data/cues.json")["cues"]; return d;
+            var d = Json.O(); d["artworks"] = Read("data/artworks.json")["artworks"]; d["variants"] = Read("data/variants.json")["variants"]; foreach (var n in new[] {"voices", "story", "items", "talk", "island", "tastes", "reactions", "soundtrack", "signs", "news"}) d[n] = Read($"data/{n}.json"); d["cues"] = Read("data/cues.json")["cues"]; return d;
         }
     }
     /// 保存。書きかけで止まっても前の記録が残るように、別名で書いてから入れかえる

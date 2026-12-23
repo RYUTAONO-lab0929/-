@@ -60,6 +60,7 @@ namespace Atelier.Play
         }
         static void Say(VisualElement bar, string text, Color c, float size) { bar.style.display = string.IsNullOrEmpty(text) ? DisplayStyle.None : DisplayStyle.Flex; bar[0].Clear(); bar[0].Add(El.Text(text, size, c)); }
         public void Prompt(string t) { promptText = t; Say(prompt, string.IsNullOrEmpty(t) ? null : $"［{input.Label("interact")}］ {t}", El.Ink, 21); }
+        public void HideToast() { toastEnd = 0; toast.style.display = DisplayStyle.None; }
         public void Toast(string t, Texture pic = null) { if (string.IsNullOrEmpty(t)) return; Say(toast, t, El.White, 19); toast[0].style.Row(); if (pic != null) toast[0].Insert(0, El.Pic(pic, 52, 52, s => { s.marginTop = s.marginBottom = -10; s.marginRight = 10; })); toastEnd = Time.unscaledTime + 2.6f + t.Length * .07f; }
         public void Caption(string t) { if (string.IsNullOrEmpty(t) || !Captions) return; Say(caption, $"［{t}］", El.White, 18); captionEnd = Time.unscaledTime + 3.4f + t.Length * .08f; }
         public void Hud(string where, string aim, string money) { place.text = where; goal.text = aim ?? ""; goal.parent.style.display = string.IsNullOrEmpty(aim) ? DisplayStyle.None : DisplayStyle.Flex; purse.text = money; }

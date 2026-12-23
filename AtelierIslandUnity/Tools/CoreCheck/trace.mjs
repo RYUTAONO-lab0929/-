@@ -29,6 +29,8 @@ function begin(name,seed,clock,data) {
   record({kind:'start',name,seed,clock,data,state,likes:people.map(id=>core.giftLikes(data,id))})
   return state
 }
+let tick=0
+const told=new Set()
 function dispatch(s,action,ctx,expect) {
   const result=core.dispatch(s,action,ctx)
   const {state,events,error,ok}=result, {clock,data}=ctx
@@ -45,7 +47,15 @@ function dispatch(s,action,ctx,expect) {
     fond:data.tastes?state.exhibitions.filter(e=>e.state==='open').map(e=>Object.keys(data.tastes.residents).map(id=>core.fondness(state,e,data,id))):[],
     known:core.knownWorks(state,data),valid:core.validateSave(state)
   }
-  record({kind:'step',action,clock,result,views,expect,serialized:views.valid?core.serialize(state):null})
+  // 放送: 時刻、天気、前に聞いた日をいろいろに変えて、同じ話になるか
+  const probe={hour:tick*7%24,news:[null,clock.dayKey,'2026-12-20',new Date(Date.parse(clock.dayKey)-864e5).toISOString().slice(0,10)][tick%4],skies:[0,1,2,3].map(i=>['clear','rain','snow'][(tick>>i)%3])}
+  tick++
+  if(data.news&&data.tastes) {
+    const at={...clock,hour:probe.hour},heard=probe.news?{...state,settings:{...state.settings,news:probe.news}}:state
+    views.news={due:core.newsDue(heard,at),view:core.newsView(heard,data,at,probe.skies),hour:core.newsHour(heard,data,at),heard:core.newsHeard(at)}
+    for(const r of views.news.view.rows) { assert.ok(r.head&&r.text&&!/[{}]|undefined|NaN/.test(r.text),r.text); told.add(r.id) }
+  } else views.news=null
+  record({kind:'step',probe,action,clock,result,views,expect,serialized:views.valid?core.serialize(state):null})
   return result
 }
 
@@ -293,6 +303,7 @@ for (const name of ['index','story','economy','gallery','residents','shipment','
   for (const [,code] of src.matchAll(/'([A-Z_]+)'/g))
     assert(codes.has(code),'missing error '+code)
 }
+assert.deepEqual(Object.keys(data.news.heads).filter(k=>!told.has(k)),[],'一度も話していない知らせ')
 record({kind:'end',steps:Object.values(counts).reduce((a,b)=>a+b,0),codes:[...codes].sort()})
 closeSync(fd)
 console.log({counts,bytes,codes:[...codes].sort()})

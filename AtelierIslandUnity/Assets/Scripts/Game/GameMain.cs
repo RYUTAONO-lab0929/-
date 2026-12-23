@@ -35,7 +35,7 @@ namespace Atelier.Play
                 State = Game.CreateGame(Seed ?? dice.Next(), Clock(), Data); Act("profile.set", "name", t.name, "islandName", t.island); fresh = true; break;
             }
             Started = true; ApplySettings(); foreach (var e in State["exhibitions"].Rows.Where(e => e["state"].S == "preview").ToList()) Act("exhibit.back", "id", e["id"]);
-            World.SetUnlocks(Ids(State["unlocks"])); if (!await World.Prepare(P.Area)) Place(P, sp["spawn"]); var q = World.Collide(P.Area, P.X, P.Z, .32); P.X = q.x; P.Z = q.z; SetArea(P.Area); SyncWorld(); ShowExhibit(); Act("tick"); if (fresh) LiveFor("piece.story-01", 100000); Refresh(); ResumeCards();
+            World.SetUnlocks(Ids(State["unlocks"])); if (!await World.Prepare(P.Area)) Place(P, sp["spawn"]); var q = World.Collide(P.Area, P.X, P.Z, .32); P.X = q.x; P.Z = q.z; SetArea(P.Area); SyncWorld(); ShowExhibit(); Act("tick"); if (fresh) LiveFor("piece.story-01", 100000); Refresh(); ResumeCards(); if (fresh) Act("settings.set", "patch", Game.NewsHeard(Clock())); // 引っ越しの日は、放送はなし。あくる日から
             if (Game.VisitDue(State, Clock(), Data)["first"].B) { Place(P, sp["galleryInside"]); SetArea("gallery"); }
         }
         bool ready; public long? Seed;
@@ -118,7 +118,7 @@ namespace Atelier.Play
             var at = World.ToUnity(c.Item1.x, c.Item1.y, c.Item1.z); var to = World.ToUnity(c.Item2.x, c.Item2.y, c.Item2.z); look = Vector3.Lerp(look, to, k); Cam.transform.position = Vector3.Lerp(Cam.transform.position, at, k); Cam.transform.LookAt(look); Cam.fieldOfView = Mathf.Lerp(Cam.fieldOfView, c.Item3, k); snap = false;
             World.Tick(dt, World.ToUnity(P.X, py + .7f, P.Z), Cam, Ui.Still);
             if (Free && Seated == null && cards.Count > 0) Run(ShowCards); var it = Free && Seated == null && EndLook == null ? Nearest() : null; var label = Seated != null ? "立つ" : it?.Label; if (label != shown) { shown = label; Ui.Prompt(label); }
-            if ((slow += dt) > 1) { slow = 0; if (Started) { Act("tick"); if (Free && Seated == null && cards.Count == 0) { var due = DueHere(); if (!due.Empty) Run(() => Visit(due)); } } Refresh(); }
+            if ((slow += dt) > 1) { slow = 0; if (Started) { Act("tick"); if (Free && Seated == null && cards.Count == 0) { if (NewsDue) Run(News); else { NewsHour(); var due = DueHere(); if (!due.Empty) Run(() => Visit(due)); } } } Refresh(); }
         }
         (Vector3, Vector3, float) Gallery() { float x = Planning ? 5.9f : 5 + ((float)P.X - 5) * .45f, z = Planning ? 1.2f : (float)P.Z * .35f + .6f; return (new Vector3(x, Planning ? 2.3f : 4.3f, Planning ? 9.2f : z + 10.2f), new Vector3(x, 1.45f, z), 32f); }
         void OnApplicationQuit() => SaveMove();

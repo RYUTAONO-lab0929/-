@@ -50,6 +50,20 @@ namespace Atelier.Play
             box.Add(new Btn("わかった", () => Ui.Close(l), true)); l = Ui.Open(El.Box(s => { s.Full(); s.alignItems = Align.Center; s.justifyContent = Justify.Center; s.backgroundColor = new Color(.1f, .08f, .07f, .62f); }, box), () => Ui.Close(l), "sign"); l.Closed = () => { Sound.Sfx("ui.tap"); done.TrySetResult(true); }; return done.Task;
         }
 
+        // --- アトリエじま だより ---
+        bool NewsDue => Area is "outdoor" or "gallery" or "museum" && Game.NewsDue(State, Clock());
+        void NewsHour() { var w = Game.NewsHour(State, Data, Clock()); if (!w.Empty && Act("settings.set", "patch", w["patch"]).Ok) Ui.Toast(w["text"].S); }
+        /// その日の最初の放送。中身は島の記録から決まる。聞き終えたら、もうその日は流れない
+        async Task News()
+        {
+            var c = Clock(); var v = Game.NewsView(State, Data, c, Enumerable.Range(0, 4).Select(i => { var at = c.Clone(); at["hour"] = i * 6; return WeatherFor(at); }).ToArray());
+            var done = new TaskCompletionSource<bool>(); Layer l = null; Sound.Sfx("bell"); Ui.HideToast(); var box = El.Box(s => { s.width = 800; s.backgroundColor = El.C("#fbf2e1"); s.Round(16); s.Border(5, El.C("#c4933a")); s.Pad(18, 30); s.alignItems = Align.Center; },
+                El.Box(s => { s.Row(); s.width = 730; s.marginBottom = 10; }, El.Box(s => { s.flexGrow = 1; s.flexShrink = 1; }, El.Text(v["title"].S, 30, null, true), El.Text(v["hello"].S, 17, El.Soft)), El.Box(s => { s.backgroundColor = El.Green; s.Round(16); s.Pad(5, 16); s.flexShrink = 0; }, El.Text(v["date"].S, 17, El.White, true))));
+            foreach (var r in v["rows"].Rows) box.Add(El.Box(s => { s.Row(); s.width = 730; s.backgroundColor = El.White; s.Round(9); s.Border(1.5f, El.C("#ead3a8")); s.Pad(8, 12); s.Gap(4); }, El.Box(s => { s.width = 92; s.flexShrink = 0; s.marginRight = 14; s.Pad(4, 2); s.Round(8); s.backgroundColor = El.C("#f3dfb9"); s.alignItems = Align.Center; }, El.Text(r["head"].S, 16, null, true)), El.Text(r["text"].S, 18, null, false, s => { s.flexGrow = 1; s.flexShrink = 1; s.flexBasis = 0; s.whiteSpace = WhiteSpace.Normal; })));
+            box.Add(El.Text(v["bye"].S, 17, El.C("#5b3b22"), false, s => { s.whiteSpace = WhiteSpace.Normal; s.unityTextAlign = TextAnchor.MiddleCenter; s.maxWidth = 700; s.marginTop = 10; s.marginBottom = 8; })); box.Add(new Btn("いってきます", () => Ui.Close(l), true));
+            l = Ui.Open(El.Box(s => { s.Full(); s.alignItems = Align.Center; s.justifyContent = Justify.Center; s.backgroundColor = new Color(.1f, .08f, .07f, .62f); }, box), () => Ui.Close(l), "news"); l.Closed = () => { Sound.Sfx("ui.tap"); done.TrySetResult(true); }; await done.Task; Act("settings.set", "patch", Game.NewsHeard(c));
+        }
+
         // --- 見くらべる ---
         sealed class Pane : VisualElement { public Image Pic = new Image {scaleMode = ScaleMode.ScaleToFit}; public VisualElement Over = new VisualElement(); public Label Cap; public Pane(string cap) { style.flexGrow = 1; style.flexBasis = 0; style.overflow = Overflow.Hidden; style.marginLeft = style.marginRight = 6; style.backgroundColor = El.C("#2c211c"); style.Round(8); Pic.style.Full(); Over.style.Full(); Pic.pickingMode = Over.pickingMode = PickingMode.Ignore; Add(Pic); Add(Over); Add(Cap = El.Text(cap, 17, El.White, true, s => { s.position = Position.Absolute; s.left = 12; s.top = 8; s.backgroundColor = new Color(0, 0, 0, .55f); s.Pad(3, 10); s.Round(8); })); } }
         sealed class Compare

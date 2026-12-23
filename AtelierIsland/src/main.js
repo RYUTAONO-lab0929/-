@@ -14,8 +14,8 @@ const wait = ms => new Promise(r => setTimeout(r, ms));
 const json = async p => { const r = await fetch(p); if (!r.ok) throw new Error(`${p} を読めません (${r.status})`); return r.json(); };
 
 async function start() {
-  const [art, vari, cueFile, island, voices, story, items, talk, tastes, reactions, soundtrack, signs] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices', 'story', 'items', 'talk', 'tastes', 'reactions', 'soundtrack', 'signs'].map(n => json(`./data/${n}.json`)));
-  const data = {artworks: art.artworks, variants: vari.variants, voices, story, items, talk, tastes, reactions, soundtrack, signs, island};
+  const [art, vari, cueFile, island, voices, story, items, talk, tastes, reactions, soundtrack, signs, news] = await Promise.all(['artworks', 'variants', 'cues', 'island', 'voices', 'story', 'items', 'talk', 'tastes', 'reactions', 'soundtrack', 'signs', 'news'].map(n => json(`./data/${n}.json`)));
+  const data = {artworks: art.artworks, variants: vari.variants, voices, story, items, talk, tastes, reactions, soundtrack, signs, news, island};
 
   // --- 時計（devのときだけずらせる） ---
   const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
@@ -215,7 +215,7 @@ async function start() {
   const scenic = v => hold({pos: new THREE.Vector3(...v.position), look: new THREE.Vector3(...v.target), fov: v.fov});
   const approach = r => { scenicCam = null; if (!r) return; const d = Math.max(r.h * 1.3, r.w * 1.3 / camera.aspect) / (2 * Math.tan(16 * Math.PI / 180)); scenicCam = {pos: new THREE.Vector3(r.x, r.y, (r.z ?? .1) + d), look: new THREE.Vector3(r.x, r.y, 0), fov: 32}; };
   const play = createPlay({core, data, ui, world, act, sfx, getClock, actors, say, must, travel, view, wait, walk, place, P, painting, approach, reduced, scenic, readMail, saveMove: () => saveMove(), runPlanner, state: () => state, area: () => area,
-    weather: () => weatherFor(getClock()), rumble: () => input.rumble(), live: id => { liveCue = id; refreshAmbience(); }, flash: () => { P.c.setMood('surprise'); setTimeout(() => P.c.setMood('neutral'), 2500); }});
+    weather: () => weatherFor(getClock()), skies: () => [0, 1, 2, 3].map(i => weatherFor({...getClock(), hour: i * 6})), rumble: () => input.rumble(), live: id => { liveCue = id; refreshAmbience(); }, flash: () => { P.c.setMood('surprise'); setTimeout(() => P.c.setMood('neutral'), 2500); }});
   async function interact(it) {
     if (it.actor) return ({sepio: talkSepio, perne: talkPerne}[it.actor] ?? (() => play.talk(it.actor)))();
     if (area !== 'gallery' && !['sepio', 'perne', 'door', 'bench'].includes(it.kind)) return play.interact(it);
@@ -346,11 +346,11 @@ async function start() {
   for (const e of state.exhibitions.filter(e => e.state === 'preview')) act({type: 'exhibit.back', id: e.id});
   if (t.mode === 'continue') { place(P, {...state.player}); if (!await world.prepareArea(P.area)) place(P, spots.spawn); world.setUnlocks(state.unlocks); const q = world.collide(P.area, P.x, P.z, 0.32); P.x = q.x; P.z = q.z; }
   setArea(P.area); world.setFurniture(state.furniture); play.syncWorld(); showExhibit(); act({type: 'tick'}); refreshAmbience();
-  play.resumeCards();
+  play.resumeCards(); if (t.mode !== 'continue') act({type: 'settings.set', patch: core.newsHeard(getClock())});   // 引っ越しの日は、放送はなし。あくる日から
   if (t.mode !== 'continue') play.theme('piece.story-01'); if (t.mode !== 'continue') ui.caption('波の音。船着場で、だれかが額をひらいています');
   // 中断で来訪が済んでいない開催中の展示は、再開時に必ず続ける
   if (core.visitDue(state, getClock(), data)?.first) { place(P, spots.galleryInside); setArea('gallery'); run(() => play.visit(play.dueHere())); }
-  setInterval(() => { if (!free() || stale || seated || play.hasCards()) return; const due = play.dueHere(); if (due) run(() => play.visit(due)); }, 1500);
+  setInterval(() => { if (!free() || stale || seated || play.hasCards()) return; if (play.newsDue()) return run(play.news); play.newsHour(); const due = play.dueHere(); if (due) run(() => play.visit(due)); }, 1500);
 
   if (dev) window.__atelier = {get state() { return state; }, act, world, actors, ui, audio, renderer, spots, input,
     advance(h) { clockOffset += h * 3600e3; act({type: 'tick'}); refreshAmbience(); return getClock(); },

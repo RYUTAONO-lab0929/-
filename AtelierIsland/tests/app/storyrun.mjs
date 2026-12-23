@@ -1,7 +1,7 @@
 // 本物の台帳と規則で、第1章から終わりまで進める。章の始まりごとの記録は、画面の確認を章ごとに分けて同時に回すために使う。
 import {readFileSync} from 'node:fs'; import * as core from '../../src/core/index.js';
 const j = n => JSON.parse(readFileSync(new URL(`../../data/${n}.json`, import.meta.url)));
-export const data = {artworks: j('artworks').artworks, variants: j('variants').variants, voices: j('voices'), story: j('story'), items: j('items'), talk: j('talk'), island: j('island'), tastes: j('tastes'), reactions: j('reactions')};
+export const data = {artworks: j('artworks').artworks, variants: j('variants').variants, voices: j('voices'), story: j('story'), items: j('items'), talk: j('talk'), island: j('island'), tastes: j('tastes'), reactions: j('reactions'), news: j('news')};
 export function runStory({seed = 3, start = Date.UTC(2026, 11, 21, 23, 30), onChapter = () => {}} = {}) {
   let now = start, tx = 0, s, lowest = 1e9; const clock = () => core.makeClock(now, 'Asia/Tokyo'), {story, items, island} = data;
   const tryGo = a => { const r = core.dispatch(s, {txId: 't' + ++tx, ...a}, {clock: clock(), data}); if (r.ok) { s = r.state; lowest = Math.min(lowest, s.wallet); } return r; };

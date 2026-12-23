@@ -226,3 +226,4 @@ function other(s,a,data,events,clock) {
 }
 export {knownWorks,validateSave,serialize,parseSave,createSaveStore} from './save.js'
 export {signView} from './signs.js'
+export {newsDue,newsHeard,newsView,newsHour} from './news.js'
