@@ -33,6 +33,9 @@ export function titleScreen(ctx, {hasSave = false} = {}) {
     const [name, nameRow] = field('あなたの名前', NAME_IDEAS, NAME_IDEAS[0]), [island, islandRow] = field('島の名前', ISLAND_IDEAS, ISLAND_IDEAS[0]);
     const go = mode => { sfx('brush'); out = {mode, name: name.value.trim() || NAME_IDEAS[0], islandName: island.value.trim() || ISLAND_IDEAS[0]}; layer.close(); };
     const panel = h('div.title-panel');
+    // ブラウザは、何か押すまで音を鳴らせない。先に一度押してもらい、題名の曲を聞きながら選べるようにする
+    const enter = () => { if (!panel.querySelector('.aj-title-gate')) return; sfx('ui.page'); hasSave ? home() : fresh(); };
+    function gate() { fill(panel, h('div.title-menu.title-gate', {}, button('はじめる', enter, {kind: 'primary'})), h('p.quiet', {text: '押すと、音楽が流れます。'})); shell.focus?.(panel.querySelector('button')); }
     function home() { fill(panel, h('div.title-menu', {}, button('つづきから', () => go('continue'), {kind: 'primary'}), button('はじめから', () => { sfx('ui.page'); fresh(); }))); shell.focus?.(panel.querySelector('button')); }
     function fresh() {
       const start = button('島へわたる', () => go('new'), {kind: 'primary'});
@@ -40,6 +43,6 @@ export function titleScreen(ctx, {hasSave = false} = {}) {
     }
     const el = h('div.screen.title', {}, back, h('div.title-paper'), h('div.title-in', {}, h('h1', {'aria-label': 'みんなの アトリエじま'}, logo()), h('p.opening', {}, h('span', {text: 'きょうは、どんないろにしよう。'}), h('span', {text: '昨日わたしが描いた小さな絵を、'}), h('span', {text: '今日だれかが大切に飾っている。'})), panel), guide([[['dpad'], 'えらぶ'], [['interact'], '決める']]));
     const layer = shell.open(el, {label: 'みんなの アトリエじま', back: () => { if (hasSave && panel.querySelector('form')) home(); }, initial: () => panel.querySelector('.aj-primary'), onClose: () => { art_.stop(); resolve(out); }});
-    const art_ = paint(back, {seed: 21, animate: !ctx.still()}); hasSave ? home() : fresh();
+    const art_ = paint(back, {seed: 21, animate: !ctx.still()}); gate(); el.addEventListener('click', enter);
   });
 }

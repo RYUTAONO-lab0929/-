@@ -9,7 +9,6 @@
         "special": "opening"
       },
       "priority": 90,
-      "path": "assets/music/8b30c5d2ede6.mp3",
       "synth": {
         "genre": "みんなのアトリエじま",
         "instruments": "フルート・ハープ",
@@ -22,19 +21,24 @@
         "pattern": "b.a.d...c...e.a.",
         "beat": "soft"
       },
-      "loopStart": 22.3656,
-      "loopEnd": 44.6912,
-      "rights": "本作用の独自作曲・合成音（src/audio/score.js の楽譜を書き出したもの）",
-      "sha256": "8b30c5d2ede68f72814e95c406a7150dda44a85a087dc486766d82bdd168d87a",
-      "bpm": 86,
-      "key": "C",
-      "duration": 67.47675,
+      "path": "assets/music/c4f71c5f49ce.mp3",
+      "loopStart": 0.166,
+      "loopEnd": 110.892,
+      "rights": {
+        "plan": "Premier",
+        "url": "https://suno.com/terms",
+        "downloadedOn": "2026-12-22"
+      },
+      "sha256": "c4f71c5f49ce272902200b1b627e1cb2760853d29714e144e82339c629e5fc86",
+      "bpm": 86.7,
+      "key": "C (推定)",
+      "duration": 112.56,
       "sampleRate": 48000,
-      "loudnessLUFS": -14.7,
-      "peakDbTP": -4.6,
-      "loopStartSample": 1073548,
-      "loopEndSample": 2145176,
-      "gain": -7.3
+      "loudnessLUFS": -14.86,
+      "peakDbTP": -3.05,
+      "loopStartSample": 7968,
+      "loopEndSample": 5322816,
+      "gain": -7.1
     },
     {
       "id": "hour.00.clear",
